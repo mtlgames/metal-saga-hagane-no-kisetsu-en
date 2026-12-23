@@ -4,17 +4,17 @@
   {
    "id": "d16deru05:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d16deru05:2",
    "jp": "すでにスイッチは入っているようだ。$k",
-   "en": ""
+   "en": "The switch seems to be on already.$k"
   },
   {
    "id": "d16deru05:3",
    "jp": "リフトに乗りますか？",
-   "en": ""
+   "en": "Ride the lift?"
   }
  ]
 }

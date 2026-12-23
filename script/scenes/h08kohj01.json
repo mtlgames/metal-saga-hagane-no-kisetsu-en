@@ -4,82 +4,82 @@
   {
    "id": "h08kohj01:1",
    "jp": "「おぉ、おまえさんは\n　レッドバレーで\n　助けてくれた人だな。$k\n「いやぁ、あのときは\n　ホント助かったよ。$k\n「それより　どうだ、この線路！$k\n　今は廃線だが　俺達の力で\n　復活させようと思うのさ。$k\n$d「そうだ！！\n　おまえさんも　この廃線復活を\n　助けてくれねぇーか。$k\n「なーに、線路工事じゃなくて\n　レールづくりを手伝って\n　ほしいんだ。$k\n「そのレールを　鉄道工事現場に\n　持ってきてくれたら、\n　１本１００Ｇで引き取るからよ。$k\n「ま、よろしく頼むわ。$k",
-   "en": ""
+   "en": "Hey, you're the one who saved our hides in Red Valley!$k\nMan, you really bailed us out that time.$k\nAnyhow, whaddaya think of this railroad!$k\nIt's an abandoned line now, but we're gonna bring it back to life with our own two hands.$k\n$dThat's it!! How 'bout you help us bring this line back, too?$k\nAw, relax, I don't mean layin' track. I want ya to help us make rails.$k\nBring them rails to the Railway Works, and I'll take 'em off your hands for 100 G apiece.$k\nWell, I'm countin' on ya.$k"
   },
   {
    "id": "h08kohj01:2",
    "jp": "$d「レッドバレーで　鉄くずを集めてよ。\n　それを　鉄の穴のDr.Ｌっていう\n　博士にレールにしてもらうのよ。$k",
-   "en": ""
+   "en": "$dYa gather up scrap in Red Valley, see? Then ya have this professor in Quattro Hole, name of Dr. L, turn it into rails for ya.$k"
   },
   {
    "id": "h08kohj01:3",
    "jp": "$d「おぉ、それはレールじゃねーか！\n　持ってきてくれたんだな。$k\n「$n本だな。$k",
-   "en": ""
+   "en": "$dWell, hey, if those ain't rails! Ya brought 'em for us!$k\nThat makes $n.$k"
   },
   {
    "id": "h08kohj01:4",
    "jp": "　よし、$nＧで\n　引き取ろう。$k",
-   "en": ""
+   "en": " All right, I'll take the lot for $n G.$k"
   },
   {
    "id": "h08kohj01:5",
    "jp": "$d「ほれ、レール代だ。\n　レールはもらっておくぜ。$k",
-   "en": ""
+   "en": "$dHere, your rail money. And I'll take the rails.$k"
   },
   {
    "id": "h08kohj01:6",
    "jp": "「こういう力仕事をすると\n　筋肉がモリモリになるのだ。$k",
-   "en": ""
+   "en": "Heavy work like this puts muscles on a guy's muscles!$k"
   },
   {
    "id": "h08kohj01:7",
    "jp": "$d「ん？！　お前強そうだな。\n　どうだ、俺と勝負しねぇか？",
-   "en": ""
+   "en": "$dHm!? You look tough. How 'bout you and me go a round?"
   },
   {
    "id": "h08kohj01:8",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h08kohj01:9",
    "jp": "$d「へへへ。そうこうねぇとな！$k\n　いいか、武器や道具は\n　使いっこなしだぜ。$k",
-   "en": ""
+   "en": "$dHeh heh heh. That's the spirit!$k\nNow listen up: no weapons and no items.$k"
   },
   {
    "id": "h08kohj01:10",
    "jp": "$d「なんだ、見かけだおしか。\n　ふんっ！$k",
-   "en": ""
+   "en": "$dWhat, you're all show? Hmph!$k"
   },
   {
    "id": "h08kohj01:11",
    "jp": "$d「ま、参った。　勘弁してくれ。$k\n　俺もまだまだだな。\n　もっと、鍛えねーとな！$k",
-   "en": ""
+   "en": "$dI-I give. Have mercy!$k\nGuess I still got a ways to go. Gotta train harder!$k"
   },
   {
    "id": "h08kohj01:12",
    "jp": "$d「なんだ、見かけだしか。$k\n　俺ならいつでも相手をするぜ！\n　鍛えなおしてきな！$k",
-   "en": ""
+   "en": "$dWhat, you're all show?$k\nI'll take ya on any time! Go toughen up and come back!$k"
   },
   {
    "id": "h08kohj01:13",
    "jp": "「やれほれ、やれほれ♪$k\n　レールをつなげ♪$k\n　つないだ先には夢がある♪$k",
-   "en": ""
+   "en": "Yo-ho, heave-ho♪$k\nLay them rails end to end♪$k\nThere's a dream a-waitin' round the bend♪$k"
   },
   {
    "id": "h08kohj01:14",
    "jp": "「ここの仕事は　稼ぎがいいって\n　聞いたら　出稼ぎに\n　来たんだ。$k\n「しかし、きついなー、きつい。\n　体がもたねーよ。$k",
-   "en": ""
+   "en": "I heard the pay's good here, so I came all the way from back home to work.$k\nBut man, it's tough. Real tough. My body can't take it.$k"
   },
   {
    "id": "h08kohj01:15",
    "jp": "ファング「前の鉄道工事現場より\n　この辺の　モンスターは　強いから\n　お前も　気をつけろよ。$k",
-   "en": ""
+   "en": "Fang: The monsters are tougher here than back at the last Railway Works. Watch yourself.$k"
   },
   {
    "id": "h08kohj01:16",
    "jp": "「他のものは　さらに先の\n　現場に向かったよ。$k\n「俺？！　俺はもういいよ。\n　あんな　辛い仕事は\n　ごめんだよ。$k",
-   "en": ""
+   "en": "The others went on to a site farther up the line.$k\nMe!? I've had it. Ya couldn't pay me to do a job that rough again.$k"
   }
  ]
 }

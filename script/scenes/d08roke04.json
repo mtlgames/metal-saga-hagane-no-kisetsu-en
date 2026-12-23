@@ -4,17 +4,17 @@
   {
    "id": "d08roke04:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d08roke04:2",
    "jp": "スレイニプル「シンニュウシャ　ハッケン！\n　シンニュウシャ　ハッケン！$k\nスレイニプル「スミヤカ　ニ\n　タイキョ　セヨ！\n　スミヤカ　ニ　タイキョ　セヨ！$k\nスレイニプル「オウジナイ　バアイ　ハ\n　センメツ　シマス！！\n　センメツ　シマス！！$k",
-   "en": ""
+   "en": "Sleipnir: INTRUDER DETECTED! INTRUDER DETECTED!$k\nSleipnir: LEAVE IMMEDIATELY! LEAVE IMMEDIATELY!$k\nSleipnir: FAILURE TO COMPLY WILL RESULT IN EXTERMINATION!! IN EXTERMINATION!!$k"
   },
   {
    "id": "d08roke04:3",
    "jp": "レバーはさびついている。\n動かせそうもない。$k",
-   "en": ""
+   "en": "The lever is rusted stiff. It doesn't look like it will move.$k"
   }
  ]
 }

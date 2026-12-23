@@ -4,302 +4,302 @@
   {
    "id": "t01deki05:1",
    "jp": "「くまかかか！$k",
-   "en": ""
+   "en": "Grakakaka!$k"
   },
   {
    "id": "t01deki05:2",
    "jp": "「結晶トリュフって　きのこ、\n　さいきんめっきり\n　採れなくなっちゃったわね～。$k\n「どうしても欲しいなら\n　犬のテリトリーと呼ばれる土地に\n　入るしかないんですって。$k\n「その土地は　犬が支配してるの。\n　人間はすぐ見つかっちゃって\n　食べられちゃうらしいわよ。$k",
-   "en": ""
+   "en": "Those mushrooms, Crystal Truffles? Hardly anybody finds them anymore these days.$k\nIf you've just got to have one, they say you have to go into what's called Dog Territory.$k\nThat land is ruled by dogs. They sniff out humans in no time and eat them up, supposedly.$k"
   },
   {
    "id": "t01deki05:3",
    "jp": "「料理というアートを\n　ご存知ですかな？",
-   "en": ""
+   "en": "Are you acquainted with the art of cooking?"
   },
   {
    "id": "t01deki05:4",
    "jp": "「う～む！\n　さすがですな。\n　ならば何も　言いますまい。$k",
-   "en": ""
+   "en": "My, my! Impressive. In that case, I shall say no more.$k"
   },
   {
    "id": "t01deki05:5",
    "jp": "「料理人たちは　料理アートで\n　さまざまな食べものを作れます。$k\n「そうして　できあがった\n　食べものを食べると、\n　体力が回復したり・・・・$k\n「一時的に　食べた者の\n　能力が上がったりするのですよ。$k",
-   "en": ""
+   "en": "Cooks use the art of cooking to make all kinds of food.$k\nAnd when you eat the food they've made, it can restore your health...$k\nOr boost your abilities for a little while, you see.$k"
   },
   {
    "id": "t01deki05:6",
    "jp": "「ザザの店って\n　どこにあるのかしら？$k",
-   "en": ""
+   "en": "I wonder where Zaza's place is.$k"
   },
   {
    "id": "t01deki05:7",
    "jp": "「くぅ～！\n　こういう台所を見ると\n　燃えるぜ～！$k",
-   "en": ""
+   "en": "Ooh, yeah! A kitchen like this really gets me fired up!$k"
   },
   {
    "id": "t01deki05:25",
    "jp": "「いらっしゃい！\n　うちは　人間用品を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in goods for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t01deki05:26",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t01deki05:27",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t01deki05:28",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t01deki05:29",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t01deki05:30",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t01deki05:31",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t01deki05:32",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t01deki05:33",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t01deki05:34",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t01deki05:35",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t01deki05:36",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki05:37",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t01deki05:38",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t01deki05:39",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t01deki05:40",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t01deki05:41",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t01deki05:42",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t01deki05:43",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t01deki05:44",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t01deki05:45",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t01deki05:46",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t01deki05:47",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t01deki05:48",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t01deki05:49",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t01deki05:50",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t01deki05:51",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t01deki05:52",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t01deki05:53",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t01deki05:54",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t01deki05:55",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t01deki05:56",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t01deki05:60",
    "jp": "「いらっしゃいませ！\n　ここは宿屋です。\n　お泊りですか？",
-   "en": ""
+   "en": "Welcome! This is an inn. Would you like to stay the night?"
   },
   {
    "id": "t01deki05:61",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki05:62",
    "jp": "$d「では　どの部屋に\n　お泊りに　なりますか？",
-   "en": ""
+   "en": "$dThen which room would you like?"
   },
   {
    "id": "t01deki05:63",
    "jp": "鉄の間\n鋼の間\n鉄の間\n鋼の間\nやめる",
-   "en": ""
+   "en": "Iron Room\nSteel Room\nIron Room\nSteel Room\nNever mind"
   },
   {
    "id": "t01deki05:64",
    "jp": "$d「さようで　ございますか？\n　では　また　おこしください。$k",
-   "en": ""
+   "en": "$dIs that so? Then please come again.$k"
   },
   {
    "id": "t01deki05:65",
    "jp": "$d「鉄の間",
-   "en": ""
+   "en": "$dThe Iron Room"
   },
   {
    "id": "t01deki05:66",
    "jp": "$d「鋼の間",
-   "en": ""
+   "en": "$dThe Steel Room"
   },
   {
    "id": "t01deki05:67",
    "jp": "$d「２０４号室",
-   "en": ""
+   "en": "$dRoom 204"
   },
   {
    "id": "t01deki05:68",
    "jp": "$d「３０３号室",
-   "en": ""
+   "en": "$dRoom 303"
   },
   {
    "id": "t01deki05:69",
    "jp": "で　ございますね。\n　承知いたしました。$k\n",
-   "en": ""
+   "en": ", then. Very good.$k\n"
   },
   {
    "id": "t01deki05:70",
    "jp": "$d「お$n人様で\n",
-   "en": ""
+   "en": "$dFor a party of $n, that comes to\n"
   },
   {
    "id": "t01deki05:71",
    "jp": "　$nＧに　なりますが\n　よろしいでしょうか？",
-   "en": ""
+   "en": " $n G. Is that all right?"
   },
   {
    "id": "t01deki05:72",
    "jp": "$d「では　どうぞ　ごゆっくり\n　おやすみください。$k",
-   "en": ""
+   "en": "$dThen please make yourselves at home, and sleep well.$k"
   },
   {
    "id": "t01deki05:73",
    "jp": "$d「お客様！　残念ながら　お金が\n　足らないようで　ございます。$k\n「ほかの部屋に　なさっては\n　いかがでしょうか？",
-   "en": ""
+   "en": "$dI'm terribly sorry, sir, but it seems you don't have enough money.$k\nPerhaps you'd care to take another room?"
   },
   {
    "id": "t01deki05:74",
    "jp": "$d「ほかの部屋に　なさいますか？",
-   "en": ""
+   "en": "$dWould you like another room?"
   },
   {
    "id": "t01deki05:75",
    "jp": "$dぷーーーん！$k\n蚊が　$n匹　あらわれた！$k\n",
-   "en": ""
+   "en": "$dBzzzzzzz!$k\nMosquito attack! $n of them!$k\n"
   },
   {
    "id": "t01deki05:76",
    "jp": "$d$iを\n使いますか？",
-   "en": ""
+   "en": "$dUse the $i?"
   },
   {
    "id": "t01deki05:77",
    "jp": "$pは\n$iを\n使った！$k",
-   "en": ""
+   "en": "$p used the $i!$k"
   },
   {
    "id": "t01deki05:78",
    "jp": "蚊を　$n匹　退治した！$k",
-   "en": ""
+   "en": "Mosquitoes wiped out: $n!$k"
   },
   {
    "id": "t01deki05:79",
    "jp": "$d$Pは\n血を　吸われた！$k",
-   "en": ""
+   "en": "$d$P got bitten and lost some blood!$k"
   },
   {
    "id": "t01deki05:103",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   }
  ]
 }

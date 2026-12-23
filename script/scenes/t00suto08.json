@@ -4,197 +4,197 @@
   {
    "id": "t00suto08:1",
    "jp": "「ふがふが\n　もごもご・・・・。$k\n「んああ。\n　歯が生えとった頃が\n　なつかしいのう・・・・。$k\n「あの頃はまだ、人類の文明も\n　調子が良かったんじゃが・・・・。$k",
-   "en": ""
+   "en": "Fwuh fwuh, mumble mumble...$k\nAhhh. How I miss the days when I had my teeth, sonny...$k\nHuman civilization was still in good shape back then, too...$k"
   },
   {
    "id": "t00suto08:2",
    "jp": "「なんとか逃げてきましたよ、\n　お師匠さま！$k\n「しかし、ここも\n　住みにくくなっちゃいましたね～。$k\n「どこかにいい隠れ場所が\n　あるといいんだけど・・・・。$k",
-   "en": ""
+   "en": "I managed to get away, Master!$k\nBut this place has gotten awfully hard to live in too, hasn't it?$k\nIf only there were a good hiding place somewhere...$k"
   },
   {
    "id": "t00suto08:3",
    "jp": "「誰だっ！？$k",
-   "en": ""
+   "en": "Who's there!?$k"
   },
   {
    "id": "t00suto08:4",
    "jp": "「あ！\n　あなたは、あのときの！$k\n「ふぅう～っ。\n　よかった。$k",
-   "en": ""
+   "en": "Ah! It's you, from before!$k\nPhewww. Thank goodness.$k"
   },
   {
    "id": "t00suto08:5",
    "jp": "「ふがふが！\n　ふが～っ！$k",
-   "en": ""
+   "en": "Fwuh fwuh! Fwuuuh!$k"
   },
   {
    "id": "t00suto08:6",
    "jp": "「あのときは、助けてくれて\n　ありがとう。\n　ボクはサシバといいます。$k\nサシバ「ハラが減ってたんで、\n　ついゴミあさりに\n　夢中になっちゃって・・・・$k\nサシバ「あの男に\n　いきなり首根っこを\n　おさえられてしまったんです。$k\nサシバ「いや、面目ない。\n　こんなことじゃ\n　大泥棒になんてなれっこないな。$k",
-   "en": ""
+   "en": "Thank you so much for saving me back there. My name is Crown.$k\nCrown: I was hungry, you see, and I got so wrapped up in picking through the trash...$k\nCrown: That man had me by the scruff of the neck before I knew it.$k\nCrown: Oh, I'm so ashamed. At this rate, I'll never make a master thief.$k"
   },
   {
    "id": "t00suto08:7",
    "jp": "サシバ「おかげで\n　いい経験ができました！$k\nサシバ「もっと勉強して\n　お師匠さまの名に恥じぬ\n　立派な金庫破りになってみせます！$k",
-   "en": ""
+   "en": "Crown: Thanks to you, I got some truly valuable experience!$k\nCrown: I'll study harder and become a fine safecracker, one who won't shame my master's name!$k"
   },
   {
    "id": "t00suto08:8",
    "jp": "「ふがふが？\n　ふがふがふが～$k$d",
-   "en": ""
+   "en": "Fwuh fwuh? Fwuh-fuh fwuuuh?$k$d"
   },
   {
    "id": "t00suto08:9",
    "jp": "「あんたは何者じゃ、と\n　言ってます。$k$d",
-   "en": ""
+   "en": "He says, \"And who might you be?\"$k$d"
   },
   {
    "id": "t00suto08:10",
    "jp": "サシバ「あんたは何者じゃ、と\n　言ってます。$k$d",
-   "en": ""
+   "en": "Crown: He says, \"And who might you be?\"$k$d"
   },
   {
    "id": "t00suto08:11",
    "jp": "「大丈夫ですよ、お師匠さま！\n　このひとはさっき\n　ボクを助けてくれた人です。$k$d",
-   "en": ""
+   "en": "It's all right, Master! This is the person who saved me just now.$k$d"
   },
   {
    "id": "t00suto08:12",
    "jp": "サシバ「大丈夫ですよ、お師匠さま！\n　このひとはさっき\n　ボクを助けてくれた人です。$k$d",
-   "en": ""
+   "en": "Crown: It's all right, Master! This is the person who saved me just now.$k$d"
   },
   {
    "id": "t00suto08:13",
    "jp": "「ふがふが\n　ふっがふが！$k$d",
-   "en": ""
+   "en": "Fwuh fwuh, fwuffa-fwuh!$k$d"
   },
   {
    "id": "t00suto08:14",
    "jp": "サシバ「弟子を助けてくれて\n　ありがとう、と言ってます。\n　弟子ってのはボクのことですね！$k$d",
-   "en": ""
+   "en": "Crown: He says, \"Thank you for saving my apprentice.\" The apprentice, that would be me!$k$d"
   },
   {
    "id": "t00suto08:15",
    "jp": "「ふがふーが\n　ふがふーが？$k$d",
-   "en": ""
+   "en": "Fwuh-fuuuh, fwuh-fuuuh?$k$d"
   },
   {
    "id": "t00suto08:16",
    "jp": "サシバ「わしらに\n　何か用があるのか？\n　と言ってます。",
-   "en": ""
+   "en": "Crown: He says, \"Have you some business with us, eh?\""
   },
   {
    "id": "t00suto08:17",
    "jp": "ある\nとくにない",
-   "en": ""
+   "en": "Yes\nNot really"
   },
   {
    "id": "t00suto08:18",
    "jp": "$d「ふが。\n　ふがふーがふが。$k$d",
-   "en": ""
+   "en": "$dFwuh. Fwuh-fuuuh fwuh.$k$d"
   },
   {
    "id": "t00suto08:19",
    "jp": "サシバ「そうか。\n　ではまたいつか。\n　と言ってます。$k",
-   "en": ""
+   "en": "Crown: He says, \"I see. Some other time, then.\"$k"
   },
   {
    "id": "t00suto08:20",
    "jp": "$d「ふがっ？\n　ふががふががふがが？$k$d",
-   "en": ""
+   "en": "$dFwuh? Fwuh-fuh fwuh fwuh-fwuh?$k$d"
   },
   {
    "id": "t00suto08:21",
    "jp": "サシバ「まさか\n　わしのことを知っているのか？$k\nサシバ「知っているなら\n　わしの名前を言ってみろ。",
-   "en": ""
+   "en": "Crown: \"Don't tell me you know who I am, eh?\"$k\nCrown: \"If you do, let's hear you say my name.\""
   },
   {
    "id": "t00suto08:22",
    "jp": "言う\n名前はしらない",
-   "en": ""
+   "en": "Say it\nI don't know it"
   },
   {
    "id": "t00suto08:23",
    "jp": "$d「ふががふが\n　ふがっが！$k$d",
-   "en": ""
+   "en": "$dFwuh-fuh fwuh, fwuffuh!$k$d"
   },
   {
    "id": "t00suto08:24",
    "jp": "サシバ「すまんが\n　してやれることはない、\n　と言ってます。$k\nサシバ「そんなわけで、\n　縁があったら\n　いつかまた会いましょう！$k",
-   "en": ""
+   "en": "Crown: He says, \"Sorry, but there's nothing I can do for you.\"$k\nCrown: So, well, if fate allows, let's meet again someday!$k"
   },
   {
    "id": "t00suto08:25",
    "jp": "サンバ\nキンバ\nギンバ\nガンバ",
-   "en": ""
+   "en": "Sweettooth\nGoldtooth\nSilvertooth\nBucktooth"
   },
   {
    "id": "t00suto08:26",
    "jp": "$d「ふがっふがっ、\n　ふが～。$k$d",
-   "en": ""
+   "en": "$dFwuffuh fwuh, fwuuuh.$k$d"
   },
   {
    "id": "t00suto08:27",
    "jp": "サシバ「残念ながら\n　してやれることはない、\n　と言ってます。$k\nサシバ「そんなわけで、\n　縁があったら\n　いつかまた会いましょう！$k",
-   "en": ""
+   "en": "Crown: He says, \"Too bad. There's nothing I can do for you.\"$k\nCrown: So, well, if fate allows, let's meet again someday!$k"
   },
   {
    "id": "t00suto08:28",
    "jp": "$dギンバ「ふが～。\n　ふっがふが！$k$d",
-   "en": ""
+   "en": "$dSilvertooth: Fwuuuh. Fwuffa-fwuh!$k$d"
   },
   {
    "id": "t00suto08:29",
    "jp": "サシバ「しょうがない、\n　金庫をやぶってやるから\n　そこへ連れて行け！$k\nサシバ「・・・・えっ？　師匠！\n　ボクが行くんですか？\n　実地訓練て、そんな・・・・！$k\n",
-   "en": ""
+   "en": "Crown: \"Oh, all right. I'll crack that safe for you, so take me to it!\"$k\nCrown: ... Huh? Master! You want me to go? On-the-job training? But, but...!$k\n"
   },
   {
    "id": "t00suto08:30",
    "jp": "サシバ「そんなわけで、\n　お師匠さまのかわりに\n　ボクが行くことになりました。$k\nサシバ「自信ないですけど、\n　とにかく金庫のある場所へ\n　連れて行ってください。",
-   "en": ""
+   "en": "Crown: So, as it turns out, I'll be going in my master's place.$k\nCrown: I'm sorry, I'm not very sure of myself, but anyway, please take me to where the safe is."
   },
   {
    "id": "t00suto08:31",
    "jp": "すぐ行く\nあとで行く",
-   "en": ""
+   "en": "Go now\nGo later"
   },
   {
    "id": "t00suto08:32",
    "jp": "$dサシバ「ではここで待ってます。\n　早く来てくれないと、\n　ボクたち、逃げるかも。$k",
-   "en": ""
+   "en": "$dCrown: Then I'll be waiting here. If you don't come back soon, we just might run away.$k"
   },
   {
    "id": "t00suto08:33",
    "jp": "$dサシバ「ではお師匠さま、\n　行ってまいります。$k$d",
-   "en": ""
+   "en": "$dCrown: Well then, Master, I'll be on my way.$k$d"
   },
   {
    "id": "t00suto08:34",
    "jp": "ギンバ「ふが～。$k$d",
-   "en": ""
+   "en": "Silvertooth: Fwuuuh.$k$d"
   },
   {
    "id": "t00suto08:35",
    "jp": "サシバ「がんばれー、と。$k\nサシバ「あなたについて行きます。\n　金庫のある場所に\n　ぼくを案内してください。$k",
-   "en": ""
+   "en": "Crown: \"Go get 'eeem,\" he says.$k\nCrown: I'll follow you. Please show me to where the safe is.$k"
   },
   {
    "id": "t00suto08:36",
    "jp": "サシバ「ボクの腕じゃ\n　無理だと思ってるんですか？$k\nサシバ「自信ないですけど、\n　とにかく金庫のある場所へ\n　連れて行ってください。",
-   "en": ""
+   "en": "Crown: Do you think it's too much for someone with my skills?$k\nCrown: I'm sorry, I'm not very sure of myself, but anyway, please take me to where the safe is."
   },
   {
    "id": "t00suto08:37",
    "jp": "ギンバ「ふがが～・・・・。$k$d",
-   "en": ""
+   "en": "Silvertooth: Fwuh-fuuuh...$k$d"
   },
   {
    "id": "t00suto08:38",
    "jp": "サシバ「腹減った～、\n　と言ってます。$k",
-   "en": ""
+   "en": "Crown: He says, \"I'm staaarving.\"$k"
   },
   {
    "id": "t00suto08:39",
    "jp": "よどんだ汚水が　たまっている。\nもはや　下水道としては\n機能していないようだ。$k",
-   "en": ""
+   "en": "Stagnant sewage has collected here. This place no longer seems to work as a sewer.$k"
   }
  ]
 }

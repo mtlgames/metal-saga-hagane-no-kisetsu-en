@@ -4,17 +4,17 @@
   {
    "id": "item/33:1",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/33:2",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/33:4",
    "jp": "せっけんの香りがした。",
-   "en": ""
+   "en": "It smelled of soap."
   }
  ]
 }

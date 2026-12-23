@@ -4,12 +4,12 @@
   {
    "id": "h04tens02:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h04tens02:2",
    "jp": "「しまった。\n　財宝の地図を探すどころか\n　森に迷ってしまった。$k",
-   "en": ""
+   "en": "Dammit. Forget finding a Treasure Map, now I've gone and gotten lost in the woods.$k"
   }
  ]
 }

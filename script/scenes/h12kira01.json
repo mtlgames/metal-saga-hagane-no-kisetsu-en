@@ -4,12 +4,12 @@
   {
    "id": "h12kira01:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h12kira01:2",
    "jp": "どうやら、\nカギがかかっているようだ。$k",
-   "en": ""
+   "en": "It seems to be locked.$k"
   }
  ]
 }

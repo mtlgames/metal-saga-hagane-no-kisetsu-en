@@ -4,252 +4,252 @@
   {
    "id": "d08roke00:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d08roke00:2",
    "jp": "ファング「ちっ、ダメだ！\n　この扉　壊れてやがる。$k\nファング「こりゃ、腕のいいメカニックが\n　いないとダメだな。$k\nファング「ん？　おまえは　$p。\n　ダメ、ダメ！$k\nファング「腕のいいメカニックでもいないと\n　この扉は　なおせねーぜ。$k\nファング「俺は　出なおして　くるわ。\n　じゃーな！$k",
-   "en": ""
+   "en": "Fang: Damn, no good! This door's busted.$k\nFang: Gonna take a pretty good Mechanic to get this open.$k\nFang: Hm? Hey, it's $p. Nope, forget it!$k\nFang: Without a good Mechanic, nobody's fixing this door.$k\nFang: I'll come back some other time. See ya!$k"
   },
   {
    "id": "d08roke00:3",
    "jp": "「きゃーーーー！！$k",
-   "en": ""
+   "en": "Eeeeeeeeek!!$k"
   },
   {
    "id": "d08roke00:4",
    "jp": "$dメグ「はぁはぁ…。\n　死ぬかと思ったわ。$k\nメグ「ここまで来たら\n　もう大丈夫よ、メグ。\n　あとは　この修理キットで・・・。$k",
-   "en": ""
+   "en": "$dMeg: *pant, pant*... I thought I was gonna die.$k\nMeg: But you've made it this far, Meg. You're A-OK now. All you need is this Repair Kit, and...$k"
   },
   {
    "id": "d08roke00:5",
    "jp": "\nメグ「あれ？！\n　あっれれれれ！\n　うっそーーー！$k\nメグ「全財産はたいて、買った\n　修理キットがないわ。\n　うっそーーー！$k",
-   "en": ""
+   "en": "\nMeg: Huh!? Huh-huh-huh-huuuh!? No waaay!$k\nMeg: My Repair Kit's gone! I spent every last coin I had on that! No waaay!$k"
   },
   {
    "id": "d08roke00:6",
    "jp": "\nメグ「ん？！\n　あ！$k",
-   "en": ""
+   "en": "\nMeg: Hm!? Oh!$k"
   },
   {
    "id": "d08roke00:7",
    "jp": "\nメグ「ねぇねぇ、そこのハンターさん。$k",
-   "en": ""
+   "en": "\nMeg: Hey, hey, you there, Mr. Hunter!$k"
   },
   {
    "id": "d08roke00:8",
    "jp": "\nメグ「メグを仲間に\n　してくれたら、そのパネルを\n　修理してあげてもいいよ！",
-   "en": ""
+   "en": "\nMeg: Let Meg join your team, and she just might fix that panel for you!"
   },
   {
    "id": "d08roke00:9",
    "jp": "仲間にする\n断る",
-   "en": ""
+   "en": "Let her join\nRefuse"
   },
   {
    "id": "d08roke00:10",
    "jp": "メグ「え？！\n　なになに？\n　メグ、きこえなーい！$k",
-   "en": ""
+   "en": "Meg: Huh!? What's that? Meg can't heeear you!$k"
   },
   {
    "id": "d08roke00:11",
    "jp": "メグ「やったー！\n　ほんとに　いいのね。$k",
-   "en": ""
+   "en": "Meg: Yaaay! You really mean it!$k"
   },
   {
    "id": "d08roke00:12",
    "jp": "$pは　パネルを\n調べた。",
-   "en": ""
+   "en": "$p took a look at the panel."
   },
   {
    "id": "d08roke00:14",
    "jp": "$dメグ「これから　よろしくね。\n　チビッコハンターさん。\n　えへ。$k",
-   "en": ""
+   "en": "$dMeg: Nice to be on board, Mr. Itty-Bitty Hunter. Teehee!$k"
   },
   {
    "id": "d08roke00:15",
    "jp": "$dメグはメカニックです。\nメカニックは機械やクルマの\n修理が得意です。$k\n修理キットがあれば\nクルマの修理やこわれた機械を\n直す事ができます。",
-   "en": ""
+   "en": "$dMeg is a Mechanic. Mechanics are good at repairing machines and vehicles.$k\nWith a Repair Kit, she can repair vehicles and fix broken machines."
   },
   {
    "id": "d08roke00:16",
    "jp": "え？！なんだって\nへー、すごいね",
-   "en": ""
+   "en": "Huh!? Say that again?\nWow, that's neat"
   },
   {
    "id": "d08roke00:17",
    "jp": "メグ「えへへ。\n　やっぱり、あなたも\n　そう思う？$k\nメグ「やっぱり、メグって\n　天才よね。$k",
-   "en": ""
+   "en": "Meg: Teehee! So you think so too, huh?$k\nMeg: I knew it. Meg really is a genius!$k"
   },
   {
    "id": "d08roke00:18",
    "jp": "メグ「早速、あたいの腕の\n　見せどころね。$k\nメグ「ところでアナタ、修理キット\n　持ってる？$k",
-   "en": ""
+   "en": "Meg: Time for me to show you what I can do!$k\nMeg: By the way, have you got a Repair Kit?$k"
   },
   {
    "id": "d08roke00:19",
    "jp": "\nメグ「あら、持ってないのね。\n　じゃあ、町に戻って\n　買いに行きましょ！$k",
-   "en": ""
+   "en": "\nMeg: Oh, you don't have one. Then let's go back to town and buy one!$k"
   },
   {
    "id": "d08roke00:20",
    "jp": "\nメグ「あら、持ってるじゃない。\n　ちょっと、借りるわね。$k\nメグ「こんなのすぐ直しちゃうから\n　ちょっと、待っててね。$k\nメグ「ここをこうやって\n　こうして、こう！$k",
-   "en": ""
+   "en": "\nMeg: Oh, you do have one! I'll just borrow it a sec.$k\nMeg: I'll have this fixed in a jiffy, so sit tight, okay?$k\nMeg: You go like this, and like this, and like thiiis!$k"
   },
   {
    "id": "d08roke00:21",
    "jp": "$dバキッ！！$k",
-   "en": ""
+   "en": "$dCRACK!!$k"
   },
   {
    "id": "d08roke00:22",
    "jp": "$dメグ「・・・・・・・。$k",
-   "en": ""
+   "en": "$dMeg: ...$k"
   },
   {
    "id": "d08roke00:23",
    "jp": "\nメグ「はい、直ったわ。",
-   "en": ""
+   "en": "\nMeg: There you go, all fixed."
   },
   {
    "id": "d08roke00:24",
    "jp": "ホントかよ！\nすごいね！",
-   "en": ""
+   "en": "Yeah, right!\nAmazing!"
   },
   {
    "id": "d08roke00:25",
    "jp": "メグ「えへへ。\n　すごいでしょ。$k",
-   "en": ""
+   "en": "Meg: Teehee! Pretty amazing, huh?$k"
   },
   {
    "id": "d08roke00:26",
    "jp": "メグ「なに？！　その目！\n　うたがってんの？\n　ちゃんと　直したわよ！$k",
-   "en": ""
+   "en": "Meg: Hey! What's with that look!? You don't believe me? I fixed it, and I fixed it right!$k"
   },
   {
    "id": "d08roke00:27",
    "jp": "\nメグ「こう見えても　メグは\n　修理の魔女って\n　呼ばれているのよ。$k\nメグ「えっへん！$k",
-   "en": ""
+   "en": "\nMeg: You might not know it to look at her, but people call Meg the Witch of Repair!$k\nMeg: Ta-daaa!$k"
   },
   {
    "id": "d08roke00:28",
    "jp": "レオーニ「これで　中に入れるな。\n　噂のクルマ探しと　ついでに\n　ＷＡＮＴＥＤ退治といこうぜ。$k",
-   "en": ""
+   "en": "Leoni: Now we can get inside. Let's go find that car everybody's talking about, and cook us a WANTED monster on the side.$k"
   },
   {
    "id": "d08roke00:29",
    "jp": "メグ「ほら、直ってるでしょ。\n　はやくクルマを探しに\n　いきましょ！$k",
-   "en": ""
+   "en": "Meg: See, it's fixed! Come on, let's hurry up and find that car!$k"
   },
   {
    "id": "d08roke00:30",
    "jp": "マリオン「これで　中に入れるわね。\n　噂のクルマ探しと　いきましょうか。$k",
-   "en": ""
+   "en": "Marion: Now we can get in. Let's go look for that car everybody's talking about.$k"
   },
   {
    "id": "d08roke00:31",
    "jp": "サージ「これで　中に入れるよ。\n　はやく　クルマを\n　探しに行こうぜ！$k",
-   "en": ""
+   "en": "Surge: Whoa, now we can get in! C'mon, let's go find that car!$k"
   },
   {
    "id": "d08roke00:32",
    "jp": "$dレオーニ「なんだ、この音は？$k",
-   "en": ""
+   "en": "$dLeoni: What the hell's that noise?$k"
   },
   {
    "id": "d08roke00:33",
    "jp": "$dメグ「なに、この音？$k",
-   "en": ""
+   "en": "$dMeg: Eek, what's that noise?$k"
   },
   {
    "id": "d08roke00:34",
    "jp": "$dマリオン「ん！なんかイヤな予感が…。$k",
-   "en": ""
+   "en": "$dMarion: Hm! I've got a bad feeling about this...$k"
   },
   {
    "id": "d08roke00:35",
    "jp": "$dサージ「あれ、変な音がするよ。$k",
-   "en": ""
+   "en": "$dSurge: Whoa, I hear a weird noise.$k"
   },
   {
    "id": "d08roke00:36",
    "jp": "スレイプニル「シンニュウシャ　ハッケン！\n　シンニュウシャ　ハッケン！$k\nスレイプニル「スミヤカ　ニ\n　タイキョ　セヨ！\n　スミヤカ　ニ　タイキョ　セヨ！$k\nスレイプニル「オウジナイ　バアイ　ハ\n　センメツ　シマス！！\n　センメツ　シマス！！$k",
-   "en": ""
+   "en": "Sleipnir: INTRUDER DETECTED! INTRUDER DETECTED!$k\nSleipnir: LEAVE IMMEDIATELY! LEAVE IMMEDIATELY!$k\nSleipnir: FAILURE TO COMPLY WILL RESULT IN EXTERMINATION!! IN EXTERMINATION!!$k"
   },
   {
    "id": "d08roke00:37",
    "jp": "スレイニプル「シンニュウシャ　ヲ\n　センメツ　シマス！！\n　センメツ　シマス！！$k",
-   "en": ""
+   "en": "Sleipnir: INTRUDER WILL BE EXTERMINATED!! WILL BE EXTERMINATED!!$k"
   },
   {
    "id": "d08roke00:38",
    "jp": "オープン\nクローズ",
-   "en": ""
+   "en": "Open\nClose"
   },
   {
    "id": "d08roke00:39",
    "jp": "現在、そのコマンドは\n受け付けられません！",
-   "en": ""
+   "en": "That command cannot be accepted at this time!"
   },
   {
    "id": "d08roke00:40",
    "jp": "$dレオーニ「では、俺は\n　フラミンゴ・ヴィルに\n　戻っているよ。$k",
-   "en": ""
+   "en": "$dLeoni: All right, I'll be back in Flamingo Ville, then.$k"
   },
   {
    "id": "d08roke00:42",
    "jp": "$dマリオン「$p。\n　私は　フラミンゴ・ヴィルに居る。\n　では、さらばだ。$k",
-   "en": ""
+   "en": "$dMarion: $p. I'll be in Flamingo Ville. So long.$k"
   },
   {
    "id": "d08roke00:43",
    "jp": "$dサージ「$p。\n　僕は　溺死街のザザのばあさんの\n　所に戻ってるね。$k",
-   "en": ""
+   "en": "$dSurge: $p, I'll be back at old lady Zaza's place in Drowntown, okay?$k"
   },
   {
    "id": "d08roke00:44",
    "jp": "$dレオーニ「殿。\n　俺は　溺死街のザザのばあさんの\n　所に行っている。$k\nレオーニ「俺の力が必要なときは\n　溺死街のザザのばあさんの\n　所まで　来てくれ！$k",
-   "en": ""
+   "en": "$dLeoni: Well, pal, I'm headin' over to old lady Zaza's place in Drowntown.$k\nLeoni: Whenever you need my strength, come on over to old lady Zaza's place in Drowntown!$k"
   },
   {
    "id": "d08roke00:46",
    "jp": "$dマリオン「$p。\n　私は　溺死街のザザの所に居る。\n　では、さらばだ。$k",
-   "en": ""
+   "en": "$dMarion: $p. I'll be at Zaza's place in Drowntown. So long.$k"
   },
   {
    "id": "d08roke00:47",
    "jp": "$dサージ「$p。\n　僕は　溺死街のザザのばあさんの\n　所に戻ってるね。$k\nサージ「コンピュータの事で\n　何かあったら僕にまかせて。$k",
-   "en": ""
+   "en": "$dSurge: $p, I'll be back at old lady Zaza's place in Drowntown, okay?$k\nSurge: Anything comes up with a computer, leave it to me.$k"
   },
   {
    "id": "d08roke00:50",
    "jp": "収納式ブリッジのレバーです。\nどうしますか？",
-   "en": ""
+   "en": "It's the lever for the retractable bridge. What will you do?"
   },
   {
    "id": "d08roke00:51",
    "jp": "動かす\n動かさない",
-   "en": ""
+   "en": "Move it\nLeave it"
   },
   {
    "id": "d08roke00:52",
    "jp": "レバーはさびついている。\n動かせそうもない。$k",
-   "en": ""
+   "en": "The lever is rusted stiff. It doesn't look like it will move.$k"
   },
   {
    "id": "d08roke00:53",
    "jp": "反応がない。壊れているようだ。$k",
-   "en": ""
+   "en": "No response. It seems to be broken.$k"
   },
   {
    "id": "d08roke00:54",
    "jp": "すでにスイッチは入っている。$k",
-   "en": ""
+   "en": "The switch is already on.$k"
   },
   {
    "id": "d08roke00:55",
    "jp": "その３。$k",
-   "en": ""
+   "en": "Number 3.$k"
   }
  ]
 }

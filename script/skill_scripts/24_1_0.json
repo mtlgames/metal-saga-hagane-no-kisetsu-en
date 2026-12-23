@@ -4,12 +4,12 @@
   {
    "id": "skill/24_1_0:0",
    "jp": "#SEL_ITEMを作るには",
-   "en": ""
+   "en": "To make the #SEL_ITEM,"
   },
   {
    "id": "skill/24_1_0:1",
    "jp": "食材が不足しています。",
-   "en": ""
+   "en": "you need more ingredients."
   }
  ]
 }

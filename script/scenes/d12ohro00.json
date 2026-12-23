@@ -4,212 +4,212 @@
   {
    "id": "d12ohro00:1",
    "jp": "ペッパーマン「この渓谷では\n　いろいろなキノコが\n　採れるぞい。$k\nペッパーマン「渓谷の崖沿いを\n　よーく見ると生えておる。$k\nペッパーマン「ここのキノコを使った\n　オーロラ鍋は最高なのだ。$k",
-   "en": ""
+   "en": "Pepperman: All sorts of mushrooms can be picked in this valley, my boy!$k\nPepperman: Look carefully along the cliffs and you'll spot them.$k\nPepperman: And an Aurora Hot Pot made with the mushrooms from here is simply splendid!$k"
   },
   {
    "id": "d12ohro00:2",
    "jp": "Ｂナス「先生は　キノコ採りの名人よ。\n　そして、キノコ博士でもあるのよ。\n　さらに、キノコ料理も得意なのよ。$k",
-   "en": ""
+   "en": "Aubergina: The Professor is a master at picking mushrooms. And he's a doctor of mushrooms, too. And on top of that, he's marvelous at cooking them!$k"
   },
   {
    "id": "d12ohro00:3",
    "jp": "「ここの水を汲んで\n　町で売ると　いい金になると。$k\n「オイどんは　そのカネで\n　クルマを買って\n　ハンターになると。$k",
-   "en": ""
+   "en": "Heard you can make a heap o' money drawin' the water here an' sellin' it in town.$k\nThen I'm gonna buy me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "d12ohro00:4",
    "jp": "「この先に　滝の流れる丘がある。\n　トレーダーたちが　よくキャンプを\n　しているよ。$k",
-   "en": ""
+   "en": "Up ahead there's a hill with a waterfall. Traders often camp there.$k"
   },
   {
    "id": "d12ohro00:5",
    "jp": "「ここのオーロラ汁が\n　美味しいって聞いたから\n　食べに来たのよ。$k\n「評判以上に\n　美味しいわ。$k",
-   "en": ""
+   "en": "I heard the Aurora Soup here was delicious, so I came to try some.$k\nIt's even better than they say.$k"
   },
   {
    "id": "d12ohro00:6",
    "jp": "「ここのオーロラ汁は\n　最高だよ。\n　安くて、早くて、旨い！$k",
-   "en": ""
+   "en": "The Aurora Soup here's the best. Cheap, quick and tasty!$k"
   },
   {
    "id": "d12ohro00:7",
    "jp": "「ホント！\n　ここのオーロラ汁は\n　美味しいわ。$k\n「ここを通るときは\n　必ず食べるのよ。$k",
-   "en": ""
+   "en": "It's true! The Aurora Soup here is delicious.$k\nI always have some when I come through here.$k"
   },
   {
    "id": "d12ohro00:8",
    "jp": "「はぁ…。\n　売れないなぁ…。$k\n「あ！お客さん。\n　旅の友に　オーロラ弁当は\n　いかがですか？",
-   "en": ""
+   "en": "Sigh... Nobody's buying...$k\nOh! A customer. How about an Aurora Lunch Box to keep you company on the road?"
   },
   {
    "id": "d12ohro00:9",
    "jp": "買う\n買わない",
-   "en": ""
+   "en": "Buy\nDon't buy"
   },
   {
    "id": "d12ohro00:10",
    "jp": "$d「おひとつ　500Ｇに\n　なります。\n　よろしいですか？",
-   "en": ""
+   "en": "$dOne of them comes to 500 G.\nIs that all right?"
   },
   {
    "id": "d12ohro00:11",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d12ohro00:12",
    "jp": "$d「え！　ホントに！？\n　ホントに　買ってくれるん\n　ですね？",
-   "en": ""
+   "en": "$dHuh! Really!? You're really going to buy one?"
   },
   {
    "id": "d12ohro00:13",
    "jp": "$d「ありがとうございます！$k\n「はい、どうぞ。\n　オーロラ弁当です。$k",
-   "en": ""
+   "en": "$dThank you so much!$k\nHere you go. One Aurora Lunch Box.$k"
   },
   {
    "id": "d12ohro00:14",
    "jp": "$d「ありがとうございます！$k\n「ひやかしですか…。\n　そうですよね…\n　僕、わかってました。$k\n「ちくしょう。\n　ゲンかつぎで買った\n　この服も効果ないしなぁ。$k",
-   "en": ""
+   "en": "$dThank you so much!$k\nOh, you were just looking... Of course you were... I knew it.$k\nDamn it. I bought these clothes for good luck, and they aren't doing a thing...$k"
   },
   {
    "id": "d12ohro00:15",
    "jp": "$d「ひやかしですか…。\n　そうですよね…\n　僕、わかってました。$k\n「ちくしょう。\n　ゲンかつぎで買った\n　この服も効果ないしなぁ。$k",
-   "en": ""
+   "en": "$dOh, you were just looking... Of course you were... I knew it.$k\nDamn it. I bought these clothes for good luck, and they aren't doing a thing...$k"
   },
   {
    "id": "d12ohro00:16",
    "jp": "$d「お客さん、それ！\n　それは　伝説の金のターバン\n　じゃないですか！$k\n「それを　僕にください！\n　お願いします。$k\n「そうだ！\n　この金ラメのキモノと\n　交換してください！",
-   "en": ""
+   "en": "$dS-sir, that thing! Isn't that the legendary Golden Turban!?$k\nPlease let me have it! I'm begging you.$k\nI know! Trade it to me for this Gold Lamé Kimono!"
   },
   {
    "id": "d12ohro00:17",
    "jp": "いいよ\nやだよ",
-   "en": ""
+   "en": "Sure\nNo way"
   },
   {
    "id": "d12ohro00:18",
    "jp": "$d「えーーっ！ホントに！？\n　やった！！\n　では、交換しましょう。$k$d\n$hは\n金のターバンと\n金ラメのキモノを交換した。$k$d\n「ありがとうございます。\n　これさえあれば\n　僕でも　うまくやれます。$k\n「きっと　商売繁盛です。\n　やるぞーーっ！$k",
-   "en": ""
+   "en": "$dWhaaat! Really!? Yesss!! Let's trade, then.$k$d\n$h traded the Golden Turban for the Gold Lamé Kimono.$k$d\nThank you so much. With this, even I can make a go of it.$k\nBusiness is going to boom, I just know it. Here I gooo!$k"
   },
   {
    "id": "d12ohro00:19",
    "jp": "$d「そ、そうですよね…\n　僕、わかってました。$k",
-   "en": ""
+   "en": "$dR-right, of course not... I knew it.$k"
   },
   {
    "id": "d12ohro00:20",
    "jp": "「ありがとうございます。\n　これさえあれば\n　僕でも　うまくやれます。$k\n「きっと　商売繁盛です。\n　やるぞーーっ！$k",
-   "en": ""
+   "en": "Thank you so much. With this, even I can make a go of it.$k\nBusiness is going to boom, I just know it. Here I gooo!$k"
   },
   {
    "id": "d12ohro00:21",
    "jp": "「いらしゃいませ！\n　オーロラ汁は　いかがですか？\n　１杯　10Ｇですよー。",
-   "en": ""
+   "en": "Welcome! How about some Aurora Soup? Just 10 G a bowl!"
   },
   {
    "id": "d12ohro00:22",
    "jp": "買う\n買わない",
-   "en": ""
+   "en": "Buy\nDon't buy"
   },
   {
    "id": "d12ohro00:23",
    "jp": "$d「はい、どうぞ。\n　オーロラ汁です。$k",
-   "en": ""
+   "en": "$dHere you go. One Aurora Soup.$k"
   },
   {
    "id": "d12ohro00:24",
    "jp": "\n「あ！　あなたは\n　金のターバンをくれた人。$k\n「あのときは\n　ありがとうございます。$k\n「あのあと、冒険家に\n　オーロラ鍋っていう\n　キノコ鍋を教えてもらって。$k\n「ためしに、売ってみたら\n　商売繁盛なんです。\n　これも　あなたのおかげです。$k",
-   "en": ""
+   "en": "\nOh! You're the one who gave me the Golden Turban.$k\nThank you so much for that.$k\nAfterward, an adventurer taught me how to make a mushroom dish called Aurora Hot Pot.$k\nI tried selling it, and business is booming. It's all thanks to you.$k"
   },
   {
    "id": "d12ohro00:25",
    "jp": "$d「またの機会に\n　どうぞっ！！$k",
-   "en": ""
+   "en": "$dMaybe next time!!$k"
   },
   {
    "id": "d12ohro00:26",
    "jp": "$d「おや、おカネが\n　たりませんね。$k\n「またの機会に\n　どうぞっ！！$k",
-   "en": ""
+   "en": "$dOh, I'm afraid you don't have enough money.$k\nMaybe next time!!$k"
   },
   {
    "id": "d12ohro00:27",
    "jp": "$dオーロラ鍋の\nレシピを覚えた。$k",
-   "en": ""
+   "en": "$dLearned the recipe for Aurora Hot Pot.$k"
   },
   {
    "id": "d12ohro00:28",
    "jp": "「ここのオーロラ汁が\n　美味しいって聞いたから\n　食べに来たのよ。$k\n「評判以上に\n　美味しいわ。$k",
-   "en": ""
+   "en": "I heard the Aurora Soup here was delicious, so I came to try some.$k\nIt's even better than they say.$k"
   },
   {
    "id": "d12ohro00:29",
    "jp": "「ここのオーロラ汁は\n　最高だよ。\n　安くて、早くて、旨い！$k",
-   "en": ""
+   "en": "The Aurora Soup here's the best. Cheap, quick and tasty!$k"
   },
   {
    "id": "d12ohro00:30",
    "jp": "「ホント！\n　ここのオーロラ汁は\n　美味しいわ。$k\n「ここを通るときは\n　必ず食べるのよ。$k",
-   "en": ""
+   "en": "It's true! The Aurora Soup here is delicious.$k\nI always have some when I come through here.$k"
   },
   {
    "id": "d12ohro00:31",
    "jp": "この大岩は　壊せそうだ。\n壊しますか？",
-   "en": ""
+   "en": "This boulder looks breakable. Break it?"
   },
   {
    "id": "d12ohro00:32",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d12ohro00:33",
    "jp": "←\nこの先、トロの町$k",
-   "en": ""
+   "en": "←\nAhead: Toro$k"
   },
   {
    "id": "d12ohro00:34",
    "jp": "→\nこの先、バロックブリッジ$k",
-   "en": ""
+   "en": "→\nAhead: Baroque Bridge$k"
   },
   {
    "id": "d12ohro00:35",
    "jp": "どうやら、\nパスワードを見つけるしか\n方法がなさそうだ・・・・。$k\nハッカーが調べれば、\n手がかりが\nつかめるかもしれない。$k",
-   "en": ""
+   "en": "It looks like the only way is to find the password...$k\nIf a Hacker took a look at it, there might be a clue.$k"
   },
   {
    "id": "d12ohro00:36",
    "jp": "ペッパーマン「ん？\n　どうした？\n　何かね、この設計図は？＄ｋ\nペッパーマン「おおっ！\n　こっ、これは・・・・！＄ｋ\nペッパーマン「わしにはまるで\n　わからんぞ！$k\nペッパーマン「チミ！\n　これはいったい何なんだねっ！",
-   "en": ""
+   "en": "Pepperman: Hm? What is it? What might these plans be?\nPepperman: Ohh! Th-this is...!\nPepperman: I can't make head or tail of it!$k\nPepperman: My boy! What in the world is this thing!?"
   },
   {
    "id": "d12ohro00:37",
    "jp": "こっちが聞きたい\nもっと見て",
-   "en": ""
+   "en": "You tell me\nLook some more"
   },
   {
    "id": "d12ohro00:38",
    "jp": "$dペッパーマン「うっ・・・・。\n　Ｂナス君っ！$k\nペッパーマン「いかんっ・・・・\n　腹が痛くなってきたぞっ！\n　かなり、ヤバい感じだっ！$k$d",
-   "en": ""
+   "en": "$dPepperman: Ngh... Aubergina-kun!$k\nPepperman: Oh, dear... My stomach's starting to hurt! This feels like a really nasty one!$k$d"
   },
   {
    "id": "d12ohro00:39",
    "jp": "Ｂナス「ああっ！\n　教授っ！\n　大丈夫ですかっ！$k\nＢナス「ちょっと$hさん！\n　教授には過敏大腸という\n　持病があるのよ～っ！$k\nＢナス「ヘンなプレッシャー\n　かけないでくださいっ！$k",
-   "en": ""
+   "en": "Aubergina: Ahh! Professor! Are you all right!?$k\nAubergina: Now see here, $h-san! The Professor suffers from irritable bowel syndrooome!$k\nAubergina: Please don't put him under weird pressure!$k"
   },
   {
    "id": "d12ohro00:40",
    "jp": "Ｂナス「教授はとっても\n　繊細な方なんですのよ！\n　そこが魅力なのですわ～ん。$k\nＢナス「どうしてもその設計図について\n　知りたいのなら・・・・$k\nＢナス「どなたかほかの\n　科学者さんに　お聞きになって\n　見ればァ～ん？$k",
-   "en": ""
+   "en": "Aubergina: The Professor is a terribly delicate man! That's what's so charming about himmm.$k\nAubergina: If you simply must know about those plans...$k\nAubergina: Why don't you go and ask some other scientist, hmmmm?$k"
   },
   {
    "id": "d12ohro00:41",
    "jp": "サージ「おいらの出番だね！\n　へへへ。\n　どれどれ・・・・。$k",
-   "en": ""
+   "en": "Surge: My turn! Heh heh heh. Let's have a look...$k"
   },
   {
    "id": "d12ohro00:42",
    "jp": "サージ「このパスワード・・・・\n　じっちゃんだろ！\n　これ仕掛けたのは！$k\nサージ「へへへ！\n　見てたかい！\n　一発で解けたよ！$k",
-   "en": ""
+   "en": "Surge: Whoa, this password... It was Gramps! He's the one who set this up!$k\nSurge: Heh heh heh! Were ya watching!? Cracked it in one shot!$k"
   }
  ]
 }

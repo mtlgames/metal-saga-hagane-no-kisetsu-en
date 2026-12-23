@@ -4,1162 +4,1162 @@
   {
    "id": "t02toro00:1",
    "jp": "「ようこそ　トロの港町へ。\n　ここは　漁業や\n　定期船で栄える町よ。$k\n「コートの男？\n　名前はジェシィ？$k\n「あ、知ってるわ。\n　その人なら　ずいぶん前に\n　定期船に乗ってたわよ。$k",
-   "en": ""
+   "en": "Welcome to the port of Toro. Fishing and the ferry keep this town thriving.$k\nA man in a coat? Named Jesse?$k\nOh, I know him. He got on the ferry quite a while ago.$k"
   },
   {
    "id": "t02toro00:2",
    "jp": "「コートの男？\n　あーー覚えがあるな。$k\n「女ソルジャーがどうとか\n　こうとか言ってたな。$k\n「その男なら　ずいぶん前に\n　この定期船で\n　フラミンゴ・ヴィルに行ったよ。$k\n「お前も行きたいって？\n　あー、今はダメなんだよ！$k\n「船長が寝こんじまってな…。\n　船が動かせねぇーんだ。$k",
-   "en": ""
+   "en": "A man in a coat? Ohh, yeah, I remember him.$k\nHe was going on and on about some woman Soldier.$k\nHe took this ferry to Flamingo Ville, but that was ages ago.$k\nYou wanna go too? Aw, no can do right now!$k\nThe captain's sick in bed... Can't run the boat without him.$k"
   },
   {
    "id": "t02toro00:3",
    "jp": "「あんさん、渡し舟はどうだ？",
-   "en": ""
+   "en": "Hey, friend, how 'bout a water taxi?"
   },
   {
    "id": "t02toro00:4",
    "jp": "乗る\n乗らない",
-   "en": ""
+   "en": "Get on\nDon't get on"
   },
   {
    "id": "t02toro00:5",
    "jp": "$d「どこまでだ？",
-   "en": ""
+   "en": "$dWhere to?"
   },
   {
    "id": "t02toro00:6",
    "jp": "宿屋\n市場\n洋館\n乗らない",
-   "en": ""
+   "en": "Inn\nMarket\nMansion\nDon't get on"
   },
   {
    "id": "t02toro00:7",
    "jp": "$d「ほい、きた！\n　ほな、さっさと乗ってくれ！$k",
-   "en": ""
+   "en": "$dRight-o! Hop on in, then, an' be quick about it!$k"
   },
   {
    "id": "t02toro00:8",
    "jp": "$d「おらはここいるから\n　戻るときは　声を\n　かけてくれ！$k",
-   "en": ""
+   "en": "$dI'll be right here. Holler when ya wanna head back!$k"
   },
   {
    "id": "t02toro00:9",
    "jp": "$d「この町は　渡し舟なしじゃ\n　不便だぞ！$k",
-   "en": ""
+   "en": "$dGettin' 'round this town without a water taxi's a real pain, y'know!$k"
   },
   {
    "id": "t02toro00:10",
    "jp": "$d「あんさん、よそもんだろ？$k\n「いいか、\n　このトロという町のことを\n　教えてやる。$k\n「この町に住むものはな。\n　ソウコ街に住む貧民と、\n　港に住む平民がいるんだ。$k\n「で、町一番のお金持ちが\n　あの洋館に住む\n　トロ一族なのさ。$k\n「どうして、金持ちなのかって。\n　そりゃ、工場で食いもんを　\n　作っているからだよ。$k\n「誰だって、おまんまのためには\n　金を出すだろ？$k\n「で、どこにいくんだ？",
-   "en": ""
+   "en": "$dYou ain't from around here, are ya, friend?$k\nListen up. I'll tell ya about this town, Toro.$k\nFolks who live here come in two kinds: the poor in Warehouse Row, an' the commoners down by the harbor.$k\nAn' the richest folks in town are the Toro family, up in that mansion there.$k\nHow come they're rich? 'Cause they make food in their factory, that's how.$k\nAnybody'll cough up money to fill their belly, right?$k\nSo, where ya headed?"
   },
   {
    "id": "t02toro00:11",
    "jp": "宿屋\n市場\n乗らない",
-   "en": ""
+   "en": "Inn\nMarket\nDon't get on"
   },
   {
    "id": "t02toro00:12",
    "jp": "$d「あんさん、よそもんだろ？$k\n「いいか…、ん？！\n　そのペンダントは！\n　はっ、すいません。$k\n「ささ、どうぞ\n　お乗りください。$k",
-   "en": ""
+   "en": "$dYou ain't from around here, are ya, friend?$k\nListen up... Huh!? That pendant! Oh! B-Beg your pardon!$k\nPlease, please, step right aboard.$k"
   },
   {
    "id": "t02toro00:13",
    "jp": "$d「おらはここいるから\n　戻るときは　声を\n　かけてください。$k",
-   "en": ""
+   "en": "$dI'll be right here, so please call me when you wish to go back.$k"
   },
   {
    "id": "t02toro00:14",
    "jp": "「あそこのマンホールの下に\n　変な機械があるんだよ。$k\n「なんだろうな、あれ？$k",
-   "en": ""
+   "en": "There's a weird machine down that manhole over there.$k\nWonder what it is?$k"
   },
   {
    "id": "t02toro00:15",
    "jp": "「プレゼントは買ったし\n　あとは　会いに行くだけなのに…$k\n「なぜ、こんなときに\n　定期船が　出港しないんだ…。$k\n「あーー、サトミ…。\n　はやく　君に会いたい…。$k",
-   "en": ""
+   "en": "I bought the present. All that's left is to go see her...$k\nSo why won't the ferry leave port, now of all times...?$k\nOhh, Satomi... I can't wait to see you...$k"
   },
   {
    "id": "t02toro00:16",
    "jp": "「世界のあちこちには～\n　いろんなモノが埋ってルルル♪$k\n「それを　探しだせルルル♪\n　ステキな道具　それは～\n　探知機～　金属探知機ルルル♪$k\n「そこの　あなた～\n　おひとつ　500Ｇよ\n　買ってくれルルル？",
-   "en": ""
+   "en": "All around the world~ so many things lie buried, tra-la-la♪$k\nAnd you can find them, tra-la-la♪ With a wonderful gadget~ A detector~ A Metal Detector, tra-la-la♪$k\nYou over there~ Just 500 G apiece. Won't you buy one, tra-la-la?"
   },
   {
    "id": "t02toro00:17",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro00:18",
    "jp": "$d「ありがとう～\n　はい、金属探知機ルルル♪$k\n「これで　ステキなモノを\n　探しまくルルル♪$k",
-   "en": ""
+   "en": "$dThank you~ Here's your Metal Detector, tra-la-la♪$k\nNow go and find those wonderful things, lots and lots, tra-la-la♪$k"
   },
   {
    "id": "t02toro00:19",
    "jp": "$d「あらら～\n　おカネがないなんて～\n　ざんねんルルル♪$k",
-   "en": ""
+   "en": "$dOh dear~ You haven't got the money~ What a pity, tra-la-la♪$k"
   },
   {
    "id": "t02toro00:20",
    "jp": "$d「かなしいルルル♪\n　世界の宝が　あなたを\n　待ってルルル♪$k",
-   "en": ""
+   "en": "$dHow sad, tra-la-la♪ The treasures of the world are waiting for you, tra-la-la♪$k"
   },
   {
    "id": "t02toro00:21",
    "jp": "「工場の警備兵に\n　呼ばれたのよ。$k\n「あの人たちは　なかなか\n　酒場にも　これないから\n　しかたないわ。$k\n「それにね、\n　お給金もいいのよ。$k",
-   "en": ""
+   "en": "The factory guards sent for me.$k\nThey hardly ever get to come to the tavern, so what can you do?$k\nBesides, it pays well.$k"
   },
   {
    "id": "t02toro00:22",
    "jp": "ベコ「どれにするべ。\n　やっぱ、イカには火炎びんだべか？$k",
-   "en": ""
+   "en": "Beko: Now, which one do I want? I reckon for squid it's gotta be Fire Bottles, huh?$k"
   },
   {
    "id": "t02toro00:23",
    "jp": "「なんだ？！　おまえ！\n　みかけねぇ顔だな。$k\n「ここは　おまえみたいな奴が\n　くるところじゃないぜ。\n　さっさと、かえんな！$k",
-   "en": ""
+   "en": "What the!? Who're you!? Ain't seen your face before.$k\nThis ain't no place for the likes of you. Go on, beat it!$k"
   },
   {
    "id": "t02toro00:24",
    "jp": "「この市場には\n　いろいろな物が\n　売っている。$k\n「料理人には　なくては\n　ならない場所なのさ。$k",
-   "en": ""
+   "en": "They sell all sorts of things at this market.$k\nNo cook could do without it.$k"
   },
   {
    "id": "t02toro00:25",
    "jp": "「海が怒っておる。\n　空が泣いておる。$k",
-   "en": ""
+   "en": "The sea rages. The sky weeps.$k"
   },
   {
    "id": "t02toro00:26",
    "jp": "「最近、よく眠れないんだ。\n　ここで　仕事したら\n　よく眠れるらしい。$k\n「でも、ここの仕事は\n　きついって評判なんだ。$k",
-   "en": ""
+   "en": "I haven't been sleeping well lately. They say if you work here, you sleep like a baby.$k\nBut word is, the work's brutal.$k"
   },
   {
    "id": "t02toro00:27",
    "jp": "「うあー、こりゃまた\n　ひともんちゃくあるな。$k\n「こまったもんだよ。\n　レオーニのだんなには。$k",
-   "en": ""
+   "en": "Uh-oh, looks like there's gonna be another dust-up.$k\nThat Leoni sure is a handful.$k"
   },
   {
    "id": "t02toro00:28",
    "jp": "「イー兄弟と、レオーニは\n　昔は仲間だったんだよ。$k",
-   "en": ""
+   "en": "Leoni used to run with the Yi brothers, way back.$k"
   },
   {
    "id": "t02toro00:29",
    "jp": "「お！レオーニ。\n　新しい仲間かい！\n　今度はいい仲間みたいだな。$k",
-   "en": ""
+   "en": "Hey! Leoni. Found some new company? Looks like you picked right this time.$k"
   },
   {
    "id": "t02toro00:30",
    "jp": "「レオーニの奴。\n　いい仲間ができたみたいだよ。$k",
-   "en": ""
+   "en": "Looks like Leoni's found himself some good company.$k"
   },
   {
    "id": "t02toro00:31",
    "jp": "「・・・・・・。$k$d返事がない。\nどうやら、しゃべっては\nいけないようだ。$k",
-   "en": ""
+   "en": "...$k$dNo answer. It seems he's not allowed to talk.$k"
   },
   {
    "id": "t02toro00:32",
    "jp": "「あーー、うっとしい！\n　あっち行けーー！$k",
-   "en": ""
+   "en": "Argh, you're buggin' me! Go awaaay!$k"
   },
   {
    "id": "t02toro00:33",
    "jp": "「・・・・・・。$k\n「$iが\n　喰いて…。$k",
-   "en": ""
+   "en": "...$k\nI wanna eat... some $i...$k"
   },
   {
    "id": "t02toro00:34",
    "jp": "$d「お！そ、それは\n　$i！$k\n「そ、それを俺にくれーー！\n　俺のできる事ならなんでも\n　するからよー！",
-   "en": ""
+   "en": "$dHey! Th-That's... $i!$k\nG-Gimme that! I'll do anything I can for ya!"
   },
   {
    "id": "t02toro00:35",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t02toro00:36",
    "jp": "$d「ありがてーー！\n　で、何をしてほしい。",
-   "en": ""
+   "en": "$dAw, thanks, pal! So, whaddaya want me to do?"
   },
   {
    "id": "t02toro00:37",
    "jp": "中に入れて\n１００Ｇ頂戴",
-   "en": ""
+   "en": "Let me in\nGimme 100 G"
   },
   {
    "id": "t02toro00:38",
    "jp": "$d「うっ！\n　し、しかたないな。\n　ちょっとだけだぞ！$k\n「ま、お前に抜け道は\n　わからんだろうからな。$k\n「ん？！　なんでもねー。\n　こっちの話だ！$k\n「それより、はやく\n　それをくれー！$k$d$hは　ロイに\n$iを渡した。$k$d「へへへ。\n　これだ、これ！$k",
-   "en": ""
+   "en": "$dUrk! F-Fine, I guess. But only for a little while!$k\nAh well, you'd never find the secret passage anyway.$k\nHuh!? N-Nothin'. Just talkin' to myself!$k\nNever mind that, hurry up and gimme that thing!$k$d$h gave Roy the $i.$k$dHeh heh heh. That's it, that's the stuff!$k"
   },
   {
    "id": "t02toro00:39",
    "jp": "「さ、好きにしていいぜ！$k\n「あ、そうそう。\n　中に寝ている大男は\n　起こすなよ！$k\n「あいつの寝起きは\n　最悪だからな。$k",
-   "en": ""
+   "en": "Go on, make yourself at home!$k\nOh, right. Don't wake up the big guy sleepin' inside!$k\nHe's a nightmare when he wakes up.$k"
   },
   {
    "id": "t02toro00:40",
    "jp": "$d「えーー！\n　なんでもするから！\n　食わしてくれよー！",
-   "en": ""
+   "en": "$dWhaaat! I said I'll do anything! C'mon, lemme eat it!"
   },
   {
    "id": "t02toro00:41",
    "jp": "$d「１００Ｇか…。\n　た、高いな…。$k\n「ま、仕方ない。\n　それで手打とう！$k$d$hは　ロイに\n$iを渡した。\nそして、１００Ｇを受け取った。$k",
-   "en": ""
+   "en": "$d100 G, huh... Th-That's steep...$k\nAh, whaddaya gonna do. You got a deal!$k$d$h gave Roy the $i, and got 100 G for it.$k"
   },
   {
    "id": "t02toro00:42",
    "jp": "「この近くの洞窟で\n　海鳴コンブを採って売れば\n　カネばぁなるって聞いたと。$k\n「オイどんは　そのカネで\n　クルマを買って\n　ハンターになると。$k",
-   "en": ""
+   "en": "Heard you can make a heap o' money if ya pick Seasong kelp in the cave near here an' sell it.$k\nThen I'm gonna buy me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "t02toro00:43",
    "jp": "「海鳴コンブが　とれんように\n　なっとると。\n　話が　全然ちがうと。$k",
-   "en": ""
+   "en": "Seems there ain't no Seasong kelp to pick no more. This ain't nothin' like what I heard, by gum.$k"
   },
   {
    "id": "t02toro00:44",
    "jp": "「おらもいつか\n　あそこに住みてぇーな。$k\n「おい、知ってるか？\n　あそこに　つながる抜け道が\n　そこの建物の中にあるってよ。$k",
-   "en": ""
+   "en": "I'd sure like to live up there someday.$k\nHey, didja know? They say there's a secret passage that goes there, inside that building.$k"
   },
   {
    "id": "t02toro00:45",
    "jp": "「ん、おまえは\n　新しい労働者だな。\n　工場の入り口は裏の方だ。$k",
-   "en": ""
+   "en": "Hm, you're a new worker, huh. The factory entrance is around back.$k"
   },
   {
    "id": "t02toro00:46",
    "jp": "「労働が終ったら\n　早く、言われた通りに\n　すぐ戻れ！$k",
-   "en": ""
+   "en": "When the work's done, do as you were told and come straight back!$k"
   },
   {
    "id": "t02toro00:47",
    "jp": "「なにをしている！\n　さっさと言われた事をしろ！$k",
-   "en": ""
+   "en": "What do you think you're doing! Hurry up and do what you were told!$k"
   },
   {
    "id": "t02toro00:48",
    "jp": "「邪魔だよ、おまえ！\n　どけよ！$k",
-   "en": ""
+   "en": "Hey, you're in the way! Move it!$k"
   },
   {
    "id": "t02toro00:49",
    "jp": "「ふん！$k",
-   "en": ""
+   "en": "Hmph!$k"
   },
   {
    "id": "t02toro00:50",
    "jp": "ん？！\nなんと！\n１０Ｇ　スラれたようだ。$k",
-   "en": ""
+   "en": "Huh!? No way! Looks like somebody just picked your pocket for 10 G.$k"
   },
   {
    "id": "t02toro00:51",
    "jp": "「あー、それは今品切れだよ。\n　大イカのせいか、最近\n　海鳴ワカメが減ってねー。$k",
-   "en": ""
+   "en": "Oh, sorry, that's sold out right now. Maybe it's that giant squid, but Seasong kelp's been getting scarce lately.$k"
   },
   {
    "id": "t02toro00:52",
    "jp": "「ようこそ　トロの港町へ。\n　ここは　漁業や\n　定期船で栄える町よ。$k",
-   "en": ""
+   "en": "Welcome to the port of Toro. Fishing and the ferry keep this town thriving.$k"
   },
   {
    "id": "t02toro00:53",
    "jp": "「フラミンゴ・ヴィル行きの定期船だ。\n　片道１００Ｇだ。\n　どうするんだ？",
-   "en": ""
+   "en": "This here's the ferry to Flamingo Ville. 100 G one way. What'll it be?"
   },
   {
    "id": "t02toro00:54",
    "jp": "乗る\n乗らない",
-   "en": ""
+   "en": "Get on\nDon't get on"
   },
   {
    "id": "t02toro00:55",
    "jp": "$d「お、そっか！\n　じゃぁ、１００Ｇだ。$k",
-   "en": ""
+   "en": "$dOh, yeah? Then that'll be 100 G.$k"
   },
   {
    "id": "t02toro00:56",
    "jp": "\n「よし！　さっさと乗ってくれ！$k",
-   "en": ""
+   "en": "\nAll right! Get on board, quick!$k"
   },
   {
    "id": "t02toro00:57",
    "jp": "\n「おい！　金が足りないぞ！$k\n「定期船に乗りたいんなら\n　工場で働いてでも\n　１００Ｇためるんだな！$k",
-   "en": ""
+   "en": "\nHey! You're short!$k\nIf you wanna ride the ferry, save up 100 G, even if you gotta work at the factory for it!$k"
   },
   {
    "id": "t02toro00:58",
    "jp": "$d「お、そっか。\n　もうすぐ出港だから\n　乗るんなら、早くしろよ！$k",
-   "en": ""
+   "en": "$dOh, yeah? We're leaving port soon, so if you're coming, make it snappy!$k"
   },
   {
    "id": "t02toro00:59",
    "jp": "「んがーーー！\n　んぐっ！\n　ぐごーー！$k\n・・・・・・。\nどうやら、寝ているようだ。$k",
-   "en": ""
+   "en": "Snooore! Snrk! Gwooo!$k\n...\nHe's asleep, it seems.$k"
   },
   {
    "id": "t02toro00:60",
    "jp": "「工場で働かないかって\n　誘われてるんだよ。\n　どうしよっかなー。$k\n「工場で働いて\n　お金をためたら\n　あそこに住めるかなー。$k",
-   "en": ""
+   "en": "They've asked me to come work at the factory. Hmm, should I?$k\nIf I work at the factory and save up, I wonder if I could live up there.$k"
   },
   {
    "id": "t02toro00:61",
    "jp": "「なんだ？！　おまえ！\n　みかけねぇ顔だな。$k\n「ここは　おまえみたいな奴が\n　くるところじゃないぜ。\n　さっさと、かえんな！",
-   "en": ""
+   "en": "What the!? Who're you!? Ain't seen your face before.$k\nThis ain't no place for the likes of you. Go on, beat it!"
   },
   {
    "id": "t02toro00:62",
    "jp": "手紙を見せる\n立ち去る",
-   "en": ""
+   "en": "Show the letter\nLeave"
   },
   {
    "id": "t02toro00:63",
    "jp": "$d「なんだ、その手紙を\n　見ろっていうのか。$k$d$hは\nザザの手紙を　渡した。$k$d「……。$k\n「あんた、ザザのばあさんの\n　知り合いだったのか。\n　なら、通っていいぜ。$k",
-   "en": ""
+   "en": "$dWhat, you want me to look at that letter?$k$d$h handed over Zaza's Letter.$k$d...$k\nSo you know old lady Zaza, huh? In that case, go on through.$k"
   },
   {
    "id": "t02toro00:64",
    "jp": "「あんた、ザザのばあさんの\n　知り合いだったのか。\n　なら、通っていいぜ。$k",
-   "en": ""
+   "en": "So you know old lady Zaza, huh? In that case, go on through.$k"
   },
   {
    "id": "t02toro00:65",
    "jp": "$d「そうそう。\n　ここには　来ないほうが\n　あんたのためだ。$k",
-   "en": ""
+   "en": "$dThat's right. For your own good, you're better off stayin' away from here.$k"
   },
   {
    "id": "t02toro00:66",
    "jp": "「いやー、今度入った\n　ウエイトレスはいい娘だよ。\n　へへへ。$k",
-   "en": ""
+   "en": "Man, that new waitress is one sweet girl. Heh heh heh.$k"
   },
   {
    "id": "t02toro00:67",
    "jp": "「どこ　みてんのよ！！！$k",
-   "en": ""
+   "en": "Just where do you think you're looking!?$k"
   },
   {
    "id": "t02toro00:68",
    "jp": "「ん、酒場の踊り子か。\n　今日は来るとは聞いてないぞ！",
-   "en": ""
+   "en": "Hm, a dancer from the tavern? Nobody told me you were coming today!"
   },
   {
    "id": "t02toro00:69",
    "jp": "中にいれて\nうっふ～ん",
-   "en": ""
+   "en": "Let me in\nOoh, big boy..."
   },
   {
    "id": "t02toro00:70",
    "jp": "$d「ダメだ！　ダメだ！\n　さ、帰るんだ！$k",
-   "en": ""
+   "en": "$dNo! No way! Come on, go home!$k"
   },
   {
    "id": "t02toro00:71",
    "jp": "$d「うっ。\n　こ、今回だけだぞ！\n　早く入れ！$k",
-   "en": ""
+   "en": "$dUrk. J-Just this once! Get in there, quick!$k"
   },
   {
    "id": "t02toro00:72",
    "jp": "$d「そ、そんな事をしても、\n　だ、ダメだ・・・。$k",
-   "en": ""
+   "en": "$dTh-That's not gonna work on me... Th-The answer's still no...$k"
   },
   {
    "id": "t02toro00:73",
    "jp": "「あぁ…。\n　なんてことをしてしまったの。$k\n「お父様の書斎の大切な鍵を\n　海に落としてしまったわ。$k\n「あぁ、お父様\n　ごめんなさい。\n　イクラを許してください。$k",
-   "en": ""
+   "en": "Ahh... What have I done?$k\nI have dropped the precious key to Father's study into the sea.$k\nAhh, Father, I am so sorry. Please forgive Ikura.$k"
   },
   {
    "id": "t02toro00:74",
    "jp": "「あ！そ、それは。\n　お父様の$i。$k$d",
-   "en": ""
+   "en": "Oh! Th-That is... Father's $i.$k$d"
   },
   {
    "id": "t02toro00:75",
    "jp": "「はい、受け取ってください。$k$d",
-   "en": ""
+   "en": "Here, please take it.$k$d"
   },
   {
    "id": "t02toro00:76",
    "jp": "「お母様が　亡くなって\n　そして、お父様まで…。$k\n「あぁ、わたくしはもう\n　天涯孤独なんですわ。\n　しくしく…。$k\n",
-   "en": ""
+   "en": "First Mother passed away, and now even Father...$k\nAhh, I am all alone in this world. *Sob*...$k\n"
   },
   {
    "id": "t02toro00:77",
    "jp": "「え？！　お父様の手紙？$k$d",
-   "en": ""
+   "en": "What!? A letter from Father?$k$d"
   },
   {
    "id": "t02toro00:78",
    "jp": "「あぁ、ケイジお兄様。\n　無事、イクラの元へ…\n　この家へ帰ってきてください。$k",
-   "en": ""
+   "en": "Ahh, Keiji, my dear brother. Please come home safely, to Ikura... to this house.$k"
   },
   {
    "id": "t02toro00:79",
    "jp": "「あ！おまえは！\n　１０Ｇぐらいで追ってきたのか！\n　セコイ奴だな！$k\n「でも、カネは\n　かえさないよ！$k",
-   "en": ""
+   "en": "Hey! It's you! You chased me all this way over 10 G!? What a cheapskate!$k\nBut you're not getting it back!$k"
   },
   {
    "id": "t02toro00:80",
    "jp": "「もうしつこいな！\n　ついてくんなよ！$k",
-   "en": ""
+   "en": "Man, you just don't give up! Quit following me!$k"
   },
   {
    "id": "t02toro00:81",
    "jp": "「へへへ。\n　こっちだよー！$k",
-   "en": ""
+   "en": "Heh heh heh. Over heeere!$k"
   },
   {
    "id": "t02toro00:82",
    "jp": "「どうだ、お前も\n　工場で働いてみないか？\n　１回５０Ｇになるぜ！",
-   "en": ""
+   "en": "How about it? Wanna try working at the factory, too? It's 50 G a go!"
   },
   {
    "id": "t02toro00:83",
    "jp": "働く\n働かない",
-   "en": ""
+   "en": "Work\nDon't work"
   },
   {
    "id": "t02toro00:84",
    "jp": "$d「よーし。\n　じゃぁ、船に乗りナ！$k\n「金？\n　金は働いたあとに\n　渡すよ。$k",
-   "en": ""
+   "en": "$dAll right. Then get in the boat!$k\nThe money? You get the money after you've done the work.$k"
   },
   {
    "id": "t02toro00:85",
    "jp": "「じゃあ、そこの扉から\n　工場に入るんだ。\n　あとは中の奴に聞け。$k",
-   "en": ""
+   "en": "Okay, go into the factory through that door there. Ask the guy inside about the rest.$k"
   },
   {
    "id": "t02toro00:86",
    "jp": "$d「そっか。\n　他にこんなに稼げる所は\n　ないぜ！$k",
-   "en": ""
+   "en": "$dOh, yeah? You won't find pay like this anywhere else!$k"
   },
   {
    "id": "t02toro00:87",
    "jp": "「なんだ、生きて帰ってきたのか。\n　あ、何でもねぇ、こっちの話だ。$k\n「ほら、５０Ｇだ。$k\n",
-   "en": ""
+   "en": "What, you came back alive? Uh, never mind, just talking to myself.$k\nHere, 50 G.$k\n"
   },
   {
    "id": "t02toro00:88",
    "jp": "「じゃあ、戻るから\n　船に乗りナ。$k",
-   "en": ""
+   "en": "Okay, we're heading back, so get in the boat.$k"
   },
   {
    "id": "t02toro00:89",
    "jp": "「工場で働くと　イイ金になるけど\n　そのまま　帰ってこない奴も\n　いるらしいダニ。$k\n「金は欲しいけど\n　命あっての　物ダニ。$k",
-   "en": ""
+   "en": "Workin' at the factory pays good, but I hear some folks go in an' never come back, tick.$k\nSure, I want the money, but it's no use if my ticker quits tickin', tick.$k"
   },
   {
    "id": "t02toro00:90",
    "jp": "「伝説のハッカー　カイエ？\n　聞いた事あるねー。$k\n「昔、そういうじいさんがいたって\n　話は聞いた事があったな。$k\n「昔の事なら　ハン爺に\n　聞くといいよ。$k",
-   "en": ""
+   "en": "The legendary hacker Cahier? Yeah, I've heard of him.$k\nI did hear there was an old man like that, way back.$k\nFor stuff from the old days, go ask Old Han.$k"
   },
   {
    "id": "t02toro00:91",
    "jp": "「伝説のハッカー　カイエ？\n　あ、あの偏屈なじいさんね。$k\n「そのじいさんなら\n　死んじまったぞい！$k",
-   "en": ""
+   "en": "The legendary hacker Cahier? Oh, that cranky old man.$k\nWell, he's gone and died, he has!$k"
   },
   {
    "id": "t02toro00:92",
    "jp": "「伝説のハッカー　カイエ？\n　昔いたけど、最近みないね。$k\n「ここソウコ街は　いろんな奴が\n　流れついたり、　去っていったり\n　死んじまったりでな。$k\n「人の出入りが激しいから\n　いちいち　覚えてらんないよ。$k",
-   "en": ""
+   "en": "The legendary hacker Cahier? He used to be around, but I haven't seen him lately.$k\nHere in Warehouse Row, all kinds of folks drift in, move on, or drop dead.$k\nPeople come and go so much, I can't keep track of every one.$k"
   },
   {
    "id": "t02toro00:93",
    "jp": "「その工場の裏の扉から入れ！\n　あとは、中の男に聞け！$k\n「労働が終ったら\n　ここへ戻ってこい。$k",
-   "en": ""
+   "en": "Go in through that door behind the factory! Ask the man inside about the rest!$k\nWhen the work's done, come back here.$k"
   },
   {
    "id": "t02toro00:94",
    "jp": "「何している！\n　早く、工場へ行け！\n　入り口は工場の裏だ。$k",
-   "en": ""
+   "en": "What are you doing! Get to the factory, now! The entrance is around back.$k"
   },
   {
    "id": "t02toro00:95",
    "jp": "「ご苦労だった。\n　こっちへ来い！$k",
-   "en": ""
+   "en": "Good work. Come over here!$k"
   },
   {
    "id": "t02toro00:96",
    "jp": "「らっしゃい。\n　お客さん、うちの魚と味噌は\n　美味いよー、ひとつどうだい？",
-   "en": ""
+   "en": "Welcome, welcome! Our fish and our miso sure taste good, friend. How about some?"
   },
   {
    "id": "t02toro00:97",
    "jp": "・漂白サバ　 10Ｇ\n・トロみそ　100Ｇ\n・買わない",
-   "en": ""
+   "en": "Bleached Mackerel  10 G\nToro Miso  100 G\nNothing"
   },
   {
    "id": "t02toro00:98",
    "jp": "$d「$iかい。\n　はい、毎度あり！\n　おひとつ、10Ｇだ。いいかい？",
-   "en": ""
+   "en": "$dThe $i, huh? Thanks a bunch! That's 10 G apiece. Okay?"
   },
   {
    "id": "t02toro00:99",
    "jp": "$d「$iかい。\n　はい、毎度あり！\n　おひとつ、100Ｇだ。いいかい？",
-   "en": ""
+   "en": "$dThe $i, huh? Thanks a bunch! That's 100 G apiece. Okay?"
   },
   {
    "id": "t02toro00:100",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro00:101",
    "jp": "$d「そうかい。\n　今が買い時なんだけどねー。\n　残念だよ。$k",
-   "en": ""
+   "en": "$dNo? And now's such a good time to buy, too. What a shame.$k"
   },
   {
    "id": "t02toro00:102",
    "jp": "$d「はい、$iだよ。\n　毎度ありがとうございましたー。$k",
-   "en": ""
+   "en": "$dHere's your $i. Thank you kindly!$k"
   },
   {
    "id": "t02toro00:103",
    "jp": "$d「お客さん、おカネが足りないよ。\n　もう少し手持ちを増やしてから\n　来て下さいよー。$k",
-   "en": ""
+   "en": "$dYou don't have enough money, friend. Come back when you've got a little more on you, okay?$k"
   },
   {
    "id": "t02toro00:104",
    "jp": "$hは\n$iを　渡した。$k$d",
-   "en": ""
+   "en": "$h handed over the $i.$k$d"
   },
   {
    "id": "t02toro00:105",
    "jp": "「これは　海に落として\n　しまったはずなのに\n　どうして？！$k\n「ま、まさか　貴方様が\n　海から拾って\n　くださったのですか！$k\n「なんと　お礼を\n　申し上げればいいのでしょう。$k\n「そうだわ。\n　これを受け取ってください。$k\n「このペンダント。\n　このフタをあけると\n　キレイな音を奏でるのよ。$k\n「ほら。$k\n",
-   "en": ""
+   "en": "But I dropped this into the sea! How can it be here!?$k\nC-Could it be that you found it in the sea for me!?$k\nHowever can I thank you?$k\nI know. Please accept this.$k\nThis pendant. When you open the lid, it plays a beautiful melody.$k\nListen.$k\n"
   },
   {
    "id": "t02toro00:106",
    "jp": "$hは\n$iを\n受け取った。$k$d",
-   "en": ""
+   "en": "$h received $i.$k$d"
   },
   {
    "id": "t02toro00:107",
    "jp": "「それを持ってると　渡しの人が\n　ここに連れて来てくれるわ。$k\n「だから、ときどき\n　遊びに来てくださいね。$k",
-   "en": ""
+   "en": "If you carry that with you, the water taxi man will bring you here.$k\nSo please, do come and visit now and then.$k"
   },
   {
    "id": "t02toro00:108",
    "jp": "$hは　$iを\nイクラお嬢様へ　手渡した。$k\nイクラは手紙を\n読みながら、涙した…。$k$d",
-   "en": ""
+   "en": "$h handed Miss Ikura the $i.$k\nAs Ikura read the letter, she wept...$k$d"
   },
   {
    "id": "t02toro00:109",
    "jp": "「あぁ、わたくしには\n　お兄様がいらしたのね。$k\n「お兄様の名前は\n　ケイジっておっしゃるのね。$k\n「旅のお方、もし、旅先で\n　ケイジお兄様に会ったら\n　イクラの事を伝えてください。$k\n「イクラは　ケイジお兄様の\n　お帰りを　いつまでも\n　待っておりますと。$k",
-   "en": ""
+   "en": "Ahh, so I have a brother.$k\nMy brother's name is Keiji.$k\nTraveler, if you should meet my brother Keiji on your journey, please tell him about Ikura.$k\nTell him that Ikura will always be waiting for him to come home.$k"
   },
   {
    "id": "t02toro00:110",
    "jp": "$hは　箱を　調べた。\n中には　1000Ｇと\n手紙が入っていた。$k\n手紙には　「イクラへ」と\n書いてある。$k\nどうやら、イクラの父が\n娘に残した手紙のようだ。$k$d",
-   "en": ""
+   "en": "$h looked in the box. Inside were 1,000 G and a letter.$k\nOn the letter it says \"To Ikura.\"$k\nIt seems to be a letter that Ikura's father left for his daughter.$k$d"
   },
   {
    "id": "t02toro00:111",
    "jp": "サージ「この手紙、イクラお嬢様へ\n　届けてあげようぜ！$k",
-   "en": ""
+   "en": "Surge: Hey, let's go deliver this letter to Miss Ikura!$k"
   },
   {
    "id": "t02toro00:112",
    "jp": "「町の入り口へ\n　戻るかい？",
-   "en": ""
+   "en": "Wanna head back to the town entrance?"
   },
   {
    "id": "t02toro00:113",
    "jp": "「町の入り口へ\n　戻りますか？",
-   "en": ""
+   "en": "Would you like to return to the town entrance?"
   },
   {
    "id": "t02toro00:114",
    "jp": "$d「ささ、どうぞ\n　お乗りください。$k",
-   "en": ""
+   "en": "$dPlease, please, step right aboard.$k"
   },
   {
    "id": "t02toro00:115",
    "jp": "「らっしゃい。\n　うちの品は高級品ばかりだよ。\n　お客様は何をお買い求めですか？",
-   "en": ""
+   "en": "Welcome. We carry nothing but luxury goods. What are you looking for, sir?"
   },
   {
    "id": "t02toro00:116",
    "jp": "・ぬめぬめ細胞　  1000Ｇ\n・魔性昆布　　　 10000Ｇ\n・ぴちぴち細胞　100000Ｇ\n・買わない",
-   "en": ""
+   "en": "Slimy Cells  1,000 G\nBewitching Kelp  10,000 G\nSpringy Cells  100,000 G\nNothing"
   },
   {
    "id": "t02toro00:117",
    "jp": "$d「$iですね。\n　おひとつ、1000Ｇです。\n　よろしいですか？",
-   "en": ""
+   "en": "$dThe $i, yes? That will be 1,000 G apiece. Is that all right?"
   },
   {
    "id": "t02toro00:118",
    "jp": "$d「$iですね。\n　おひとつ、10000Ｇです。\n　よろしいですか？",
-   "en": ""
+   "en": "$dThe $i, yes? That will be 10,000 G apiece. Is that all right?"
   },
   {
    "id": "t02toro00:119",
    "jp": "$d「$iですね。\n　おひとつ、100000Ｇです。\n　よろしいですか？",
-   "en": ""
+   "en": "$dThe $i, yes? That will be 100,000 G apiece. Is that all right?"
   },
   {
    "id": "t02toro00:120",
    "jp": "$d「そうですか。\n　今買わないとすぐなくなりますよ。$k",
-   "en": ""
+   "en": "$dI see. If you don't buy now, it'll all be gone before you know it.$k"
   },
   {
    "id": "t02toro00:121",
    "jp": "$d「はい、$iです。\n　毎度ありがとうございます。$k",
-   "en": ""
+   "en": "$dHere you are, your $i. Thank you very much.$k"
   },
   {
    "id": "t02toro00:122",
    "jp": "$d「そうですか。\n　これでも　格安なんですけどね。$k",
-   "en": ""
+   "en": "$dI see. And that was a bargain price, too.$k"
   },
   {
    "id": "t02toro00:123",
    "jp": "$d「お客様、おカネが足りませんよ。\n　貧乏人は　他の店へ行ってくれ！$k",
-   "en": ""
+   "en": "$dYou don't have enough money, sir. We don't serve paupers. Go try some other shop!$k"
   },
   {
    "id": "t02toro00:124",
    "jp": "$d「あー、それは今品切れだよ。\n　大イカのせいか、最近\n　数が減ってねー。$k",
-   "en": ""
+   "en": "$dOh, sorry, that's sold out right now. Maybe it's that giant squid, but there's been less and less lately.$k"
   },
   {
    "id": "t02toro00:125",
    "jp": "$d「あ、お客さん。$iは\n　今ので品切れだよ。\n　すまないねー。$k",
-   "en": ""
+   "en": "$dOh, sir. That was the last of the $i. We're sold out. Sorry about that.$k"
   },
   {
    "id": "t02toro00:126",
    "jp": "チュウトロ男爵「今日は何を買うかの？\n　店主、オススメはなんだ？$k\n店主「先ほど、海鳴コンブが\n　入りました。\n　いかがでしょう。$k\nチュウトロ男爵「うーむ、海鳴コンブは\n　食い飽きたの。\n　しかし、せっかくじゃ頂こう。$k\nチュウトロ男爵「メイド。\n　それは　シルベスターの\n　エサにしなさい。$k\n",
-   "en": ""
+   "en": "Baron Chutoro: Now, what shall one buy today? Shopkeeper, what do you recommend?$k\nShopkeeper: We just got some Seasong kelp in, sir. How about that?$k\nBaron Chutoro: Hmm, one has grown weary of Seasong kelp. Still, since it is here, one shall take it.$k\nBaron Chutoro: Maid. Feed that to Sylvester.$k\n"
   },
   {
    "id": "t02toro00:127",
    "jp": "メイド「はい。$k\nチュウトロ男爵「お！$iが\n　あるではないか！\n　今日はそれを頂こう！$k\n店主「毎度、ありがとう\n　ございましたー。$k\nチュウトロ男爵「メイド。\n　それでは、帰るぞ。$k\nメイド「はい、旦那様。$k",
-   "en": ""
+   "en": "Maid: Yes, my lord.$k\nBaron Chutoro: Oh! Can it be? $i! One shall have that today!$k\nShopkeeper: Thank you very much, sir!$k\nBaron Chutoro: Maid. We are going home.$k\nMaid: Yes, my lord.$k"
   },
   {
    "id": "t02toro00:128",
    "jp": "「定期船に乗りこんで\n　怪物どもを倒してくれる\n　用心棒を募集中だ～！$k\n「命の保証はできねえが、\n　いい稼ぎになるぜ～！\n　誰かやらねーかァ！",
-   "en": ""
+   "en": "Bodyguards wanted! Ride the ferry and whip some monster taaail!$k\nCan't promise ya you'll live, but the money's gooood! Any takers!?"
   },
   {
    "id": "t02toro00:129",
    "jp": "やるよ！\nやめとく",
-   "en": ""
+   "en": "I'll do it!\nI'll pass"
   },
   {
    "id": "t02toro00:130",
    "jp": "$d「おおっ！　来たキタ～！\n　世の中は　おまえみたいな\n　バカを必要としてるんだ！$k\n「だがあいにく　今は\n　定期船が\n　止まっちまってるからなァ。$k\n「船が動き出したら\n　また来てくれよ！\n　待ってるぜ～！$k",
-   "en": ""
+   "en": "$dWhoa! Now we're taaalkin'! The world needs idiots like you!$k\nToo bad the ferry ain't runnin' right now.$k\nCome on back when she's movin' again! I'll be waitiiin'!$k"
   },
   {
    "id": "t02toro00:131",
    "jp": "$d「おお、やめとけ、やめとけ！\n　長生きしたかったらな！\n　はっはっは！$k",
-   "en": ""
+   "en": "$dYeah, forget it, forget it! If ya wanna live long, that is! Hahaha!$k"
   },
   {
    "id": "t02toro00:132",
    "jp": "$d「やっぱり、おまえはダメだ！\n　マジメに　仕事しそうもねぇ。$k",
-   "en": ""
+   "en": "$dNah, you're no good after all! Ya don't look like you'd do an honest day's work.$k"
   },
   {
    "id": "t02toro00:133",
    "jp": "どうやら、鍵がかかって\nいるようだ。$k",
-   "en": ""
+   "en": "It seems to be locked.$k"
   },
   {
    "id": "t02toro00:134",
    "jp": "$d「おおっ！　来たキタ～！\n　おめえさんが　戻ってくるのを\n　待ってたんだよ！$k\n「前の用心棒の\n　セルゲイって野郎は、\n　サメに食われちまったらしくてな。$k\n「用心棒代として、片道１００Ｇ！\n　おまけに船の中なら\n　酒は飲み放題！$k\n「どうだい、最高だろ！\n　その条件でよけりゃ・・・・$k\n「さっそく、用心棒として\n　船に乗ってもらいたいんだが・・・・\n　用意はいいか？",
-   "en": ""
+   "en": "$dWhoa! Now we're taaalkin'! I been waitin' for ya to come back!$k\nSeems the last bodyguard, fella named Sergei, went and got himself eaten by a shark.$k\nBodyguard pay's 100 G one way! Plus, it's all ya can drink on board!$k\nHow 'bout it? Can't beat that! If those terms suit ya...$k\nI'd like to get ya on that boat as bodyguard right away... You ready?"
   },
   {
    "id": "t02toro00:135",
    "jp": "いいよ\nあとで",
-   "en": ""
+   "en": "Sure\nLater"
   },
   {
    "id": "t02toro00:136",
    "jp": "$d「急いでくれよ、先生！\n　用心棒なしの船にゃ、\n　客も乗りたがらねーんだよ。$k",
-   "en": ""
+   "en": "$dMake it quick, champ! Customers don't wanna get on a boat with no bodyguard.$k"
   },
   {
    "id": "t02toro00:137",
    "jp": "$d「ようし！\n　んじゃ、船に乗ってもらうぜ！$k",
-   "en": ""
+   "en": "$dAll right! Then get on board!$k"
   },
   {
    "id": "t02toro00:138",
    "jp": "「定期船の安全は\n　先生の働きにかかってンだ！\n　ヨロシクたのむぜ～！$k",
-   "en": ""
+   "en": "The ferry's safety is ridin' on you, champ! We're countin' on yaaa!$k"
   },
   {
    "id": "t02toro00:139",
    "jp": "「おおっ！\n　こりゃ、$h先生！\n　お出ましですかい？$k\n「なんせＵ－シャークを\n　倒したほどのお方だ！$k\n「先生に乗っていただけるとくりゃ、\n　たらいでも茶碗でも、\n　大船気分てもんでさぁ！",
-   "en": ""
+   "en": "Whoa! If it ain't $h, the champ! Gracin' us with your presence?$k\nYou're the one who took down the U-Shark, after all!$k\nWith you aboard, champ, even a washtub or a rice bowl'd feel like a luxury liner!"
   },
   {
    "id": "t02toro00:140",
    "jp": "乗る\n乗らない",
-   "en": ""
+   "en": "Get on\nDon't get on"
   },
   {
    "id": "t02toro00:141",
    "jp": "$d「そうですかい。\n　ぜひまた　お出ましになって\n　やっておくんなせえ！$k",
-   "en": ""
+   "en": "$dThat so? Do grace us with your presence again sometime, champ!$k"
   },
   {
    "id": "t02toro00:142",
    "jp": "$d「ありがてえ！\n　用心棒代、ふんぱつして\n　１５０Ｇにさせていただきます！$k\n「用意は\n　よろしゅうござんすか？",
-   "en": ""
+   "en": "$dMuch obliged! We'll splurge on your bodyguard pay and make it 150 G!$k\nWould ya be good and ready, champ?"
   },
   {
    "id": "t02toro00:143",
    "jp": "いいとも\nまだまだ",
-   "en": ""
+   "en": "You bet\nNot yet"
   },
   {
    "id": "t02toro00:144",
    "jp": "$d「そうですかい。\n　準備ができましたら、\n　ひと声かけてやっておくんなせえ！$k",
-   "en": ""
+   "en": "$dThat so? Just give us a holler when you're all set, champ!$k"
   },
   {
    "id": "t02toro00:145",
    "jp": "$d「んじゃ、さっそく。$k",
-   "en": ""
+   "en": "$dRight, then, off ya go.$k"
   },
   {
    "id": "t02toro00:146",
    "jp": "「いってらっしゃいませ～！$k",
-   "en": ""
+   "en": "Bon voyaaage!$k"
   },
   {
    "id": "t02toro00:147",
    "jp": "$d「おおっ！　来たキタ～！\n　世の中は　おまえみたいな\n　バカを必要としてるんだ！$k\n「さて、と。\n　今のところ、\n　おまえの順番は２番目だな。$k\n「まずは１番手の\n　セルゲイってヤツが\n　用心棒になるわけだが・・・・$k\n「どうせすぐに\n　おめえに順番が回ってくるさ！$k\n「用心棒の先生方は\n　すぐに死んじまうからな！\n　はっはっは！$k",
-   "en": ""
+   "en": "$dWhoa! Now we're taaalkin'! The world needs idiots like you!$k\nNow, then. As things stand, you're second in line.$k\nFirst up is a guy named Sergei. He gets to be bodyguard first, but...$k\nYour turn'll come around soon enough!$k\nOur champion bodyguards drop dead in no time, after all! Hahaha!$k"
   },
   {
    "id": "t02toro00:200",
    "jp": "「回復カプセル、激安！\n　今だけ、限定！$k\n「どうォ？\n　ちょっと寄ってく？\n",
-   "en": ""
+   "en": "Healing Capsules, dirt cheap! Limited time only!$k\nWell? Wanna drop in for a bit?\n"
   },
   {
    "id": "t02toro00:201",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t02toro00:202",
    "jp": "「またどうぞ～。$k",
-   "en": ""
+   "en": "Come agaaain.$k"
   },
   {
    "id": "t02toro00:203",
    "jp": "「何　売ってくれるの？$k$d",
-   "en": ""
+   "en": "What you gonna sell me?$k$d"
   },
   {
    "id": "t02toro00:204",
    "jp": "「それ　いくつ\n　売ってくれる？\n",
-   "en": ""
+   "en": "How many you gonna sell me?\n"
   },
   {
    "id": "t02toro00:205",
    "jp": "「もっと買う？\n",
-   "en": ""
+   "en": "You want more?\n"
   },
   {
    "id": "t02toro00:206",
    "jp": "「どれにする？\n",
-   "en": ""
+   "en": "Which one you want?\n"
   },
   {
    "id": "t02toro00:207",
    "jp": "「いくつ買う？\n",
-   "en": ""
+   "en": "How many you want?\n"
   },
   {
    "id": "t02toro00:208",
    "jp": "「あらら。\n　気が変わった？$k\n",
-   "en": ""
+   "en": "Oh my. Changed your mind?$k\n"
   },
   {
    "id": "t02toro00:209",
    "jp": "　$nココだから・・・・\n",
-   "en": ""
+   "en": " $n of those, so...\n"
   },
   {
    "id": "t02toro00:210",
    "jp": "　$nＧね！\n",
-   "en": ""
+   "en": " $n G!\n"
   },
   {
    "id": "t02toro00:211",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro00:212",
    "jp": "「お客さん、\n　お金、たりないヨ。$k\n",
-   "en": ""
+   "en": "Hey, friend, you're short on money.$k\n"
   },
   {
    "id": "t02toro00:213",
    "jp": "「お客さん、買いもの上手。\n　はい、どうぞ。\n",
-   "en": ""
+   "en": "You're one smart shopper, friend. Here you go.\n"
   },
   {
    "id": "t02toro00:215",
    "jp": "「誰が装備する？\n",
-   "en": ""
+   "en": "Who's gonna equip it?\n"
   },
   {
    "id": "t02toro00:216",
    "jp": "「あらら。\n　気が変わった？$k\n「ほかは　どう？\n",
-   "en": ""
+   "en": "Oh my. Changed your mind?$k\nHow about something else?\n"
   },
   {
    "id": "t02toro00:217",
    "jp": "「しからば\n　カバンに入れとくヨ。$k\n「ほかにも用　ある？\n",
-   "en": ""
+   "en": "Then I'll just put it in your bag.$k\nNeed anything else?\n"
   },
   {
    "id": "t02toro00:218",
    "jp": "「ほら、\n　ちゃんと　わたしたよ！\n　$Pさん！\n",
-   "en": ""
+   "en": "There, I handed it right over, $P-san!\n"
   },
   {
    "id": "t02toro00:219",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t02toro00:220",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t02toro00:221",
    "jp": "「$Pさん　これ\n　装備できない。\n　いい？\n",
-   "en": ""
+   "en": "$P-san can't equip this. That okay?\n"
   },
   {
    "id": "t02toro00:222",
    "jp": "「ほら、\n　ちゃんと　わたしたよ！$k\n「ほかは　どう？\n",
-   "en": ""
+   "en": "There, I handed it right over!$k\nHow about something else?\n"
   },
   {
    "id": "t02toro00:223",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t02toro00:224",
    "jp": "「あらら。\n　持ちもの　いっぱいで\n　もう持てないね。$k\n「持ちもの　減らして\n　また来てね。$k\n",
-   "en": ""
+   "en": "Oh my. Your hands are full. You can't carry any more.$k\nGet rid of some things and come back, okay?$k\n"
   },
   {
    "id": "t02toro00:225",
    "jp": "「あらら。\n　これ、買い取れないヨ。\n　ゴメンね～。$k\n「ほかは　どう？$k$d",
-   "en": ""
+   "en": "Oh my. I can't buy this. Sooorry.$k\nHow about something else?$k$d"
   },
   {
    "id": "t02toro00:226",
    "jp": "「$iを",
-   "en": ""
+   "en": "The $i,"
   },
   {
    "id": "t02toro00:227",
    "jp": "　$nコね。\n",
-   "en": ""
+   "en": " $n of them.\n"
   },
   {
    "id": "t02toro00:228",
    "jp": "　$nＧ払うよ。\n　いい？\n",
-   "en": ""
+   "en": " I'll pay $n G. Okay?\n"
   },
   {
    "id": "t02toro00:229",
    "jp": "「あらら。\n　ほかは　どう？$k$d",
-   "en": ""
+   "en": "Oh my. How about something else?$k$d"
   },
   {
    "id": "t02toro00:230",
    "jp": "「ありがとね。$k\n「そしてまだ何か？$k$d",
-   "en": ""
+   "en": "Thank you.$k\nAnd is there anything else?$k$d"
   },
   {
    "id": "t02toro00:231",
    "jp": "「あらら。\n　気が変わった？$k\n「ほかは　どう？$k$d",
-   "en": ""
+   "en": "Oh my. Changed your mind?$k\nHow about something else?$k$d"
   },
   {
    "id": "t02toro00:232",
    "jp": "「$iを、\n",
-   "en": ""
+   "en": "The $i,\n"
   },
   {
    "id": "t02toro00:300",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro00:301",
    "jp": "「ここは　ハンターたちが\n　たたかいの記録を　つける\n　メモリーセンターよ！$k\n「あなたも　ゲームを\n　セーブしてみる？\n",
-   "en": ""
+   "en": "This is the Memory Center, where Hunters record their battles!$k\nWould you like to save your game, too?\n"
   },
   {
    "id": "t02toro00:302",
    "jp": "「ぽん　ぽん　ぽん・・・と。\n",
-   "en": ""
+   "en": "Stamp, stamp, stamp... There.\n"
   },
   {
    "id": "t02toro00:303",
    "jp": "「どのセーブファイルに\n　セーブしますか？$k$d",
-   "en": ""
+   "en": "Which save file do you want to save to?$k$d"
   },
   {
    "id": "t02toro00:304",
    "jp": "「このファイルで　いいわね？\n",
-   "en": ""
+   "en": "Is this save file all right?\n"
   },
   {
    "id": "t02toro00:305",
    "jp": "「では　セーブしますね。$k\n",
-   "en": ""
+   "en": "Then I'll save your game.$k\n"
   },
   {
    "id": "t02toro00:306",
    "jp": "「はい！　セーブ完了！$k\n「まだ　ゲームを　つづけますか？\n",
-   "en": ""
+   "en": "There! All saved!$k\nDo you want to keep playing?\n"
   },
   {
    "id": "t02toro00:307",
    "jp": "「おやすみなさい。\n　$A\n　$pさん！$k",
-   "en": ""
+   "en": "Good night, $A $p-san!$k"
   },
   {
    "id": "t02toro00:308",
    "jp": "「気をつけてね！$k\n「だって　あなたって\n　ちっとも　つよそうに\n　みえないんですもの。　うふふ。$k",
-   "en": ""
+   "en": "Take care out there!$k\nI mean, you don't look the least bit tough. Heehee.$k"
   },
   {
    "id": "t02toro00:309",
    "jp": "「ゲームを　やめるときは\n　ここで　記録をつけてね！$k\n「でないと　せっかくの\n　苦労が　みずのあわよ！$k",
-   "en": ""
+   "en": "When you want to quit the game, make your record here first!$k\nOtherwise, all your hard work goes right down the drain!$k"
   },
   {
    "id": "t02toro00:320",
    "jp": "「はいはい！\n　よってらっしゃい、\n　見てらっしゃい！$k\n「料理人がよだれをたらす\n　イケてる品物ばかりだよ！\n　見てけば～？$k\n",
-   "en": ""
+   "en": "Step right up! Come on over and take a look!$k\nNothin' but great stuff that'll make a cook drool! Won't ya have a look-seeee?$k\n"
   },
   {
    "id": "t02toro00:321",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t02toro00:322",
    "jp": "「また　きてくんな！$k",
-   "en": ""
+   "en": "Come on back now!$k"
   },
   {
    "id": "t02toro00:323",
    "jp": "「何を　売ってくれるんだい？$k$d",
-   "en": ""
+   "en": "What're ya gonna sell me?$k$d"
   },
   {
    "id": "t02toro00:324",
    "jp": "「そいつを　いくつ\n　売ってくれるんだい？\n",
-   "en": ""
+   "en": "How many of 'em are ya gonna sell me?\n"
   },
   {
    "id": "t02toro00:325",
    "jp": "「ほかにも　何か？\n",
-   "en": ""
+   "en": "Anything else?\n"
   },
   {
    "id": "t02toro00:326",
    "jp": "「どうだい？\n　どれにする？\n",
-   "en": ""
+   "en": "How 'bout it? Which one'll it be?\n"
   },
   {
    "id": "t02toro00:327",
    "jp": "「ほいきた、\n　$iだね！\n　いくつ　ご入用かな？\n",
-   "en": ""
+   "en": "You got it! The $i! How many do ya need?\n"
   },
   {
    "id": "t02toro00:328",
    "jp": "「なんだ、やめるのか？$k\n",
-   "en": ""
+   "en": "What, you're backin' out?$k\n"
   },
   {
    "id": "t02toro00:329",
    "jp": "「$nコだね！\n",
-   "en": ""
+   "en": "That's $n of 'em!\n"
   },
   {
    "id": "t02toro00:330",
    "jp": "　$nＧもらうよ！\n",
-   "en": ""
+   "en": " That'll be $n G!\n"
   },
   {
    "id": "t02toro00:331",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro00:332",
    "jp": "「なんだい、あんた！\n　金持ってないじゃん！$k\n",
-   "en": ""
+   "en": "What's this? Ya got no money!$k\n"
   },
   {
    "id": "t02toro00:333",
    "jp": "「あいよ！\n　受け取ってくんなっ！\n",
-   "en": ""
+   "en": "Here ya go! She's all yours!\n"
   },
   {
    "id": "t02toro00:335",
    "jp": "「誰が装備するんだい？\n",
-   "en": ""
+   "en": "Who's gonna equip it?\n"
   },
   {
    "id": "t02toro00:336",
    "jp": "「なんだ、\n　やめるのか？$k\n「ほかは　どうだい？\n",
-   "en": ""
+   "en": "What, you're backin' out?$k\nHow 'bout somethin' else?\n"
   },
   {
    "id": "t02toro00:337",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t02toro00:338",
    "jp": "「あいよっ！\n　$Pさん！\n",
-   "en": ""
+   "en": "Here ya go, $P-san!\n"
   },
   {
    "id": "t02toro00:339",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t02toro00:340",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t02toro00:341",
    "jp": "「$Pさんは　これ\n　装備できないみたいだけど\n　いいのかい？\n",
-   "en": ""
+   "en": "Looks like $P-san can't equip this. That okay with ya?\n"
   },
   {
    "id": "t02toro00:342",
    "jp": "「あいよ！$k\n「ほかは　どうだい？\n",
-   "en": ""
+   "en": "Here ya go!$k\nHow 'bout somethin' else?\n"
   },
   {
    "id": "t02toro00:343",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t02toro00:344",
    "jp": "「おっと、あんた\n　それ以上　持てないよ！$k\n「持ちものを減らして\n　またきておくれ！$k\n",
-   "en": ""
+   "en": "Whoa there, ya can't carry any more than that!$k\nGet rid of some stuff and come on back!$k\n"
   },
   {
    "id": "t02toro00:345",
    "jp": "「ごめんよ、\n　そいつは買い取れねーや！$k\n「ほかは　どうだい？$k$d",
-   "en": ""
+   "en": "Sorry, can't buy that one off ya!$k\nHow 'bout somethin' else?$k$d"
   },
   {
    "id": "t02toro00:346",
    "jp": "「$iを",
-   "en": ""
+   "en": "The $i,"
   },
   {
    "id": "t02toro00:347",
    "jp": "　$nコ、\n",
-   "en": ""
+   "en": " $n of 'em,\n"
   },
   {
    "id": "t02toro00:348",
    "jp": "　$nＧ払うよ！\n",
-   "en": ""
+   "en": " I'll pay ya $n G!\n"
   },
   {
    "id": "t02toro00:349",
    "jp": "「そうかい？\n　ほかは　どうだい？$k$d",
-   "en": ""
+   "en": "Yeah? How 'bout somethin' else?$k$d"
   },
   {
    "id": "t02toro00:350",
    "jp": "「ありがとよ！$k\n「ほかにも　何かあるかい？$k$d",
-   "en": ""
+   "en": "Thanks!$k\nGot anything else for me?$k$d"
   },
   {
    "id": "t02toro00:351",
    "jp": "「なんだ、\n　やめるのか？\n「ほかは　どうだい？$k$d",
-   "en": ""
+   "en": "What, you're backin' out? How 'bout somethin' else?$k$d"
   },
   {
    "id": "t02toro00:352",
    "jp": "$iを、",
-   "en": ""
+   "en": "The $i... "
   },
   {
    "id": "t02toro00:500",
    "jp": "「あっしは\n　しがない旅の商人でござんす。$k\n「売りものを\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Beggin' your pardon, guv'nor. I'm but a humble travelin' peddler.$k\nWould ya care to cast an eye over me wares?"
   },
   {
    "id": "t02toro00:501",
    "jp": "なる\nならない",
-   "en": ""
+   "en": "Sure\nNo thanks"
   },
   {
    "id": "t02toro00:502",
    "jp": "$d「さようでござんすか。\n　先を急ぎやすんで。\n　あっしは　これで。$k",
-   "en": ""
+   "en": "$dIs that so, guv'nor? Well, I've a long road ahead o' me, so I'll be takin' my leave.$k"
   },
   {
    "id": "t02toro00:503",
    "jp": "$d「ダンナの\n　お気に召すものが\n　ありやすかねえ・・・・。\n",
-   "en": ""
+   "en": "$dNow then, I wonder if I've got anythin' to tickle your fancy, guv'nor...\n"
   },
   {
    "id": "t02toro00:504",
    "jp": "「$iで\n　ござんすね！$k\n",
-   "en": ""
+   "en": "The $i, is it, guv'nor!$k\n"
   },
   {
    "id": "t02toro00:505",
    "jp": "「$nＧ\n　いただきますが\n　よろしゅうござんすか？",
-   "en": ""
+   "en": "That'll be $n G, beggin' your pardon. Will that suit ya?"
   },
   {
    "id": "t02toro00:506",
    "jp": "いいとも\nやめとく",
-   "en": ""
+   "en": "Sure thing\nNever mind"
   },
   {
    "id": "t02toro00:507",
    "jp": "$d「お気持ちはありがたいんですが、\n　いささか\n　お金がたりないようで。$k\n",
-   "en": ""
+   "en": "$dMuch as I appreciate the thought, guv'nor, ya seem to be a wee bit short o' money.$k\n"
   },
   {
    "id": "t02toro00:508",
    "jp": "$d「おっと、ダンナ、\n　どうやらそれ以上ものを\n　持てないようでござんすね。$k\n「持ちものをへらしてから\n　また声をかけてやって\n　おくんなさい。$k\n「んじゃ、\n　先を急ぎやすんで。\n　あっしは　これで。$k",
-   "en": ""
+   "en": "$dWhoa there, guv'nor. Looks to me like you can't carry any more'n that.$k\nLighten your load a bit, then give us another holler, if you'd be so kind.$k\nWell, I've a long road ahead o' me, so I'll be takin' my leave.$k"
   },
   {
    "id": "t02toro00:509",
    "jp": "$d「おありがとうござ～い！$k\n",
-   "en": ""
+   "en": "$dThank ya kindlyyy, guv'nor!$k\n"
   },
   {
    "id": "t02toro00:510",
    "jp": "「ほかの品物も\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Care to see me other wares, guv'nor?"
   }
  ]
 }

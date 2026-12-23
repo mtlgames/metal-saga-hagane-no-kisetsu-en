@@ -4,82 +4,82 @@
   {
    "id": "d16deru07:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d16deru07:2",
    "jp": "……。$k\n$d返事がない。\nただの死体のようだ。$k",
-   "en": ""
+   "en": "...$k\n$dNo answer. Just a corpse, by the look of it.$k"
   },
   {
    "id": "d16deru07:3",
    "jp": "あれは！\n１０００－イヴと誰かが\n戦っている。$k",
-   "en": ""
+   "en": "Look! 1000-Eve is fighting someone!$k"
   },
   {
    "id": "d16deru07:4",
    "jp": "ジェシィ「ぐぉおおおーー！$k",
-   "en": ""
+   "en": "Jesse: Gwoooaaaagh!$k"
   },
   {
    "id": "d16deru07:5",
    "jp": "$dイングリッド「ジェシィーー！\n　大丈夫？！\n　傷を見せて！$k",
-   "en": ""
+   "en": "$dIngrid: Jesseee! Are you all right!? Let me see that wound!$k"
   },
   {
    "id": "d16deru07:6",
    "jp": "$dジェシィ「まだだ。\n　まだ、やれ…$k",
-   "en": ""
+   "en": "$dJesse: Not yet. I ain't... done ye...$k"
   },
   {
    "id": "d16deru07:7",
    "jp": "$dイングリッド「くっ！　ダメよ！\n　目をやられているわ。$k",
-   "en": ""
+   "en": "$dIngrid: Damn! No, stop! It got your eyes.$k"
   },
   {
    "id": "d16deru07:8",
    "jp": "$dジェシィ「こ、これぐらい…\n　だ、だいじょう…\n　がく…。$k",
-   "en": ""
+   "en": "$dJesse: Th-this ain't... n-nothin'... I'm f-fi... Urk...$k"
   },
   {
    "id": "d16deru07:9",
    "jp": "$dイングリッド「ここはいったん\n　引くしかなさそうね。$k",
-   "en": ""
+   "en": "$dIngrid: It seems we've no choice but to pull back for now.$k"
   },
   {
    "id": "d16deru07:10",
    "jp": "イングリッド「あなた達、応援部隊ね。\n　ここまで来れたのは\n　誉めてあげるけど。$k\nイングリッド「あなた達も引き上げた\n　ほうがいいわよ。$k\nイングリッド「とても生身で戦える\n　相手じゃないわよ！$k",
-   "en": ""
+   "en": "Ingrid: You're the reinforcements, hm? I'll give you credit for making it this far.$k\nIngrid: But you'd do well to pull out, too.$k\nIngrid: That is hardly something you fight on foot!$k"
   },
   {
    "id": "d16deru07:11",
    "jp": "イングリッド「あなた達、応援部隊ね。\n　ここまで来れたのは\n　誉めてあげるわ。$k\nイングリッド「しかも、この洞窟を\n　クルマでくるなんてね。$k\nイングリッド「あとはあなた達に\n　まかせたわ。$k",
-   "en": ""
+   "en": "Ingrid: You're the reinforcements, hm? I'll give you credit for making it this far.$k\nIngrid: And driving a car into this cave, no less.$k\nIngrid: I'll leave the rest to you.$k"
   },
   {
    "id": "d16deru07:12",
    "jp": "「ギギギギーー！",
-   "en": ""
+   "en": "Skreeeeeee!"
   },
   {
    "id": "d16deru07:13",
    "jp": "「ギャギャーー！$k",
-   "en": ""
+   "en": "Skraaaaagh!$k"
   },
   {
    "id": "d16deru07:14",
    "jp": "「ギギギ・・・。$k",
-   "en": ""
+   "en": "Skreee...$k"
   },
   {
    "id": "d16deru07:15",
    "jp": "このカベは　こわせそうだ。\nどうする？",
-   "en": ""
+   "en": "This wall looks breakable.\nWhat will you do?"
   },
   {
    "id": "d16deru07:16",
    "jp": "攻撃する\n何もしない",
-   "en": ""
+   "en": "Attack\nDo Nothing"
   }
  ]
 }

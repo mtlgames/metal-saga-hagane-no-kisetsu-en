@@ -4,12 +4,12 @@
   {
    "id": "item/40:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/40:1",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   }
  ]
 }

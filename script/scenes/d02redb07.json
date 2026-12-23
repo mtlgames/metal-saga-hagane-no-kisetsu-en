@@ -4,12 +4,12 @@
   {
    "id": "d02redb07:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d02redb07:2",
    "jp": "クルマでなら押せそうだ。$k",
-   "en": ""
+   "en": "It looks like a vehicle could push this.$k"
   }
  ]
 }

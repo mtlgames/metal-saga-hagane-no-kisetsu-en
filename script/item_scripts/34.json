@@ -4,22 +4,22 @@
   {
    "id": "item/34:1",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/34:2",
    "jp": "#SEL_ITEMを貼った。",
-   "en": ""
+   "en": "put on the #SEL_ITEM."
   },
   {
    "id": "item/34:5",
    "jp": "腕にひぼたんの花が咲く。",
-   "en": ""
+   "en": "A peony blooms on the arm."
   },
   {
    "id": "item/34:7",
    "jp": "男らしさが #TEMP アップした。",
-   "en": ""
+   "en": "Manliness went up by #TEMP."
   }
  ]
 }

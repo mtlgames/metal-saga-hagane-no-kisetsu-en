@@ -4,17 +4,17 @@
   {
    "id": "item/21_0:0",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/21_0:1",
    "jp": "#SEL_ITEMで直せない程",
-   "en": ""
+   "en": "is too far gone for the #SEL_ITEM"
   },
   {
    "id": "item/21_0:2",
    "jp": "壊れている。",
-   "en": ""
+   "en": "to fix."
   }
  ]
 }

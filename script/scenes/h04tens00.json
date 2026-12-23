@@ -4,47 +4,47 @@
   {
    "id": "h04tens00:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h04tens00:2",
    "jp": "「ここは休憩所だ。\n　おまえさんも　休憩するか？",
-   "en": ""
+   "en": "This is a rest hut. You gonna take a rest too?"
   },
   {
    "id": "h04tens00:3",
    "jp": "「じゃぁ、ゆっくりな。$k",
-   "en": ""
+   "en": "Well, take it easy.$k"
   },
   {
    "id": "h04tens00:4",
    "jp": "「あんまり、\n　無理するんじゃねーぞ。$k",
-   "en": ""
+   "en": "Don't go pushin' yourself too hard.$k"
   },
   {
    "id": "h04tens00:5",
    "jp": "「むかえに来たぞ。\n　ん？！　なんだお前か。\n　・・・・・・。$k\n「しかたないな。\n　さ、町へ帰るぞ。",
-   "en": ""
+   "en": "Here to pick you up. Huh!? Oh, it's just you. ...$k\nNothin' for it, I guess. C'mon, we're headin' back to town."
   },
   {
    "id": "h04tens00:6",
    "jp": "「どうした？\n　忘れ物か？\n　早くしろよ。$k",
-   "en": ""
+   "en": "What is it? Forget somethin'? Make it quick.$k"
   },
   {
    "id": "h04tens00:7",
    "jp": "「早くしろ！\n　こんな所に　長居は無用だ。\n　さ、町へ帰るぞ。",
-   "en": ""
+   "en": "Hurry it up! This ain't a place to hang around. C'mon, we're headin' back to town."
   },
   {
    "id": "h04tens00:8",
    "jp": "「では、船に乗れ。$k",
-   "en": ""
+   "en": "All right, get on the boat.$k"
   },
   {
    "id": "h04tens00:9",
    "jp": "「帰りたいときは\n　この$iを使え。\n　すぐ迎えにくる。$k\n「ひひひ。$k\n$d$pは\n$iを　もらった。$k",
-   "en": ""
+   "en": "When you wanna go home, use this $i. I'll be right out to get you.$k\nHee hee hee.$k\n$d$p was given the $i.$k"
   }
  ]
 }

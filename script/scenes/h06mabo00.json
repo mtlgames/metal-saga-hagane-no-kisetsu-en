@@ -4,92 +4,92 @@
   {
    "id": "h06mabo00:1",
    "jp": "「この先の　お屋敷には\n　ロボットが住んでるちゅう\n　うわさだなや。$k",
-   "en": ""
+   "en": "Folks 'round here say there's robots livin' in that big ol' mansion up yonder.$k"
   },
   {
    "id": "h06mabo00:2",
    "jp": "「あんさん、さいきん\n　よく見かけるのう！$k",
-   "en": ""
+   "en": "Well, if it ain't you! Been seein' a whole lot of ya lately, eh?$k"
   },
   {
    "id": "h06mabo00:3",
    "jp": "「ハッ、ハッ・・・・。$k",
-   "en": ""
+   "en": "Pant, pant...$k"
   },
   {
    "id": "h06mabo00:4",
    "jp": "「バゥワゥオゥ！$k",
-   "en": ""
+   "en": "Bow-wow-WOOF!$k"
   },
   {
    "id": "h06mabo00:5",
    "jp": "タニア「ここ、幻の渚って\n　呼ばれてる場所よ。\n　きれいでしょ！$k\nタニア「パパがまだ若かった頃\n　何度か来たことがあるんだ。$k\nタニア「あの頃のパパは\n　今みたいな　最低な人間じゃ\n　なかった・・・・。",
-   "en": ""
+   "en": "Tania: They call this place the Phantom Shore. Pretty, isn't it!$k\nTania: Back when Papa was still young, we came here a few times.$k\nTania: The Papa I knew then wasn't the lowlife he is now..."
   },
   {
    "id": "h06mabo00:6",
    "jp": "パパって？\n最低な人間？",
-   "en": ""
+   "en": "Who's your papa?\nA lowlife?"
   },
   {
    "id": "h06mabo00:7",
    "jp": "$dタニア「そ！\n　カネと　権力のことしか考えない\n　冷酷で　卑劣な男。",
-   "en": ""
+   "en": "$dTania: Yep! A coldhearted snake who doesn't think about anything but money and power."
   },
   {
    "id": "h06mabo00:8",
    "jp": "$dタニア「知ったら、あたしのこと\n　嫌いになるかもネ・・・・。\n　それでも　聞きたいの？",
-   "en": ""
+   "en": "$dTania: Once you know, you might not like me anymore... You still want to hear it?"
   },
   {
    "id": "h06mabo00:9",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h06mabo00:10",
    "jp": "$dタニア「隠しても、\n　どうせいつかは　耳に入るのよね。$k\nタニア「そしてあなたも\n　あたしのことを嫌いになる・・・・。$k\nタニア「ガッポーネって男。\n　知ってるでしょ？\n　町の王様気取りの　ヤクザ。$k\n",
-   "en": ""
+   "en": "$dTania: Even if I hide it, you're bound to hear about it sometime.$k\nTania: And then you won't like me anymore, either...$k\nTania: There's this guy, Gappone. You know him, right? The gangster who struts around like he's king of the town.$k\n"
   },
   {
    "id": "h06mabo00:11",
    "jp": "$dタニア「ガッポーネって男。\n　知ってるでしょ？\n　町の王様気取りの　ヤクザ。$k\n",
-   "en": ""
+   "en": "$dTania: There's this guy, Gappone. You know him, right? The gangster who struts around like he's king of the town.$k\n"
   },
   {
    "id": "h06mabo00:12",
    "jp": "タニア「あたしは、\n　あいつの娘なの。$k",
-   "en": ""
+   "en": "Tania: I'm his daughter.$k"
   },
   {
    "id": "h06mabo00:13",
    "jp": "タニア「あ～・・・・、\n　いい気持ち！$k",
-   "en": ""
+   "en": "Tania: Aaah... This feels so nice!$k"
   },
   {
    "id": "h06mabo00:14",
    "jp": "タニア「ねえ。\n",
-   "en": ""
+   "en": "Tania: Hey...\n"
   },
   {
    "id": "h06mabo00:15",
    "jp": "　キスして。$k",
-   "en": ""
+   "en": " Kiss me.$k"
   },
   {
    "id": "h06mabo00:16",
    "jp": "タニア「・・・・・・・・。$k$d",
-   "en": ""
+   "en": "Tania: ...$k$d"
   },
   {
    "id": "h06mabo00:17",
    "jp": "$p「・・・・・・・・。$k",
-   "en": ""
+   "en": "$p: ...$k"
   },
   {
    "id": "h06mabo00:18",
    "jp": "$dタニア「・・・・。\n　うふふっ。$k",
-   "en": ""
+   "en": "$dTania: ... Heehee.$k"
   }
  ]
 }

@@ -4,17 +4,17 @@
   {
    "id": "t06kuat06:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat06:2",
    "jp": "行き先を選んでください",
-   "en": ""
+   "en": "Please choose a destination"
   },
   {
    "id": "t06kuat06:3",
    "jp": "$dキケン！　キケン！\nテンソウジコ　ガ　ハッセイ！\nハッセイ！！$k",
-   "en": ""
+   "en": "$dDANGER! DANGER!\nTELEPORT ACCIDENT DETECTED! DETECTED!!$k"
   }
  ]
 }

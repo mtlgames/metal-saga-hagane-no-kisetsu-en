@@ -4,22 +4,22 @@
   {
    "id": "d10ibun03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d10ibun03:2",
    "jp": "……。$k\n$d返事がない。\nただの死体のようだ。$k",
-   "en": ""
+   "en": "...$k\n$dNo answer. Just a corpse, by the look of it.$k"
   },
   {
    "id": "d10ibun03:3",
    "jp": "このカベは壊せそうだ。\nどうする？",
-   "en": ""
+   "en": "This wall looks breakable.\nWhat will you do?"
   },
   {
    "id": "d10ibun03:4",
    "jp": "攻撃する\n何もしない",
-   "en": ""
+   "en": "Attack\nDo Nothing"
   }
  ]
 }

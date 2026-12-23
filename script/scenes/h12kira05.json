@@ -4,22 +4,22 @@
   {
    "id": "h12kira05:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h12kira05:2",
    "jp": "ふとんが敷いてある。\nひと休みしますか？",
-   "en": ""
+   "en": "A futon is laid out. Take a rest?"
   },
   {
    "id": "h12kira05:3",
    "jp": "$d死体といっしょにふとんに\n入るのは　どうかと思う。$k\nここで　ひと休みするのは\nやめよう。$k",
-   "en": ""
+   "en": "$dGetting into a futon with a corpse doesn't seem like a great idea.$k\nBetter not rest here.$k"
   },
   {
    "id": "h12kira05:4",
    "jp": "$d$pは\n$iを　手に入れた。$k",
-   "en": ""
+   "en": "$d$p got the $i.$k"
   }
  ]
 }

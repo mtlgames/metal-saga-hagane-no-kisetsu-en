@@ -4,17 +4,17 @@
   {
    "id": "d08roke05:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d08roke05:2",
    "jp": "どうやら　掘削機のようだ。\nしかし、壊れてて乗れない。$k",
-   "en": ""
+   "en": "It seems to be an excavator. But it's broken, so there's no riding it.$k"
   },
   {
    "id": "d08roke05:3",
    "jp": "$dメグ「これは　ダメね。\n　修理しようもないわ。$k",
-   "en": ""
+   "en": "$dMeg: This one's hopeless. Even Meg can't fix this.$k"
   }
  ]
 }

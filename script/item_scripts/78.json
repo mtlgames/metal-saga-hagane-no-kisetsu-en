@@ -4,7 +4,7 @@
   {
    "id": "item/78:1",
    "jp": "#TRG_NAMEは#SEL_ITEMを使った。",
-   "en": ""
+   "en": "#TRG_NAME used the #SEL_ITEM."
   }
  ]
 }

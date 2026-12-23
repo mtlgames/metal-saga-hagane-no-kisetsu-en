@@ -4,177 +4,177 @@
   {
    "id": "h07ssmi00:1",
    "jp": "「見ろよ、このクレーター！\n　ものすげえ爆弾が　いっぱい\n　爆発したってことだよな！$k\n「これも　あの\n　大破壊の\n　ツメあとか・・・・。$k",
-   "en": ""
+   "en": "Wouldja look at that crater! There must've been a whole mess of godawful big bombs goin' off here!$k\nGuess that's one more scar left by the Great Destruction...$k"
   },
   {
    "id": "h07ssmi00:2",
    "jp": "「この海のどこか、\n　遠い、遠いところに、\n　まるで楽園のような　島がある。$k\n「どこかの大ぼら吹きが\n　そんなホラ話をしてたっけ。$k",
-   "en": ""
+   "en": "Somewhere in this sea, far, far away, there's an island that's just like paradise.$k\nLeastways, that's the tall tale some big windbag was tellin'.$k"
   },
   {
    "id": "h07ssmi00:3",
    "jp": "タッカー「ああ！\n　丸太！$k\nタッカー「丸太、丸太・・・・\n　丸太さえあれば、\n　いかだが作れるんだが。$k",
-   "en": ""
+   "en": "Tucker: Aah! Logs!$k\nTucker: Logs, logs... If I just had me some logs, I could build a raft.$k"
   },
   {
    "id": "h07ssmi00:4",
    "jp": "$dタッカー「ああ！？$k\n　あんた、ひょっとして\n　丸太　持ってるんじゃないか！？",
-   "en": ""
+   "en": "$dTucker: Whoa!?$k\nHold the phone! You wouldn't happen to have a log on ya, would ya!?"
   },
   {
    "id": "h07ssmi00:5",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h07ssmi00:6",
    "jp": "タッカー「そっか・・・・。$k\n　丸太さえあれば\n　いかだが作れるんだがな～。$k",
-   "en": ""
+   "en": "Tucker: Aw, okay...$k\nMan, if I just had me some logs, I could build a raaaft.$k"
   },
   {
    "id": "h07ssmi00:7",
    "jp": "タッカー「おお！$k\n　んじゃその丸太、\n　オレにあずけてみないか？$k\nタッカー「丸太を　何本か\n　持ってきてくれりゃ\n　いかだを　こしらえてやるぜ！",
-   "en": ""
+   "en": "Tucker: Ooh!$k\nThen how about leavin' that log with me?$k\nTucker: Bring me a few logs, and I'll knock together a raft for ya!"
   },
   {
    "id": "h07ssmi00:8",
    "jp": "あずける\nやめとく",
-   "en": ""
+   "en": "Hand it over\nNo thanks"
   },
   {
    "id": "h07ssmi00:9",
    "jp": "タッカー「そっか・・・・。\n　かわいい丸太だもんな。\n　気持ちはわかるよ。$k",
-   "en": ""
+   "en": "Tucker: Aw, okay... A log that cute, who could part with it? I know how ya feel.$k"
   },
   {
    "id": "h07ssmi00:10",
    "jp": "タッカー「おお！$k\n　そうそう！\n　そー来なくっちゃ！$k",
-   "en": ""
+   "en": "Tucker: Woo-hoo!$k\nYeah, yeah! Now you're talkin'!$k"
   },
   {
    "id": "h07ssmi00:11",
    "jp": "$dタッカー「あと$n本\n　丸太がありゃ\n　いかだが作れそうだぜ！$k",
-   "en": ""
+   "en": "$dTucker: Get me $n more of those logs and I can build us a raft!$k"
   },
   {
    "id": "h07ssmi00:12",
    "jp": "$dタッカー「やったな、おい！\n　これで　いかだが作れるぞ！$k\nタッカー「ちょいとばかし\n　時間をくれや。\n　今から作り始めるからさ。$k",
-   "en": ""
+   "en": "$dTucker: Hot dog, we did it! Now I can build that raft!$k\nTucker: Just gimme a little time, will ya? I'm startin' on it right now.$k"
   },
   {
    "id": "h07ssmi00:13",
    "jp": "タッカー「もうすぐ完成だよ。$k\nタッカー「もうちょっと待ってろ・・・・。$k\n$dタッカー「よし！$k\n　できとぅぁああ！$k",
-   "en": ""
+   "en": "Tucker: She's almost done.$k\nTucker: Just hang on a little longer...$k\n$dTucker: Yes!$k\nSheee's dooooone!$k"
   },
   {
    "id": "h07ssmi00:14",
    "jp": "$dタッカー「我ながら\n　良い出来だぜ～！\n　いや、満足、満足！$k",
-   "en": ""
+   "en": "$dTucker: Damn, I do good woooork! Oh, yeah. That's the stuff. That's the stuff!$k"
   },
   {
    "id": "h07ssmi00:15",
    "jp": "$dタッカー「・・・・。\n　あんたら、まさか　このいかだに\n　乗る気じゃないだろーな？",
-   "en": ""
+   "en": "$dTucker: ... Hey. You guys aren't plannin' to actually ride this raft, are ya?"
   },
   {
    "id": "h07ssmi00:16",
    "jp": "乗る気\n乗るわけない",
-   "en": ""
+   "en": "Sure are\nNo way"
   },
   {
    "id": "h07ssmi00:17",
    "jp": "タッカー「だよな。\n　どこに流れ着くかも\n　わかんねーんだからさ。$k",
-   "en": ""
+   "en": "Tucker: Yeah, figures. Who knows where you'd wash up.$k"
   },
   {
    "id": "h07ssmi00:18",
    "jp": "タッカー「もどって来れなくなっても\n　知らねーぜ。\n　くたばっても、オレを恨むなよ！$k",
-   "en": ""
+   "en": "Tucker: Don't blame me if ya can't get back. And if ya croak, no hard feelin's, okay!?$k"
   },
   {
    "id": "h07ssmi00:19",
    "jp": "「なに！？\n　楽園の島・・・・\n　ほんとにあンのかよ！？",
-   "en": ""
+   "en": "What!? An island paradise... You mean it's really out there!?"
   },
   {
    "id": "h07ssmi00:20",
    "jp": "あるよ\nないない",
-   "en": ""
+   "en": "It's out there\nNo such thing"
   },
   {
    "id": "h07ssmi00:21",
    "jp": "「そうか・・・・。\n　あれはやっぱり\n　ただのホラ話か・・・・。$k",
-   "en": ""
+   "en": "Huh... So it was just a tall tale after all...$k"
   },
   {
    "id": "h07ssmi00:22",
    "jp": "「へへっ、またまた～！$k\n　オレをかつごうったって\n　そうはダイコンおろしがね！$k",
-   "en": ""
+   "en": "Heh heh, yeah, riiight!$k\nTryin' to pull a fast one on me? Try again later, radish grater!$k"
   },
   {
    "id": "h07ssmi00:23",
    "jp": "タッカー「すっ・・・・、\n　すげえ！\n　すげェな、おい！$k\nタッカー「ひょっとすると　あれが\n　船ってシロモノか！？$k\nタッカー「うっひょー！\n　初めて見たぜ～！$k",
-   "en": ""
+   "en": "Tucker: Ho... Holy cow! Wouldja look at that!$k\nTucker: Is that one of them ship things I been hearin' about!?$k\nTucker: Yahooo! I never seen one beforrre!$k"
   },
   {
    "id": "h07ssmi00:24",
    "jp": "タッカー「まさか　この目で\n　本物の　船がおがめるとはな！\n　長生きしてみるもんだぜ～！$k",
-   "en": ""
+   "en": "Tucker: I never thought I'd see a real live ship with my own two eyes! Guess it pays to stick around this long! Woo!$k"
   },
   {
    "id": "h07ssmi00:25",
    "jp": "イングリッド「くっ・・・・！\n　しつこいっ！$k",
-   "en": ""
+   "en": "Ingrid: Ngh...! Don't you things ever quit!?$k"
   },
   {
    "id": "h07ssmi00:26",
    "jp": "イングリッド「ノアシードが\n　欲しけりゃ、\n　わたしを殺すしかないよ！$k\nイングリッド「おまえたちには\n　無理だけどね！$k",
-   "en": ""
+   "en": "Ingrid: If you want the Noah Seed, you'll just have to kill me!$k\nIngrid: Not that you lot could ever manage it!$k"
   },
   {
    "id": "h07ssmi00:27",
    "jp": "「ふうぅ～。\n　いったい何だったんだ！\n　あのヘンなロボットどもは！$k\n「オレもやられるのかと思って\n　ビビっちまったぜ！$k\n「しかし、あの女ソルジャーも\n　かわいそうにな・・・・。$k\n「あれじゃたぶん\n　いまごろは\n　ドザエモン・・・・。$k",
-   "en": ""
+   "en": "Pheeew. What the hell was that all about!? Those freaky robots!$k\nI figured I was next. Scared the pants off me!$k\nI feel bad for that lady Soldier, though...$k\nBy now, she's probably... fish food...$k"
   },
   {
    "id": "h07ssmi00:30",
    "jp": "レオーニ「・・・・。$k\n　超スゴ腕の\n　ソルジャーだったん\n　だからな・・・・。$k\nレオーニ「なぁに、きっと生きてるさ。\n　ある日ひょっこり\n　もどってくるにちがいないぜ。$k",
-   "en": ""
+   "en": "Leoni: ...$k\nShe was one hell of a Soldier, after all...$k\nLeoni: Ahh, she's alive, you'll see. One of these days, she'll come strollin' right back in.$k"
   },
   {
    "id": "h07ssmi00:31",
    "jp": "メグ「ここから飛びこんだの？\n　しかも　傷を負って・・・・？\n　助からないかも・・・・$k\nメグ「どーしよう・・・・？\n　ノアシード・・・・。$k",
-   "en": ""
+   "en": "Meg: She jumped in from here? And she was hurt, too...? She might not make it...$k\nMeg: What do we dooo...? The Noah Seed...$k"
   },
   {
    "id": "h07ssmi00:32",
    "jp": "マリオン「・・・・。\n　仲間を守るために・・・・。\n　最高のパートナーね・・・。$k",
-   "en": ""
+   "en": "Marion: ... To protect her friends... You couldn't ask for a better partner...$k"
   },
   {
    "id": "h07ssmi00:33",
    "jp": "サージ「イングリッドさん・・・・\n　おいらのこと　地上絵の沼に\n　連れてってくれるって約束したのに。$k\nサージ「なんで・・・・\n　なんで、こうなっちゃうんだよ～！$k",
-   "en": ""
+   "en": "Surge: Ingrid-san... But you promised you'd take me to the Geoglyph Swamp.$k\nSurge: Why...? Why'd it have to turn out like thiiis!$k"
   },
   {
    "id": "h07ssmi00:34",
    "jp": "$dポチ「ウウウ・・・・\n　ワオ～～～ン・・・・！$k",
-   "en": ""
+   "en": "$dPochi: Grrr... Awoooooo...!$k"
   },
   {
    "id": "h07ssmi00:35",
    "jp": "$d$p「・・・・・・・・。$k",
-   "en": ""
+   "en": "$d$p: ...$k"
   },
   {
    "id": "h07ssmi00:36",
    "jp": "いかだに乗りますか？",
-   "en": ""
+   "en": "Board the raft?"
   },
   {
    "id": "h07ssmi00:37",
    "jp": "船に乗りますか？",
-   "en": ""
+   "en": "Board the ship?"
   }
  ]
 }

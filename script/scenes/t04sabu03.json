@@ -4,12 +4,12 @@
   {
    "id": "t04sabu03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu03:2",
    "jp": "「お姉さん、しっかりして。\n　サトルが　必ず　薬を\n　買ってきてくれるから。$k\n「それまでの　辛抱よ。",
-   "en": ""
+   "en": "Hang in there, dear. Satoru's going to come back with your medicine. I just know he will.$k\nYou only have to hold on till then."
   },
   {
    "id": "t04sabu03:3",
@@ -19,487 +19,487 @@
   {
    "id": "t04sabu03:4",
    "jp": "薬を渡す\n立ち去る",
-   "en": ""
+   "en": "Give her the medicine\nWalk away"
   },
   {
    "id": "t04sabu03:5",
    "jp": "「サトル、早く戻ってきて。$k",
-   "en": ""
+   "en": "Satoru, please hurry back.$k"
   },
   {
    "id": "t04sabu03:6",
    "jp": "「え？　これをサトルが…。\n　サトルは大丈夫\n　なんですか？",
-   "en": ""
+   "en": "What? Satoru got this for her...? Is Satoru all right?"
   },
   {
    "id": "t04sabu03:7",
    "jp": "大丈夫だよ\n薬をはやく！",
-   "en": ""
+   "en": "He's fine\nQuick, the medicine!"
   },
   {
    "id": "t04sabu03:8",
    "jp": "「そうですか。\n　あ、それより、お姉さんに　\n　薬を　飲ましてあげないと！$k",
-   "en": ""
+   "en": "I see. Oh, but first we've got to give his sister her medicine!$k"
   },
   {
    "id": "t04sabu03:9",
    "jp": "「そ、そうね。$k",
-   "en": ""
+   "en": "Y-yes, you're right.$k"
   },
   {
    "id": "t04sabu03:10",
    "jp": "$d「お姉さん、お薬よ。\n　これを　飲んで。$k\n$d「こく　こく　こく…。$k\n$d「これで　大丈夫よ。\n　あとは　ゆっくり\n　休めば　よくなるわ。$k",
-   "en": ""
+   "en": "$dHere's your medicine, dear. Drink this.$k\n$dGulp, gulp, gulp...$k\n$dThere, you'll be all right now. Just get plenty of rest, and you'll be better in no time.$k"
   },
   {
    "id": "t04sabu03:11",
    "jp": "「ありがとうございます。\n　なんとお礼を言えば\n　良いか。$k",
-   "en": ""
+   "en": "Thank you so much. I don't know how I can ever repay you.$k"
   },
   {
    "id": "t04sabu03:12",
    "jp": "「はぁ・・・\n　はぁ・・・$k",
-   "en": ""
+   "en": "Haah... Haah...$k"
   },
   {
    "id": "t04sabu03:13",
    "jp": "「すや　すや。$k",
-   "en": ""
+   "en": "Zzz... Zzz...$k"
   },
   {
    "id": "t04sabu03:14",
    "jp": "「部隊は全滅したよ。\n　俺たちは命カラガラ\n　逃げてきたんだ。$k\n「ジェシィ？\n　コートの男か。$k\n「奴は　洞窟の奥に\n　行ったきりだ。\n　生きてはいねーだろな。$k\n「あんた、知り合いか？\n　気の毒にな・・・。$k\n「悪い事はいわねー。\n　仇なんて討とうと\n　思わない事だ。$k",
-   "en": ""
+   "en": "Our unit got wiped out. We barely got out of there alive.$k\nJesse? The guy in the coat?$k\nHe went deep into the cave and never came out. Doubt he's still breathing.$k\nFriend of yours? Tough break...$k\nTake my advice. Don't go getting any ideas about revenge.$k"
   },
   {
    "id": "t04sabu03:15",
    "jp": "「蟻が・・・　蟻が・・・\n　襲ってくる・・・。$k",
-   "en": ""
+   "en": "The ants... The ants... They're coming...$k"
   },
   {
    "id": "t04sabu03:16",
    "jp": "「く、苦しい・・・\n　た、助けて・・・。$k",
-   "en": ""
+   "en": "I-it hurts... H-help me...$k"
   },
   {
    "id": "t04sabu03:17",
    "jp": "「・・・・・・。$k\n$d返事がない。\nどうやら、死体のようだ。$k",
-   "en": ""
+   "en": "...$k\n$dNo answer. It seems to be a corpse.$k"
   },
   {
    "id": "t04sabu03:18",
    "jp": "「この人達は　この町を\n　助けに来た傭兵よ。$k\n「でも、みんな　蟻の化け物に\n　やられてしまったわ。$k",
-   "en": ""
+   "en": "These people are mercenaries who came to save this town.$k\nBut those monster ants got every one of them.$k"
   },
   {
    "id": "t04sabu03:19",
    "jp": "ぴーひゃらら♪$k\n$dどうやら　無心で\n笛を　吹いているようだ。$k",
-   "en": ""
+   "en": "Toodle-oodle-ooo♪$k\n$dHe seems to be playing his flute, lost to the world.$k"
   },
   {
    "id": "t04sabu03:20",
    "jp": "「この音色は…。\n　あーー…。\n　あぁぁぁぁぁ・・・・。$k\n「お、思い出した！\n　僕の名はケイジ。\n　トロの町のケイジ。$k\n「早く帰らなくては\n　僕の帰りを家族が\n　待っている。$k\n「これもあなたのおかげです。\n　なんと　お礼を言えば\n　いいのか。$k\n「今はお礼はできませんが\n　トロの町へ来てください。$k\n「そのときには　ちゃんと\n　お礼をします。$k\n「それでは　僕は家族が\n　待っているので　先を急ぎます。\n　トロでまた会いましょう。$k",
-   "en": ""
+   "en": "That melody... Ahhh... Ahhhhhh...$k\nI-I remember! My name is Keiji. Keiji, from the town of Toro.$k\nI have to get home right away. My family is waiting for me.$k\nIt's all thanks to you. I don't know how I can ever repay you.$k\nI have nothing to give you now, but please come to Toro.$k\nI'll thank you properly then.$k\nMy family is waiting, so I'd better hurry. Let's meet again in Toro.$k"
   },
   {
    "id": "t04sabu03:21",
    "jp": "「あそこで　笛を吹いてる人ね。\n　かわいそうなのよ。$k\n「流れ者なんだけど\n　ここに　来たときから\n　記憶が　なかったのよ。$k\n「いつも　あーやって\n　酒場で　笛を吹いてるわ。$k",
-   "en": ""
+   "en": "You mean the man playing the flute over there? Poor thing.$k\nHe's a drifter, but he'd already lost his memory when he turned up here.$k\nHe's always in the bar like that, playing his flute.$k"
   },
   {
    "id": "t04sabu03:22",
    "jp": "「この町は　もうダメだな。\n　いずれ　ここも　蟻の餌食だ。$k",
-   "en": ""
+   "en": "This town's finished. Sooner or later, we'll all be ant food down here, too.$k"
   },
   {
    "id": "t04sabu03:23",
    "jp": "マリオン「あんたか。\n　どうやら、先に来ていた\n　ハンター達は全滅らしい。$k\nマリオン「このあとの援軍を待つか\n　それとも…。$k\nマリオン「ま、どうするかどうかは\n　自分自身で\n　決める事だけどね。$k",
-   "en": ""
+   "en": "Marion: Oh, it's you. Looks like the Hunters who got here first are all wiped out.$k\nMarion: We could wait for the next reinforcements, or...$k\nMarion: Well, what you do is up to you. Nobody else can decide it.$k"
   },
   {
    "id": "t04sabu03:24",
    "jp": "イングリッド「ん？！　あんたは\n　たしか、イヴの大穴であった。",
-   "en": ""
+   "en": "Ingrid: Hm!? You're the one from Eve's Chasm, if I'm not mistaken."
   },
   {
    "id": "t04sabu03:25",
    "jp": "ジェシィの弟子です\nレバンナの息子です",
-   "en": ""
+   "en": "I'm Jesse's pupil\nI'm Rebanna's son"
   },
   {
    "id": "t04sabu03:26",
    "jp": "イングリッド「そうかい…。$k",
-   "en": ""
+   "en": "Ingrid: Is that so...$k"
   },
   {
    "id": "t04sabu03:27",
    "jp": "イングリッド「あんたが　あのときの\n　子供か…。\n　男になったねぇ。$k\nイングリッド「ん？！\n　あー、ジェシィに会いに\n　来たのか…。$k",
-   "en": ""
+   "en": "Ingrid: So you're that child from back then... My, you've become a man.$k\nIngrid: Hm!? Ah. You've come to see Jesse...$k"
   },
   {
    "id": "t04sabu03:28",
    "jp": "$dイングリッド「奴は大丈夫。\n　命に別状はないよ。\n　でも…。$k",
-   "en": ""
+   "en": "$dIngrid: He'll be all right. His life's in no danger. But...$k"
   },
   {
    "id": "t04sabu03:29",
    "jp": "$dイングリッド「もうハンターは無理だね。\n　目をやられちまってる。\n　もう見えることはないだろう。",
-   "en": ""
+   "en": "$dIngrid: His days as a Hunter are over. It got his eyes. I doubt he'll ever see again."
   },
   {
    "id": "t04sabu03:30",
    "jp": "そ、そんな…\nう、うそだ！",
-   "en": ""
+   "en": "N-no...\nY-you're lying!"
   },
   {
    "id": "t04sabu03:31",
    "jp": "ジェシィ「ん？！\n　その声は　$pだな。\n　ははは…。やっと会えたな。",
-   "en": ""
+   "en": "Jesse: Huh!? That voice... That's you, $p. Ha ha ha... Finally caught up with each other."
   },
   {
    "id": "t04sabu03:32",
    "jp": "うん…。\n遅れてごめん！",
-   "en": ""
+   "en": "Yeah...\nSorry I'm late!"
   },
   {
    "id": "t04sabu03:33",
    "jp": "ジェシィ「なんだ、おまえ。\n　泣いてるのか…。\n　まだまだ甘いな、おまえは。$k",
-   "en": ""
+   "en": "Jesse: What's this? You cryin', kid...? You're still way too soft.$k"
   },
   {
    "id": "t04sabu03:34",
    "jp": "ジェシィ「ははは。\n　謝る事ないさ。\n　おまえのせいじゃない。$k",
-   "en": ""
+   "en": "Jesse: Ha ha ha. Nothin' to be sorry for. Ain't your fault.$k"
   },
   {
    "id": "t04sabu03:35",
    "jp": "$dジェシィ「俺の事は気にするな。\n　まだこうやって生きてる。\n　元気なもんさ。へへ。$k\nジェシィ「それより、よく聞け。\n　ノアシードの事だ。$k",
-   "en": ""
+   "en": "$dJesse: Don't you worry about me. I'm still alive, see? Fit as a fiddle. Heh heh.$k\nJesse: Never mind that. Listen up. It's about the Noah Seed.$k"
   },
   {
    "id": "t04sabu03:36",
    "jp": "$dイングリッド「そこから先はわたしが\n　話すよ。\n　あんたは　寝てな。$k",
-   "en": ""
+   "en": "$dIngrid: I'll tell the rest. You get some sleep.$k"
   },
   {
    "id": "t04sabu03:37",
    "jp": "$dジェシィ「あ、あ…。\n　そうしてくれ。\n　俺は寝るわ。$k",
-   "en": ""
+   "en": "$dJesse: Y-yeah... You do that. I'm gonna turn in...$k"
   },
   {
    "id": "t04sabu03:38",
    "jp": "$dイングリッド「ノアシードの事だったね。\n　正直、わたしもよく\n　知らないんだよ。$k\nイングリッド「しかし、手がかりがない\n　わけじゃない。$k\nイングリッド「昔、ノアにアクセスしたと\n　言われる伝説のハッカー。\n　そいつなら　何か知ってるはずだ。",
-   "en": ""
+   "en": "$dIngrid: The Noah Seed, was it? To be honest, I don't know much about it myself.$k\nIngrid: But it's not as if we have nothing to go on.$k\nIngrid: They say a legendary hacker once accessed Noah. Now, there's someone who ought to know something."
   },
   {
    "id": "t04sabu03:39",
    "jp": "どこにいるの？\n伝説のハッカー？",
-   "en": ""
+   "en": "Where is he?\nA legendary hacker?"
   },
   {
    "id": "t04sabu03:40",
    "jp": "イングリッド「あらゆるコンピュータの\n　侵入に成功し、あのノアへの侵入にも\n　成功したという至高のハッカーさ。",
-   "en": ""
+   "en": "Ingrid: The greatest hacker of them all. Broke into every computer there was, and even into Noah itself, they say."
   },
   {
    "id": "t04sabu03:41",
    "jp": "イングリッド「それは　わたしも\n　知らないよ。$k\nイングリッド「でもな！\n　\"人探しなら、ザザに聞け！\"$k\nイングリッド「溺死街のザザのばあさんなら\n　居場所を知ってるはずさ。$k\nイングリッド「わたしとジェシィは\n　いったん　戻るよ。$k\nイングリッド「ついでに\n　クリフの墓参りでも　してくるわ。$k\nイングリッド「伝説のハッカー探しは\n　まかせたよ。$k",
-   "en": ""
+   "en": "Ingrid: That, I don't know either.$k\nIngrid: Ah, but! \"Looking for someone? Ask Zaza!\"$k\nIngrid: Old Zaza in Drowntown is sure to know where he is.$k\nIngrid: Jesse and I are heading back for now.$k\nIngrid: While we're there, we'll pay our respects at Cliff's grave.$k\nIngrid: Finding that legendary hacker is your job.$k"
   },
   {
    "id": "t04sabu03:42",
    "jp": "イングリッド「わたしとジェシィは\n　いったん　ストームストーンの\n　クリフの所へ戻るよ。$k\nイングリッド「伝説のハッカー探しは\n　まかせたよ。$k\nイングリッド「溺死街のザザのばあさんなら\n　居場所を知ってるはずさ。$k",
-   "en": ""
+   "en": "Ingrid: Jesse and I are heading back to Cliff's place in Storm Stone for now.$k\nIngrid: Finding that legendary hacker is your job.$k\nIngrid: Old Zaza in Drowntown is sure to know where he is.$k"
   },
   {
    "id": "t04sabu03:43",
    "jp": "ジェシィ「ぐごーー…。$k",
-   "en": ""
+   "en": "Jesse: Snnnork... Zzzzz...$k"
   },
   {
    "id": "t04sabu03:44",
    "jp": "「お姉さん、お姉さん！\n　見て見て、このキノコ。\n　美味しそうだろ。$k\n「これで　姉さん得意の\n　キノコスープを作ってよ。$k",
-   "en": ""
+   "en": "Sis, sis! Look, look! Check out this mushroom! Doesn't it look yummy?$k\nMake us some of that mushroom soup you're so good at!$k"
   },
   {
    "id": "t04sabu03:45",
    "jp": "「はいはい。\n　お姉さん特製のキノコスープを\n　作ってあげるわね。$k\n「ヌマッシュルームに　結晶トリュフ。\n　ドラゴラにんじんに　にんにくモドキ。\n　そして…$k\n「美味しくするポイントは\n　このオーロラしいたけよ。$k\n「あとは　じっくり　ことこと\n　煮込むだけ。$k\n「これで　強力マジカルスープが\n　できるわよ。$k\n$d強力マジカルスープのレシピを覚えた。$k",
-   "en": ""
+   "en": "All right, all right. One pot of your big sister's special mushroom soup, coming up.$k\nSwampshroom and Crystal Truffle. Dragora Carrot and Mock Garlic. And then...$k\nThe secret to making it yummy is this Aurora Shiitake.$k\nAfter that, you just let it simmer, nice and slow.$k\nAnd there you have it: Mighty Magical Soup.$k\n$dLearned the recipe for Mighty Magical Soup.$k"
   },
   {
    "id": "t04sabu03:46",
    "jp": "「すや　すや。\n　きのこ　おいちぃ…。$k",
-   "en": ""
+   "en": "Zzz... Zzz... Yummy mushwooms...$k"
   },
   {
    "id": "t04sabu03:47",
    "jp": "「いつも　聞いてた笛の音が\n　聞けなくなると　\n　寂しいもんだねぇ。$k",
-   "en": ""
+   "en": "I used to hear that flute every day. Now that it's gone, it sure gets lonely around here.$k"
   },
   {
    "id": "t04sabu03:48",
    "jp": "「この町は　これからだ。\n　復興のための　資材や\n　食料が飛ぶように売れるぞ！$k",
-   "en": ""
+   "en": "This town's just getting started. Building materials and food for the recovery are gonna sell like hotcakes!$k"
   },
   {
    "id": "t04sabu03:49",
    "jp": "「あら、あなたは確か\n　トロであった人ね。\n　わたしに何か用？\n",
-   "en": ""
+   "en": "Oh, you're the one I met in Toro, aren't you? Did you want something?\n"
   },
   {
    "id": "t04sabu03:50",
    "jp": "プレゼントを渡す\n用はない",
-   "en": ""
+   "en": "Give her the present\nNothing"
   },
   {
    "id": "t04sabu03:51",
    "jp": "「お酒の注文なら\n　そこのおじさんに\n　お願いね。$k",
-   "en": ""
+   "en": "If you want to order a drink, ask the man over there.$k"
   },
   {
    "id": "t04sabu03:52",
    "jp": "「え？！　お父さんから！$k\n$d$pは\n$iを\n渡した。$k\n$d中身は　キレイな\nドレスだったようだ。$k\n$d「お父さん…。\n　私が欲しがってた服\n　覚えてたんだ…。$k\n「ね！お父さんは\n　今どこにいるの？",
-   "en": ""
+   "en": "What!? From my father!?$k\n$d$p handed over the $i.$k\n$dInside, it seems, was a beautiful dress.$k\n$dDad... You remembered the one I wanted...$k\nTell me! Where's my dad now?"
   },
   {
    "id": "t04sabu03:53",
    "jp": "教える\n教えない",
-   "en": ""
+   "en": "Tell her\nDon't tell her"
   },
   {
    "id": "t04sabu03:54",
    "jp": "「父に会いたいの！\n　教えて！",
-   "en": ""
+   "en": "I want to see my father! Please tell me!"
   },
   {
    "id": "t04sabu03:55",
    "jp": "$pは　アニーに\n父のいるサンタピークの\n場所を教えた。$k\n",
-   "en": ""
+   "en": "$p told Annie how to find her father in Santa Peak.$k\n"
   },
   {
    "id": "t04sabu03:56",
    "jp": "「ありがとう！\n　私は父に会いに行くわ。$k",
-   "en": ""
+   "en": "Thank you! I'm going to go see my father.$k"
   },
   {
    "id": "t04sabu03:60",
    "jp": "「いらっしゃい！\n　うちは　人間用品を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in goods for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t04sabu03:61",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t04sabu03:62",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t04sabu03:63",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t04sabu03:64",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t04sabu03:65",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t04sabu03:66",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t04sabu03:67",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t04sabu03:68",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t04sabu03:69",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t04sabu03:70",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t04sabu03:71",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu03:72",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t04sabu03:73",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t04sabu03:74",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t04sabu03:75",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t04sabu03:76",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t04sabu03:77",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t04sabu03:78",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t04sabu03:79",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t04sabu03:80",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t04sabu03:81",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t04sabu03:82",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t04sabu03:83",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t04sabu03:84",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t04sabu03:85",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t04sabu03:86",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t04sabu03:87",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t04sabu03:88",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t04sabu03:89",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t04sabu03:90",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t04sabu03:91",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t04sabu03:95",
    "jp": "「ふん。$k\n　で　なんの　ようだ！\n",
-   "en": ""
+   "en": "Hmph.$k\nSo, whaddaya want!?\n"
   },
   {
    "id": "t04sabu03:96",
    "jp": "酒をたのむ\n話をする\nおだいじん\n用はない",
-   "en": ""
+   "en": "Order a drink\nTalk\nDrinks on me!\nNothing"
   },
   {
    "id": "t04sabu03:97",
    "jp": "「ふん・・・。$k",
-   "en": ""
+   "en": "Hmph...$k"
   },
   {
    "id": "t04sabu03:98",
    "jp": "「ふん！\n　おまえと　話すことなんて\n　オレには　ねーよ！$k",
-   "en": ""
+   "en": "Hmph! I got nothin' to say to the likes of you!$k"
   },
   {
    "id": "t04sabu03:99",
    "jp": "「なにを　のむ・・・。\n",
-   "en": ""
+   "en": "What'll it be...?\n"
   },
   {
    "id": "t04sabu03:100",
    "jp": "「$aか・・・？\n",
-   "en": ""
+   "en": "$a, huh...?\n"
   },
   {
    "id": "t04sabu03:101",
    "jp": "「ふん？\n　やめんのか・・・。\n　はっきり　しねえヤツだ。$k",
-   "en": ""
+   "en": "Hmph? Ya don't want it...? Make up your damn mind.$k"
   },
   {
    "id": "t04sabu03:102",
    "jp": "「カネが　たりねぇな！\n　でなおしてきな！$k",
-   "en": ""
+   "en": "Ya ain't got the cash! Come back when ya do!$k"
   },
   {
    "id": "t04sabu03:103",
    "jp": "「で　だれが　飲むんだ？\n",
-   "en": ""
+   "en": "So, who's drinkin'?\n"
   },
   {
    "id": "t04sabu03:104",
    "jp": "「てっきり　ミルクでも\n　飲むのかと　おもったぜ。$k\n「おらよ！　$P$k\n",
-   "en": ""
+   "en": "Had ya figured for a milk drinker.$k\nHere ya go, $P!$k\n"
   },
   {
    "id": "t04sabu03:105",
    "jp": "「ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t04sabu03:106",
    "jp": "ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t04sabu03:107",
@@ -509,187 +509,187 @@
   {
    "id": "t04sabu03:108",
    "jp": "「死んでる　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Dead folks can't drink booze!$k\n"
   },
   {
    "id": "t04sabu03:109",
    "jp": "「まひしている　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Folks who've gone numb can't drink booze!$k\n"
   },
   {
    "id": "t04sabu03:110",
    "jp": "「ほかのヤツが　飲むか？\n",
-   "en": ""
+   "en": "Somebody else drinkin'?\n"
   },
   {
    "id": "t04sabu03:111",
    "jp": "$aを　飲みほした！$k\n「けっこうな\n　のみっぷりじゃねーか！\n　もう　一杯　やるか？\n",
-   "en": ""
+   "en": "drank the $a to the last drop!$k\nYou sure can put it away! Have another?\n"
   },
   {
    "id": "t04sabu03:112",
    "jp": "「ふん。\n　じゃあ　またな。$k",
-   "en": ""
+   "en": "Hmph. See ya around, then.$k"
   },
   {
    "id": "t04sabu03:113",
    "jp": "「なに？！　おだいじん！\n　この店に　いる　客全員に\n　おごるって　いうのか？\n",
-   "en": ""
+   "en": "What!? Drinks on you!? You mean you're treatin' every last customer in the joint?\n"
   },
   {
    "id": "t04sabu03:114",
    "jp": "「ま、そーだろーな。\n　デキもしねーことを\n　口にすんなよ！$k",
-   "en": ""
+   "en": "Yeah, that's what I figured. Don't go sayin' things you can't back up!$k"
   },
   {
    "id": "t04sabu03:115",
    "jp": "「で　いくらぐらい\n　おごるんだ？\n",
-   "en": ""
+   "en": "So how much are you plannin' to spend?\n"
   },
   {
    "id": "t04sabu03:116",
    "jp": "「そんな　はした金じゃ\n　だれも　よろこばね～ぜ！$k\n",
-   "en": ""
+   "en": "Nobody's gonna get excited over that kinda pocket change!$k\n"
   },
   {
    "id": "t04sabu03:117",
    "jp": "「ほ～。$nＧも\n　おごるってのか！$k\n「じゃ $nＧ\n　先に　もらうぜ！\n",
-   "en": ""
+   "en": "Ohooo. You're puttin' up $n G, huh!$k\nThen I'll take the $n G up front!\n"
   },
   {
    "id": "t04sabu03:118",
    "jp": "「こいつ　カネもねぇのに\n　おだいじんなんて\n　いってるぜ！　みんな！$k\n「がはははははははーーっ！$k\n",
-   "en": ""
+   "en": "Get this, everybody! This joker's flat broke, and he says the drinks are on him!$k\nGah hah hah hah hah hah haaah!$k\n"
   },
   {
    "id": "t04sabu03:119",
    "jp": "「おーい！　みんな！\n　この$hさんの\n　おごりだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! The drinks are on $h-san here!$k"
   },
   {
    "id": "t04sabu03:120",
    "jp": "「おーい！　みんな！\n　すごい　ニュースだ！$k\n「なんと　この$hさんが\n　$nも　おごって\n　くださったぜ！$k\n「これで　朝まで\n　どんちゃん　さわぎだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! I got some big news!$k\n$h-san here just put up $n G to buy us all drinks!$k\nWe're gonna whoop it up till mornin'!$k"
   },
   {
    "id": "t04sabu03:121",
    "jp": "「あんまり　見栄はんなよ！\n　だれも　あんたに　おごって\n　もらおうなんて　おもってねーよ！$k",
-   "en": ""
+   "en": "Quit tryin' to look like a big shot! Nobody here's expectin' you to buy 'em a drink!$k"
   },
   {
    "id": "t04sabu03:122",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu03:123",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t04sabu03:125",
    "jp": "「さっきもまた重傷の男を\n　抱えた女ソルジャーが\n　竹の間に向かったよ。$k\n「もう　この町は\n　終わりかもな…。$k\n「あ、お客さんかい。$k",
-   "en": ""
+   "en": "Just now I saw another one. Some woman Soldier, carrying a badly wounded man to the Bamboo Room.$k\nMaybe this town really is finished...$k\nOh, a customer.$k"
   },
   {
    "id": "t04sabu03:130",
    "jp": "$d「いらっしゃいませ！\n　ここは宿屋です。\n　お泊りですか？",
-   "en": ""
+   "en": "$dWelcome! This is an inn. Would you like to stay the night?"
   },
   {
    "id": "t04sabu03:131",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu03:132",
    "jp": "$d「では　どの部屋に\n　お泊りに　なりますか？",
-   "en": ""
+   "en": "$dThen which room would you like?"
   },
   {
    "id": "t04sabu03:133",
    "jp": "優先席\n普通席\n運転席\n鋼の間\nやめる",
-   "en": ""
+   "en": "Priority Seat\nStandard Seat\nDriver's Seat\nSteel Room\nNever mind"
   },
   {
    "id": "t04sabu03:134",
    "jp": "$d「さようで　ございますか？\n　では　また　おこしください。$k",
-   "en": ""
+   "en": "$dIs that so? Then please come again.$k"
   },
   {
    "id": "t04sabu03:135",
    "jp": "$d「優先席",
-   "en": ""
+   "en": "$dThe Priority Seat"
   },
   {
    "id": "t04sabu03:136",
    "jp": "$d「普通席",
-   "en": ""
+   "en": "$dThe Standard Seat"
   },
   {
    "id": "t04sabu03:137",
    "jp": "$d「運転席",
-   "en": ""
+   "en": "$dThe Driver's Seat"
   },
   {
    "id": "t04sabu03:138",
    "jp": "$d「３０３号室",
-   "en": ""
+   "en": "$dRoom 303"
   },
   {
    "id": "t04sabu03:139",
    "jp": "で　ございますね。\n　承知いたしました。$k\n",
-   "en": ""
+   "en": ", then. Very good.$k\n"
   },
   {
    "id": "t04sabu03:140",
    "jp": "「お$n人様で\n",
-   "en": ""
+   "en": "For a party of $n, that comes to\n"
   },
   {
    "id": "t04sabu03:141",
    "jp": "　$nＧに　なりますが\n　よろしいでしょうか？",
-   "en": ""
+   "en": " $n G. Is that all right?"
   },
   {
    "id": "t04sabu03:142",
    "jp": "$d「では　どうぞ　ごゆっくり\n　おやすみください。$k",
-   "en": ""
+   "en": "$dThen please make yourselves at home, and sleep well.$k"
   },
   {
    "id": "t04sabu03:143",
    "jp": "$d「お客様！　残念ながら　お金が\n　足らないようで　ございます。$k\n「ほかの部屋に　なさっては\n　いかがでしょうか？",
-   "en": ""
+   "en": "$dI'm terribly sorry, sir, but it seems you don't have enough money.$k\nPerhaps you'd care to take another room?"
   },
   {
    "id": "t04sabu03:144",
    "jp": "$d「ほかの部屋に　なさいますか？",
-   "en": ""
+   "en": "$dWould you like another room?"
   },
   {
    "id": "t04sabu03:145",
    "jp": "$dぷーーーん！$k\n蚊が　$n匹　あらわれた！$k\n",
-   "en": ""
+   "en": "$dBzzzzzzz!$k\nMosquito attack! $n of them!$k\n"
   },
   {
    "id": "t04sabu03:146",
    "jp": "$d$iを\n使いますか？",
-   "en": ""
+   "en": "$dUse the $i?"
   },
   {
    "id": "t04sabu03:147",
    "jp": "$pは\n$iを\n使った！$k\n",
-   "en": ""
+   "en": "$p used the $i!$k\n"
   },
   {
    "id": "t04sabu03:148",
    "jp": "蚊を　$n匹　退治した！$k\n",
-   "en": ""
+   "en": "Mosquitoes wiped out: $n!$k\n"
   },
   {
    "id": "t04sabu03:149",
    "jp": "$Pは\n血を　吸われた！$k",
-   "en": ""
+   "en": "$P got bitten and lost some blood!$k"
   }
  ]
 }

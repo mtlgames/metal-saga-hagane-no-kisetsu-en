@@ -4,12 +4,12 @@
   {
    "id": "h04tens05:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h04tens05:2",
    "jp": "$pは\n$i　を手に入れた。$k",
-   "en": ""
+   "en": "$p got the $i.$k"
   }
  ]
 }

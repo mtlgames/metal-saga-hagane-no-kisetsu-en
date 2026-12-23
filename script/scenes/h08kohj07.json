@@ -4,67 +4,67 @@
   {
    "id": "h08kohj07:1",
    "jp": "$d「レッドバレーで　鉄くずを集めてよ。\n　それを　鉄の穴のDr.Ｌっていう\n　博士にレールにしてもらうのよ。$k",
-   "en": ""
+   "en": "$dYa gather up scrap in Red Valley, see? Then ya have this professor in Quattro Hole, name of Dr. L, turn it into rails for ya.$k"
   },
   {
    "id": "h08kohj07:2",
    "jp": "$d「おぉ、それはレールじゃねーか！\n　持ってきてくれたんだな。$k\n「$n本だな。$k",
-   "en": ""
+   "en": "$dWell, hey, if those ain't rails! Ya brought 'em for us!$k\nThat makes $n.$k"
   },
   {
    "id": "h08kohj07:3",
    "jp": "　よし、$nＧで\n　引き取ろう。$k",
-   "en": ""
+   "en": " All right, I'll take the lot for $n G.$k"
   },
   {
    "id": "h08kohj07:4",
    "jp": "$d「ほれ、レール代だ。\n　レールはもらっておくぜ。$k",
-   "en": ""
+   "en": "$dHere, your rail money. And I'll take the rails.$k"
   },
   {
    "id": "h08kohj07:5",
    "jp": "「こういうときは\n　暴れたくなるぜ！$k",
-   "en": ""
+   "en": "Times like this, I just wanna bust somethin' up!$k"
   },
   {
    "id": "h08kohj07:6",
    "jp": "$d「ん？！　お前強そうだな。\n　どうだ、俺と勝負しねぇか？",
-   "en": ""
+   "en": "$dHm!? You look tough. How 'bout you and me go a round?"
   },
   {
    "id": "h08kohj07:7",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h08kohj07:8",
    "jp": "$d「へへへ。そうこうねぇとな！$k\n　いいか、武器や道具は\n　使いっこなしだぜ。$k",
-   "en": ""
+   "en": "$dHeh heh heh. That's the spirit!$k\nNow listen up: no weapons and no items.$k"
   },
   {
    "id": "h08kohj07:9",
    "jp": "$d「なんだ、見かけだおしか。\n　ふんっ！$k",
-   "en": ""
+   "en": "$dWhat, you're all show? Hmph!$k"
   },
   {
    "id": "h08kohj07:10",
    "jp": "$d「ま、参った。　勘弁してくれ。$k\n　俺もまだまだだな。\n　もっと、鍛えねーとな！$k",
-   "en": ""
+   "en": "$dI-I give. Have mercy!$k\nGuess I still got a ways to go. Gotta train harder!$k"
   },
   {
    "id": "h08kohj07:11",
    "jp": "$d「なんだ、見かけだしか。$k\n　俺ならいつでも相手をするぜ！\n　鍛えなおしてきな！$k",
-   "en": ""
+   "en": "$dWhat, you're all show?$k\nI'll take ya on any time! Go toughen up and come back!$k"
   },
   {
    "id": "h08kohj07:12",
    "jp": "「・・・・・・。$k\n$d返事がない。\nどうやら　そんな\n気分じゃないようだ。$k",
-   "en": ""
+   "en": "...$k\n$dNo answer. He doesn't seem to be in the mood.$k"
   },
   {
    "id": "h08kohj07:13",
    "jp": "「なんだか　寂しいな…。$k\n「みんなも　ファングが\n　いなくなって　妙に元気が\n　ないんだよね。$k",
-   "en": ""
+   "en": "It's kinda lonely around here...$k\nEverybody's been weirdly down in the mouth since Fang left.$k"
   }
  ]
 }

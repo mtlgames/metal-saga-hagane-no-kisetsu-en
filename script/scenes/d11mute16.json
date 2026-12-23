@@ -4,22 +4,22 @@
   {
    "id": "d11mute16:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d11mute16:2",
    "jp": "右テーブル回転",
-   "en": ""
+   "en": "Rotate Right Table"
   },
   {
    "id": "d11mute16:3",
    "jp": "左テーブル回転",
-   "en": ""
+   "en": "Rotate Left Table"
   },
   {
    "id": "d11mute16:4",
    "jp": "←\n→\nＥＸＩＴ",
-   "en": ""
+   "en": "←\n→\nEXIT"
   }
  ]
 }

@@ -4,52 +4,52 @@
   {
    "id": "item/32_4:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/32_4:1",
    "jp": "#SEL_ITEMの中を見た。",
-   "en": ""
+   "en": "looked inside the #SEL_ITEM."
   },
   {
    "id": "item/32_4:3",
    "jp": "アルカリクリームが",
-   "en": ""
+   "en": "Alkaline Cream:"
   },
   {
    "id": "item/32_4:4",
    "jp": "５個入っていた",
-   "en": ""
+   "en": "5 inside"
   },
   {
    "id": "item/32_4:6",
    "jp": "火炎ビンが",
-   "en": ""
+   "en": "Fire Bottles:"
   },
   {
    "id": "item/32_4:7",
    "jp": "３個入っていた",
-   "en": ""
+   "en": "3 inside"
   },
   {
    "id": "item/32_4:9",
    "jp": "いちごの口紅が",
-   "en": ""
+   "en": "Strawberry Lipstick:"
   },
   {
    "id": "item/32_4:10",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   },
   {
    "id": "item/32_4:12",
    "jp": "まんたんドリンクが",
-   "en": ""
+   "en": "Full-Tank Drink:"
   },
   {
    "id": "item/32_4:13",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   }
  ]
 }

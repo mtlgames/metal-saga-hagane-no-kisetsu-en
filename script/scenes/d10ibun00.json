@@ -4,27 +4,27 @@
   {
    "id": "d10ibun00:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d10ibun00:2",
    "jp": "ベコ「この穴の中に\n　おっかぁや子供達を\n　倒した奴がいるべ。$k\nベコ「オラ、仇をうつべ！",
-   "en": ""
+   "en": "Beko: The critter that done in my missus an' my young'uns is down in this here hole.$k\nBeko: I reckon it's time I got 'em their revenge!"
   },
   {
    "id": "d10ibun00:3",
    "jp": "無事を知らせる\n何も話さない",
-   "en": ""
+   "en": "Tell him they're safe\nSay nothing"
   },
   {
    "id": "d10ibun00:4",
    "jp": "ベコ「そりゃ、ほんか！\n　よがったぁべ。$k\nベコ「さっそく、おっかぁや\n　子供達の所へ戻るべ。$k\nベコ「いやー、おまえさんには\n　感謝だべ！\n　あとできっとお礼するべ！$k",
-   "en": ""
+   "en": "Beko: Is that the truth!? Well, thank heavens!$k\nBeko: I'm headin' straight back to the missus an' the young'uns.$k\nBeko: Whoo-ee, I'm much obliged to ya! I'll be sure an' thank ya proper later on, y'hear!$k"
   },
   {
    "id": "d10ibun00:5",
    "jp": "ベコ「でも、この穴に入って\n　帰ってきた奴は\n　いないって言うべ。$k",
-   "en": ""
+   "en": "Beko: But folks say ain't nobody ever gone down this hole an' come back.$k"
   }
  ]
 }

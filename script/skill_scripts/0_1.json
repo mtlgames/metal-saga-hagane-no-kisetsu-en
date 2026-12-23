@@ -4,12 +4,12 @@
   {
    "id": "skill/0_1:1",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "skill/0_1:2",
    "jp": "辺りの匂いを嗅ぎわけた。",
-   "en": ""
+   "en": "sniffed out the scents nearby."
   }
  ]
 }

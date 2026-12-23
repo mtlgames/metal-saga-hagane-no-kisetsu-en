@@ -4,12 +4,12 @@
   {
    "id": "h08kohj15:1",
    "jp": "「今は　食べたら力がでる\n　料理を研究中だよ。$k",
-   "en": ""
+   "en": "Right now I'm working on a dish that gives you strength.$k"
   },
   {
    "id": "h08kohj15:2",
    "jp": "「ついに　力が出る料理が\n　完成したよ。\n　キミにも　教えてあげよう！$k\n$d灼熱ビビンバのレシピを覚えた。$k",
-   "en": ""
+   "en": "I've done it! The dish that gives you strength is finished. I'll teach you how to make it, too!$k\n$dLearned the recipe for Scorching Bibimbap.$k"
   }
  ]
 }

@@ -4,242 +4,242 @@
   {
    "id": "t06kuat04:1",
    "jp": "「エリー…。\n　わしをひとりに\n　しないでおくれ。$k",
-   "en": ""
+   "en": "Ellie... Please don't leave me all alone.$k"
   },
   {
    "id": "t06kuat04:2",
    "jp": "「エリーは　わしの助手を\n　していたアンドロイドじゃ。$k\n「わしは　伝説の鉄くず博士。\n　Ｄｒ．Ｌこと、\n　Ｄｒ．レジェンドじゃ。$k\nＤｒ．Ｌ「先日、レッドバレーに\n　鉄くずを取りにいったときに\n　モンスターに襲われてな。$k\nＤｒ．Ｌ「わしをかばったばかりに\n　このありさまじゃ。$k\nＤｒ．Ｌ「わしが直せる所は\n　すべて直したのだが…$k\nＤｒ．Ｌ「どうやら、ハードでなく\n　ソフトの問題のようだ。$k",
-   "en": ""
+   "en": "Ellie is the android who worked as my assistant.$k\nI am the legendary Doctor of Scrap. Dr. L, otherwise known as Dr. Legend.$k\nDr. L: The other day, we went to Red Valley to collect scrap, and a monster attacked us.$k\nDr. L: She shielded me, and this is what it did to her.$k\nDr. L: I've fixed everything I know how to fix, but...$k\nDr. L: It seems the trouble isn't in her hardware. It's in her software.$k"
   },
   {
    "id": "t06kuat04:3",
    "jp": "Ｄｒ．Ｌ「あんたのおかげじゃ。\n　わしは　この町で\n　鉄くずを研究しておる。$k\nＤｒ．Ｌ「鉄くずのことなら\n　わしの所に来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: It's all thanks to you! I study scrap here in this town.$k\nDr. L: If it has anything to do with scrap, come and see me, eh?$k"
   },
   {
    "id": "t06kuat04:4",
    "jp": "「……。$k\n$d返事がない。\nどうやら、死体の…\n！？$k\nいや、どうやら\nアンドロイドのようだ。\n機能が停止している。$k",
-   "en": ""
+   "en": "...$k\n$dNo reply. It's just a dead...\n!?$k\nNo, it seems to be an android. It has shut down.$k"
   },
   {
    "id": "t06kuat04:5",
    "jp": "どうやら\nアンドロイドのようだ。\n機能が停止している。$k",
-   "en": ""
+   "en": "It seems to be an android. It has shut down.$k"
   },
   {
    "id": "t06kuat04:6",
    "jp": "$dサージ「僕なら直せると思うよ。\n　中を見ていい？$k\n$dＤｒ．Ｌ「なに？！　直せるのか\n　頼む！　エリーを直して\n　やってくれ。$k\nサージ「うん。まかせて！$k\n$dサージは　エリーの\n背中のハッチをあけて\nなにやらいじり始めた…$k\n$dカチャ、カチャ！\nピ！ピ！ピ！\nピポ！パポ！$k\n$dサージ「よし、これでＯＫ！\n　あとは…$k\n$dサージ「スイッチ　ＯＮ！$k\n$dエリー「……。$k\nエリー「………。$k\nエリー「おはようございマス　博士。\n　ごきげんいかがデスカ？$k\n$dＤｒ．Ｌ「おぉ！　エリーー！\n　よかったよかった！$k\nＤｒ．Ｌ「あはは、おまえが\n　元気になったんだ。\n　ごきんじゃよ。$k\n$dエリー「それは　よかったデス。\n　わたしも　ごきげんデス。$k",
-   "en": ""
+   "en": "$dSurge: I think I can fix her. Mind if I look inside?$k\n$dDr. L: What!? You can fix her!? Please, I beg you! Fix my Ellie!$k\nSurge: Sure. Leave it to me!$k\n$dSurge opened the hatch on Ellie's back and started tinkering with something...$k\n$dClick, clack!\nBeep! Beep! Beep!\nBoop! Bip!$k\n$dSurge: Okay, that's got it! Now all that's left is...$k\n$dSurge: Switch ON!$k\n$dEllie: ...$k\nEllie: ......$k\nEllie: Good morning, DOCTOR. How are you FEELING?$k\n$dDr. L: Ohhh! Ellieee! Thank goodness, thank goodness!$k\nDr. L: Ahaha, you're all better, my girl! Of course I'm feeling wonderful!$k\n$dEllie: I am glad to HEAR IT. I am feeling wonderful, TOO.$k"
   },
   {
    "id": "t06kuat04:7",
    "jp": "エリー「わたしは　エリー。\n　レジェンド博士の助手デス。\n　よろしくお願い致しマス。$k",
-   "en": ""
+   "en": "Ellie: I am Ellie, assistant to Dr. LEGEND. I am pleased to MEET YOU.$k"
   },
   {
    "id": "t06kuat04:10",
    "jp": "エリー「ワタシは　エリー。\n　何かと　役に立つ鉄くずを\n　預かってマス。$k\nエリー「あなたも　鉄くずを\n　預けに来たのデスカ？",
-   "en": ""
+   "en": "Ellie: I am ELLIE. I look after scrap, which is useful in so many WAYS.$k\nEllie: Have you come to leave some scrap with me, TOO?"
   },
   {
    "id": "t06kuat04:11",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat04:12",
    "jp": "エリー「了解デス。\n　鉄くずを　見つけたら\n　ココに　持ってきて下サイ。$k\nエリー「博士もきっと　喜びマス。$k",
-   "en": ""
+   "en": "Ellie: UNDERSTOOD. If you find any scrap, please bring it HERE.$k\nEllie: The doctor will surely be PLEASED.$k"
   },
   {
    "id": "t06kuat04:13",
    "jp": "エリー「デハ、拝見させてくだサイ。$k\nエリー「鉄くずチェック開始！$k\n",
-   "en": ""
+   "en": "Ellie: Then please allow me to TAKE A LOOK.$k\nEllie: Scrap check, begin!$k\n"
   },
   {
    "id": "t06kuat04:14",
    "jp": "エリー「！？\n　おクルマは　どこデスカ？\n　おクルマに　乗ってきて下サイ。$k",
-   "en": ""
+   "en": "Ellie: !? Where is your VEHICLE? Please come back driving your VEHICLE.$k"
   },
   {
    "id": "t06kuat04:15",
    "jp": "エリー「！？\n　鉄くずが　ありませんネ。\n　残念デス。$k\nエリー「鉄くずを　見つけたら\n　ココに　持って来て下サイ。\n　博士もきっと　喜びマス。$k",
-   "en": ""
+   "en": "Ellie: !? You do not have any SCRAP. That is a SHAME.$k\nEllie: If you find any scrap, please bring it HERE. The doctor will surely be PLEASED.$k"
   },
   {
    "id": "t06kuat04:16",
    "jp": "エリー「$Nｔの鉄くずを\n　持っていマスネ。\n　それでは　すべて　お預かりしマス。",
-   "en": ""
+   "en": "Ellie: You are carrying $N tons of SCRAP. Then I will take care of ALL OF IT."
   },
   {
    "id": "t06kuat04:17",
    "jp": "預ける\n預けない",
-   "en": ""
+   "en": "Leave It\nKeep It"
   },
   {
    "id": "t06kuat04:18",
    "jp": "エリー「！？\n　残念デス。$k\nエリー「その気になったら\n　ココに　持って来て下サイ。\n　博士もきっと　喜びマス。$k",
-   "en": ""
+   "en": "Ellie: !? That is a SHAME.$k\nEllie: If you change your mind, please bring it HERE. The doctor will surely be PLEASED.$k"
   },
   {
    "id": "t06kuat04:19",
    "jp": "ガコン！\nゴトン！\n$Nトン！$k\n",
-   "en": ""
+   "en": "Clang!\nClunk!\n$N tons!$k\n"
   },
   {
    "id": "t06kuat04:20",
    "jp": "エリー「コレで　お預かりした鉄くずは\n　$Nｔに　なりマス。$k\nエリー「また　鉄くずを　見つけたら\n　ココに　持って来て下サイ。\n　博士もきっと　喜びマス。$k",
-   "en": ""
+   "en": "Ellie: That brings the scrap in my care to $N TONS.$k\nEllie: If you find more scrap, please bring it HERE. The doctor will surely be PLEASED.$k"
   },
   {
    "id": "t06kuat04:21",
    "jp": "「博士が　鉄くずを　いっぱい\n　集めたら、　クルマばぁ\n　作ってくれると。$k\n「オイどんは　鉄くずを集めて\n　クルマを作って\n　ハンターになると。$k",
-   "en": ""
+   "en": "Heard ya can bring that doctor fella a big ol' pile o' scrap, an' he'll build ya a car.$k\nThen I'm gonna gather me some scrap, get me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "t06kuat04:22",
    "jp": "「だめだ…。\n　全然、鉄くずが集まらんと。\n　誰か手伝ってほしいばい。",
-   "en": ""
+   "en": "It's no use... I just can't scrape up enough scrap. Sure wish somebody'd gimme a hand, by gum."
   },
   {
    "id": "t06kuat04:23",
    "jp": "手伝う\n手伝わない",
-   "en": ""
+   "en": "Help Him\nDon't Help"
   },
   {
    "id": "t06kuat04:24",
    "jp": "「ほんとけ！\n　そしたら、オラの所へ\n　鉄くずを持ってくるバイ。$k",
-   "en": ""
+   "en": "Ya mean it!? Then bring your scrap on over to me, by gum!$k"
   },
   {
    "id": "t06kuat04:25",
    "jp": "「やっぱ、自分で\n　がんばるバイ。$k",
-   "en": ""
+   "en": "Guess I'll just hafta do it all by my lonesome, by gum.$k"
   },
   {
    "id": "t06kuat04:26",
    "jp": "「ありがて、オラのために\n　鉄くずを　持って来て\n　くれたのか？",
-   "en": ""
+   "en": "Much obliged! Ya went an' brought some scrap just for me?"
   },
   {
    "id": "t06kuat04:27",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat04:28",
    "jp": "「そっか…。\n　せつなか…。$k",
-   "en": ""
+   "en": "Oh... Well, that just breaks my heart...$k"
   },
   {
    "id": "t06kuat04:29",
    "jp": "「ほんとけ！\n　どれどれ、見せるばい。$k",
-   "en": ""
+   "en": "Ya mean it!? Lemme see, lemme see, by gum.$k"
   },
   {
    "id": "t06kuat04:30",
    "jp": "\n「うそばぁ、つくのは\n　よくないと。\n　おらぁ、がっかりだー。$k",
-   "en": ""
+   "en": "\nIt ain't right to go tellin' fibs, by gum. I'm mighty let down.$k"
   },
   {
    "id": "t06kuat04:31",
    "jp": "\n「うそばぁ、つくのは\n　よくないと。\n　おらぁ、がっかりだー。$k",
-   "en": ""
+   "en": "\nIt ain't right to go tellin' fibs, by gum. I'm mighty let down.$k"
   },
   {
    "id": "t06kuat04:32",
    "jp": "\n「$Nｔの鉄くずが\n　あるばい。\n　これぜんぶ　もらっていいか？",
-   "en": ""
+   "en": "\nWhy, that's $N tons o' scrap, by gum! Can I have the whole heap?"
   },
   {
    "id": "t06kuat04:33",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t06kuat04:34",
    "jp": "「そっか…。\n　せつなか…。$k",
-   "en": ""
+   "en": "Oh... Well, that just breaks my heart...$k"
   },
   {
    "id": "t06kuat04:35",
    "jp": "「おぉ！　たすかると。\n　さっそくもらいと。$k\nゴトン！\nガコン！$k",
-   "en": ""
+   "en": "Hooo-ee! That's a big help! I'll take it right now, by gum.$k\nClunk!\nClang!$k"
   },
   {
    "id": "t06kuat04:36",
    "jp": "「コレで　あと$Nｔで\n　クルマが作れると。$k",
-   "en": ""
+   "en": "Now I only need $N more tons to get my car made, by gum.$k"
   },
   {
    "id": "t06kuat04:37",
    "jp": "「やったばい！！\n　５０ｔ　集まったと。\n　これで　クルマが　つくれるばい！！$k\n「これも　おまえさんのおかげばい！\n　さっそく、博士につくって\n　もらうばい。$k",
-   "en": ""
+   "en": "Hot dog!! That makes 50 tons, by gum! Now I can get my car made!!$k\nAn' it's all thanks to you! I'm gonna go have the doc build it right now, by gum!$k"
   },
   {
    "id": "t06kuat04:40",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat04:41",
    "jp": "「あんさん！　いいこと\n　知りたく　ねぇかい！$k\n「知りたきゃ\n　クルマに　乗ってきな！\n　いいこと　ありまっせー！$k",
-   "en": ""
+   "en": "Hey, friend! Wanna hear about somethin' good?$k\nIf ya do, come back drivin' your wheels! I got somethin' real good for ya!$k"
   },
   {
    "id": "t06kuat04:42",
    "jp": "「あんさん！\n　クルマの模様を\n　替えたくねぇか？",
-   "en": ""
+   "en": "Hey, friend! How's about a new pattern for them wheels o' yours?"
   },
   {
    "id": "t06kuat04:43",
    "jp": "替えたい\n替えなくない",
-   "en": ""
+   "en": "Change It\nKeep It"
   },
   {
    "id": "t06kuat04:44",
    "jp": "「なんだよー。\n　ケチくせーな。\n　ひやかしなら　けぇってくれ。$k",
-   "en": ""
+   "en": "Aw, geez. What a cheapskate. If you're just here to gawk, go on home.$k"
   },
   {
    "id": "t06kuat04:45",
    "jp": "$d「へへ。そうこなくっちゃ。\n　３００Ｇで　替えてあげるが\n　どうだ？",
-   "en": ""
+   "en": "$dHeh heh. Now you're talkin'. I'll change it for 300 G. Whaddaya say?"
   },
   {
    "id": "t06kuat04:46",
    "jp": "$d「おいおい！\n　３００Ｇも　もってねぇーのか。\n　切ないねー。$k",
-   "en": ""
+   "en": "$dWhoa, whoa! Ya ain't even got 300 G? That's just sad, friend.$k"
   },
   {
    "id": "t06kuat04:47",
    "jp": "「よっしゃ！　えーーと、うん。\n　このクルマなら　こういう模様に\n　替えられるぜ。$k\n",
-   "en": ""
+   "en": "All righty! Lessee here... Yep. For these wheels, I can give ya patterns like these.$k\n"
   },
   {
    "id": "t06kuat04:48",
    "jp": "$d「おいおい！\n ここまで来て　やめるのか。\n　厳しいねー。$k",
-   "en": ""
+   "en": "$dWhoa, whoa! Ya come this far and now you're quittin'? You're a tough one, friend.$k"
   },
   {
    "id": "t06kuat04:49",
    "jp": "「$iで\n　いいんだな。",
-   "en": ""
+   "en": "So it's the $i ya want, right?"
   },
   {
    "id": "t06kuat04:50",
    "jp": "「よしきたーーっ！$k\n$d「少し待ってろ。\n　あっという間に\n　塗り替えるからな。$k\n「貴方に好かれる為ならば～\n　お好きな色に～\n　変わりましょおぉ～♪$k\n「あなた好みの～\n　あなた好みの～\n　女にな～るぅわぁ～♪$k",
-   "en": ""
+   "en": "Comin' riiight up!$k\n$dSit tight a sec. I'll have it repainted before ya know it.$k\nIf that's what it takes to be loved by you~\nI'll change my color to any hue~\nRed or yellow or baby bluuue~♪$k\nThe kind of gal you're dreaming of~\nThe kind of gal you're dreaming of~\nThat's who I'll beee for you, my looove~♪$k"
   },
   {
    "id": "t06kuat04:51",
    "jp": "「ほら、できたぜ！$k\n$d「また　替えたくなったら\n　わてのこと　思い出してなー。$k",
-   "en": ""
+   "en": "There, all done!$k\n$dIf ya ever want another change, think of li'l ol' me, okay?$k"
   },
   {
    "id": "t06kuat04:52",
    "jp": "パターン一覧表示ＣＨＵ！$k",
-   "en": ""
+   "en": "Now showing all patterns! Mwah!$k"
   }
  ]
 }

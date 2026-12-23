@@ -8,7 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 STEPS = {f.stem: [*PY, "-m", "pytest", "-q", f"tests/{f.name}"] for f in sorted((ROOT / "tests").glob("test_*.py"))}
-STEPS["textfit"] = [*PY, "tools/textfit.py"]
+STEPS["lint"] = [*PY, "tools/batches.py", "lint"]  # includes textfit.py's widths
+STEPS["pictures"] = [*PY, "tools/gfx.py", "check"]
 
 
 def main():

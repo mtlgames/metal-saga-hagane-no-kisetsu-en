@@ -4,52 +4,52 @@
   {
    "id": "t02toro15:1",
    "jp": "「釣りをしておる。\n　しかし、魚より変なガラクタの方が\n　よく釣れるよ。　ほほほ。$k",
-   "en": ""
+   "en": "Just doing a spot of fishing, I am. Mind you, I hook more odd junk than fish. Ho ho ho.$k"
   },
   {
    "id": "t02toro15:2",
    "jp": "「さっきも　どこぞのカギが\n　つれたわい。$k",
-   "en": ""
+   "en": "Why, just now I hooked somebody or other's key, I tell ya.$k"
   },
   {
    "id": "t02toro15:3",
    "jp": "「オートロ爺の釣り好きには\n　困っているのよ。$k\n「そのまま食べれない魚を\n　釣ってきては　料理しろって\n　うるさいの。$k\n「だから、内緒に　工場で\n　処理済の魚に　変えちゃうのよ。$k\n「オートロ爺には　こまったもんね～。\n　食べられない魚を\n　食べられるようにしたいって$k\n「先代といっしょに\n　工場をつくったのに…。$k",
-   "en": ""
+   "en": "Old Otoro and his fishing! It's a real headache for us.$k\nHe catches fish you can't eat as they are, then pesters us to cook them.$k\nSo we secretly swap them for fish that's been treated at the factory.$k\nHonestly, what do we do with Old Otoro? He wanted to make inedible fish edible...$k\nHe even built the factory with the late master to do it, and yet here we are...$k"
   },
   {
    "id": "t02toro15:4",
    "jp": "「あそこで釣りをしているのは\n　ご老人は　先代のご友人よ。$k\n「先代の旦那様が急死してね。\n　今はイクラお嬢様が\n　後を継いでいるのよ。$k\n「兄のケイジ様が\n　いればねー。$k\n「あ、この事は\n　イクラお嬢様には\n　内緒にしといてね。$k",
-   "en": ""
+   "en": "The old man fishing over there is a friend of the late master.$k\nThe master died very suddenly, you know. Miss Ikura has taken over from him.$k\nIf only her brother, Keiji-sama, were here...$k\nOh, but not a word about this to Miss Ikura, all right?$k"
   },
   {
    "id": "t02toro15:5",
    "jp": "$hは\n箱の中を調べた。$k\n変なガラクタが\nいっぱい入っている。$k\n",
-   "en": ""
+   "en": "$h looked inside the box.$k\nIt's full of odd junk.$k\n"
   },
   {
    "id": "t02toro15:6",
    "jp": "ん！？\nなにやらカギのようなモノを\nみつけた。$k\n$hは\n$iを\n手にいれた。$k$d",
-   "en": ""
+   "en": "Hm!?\nThere's something in here that looks like a key.$k\n$h got the $i!$k$d"
   },
   {
    "id": "t02toro15:7",
    "jp": "サージ「ちょっと、それ貸して。\n　このカギを　ロックハッカーに\n　登録しちゃおう！$k$d",
-   "en": ""
+   "en": "Surge: Hey, lemme borrow that a sec. I'm gonna register this key in my Lock Hacker!$k$d"
   },
   {
    "id": "t02toro15:8",
    "jp": "サージ「このカギを　ロックハッカーに\n　登録しちゃおう！$k$d",
-   "en": ""
+   "en": "Surge: I'm gonna register this key in my Lock Hacker!$k$d"
   },
   {
    "id": "t02toro15:9",
    "jp": "ピ！\nピ！\nピ！$k$d",
-   "en": ""
+   "en": "Beep!\nBeep!\nBeep!$k$d"
   },
   {
    "id": "t02toro15:10",
    "jp": "サージ「これで　ＯＫ！\n　このカギは　イクラ姉ちゃんに\n　返してあげよう！$k",
-   "en": ""
+   "en": "Surge: And we're all set! Now let's go give this key back to Ikura!$k"
   }
  ]
 }

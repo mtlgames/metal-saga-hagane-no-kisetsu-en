@@ -4,52 +4,52 @@
   {
    "id": "t04sabu04:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu04:2",
    "jp": "「ここは　ハンター達が\n　たたかいの記録を　つける\n　メモリーセンターよ！$k\n「あなたも　ゲームを\n　セーブしてみる？\n",
-   "en": ""
+   "en": "This is the Memory Center, where Hunters record their battles!$k\nWould you like to save your game, too?\n"
   },
   {
    "id": "t04sabu04:3",
    "jp": "「ぽん　ぽん　ぽん・・・と。\n",
-   "en": ""
+   "en": "Stamp, stamp, stamp... There.\n"
   },
   {
    "id": "t04sabu04:4",
    "jp": "「どのセーブファイルに\n　セーブしますか？$k$d",
-   "en": ""
+   "en": "Which save file do you want to save to?$k$d"
   },
   {
    "id": "t04sabu04:5",
    "jp": "「このファイルで　いいわね？\n",
-   "en": ""
+   "en": "Is this save file all right?\n"
   },
   {
    "id": "t04sabu04:6",
    "jp": "「では　セーブしますね。$k\n",
-   "en": ""
+   "en": "Then I'll save your game.$k\n"
   },
   {
    "id": "t04sabu04:7",
    "jp": "「はい！　セーブ完了！$k\n「まだ　ゲームを　つづけますか？\n",
-   "en": ""
+   "en": "There! All saved!$k\nDo you want to keep playing?\n"
   },
   {
    "id": "t04sabu04:8",
    "jp": "「おやすみなさい。\n　$A\n　$pさん！$k",
-   "en": ""
+   "en": "Good night, $A $p-san!$k"
   },
   {
    "id": "t04sabu04:9",
    "jp": "「気をつけてね！$k\n「だって　あなたって\n　ちっとも　つよそうに\n　みえないんですもの。　うふふ。$k",
-   "en": ""
+   "en": "Take care out there!$k\nI mean, you don't look the least bit tough. Heehee.$k"
   },
   {
    "id": "t04sabu04:10",
    "jp": "「ゲームを　やめるときは\n　ここで　記録をつけてね！$k\n「でないと　せっかくの\n　苦労が　みずのあわよ！$k",
-   "en": ""
+   "en": "When you want to quit the game, make your record here first!$k\nOtherwise, all your hard work goes right down the drain!$k"
   }
  ]
 }

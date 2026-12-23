@@ -4,17 +4,17 @@
   {
    "id": "item/18_2:0",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/18_2:1",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/18_2:2",
    "jp": "しかし、何も起こらなかった。",
-   "en": ""
+   "en": "But nothing happened."
   }
  ]
 }

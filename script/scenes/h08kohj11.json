@@ -4,122 +4,122 @@
   {
    "id": "h08kohj11:2",
    "jp": "$d「レッドバレーで　鉄くずを集めてよ。\n　それを　鉄の穴のDr.Ｌっていう\n　博士にレールにしてもらうのよ。$k",
-   "en": ""
+   "en": "$dYa gather up scrap in Red Valley, see? Then ya have this professor in Quattro Hole, name of Dr. L, turn it into rails for ya.$k"
   },
   {
    "id": "h08kohj11:3",
    "jp": "$d「おぉ、それはレールじゃねーか！\n　持ってきてくれたんだな。$k\n「$n本だな。$k",
-   "en": ""
+   "en": "$dWell, hey, if those ain't rails! Ya brought 'em for us!$k\nThat makes $n.$k"
   },
   {
    "id": "h08kohj11:4",
    "jp": "　よし、$nＧで\n　引き取ろう。$k",
-   "en": ""
+   "en": " All right, I'll take the lot for $n G.$k"
   },
   {
    "id": "h08kohj11:5",
    "jp": "$d「ほれ、レール代だ。\n　レールはもらっておくぜ。$k",
-   "en": ""
+   "en": "$dHere, your rail money. And I'll take the rails.$k"
   },
   {
    "id": "h08kohj11:6",
    "jp": "「大岩が爆発するのをみたら\n　暴れたくなってきたぜ！$k",
-   "en": ""
+   "en": "Watchin' that boulder blow sky-high got me itchin' for a brawl!$k"
   },
   {
    "id": "h08kohj11:7",
    "jp": "$d「ん？！　お前強そうだな。\n　どうだ、俺と勝負しねぇか？",
-   "en": ""
+   "en": "$dHm!? You look tough. How 'bout you and me go a round?"
   },
   {
    "id": "h08kohj11:8",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h08kohj11:9",
    "jp": "「へへへ。そうこうねぇとな！$k\n　いいか、武器や道具は\n　使いっこなしだぜ。$k",
-   "en": ""
+   "en": "Heh heh heh. That's the spirit!$k\nNow listen up: no weapons and no items.$k"
   },
   {
    "id": "h08kohj11:10",
    "jp": "$d「なんだ、見かけだおしか。\n　ふんっ！$k",
-   "en": ""
+   "en": "$dWhat, you're all show? Hmph!$k"
   },
   {
    "id": "h08kohj11:11",
    "jp": "$d「ま、参った。　勘弁してくれ。$k\n　俺もまだまだだな。\n　もっと、鍛えねーとな！$k",
-   "en": ""
+   "en": "$dI-I give. Have mercy!$k\nGuess I still got a ways to go. Gotta train harder!$k"
   },
   {
    "id": "h08kohj11:12",
    "jp": "$d「なんだ、見かけだしか。$k\n　俺ならいつでも相手をするぜ！\n　鍛えなおしてきな！$k",
-   "en": ""
+   "en": "$dWhat, you're all show?$k\nI'll take ya on any time! Go toughen up and come back!$k"
   },
   {
    "id": "h08kohj11:13",
    "jp": "「やれほれ、やれほれ♪\n　レールをつなげ♪\n　つないだ先には夢がある♪$k",
-   "en": ""
+   "en": "Yo-ho, heave-ho♪\nLay them rails end to end♪\nThere's a dream a-waitin' round the bend♪$k"
   },
   {
    "id": "h08kohj11:14",
    "jp": "「これが　最後の大仕事だ。\n　これが　終れば　終点だ！$k",
-   "en": ""
+   "en": "This is the last big job. Once this is done, it's the end of the line!$k"
   },
   {
    "id": "h08kohj11:15",
    "jp": "ファング「とてつもない　固い岩だ！\n　どうやっても　こわせね…。\n　ちくしょう！！$k",
-   "en": ""
+   "en": "Fang: This rock's insanely hard! Nothin' I do even puts a crack in it... Dammit!$k"
   },
   {
    "id": "h08kohj11:16",
    "jp": "「ここまで　来たのに…。$k\n　残念だが　もう工事は\n　できね…。$k",
-   "en": ""
+   "en": "After we came all this way...$k\nIt's a damn shame, but there's no more work we can do here...$k"
   },
   {
    "id": "h08kohj11:17",
    "jp": "「見てみろよ、　この大岩。\n　これじゃ　レールが\n　しけねーぜ！$k",
-   "en": ""
+   "en": "Get a load of that boulder. No way we can lay rails through that!$k"
   },
   {
    "id": "h08kohj11:18",
    "jp": "「・・・・・・。$k\n$dどうやら　声を出す\n気力もないようだ。$k",
-   "en": ""
+   "en": "...$k\n$dHe doesn't seem to have the energy to make a sound.$k"
   },
   {
    "id": "h08kohj11:19",
    "jp": "「ちくしょう！　なんだよ！！\n　ここまで　やってきたのに！！！$k",
-   "en": ""
+   "en": "Dammit! What the hell! We made it all this way!$k"
   },
   {
    "id": "h08kohj11:20",
    "jp": "ファング「さすがだぜ　$p！！\n　やっぱり　お前は\n　世界最強のハンターだぜ！！！",
-   "en": ""
+   "en": "Fang: Nice work, $p! I knew it. You're the strongest Hunter in the whole damn world!"
   },
   {
    "id": "h08kohj11:21",
    "jp": "「やったぜ！\n　終点まで　開通だ！$k\n「みんなは　今ごろ\n　フラミンゴ・ヴィルの酒場で\n　大騒ぎさ！$k",
-   "en": ""
+   "en": "We did it! The line's open, all the way to the end!$k\nRight about now, everybody's raisin' the roof at the bar in Flamingo Ville!$k"
   },
   {
    "id": "h08kohj11:22",
    "jp": "とても固そうな大岩だ。\n壊してみますか？",
-   "en": ""
+   "en": "It's a very hard-looking boulder. Try to break it?"
   },
   {
    "id": "h08kohj11:23",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h08kohj11:24",
    "jp": "$pは　$iを手に入れた。$k",
-   "en": ""
+   "en": "$p got the $i.$k"
   },
   {
    "id": "h08kohj11:30",
    "jp": "岩との距離は$nとかそれくらい。$k$d",
-   "en": ""
+   "en": "Distance to the rock: $n or something like that.$k$d"
   }
  ]
 }

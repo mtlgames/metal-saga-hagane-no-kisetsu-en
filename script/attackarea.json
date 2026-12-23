@@ -4,107 +4,107 @@
   {
    "id": "attackarea:1",
    "jp": "敵・味方全員",
-   "en": ""
+   "en": "Everyone"
   },
   {
    "id": "attackarea:2",
    "jp": "敵１体",
-   "en": ""
+   "en": "1 enemy"
   },
   {
    "id": "attackarea:3",
    "jp": "敵２体",
-   "en": ""
+   "en": "2 enemies"
   },
   {
    "id": "attackarea:4",
    "jp": "敵４体",
-   "en": ""
+   "en": "4 enemies"
   },
   {
    "id": "attackarea:5",
    "jp": "敵全体",
-   "en": ""
+   "en": "All enemies"
   },
   {
    "id": "attackarea:6",
    "jp": "味方１体（自）",
-   "en": ""
+   "en": "Self"
   },
   {
    "id": "attackarea:7",
    "jp": "味方１体（他）",
-   "en": ""
+   "en": "One ally"
   },
   {
    "id": "attackarea:8",
    "jp": "味方全員",
-   "en": ""
+   "en": "All allies"
   },
   {
    "id": "attackarea:9",
    "jp": "ブーメラン",
-   "en": ""
+   "en": "Boomerang"
   },
   {
    "id": "attackarea:10",
    "jp": "貫通小",
-   "en": ""
+   "en": "Pierce S"
   },
   {
    "id": "attackarea:11",
    "jp": "貫通大",
-   "en": ""
+   "en": "Pierce L"
   },
   {
    "id": "attackarea:12",
    "jp": "扇型小",
-   "en": ""
+   "en": "Fan S"
   },
   {
    "id": "attackarea:13",
    "jp": "扇型大",
-   "en": ""
+   "en": "Fan L"
   },
   {
    "id": "attackarea:14",
    "jp": "範囲小",
-   "en": ""
+   "en": "Blast S"
   },
   {
    "id": "attackarea:15",
    "jp": "範囲大",
-   "en": ""
+   "en": "Blast L"
   },
   {
    "id": "attackarea:16",
    "jp": "連射２",
-   "en": ""
+   "en": "Rapid x2"
   },
   {
    "id": "attackarea:17",
    "jp": "連射３",
-   "en": ""
+   "en": "Rapid x3"
   },
   {
    "id": "attackarea:18",
    "jp": "連射４",
-   "en": ""
+   "en": "Rapid x4"
   },
   {
    "id": "attackarea:19",
    "jp": "敵全体を２回",
-   "en": ""
+   "en": "All foes x2"
   },
   {
    "id": "attackarea:20",
    "jp": "迎撃",
-   "en": ""
+   "en": "Intercept"
   },
   {
    "id": "attackarea:21",
    "jp": "イブ-1000",
-   "en": ""
+   "en": "Eve-1000"
   }
  ]
 }

@@ -4,17 +4,17 @@
   {
    "id": "item/19_1:0",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/19_1:1",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/19_1:4",
    "jp": "ＨＰが #TEMP 回復した。",
-   "en": ""
+   "en": "Recovered #TEMP HP."
   }
  ]
 }

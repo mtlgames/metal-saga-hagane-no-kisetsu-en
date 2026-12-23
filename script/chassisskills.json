@@ -4,27 +4,27 @@
   {
    "id": "chassisskills:1",
    "jp": "身かわし走行",
-   "en": ""
+   "en": "Evasive Driving"
   },
   {
    "id": "chassisskills:2",
    "jp": "耐熱仕様",
-   "en": ""
+   "en": "Heat Resistant"
   },
   {
    "id": "chassisskills:3",
    "jp": "対空能力",
-   "en": ""
+   "en": "Anti-Air"
   },
   {
    "id": "chassisskills:4",
    "jp": "会心の一発",
-   "en": ""
+   "en": "Critical Shot"
   },
   {
    "id": "chassisskills:5",
    "jp": "電磁バリア",
-   "en": ""
+   "en": "EM Barrier"
   }
  ]
 }

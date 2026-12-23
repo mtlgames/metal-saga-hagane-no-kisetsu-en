@@ -4,17 +4,17 @@
   {
    "id": "item/54:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/54:1",
    "jp": "#SEL_ITEMの中を見た。",
-   "en": ""
+   "en": "looked inside the #SEL_ITEM."
   },
   {
    "id": "item/54:3",
    "jp": "中には砂金が入っている。",
-   "en": ""
+   "en": "There's gold dust inside."
   }
  ]
 }

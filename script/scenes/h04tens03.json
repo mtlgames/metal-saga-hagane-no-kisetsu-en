@@ -4,17 +4,17 @@
   {
    "id": "h04tens03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h04tens03:2",
    "jp": "「地図探し？\n　あははは。\n　私は違うよ。$k\n「私はこの森で\n　暮らしている者だ。$k\n「ゴミゴミした町より\n　自然の中で暮らす方が\n　私には合っているさ。$k",
-   "en": ""
+   "en": "Looking for a map? Ahaha. No, not me.$k\nI live here in this forest.$k\nLife out in nature suits me better than some crowded, messy town.$k"
   },
   {
    "id": "h04tens03:3",
    "jp": "「$i？\n　この森で採れるイモだよ。$k\n「それなら、金属探知機を\n　使えば、見つかるよ。$k\n「でも、金はなかなか\n　見つからないよ。$k",
-   "en": ""
+   "en": "The $i? That's a yam that grows in this forest.$k\nUse a Metal Detector and you'll find one.$k\nThe golden kind doesn't turn up very often, though.$k"
   }
  ]
 }

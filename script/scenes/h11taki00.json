@@ -4,47 +4,47 @@
   {
    "id": "h11taki00:1",
    "jp": "「ハンターか・・・・。\n　ま、いーだろ、\n　通ンな。$k",
-   "en": ""
+   "en": "A Hunter, huh... Eh, fine by me. Go on through.$k"
   },
   {
    "id": "h11taki00:2",
    "jp": "「野菜ば　作って\n　売ってるだども、\n　なかなかうまく　育ってくれねーだよ。$k",
-   "en": ""
+   "en": "I grow me some vegetables an' sell 'em, but the dang things just won't come up right.$k"
   },
   {
    "id": "h11taki00:3",
    "jp": "「旅人さんよ、\n　あんたここから\n　どっちに向かう気だい？",
-   "en": ""
+   "en": "Say, traveler, which way you headed from here?"
   },
   {
    "id": "h11taki00:4",
    "jp": "東へ\n西へ",
-   "en": ""
+   "en": "East\nWest"
   },
   {
    "id": "h11taki00:5",
    "jp": "$d「この先を\n　ず～っと　東に行くとだな、\n　でっけえ橋がかかってんだ！$k\n「バロックブリッジって橋だけど、\n　あんなでっけえ橋は\n　見たことないね！$k",
-   "en": ""
+   "en": "$dYou keep goin' eeeast from here, and you'll come to one hell of a big bridge!$k\nIt's called Baroque Bridge, and I'm tellin' ya, I never saw a bridge that big in my life!$k"
   },
   {
    "id": "h11taki00:6",
    "jp": "$d「西はけっこうヤバいぜ～。$k\n「地獄谷って言ってなぁ、\n　狭い谷が、迷路みたいに\n　入り組んでるんだよ！$k",
-   "en": ""
+   "en": "$dWest is pretty dicey, maaan.$k\nThere's this place called Hell Valley, just a bunch of narrow gullies all tangled up like a maze!$k"
   },
   {
    "id": "h11taki00:7",
    "jp": "「いいところでしょう～！\n　あたしたち、　もとは\n　トレーダーだったんだけど、$k\n「この土地を見つけて\n　ここに落ち着くことに\n　決めたってわけなの。$k\n「仲間たちは　今でもときどき\n　交易に立ち寄ってくれるしね。$k",
-   "en": ""
+   "en": "Isn't this a lovely place! We used to be Traders, you know.$k\nThen we found this land, and we decided to settle down here.$k\nOur old friends still stop by to trade every now and then.$k"
   },
   {
    "id": "h11taki00:8",
    "jp": "$hは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "$h got the $i!$k"
   },
   {
    "id": "h11taki00:9",
    "jp": "まだ育ちきっていないようだ。\n$hは、掘り出したものを\n畑にもどした。$k",
-   "en": ""
+   "en": "It doesn't seem to be fully grown yet. $h put it back in the field.$k"
   }
  ]
 }

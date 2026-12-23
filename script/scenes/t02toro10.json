@@ -4,42 +4,42 @@
   {
    "id": "t02toro10:1",
    "jp": "「おそうじ♪おそうじ♪\n　楽しいな♪$k\n「おそうじ♪おそうじ♪\n　ぴっかぴか♪$k",
-   "en": ""
+   "en": "Cleaning day♪ Cleaning day♪ Scrub my cares away♪$k\nCleaning day♪ Cleaning day♪ Sparkle, shine, hooray♪$k"
   },
   {
    "id": "t02toro10:2",
    "jp": "「あーん。\n　どの洋服にしようかしら。\n　迷っちゃうわ。$k\n「これなんかどうかしら？$k",
-   "en": ""
+   "en": "Hmmm. Which outfit should I wear? I just can't decide.$k\nHow about this one?$k"
   },
   {
    "id": "t02toro10:3",
    "jp": "$d「これなんかどうかしら？",
-   "en": ""
+   "en": "$dHow about this one?"
   },
   {
    "id": "t02toro10:4",
    "jp": "似合う\n似合わない",
-   "en": ""
+   "en": "Looks good\nDoesn't suit you"
   },
   {
    "id": "t02toro10:5",
    "jp": "$d「あら、そう。\n　じゃあ、これにしようかしらって。\n　あんた、誰？$k\n「きゃーー！\n　えっちぃ！$k",
-   "en": ""
+   "en": "$dOh, really? Then maybe I'll go with this one... Wait. Who are you?$k\nEeeeek! You pervert!$k"
   },
   {
    "id": "t02toro10:6",
    "jp": "「きゃーー！\n　えっちぃ！$k",
-   "en": ""
+   "en": "Eeeeek! You pervert!$k"
   },
   {
    "id": "t02toro10:7",
    "jp": "「アニー？　あー、その娘なら\n　フラミンゴ・ヴィルで働くって\n　トロの町は出て行ったわよ。$k\n「あのコも　小さい頃に\n　お父さんが行方不明なってから\n　苦労してるからねー。$k",
-   "en": ""
+   "en": "Annie? Oh, that girl left Toro. Said she was going to work in Flamingo Ville.$k\nShe's had a hard time of it, ever since her father went missing when she was little.$k"
   },
   {
    "id": "t02toro10:8",
    "jp": "「ぐおーー！\n　ぐおーー！$k\n「待ちやがれー、超タナカー！$k\n「ぐごー！$k",
-   "en": ""
+   "en": "Gwooo! Gwooo!$k\nHold it right there, Super Tanakaaa!$k\nGwooo!$k"
   }
  ]
 }

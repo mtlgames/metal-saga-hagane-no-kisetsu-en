@@ -4,32 +4,32 @@
   {
    "id": "t03fura09:1",
    "jp": "「ここは　ガッポーネ様の\n　許可がないかぎり\n　誰も通すわけにはいかん！$k",
-   "en": ""
+   "en": "Nobody gets through here without Gappone-sama's permission!$k"
   },
   {
    "id": "t03fura09:2",
    "jp": "「話は聞いてある。\n　通っていいぞ。$k",
-   "en": ""
+   "en": "I've heard about you. You can go through.$k"
   },
   {
    "id": "t03fura09:3",
    "jp": "「こんな所まで来るとは\n　奇特な奴も　いたもんじゃ。$k\n「せっかくじゃ。\n　ワシが美味い料理の\n　レシピを教えてやろう。$k\n「$iと",
-   "en": ""
+   "en": "Well, I'll be. There really are some odd folks around, comin' all the way out here.$k\nSince ya made the trip, sonny, I'll teach ya the recipe for a mighty fine dish.$k\nYa take $i,"
   },
   {
    "id": "t03fura09:4",
    "jp": "　$iと\n",
-   "en": ""
+   "en": " $i\n"
   },
   {
    "id": "t03fura09:5",
    "jp": "　$iを　こうやって\n　料理するとな。$k\n「ハッスルチヂミが\n　できるのじゃ。\n　うまいぞう。$k",
-   "en": ""
+   "en": " and $i, and cook 'em up like so, see?$k\nAnd there ya have it: Hustle Chijimi. Good eatin', I tell ya!$k"
   },
   {
    "id": "t03fura09:6",
    "jp": "\nハッスルチヂミの\nレシピを覚えた。$k",
-   "en": ""
+   "en": "\nLearned the recipe for Hustle Chijimi.$k"
   }
  ]
 }

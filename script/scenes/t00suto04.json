@@ -4,202 +4,202 @@
   {
    "id": "t00suto04:1",
    "jp": "「お客さ～ん、\n　困りますね～！\n　勝手に入って来られちゃ～。$k\n「買い物なら\n　おもてに回ってくださいよ～。$k",
-   "en": ""
+   "en": "Excuuuse me, this won't do at all! You can't just walk in back heeere!$k\nIf you're here to shop, please go around to the front.$k"
   },
   {
    "id": "t00suto04:2",
    "jp": "「あんた、ひょっとして\n　レバンナのだんなの\n　忘れ形見じゃ・・・・？",
-   "en": ""
+   "en": "Say, you wouldn't happen to be the kid ol' Rebanna left behind...?"
   },
   {
    "id": "t00suto04:3",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto04:4",
    "jp": "$d「やっぱ、そうか！\n　ちょっと見ないうちに\n　大きくなったなあ！$k\n「レバンナのだんな、\n　何度かウチで買い物してくれた\n　ことがあったが・・・・$k\n「男の中の男だったねぇ、\n　あの人は・・・・。\n　惜しい人をなくしたよなぁ。$k",
-   "en": ""
+   "en": "$dI knew it! I take my eyes off you for a minute, and look how big you got!$k\nOl' Rebanna used to come shop at my place now and then...$k\nNow there was a man among men... It's a damn shame we lost him.$k"
   },
   {
    "id": "t00suto04:5",
    "jp": "$d「なんだ、カンちがいか・・・・。\n　そろそろオレも年かなぁ。$k",
-   "en": ""
+   "en": "$dOh, my mistake... Guess I'm gettin' on in years, too.$k"
   },
   {
    "id": "t00suto04:6",
    "jp": "「そうびじゃ！$k\n「そうびするのじゃ！\n　いひひひひ！$k\n「そうびすることを\n　忘れてはならぬぞえ！$k",
-   "en": ""
+   "en": "Equip it!$k\nYou've got to equip it, I tell ya! Eee-hee-hee-hee!$k\nNever, ever forget to equip your equipment, sonny!$k"
   },
   {
    "id": "t00suto04:7",
    "jp": "「マンホールのふたを調べると\n　下におりるための\n　ハシゴがみつかりましてよ。$k",
-   "en": ""
+   "en": "Should one examine the manhole cover, one will find a ladder leading down, you know.$k"
   },
   {
    "id": "t00suto04:35",
    "jp": "「いらっしゃい！\n　うちは　人間用道具を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in items for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t00suto04:36",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t00suto04:37",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t00suto04:38",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t00suto04:39",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t00suto04:40",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t00suto04:41",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t00suto04:42",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t00suto04:43",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t00suto04:44",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t00suto04:45",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t00suto04:46",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto04:47",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t00suto04:48",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t00suto04:49",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t00suto04:50",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t00suto04:51",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t00suto04:52",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t00suto04:53",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t00suto04:54",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t00suto04:55",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t00suto04:56",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t00suto04:57",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t00suto04:58",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t00suto04:59",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t00suto04:60",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t00suto04:61",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t00suto04:62",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t00suto04:63",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t00suto04:64",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t00suto04:65",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t00suto04:66",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t00suto04:67",
    "jp": "「いらっしゃい！\n　うちは　人間用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for people!$k\nWhat can I do for you?\n"
   }
  ]
 }

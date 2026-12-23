@@ -4,82 +4,82 @@
   {
    "id": "h10tore00:1",
    "jp": "ジェシィ「$pっ！\n　だいじょうぶかっ！？$k",
-   "en": ""
+   "en": "Jesse: $p! You okay!?$k"
   },
   {
    "id": "h10tore00:2",
    "jp": "ジェシィ「くそっ！\n　いったい何なんだ！\n　地雷でも踏んだかァ！？$k",
-   "en": ""
+   "en": "Jesse: Dammit! What the hell is goin' on! Did we hit a mine or somethin'!?$k"
   },
   {
    "id": "h10tore00:3",
    "jp": "デアボラ「きシャシャ～ッ！\n　久しぶりだねえ！\n　疾風のジェシィ！$k",
-   "en": ""
+   "en": "Diabola: Kssshaaa! It'sss been a long time, Jesse the Gale!$k"
   },
   {
    "id": "h10tore00:4",
    "jp": "デシャン「さすが、疾風。\n　逃げ足だけは速い。\n　ずいぶん、さがしたぞ！$k",
-   "en": ""
+   "en": "Deschamps: You live up to your name, Gale. Fast at running away, if nothing else. We have searched long and hard for you!$k"
   },
   {
    "id": "h10tore00:5",
    "jp": "デウード「ここで会ったが\n　百年目だうががが～！$k$d",
-   "en": ""
+   "en": "Dewood: Now that we got ya, yer number's -- grraaah -- up!$k$d"
   },
   {
    "id": "h10tore00:6",
    "jp": "デアボラ「クラン・デアボリカ、\n　見参！$k$d",
-   "en": ""
+   "en": "Diabola: Clan Diabolica is here!$k$d"
   },
   {
    "id": "h10tore00:7",
    "jp": "ジェシィ「ぬぅっ・・・・！\n　デアボラ一家か！\n　こんなときにっ！$k$d",
-   "en": ""
+   "en": "Jesse: Urgh...! The Diabola Gang! You would show up at a time like this!$k$d"
   },
   {
    "id": "h10tore00:8",
    "jp": "デアボラ「デアボラ一家て言うな～！\n　デ、ア、ボ、リ、カ、じゃ！\n　ボケナスが～！$k$d",
-   "en": ""
+   "en": "Diabola: Don't call us the Diabola Gang! It's Di! A! Bol! I! Ca! You turnip-headed twit!$k$d"
   },
   {
    "id": "h10tore00:9",
    "jp": "デシャン「挑発にのるな\n　デアボラ。\n　それが人間どもの手口だ。$k$d",
-   "en": ""
+   "en": "Deschamps: Do not let him provoke you, Diabola. It is a common human trick.$k$d"
   },
   {
    "id": "h10tore00:10",
    "jp": "デウード「がははは！\n　どのみち、ヤツはもう\n　逃げられねーがはは！$k$d",
-   "en": ""
+   "en": "Dewood: Gahaha! He ain't gettin' away -- grraah -- now, anyhow! Gahaha!$k$d"
   },
   {
    "id": "h10tore00:11",
    "jp": "デアボラ「おとなしく”あれ”を返せば、\n　命だけは助けてやっても\n　いいシャ～ッ！$k$d",
-   "en": ""
+   "en": "Diabola: Give \"it\" back like a good boy, and maybe we'll let you live! Ssshaaa!$k$d"
   },
   {
    "id": "h10tore00:12",
    "jp": "ジェシィ「”あれ”はオレの相棒が\n　命がけで\n　見つけたシロモノだ！$k\nジェシィ「てめえらに返す義理なんか\n　これっぱかしも\n　ねーんだよ！$k$d",
-   "en": ""
+   "en": "Jesse: My partner put his life on the line to find \"it\"!$k\nJesse: I don't owe you punks a damn thing, and you sure as hell ain't gettin' \"it\" back!$k$d"
   },
   {
    "id": "h10tore00:13",
    "jp": "デアボラ「フフフ。\n　ならば力づくで\n　いただくまでのこと。$k\n",
-   "en": ""
+   "en": "Diabola: Heh heh heh. Then we'll jussst have to take it by force.$k\n"
   },
   {
    "id": "h10tore00:14",
    "jp": "デアボラ「”あれ”を手に入れたあとで\n　貴様を　骨まで\n　食ってやるシャ～ッ！$k",
-   "en": ""
+   "en": "Diabola: And once we've got \"it\", I'm gonna eat you up, bonesss and all! Ssshaaa!$k"
   },
   {
    "id": "h10tore00:15",
    "jp": "ジェシィ「逃げろ！\n　$pっ！$k\nジェシィ「オレも逃げる！$k\nジェシィ「”あれ”をこいつらに\n　わたすわけには\n　いかねえ！$k\nジェシィ「トロの町で\n　落ち合おう！$k",
-   "en": ""
+   "en": "Jesse: Run for it, $p!$k\nJesse: I'm runnin' too!$k\nJesse: No way am I lettin' these clowns get their mitts on \"it\"!$k\nJesse: Meet me in Toro!$k"
   },
   {
    "id": "h10tore00:16",
    "jp": "デアボラ「シャぁああ～っ！\n　こら！\n　待ちやがれ～っ！$k",
-   "en": ""
+   "en": "Diabola: Ssshaaaaa! Hey! Get your ass back heeere!$k"
   }
  ]
 }

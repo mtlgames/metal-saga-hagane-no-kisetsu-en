@@ -4,627 +4,627 @@
   {
    "id": "t06kuat03:1",
    "jp": "「くおおぉおぉーー！\n　持てんたい！$k\n「せっかく　鉄くずを\n　レールにしてもらったけど\n　これじゃ　運べんたい！$k",
-   "en": ""
+   "en": "Nnngaaaaah! I can't lift 'em, by gum!$k\nI went an' got my scrap made into rails, but I can't haul 'em like this, by gum!$k"
   },
   {
    "id": "t06kuat03:2",
    "jp": "「もうすぐばい！\n　もうすぐ　オラのクルマが\n　完成ばい！$k",
-   "en": ""
+   "en": "Any time now, by gum! My car's gonna be done any time now!$k"
   },
   {
    "id": "t06kuat03:3",
    "jp": "$d「やったばい！\n　オラのクルマばい！$k\n「これも　博士と\n　おまえさんのおかげばい！$k\n「これは　お礼ばい。$k",
-   "en": ""
+   "en": "$dHot dog! It's my very own car, by gum!$k\nAn' it's all thanks to the doc an' you!$k\nHere's a little thank-you, by gum.$k"
   },
   {
    "id": "t06kuat03:4",
    "jp": "$d$pは\n$nＧ　もらった。$k",
-   "en": ""
+   "en": "$d$p got $n G.$k"
   },
   {
    "id": "t06kuat03:5",
    "jp": "$d「オラは　さっそく\n　ハンティングに　出るばい。$k",
-   "en": ""
+   "en": "$dI'm gonna head right out an' do me some huntin', by gum.$k"
   },
   {
    "id": "t06kuat03:6",
    "jp": "Ｄｒ．Ｌ「わしは　伝説の鉄くず博士。\n　Ｄｒ．Ｌこと、\n　Ｄｒ．レジェンドじゃ。$k\nＤｒ．Ｌ「ムムム…。\n　おまえさんから\n　伝説の香りがする。$k\nＤｒ．Ｌ「でんでんででんでん。$k\n　でんでんででんでん。$k\nＤｒ．Ｌ「そ、それは！　伝説の料理。\n　$iではないか！\n　わしに　見せてみなさい。$k\n$d$pは\n$iを\n博士に渡した。$k\n$dＤｒ．Ｌ「や、やはり！　これは\n　伝説のカレーじゃ！\n　これは　わしが食ってやろう！$k",
-   "en": ""
+   "en": "Dr. L: I am the legendary Doctor of Scrap! Dr. L, otherwise known as Dr. Legend!$k\nDr. L: Hmmm... I smell legend on you, sonny.$k\nDr. L: Dun-dun da-dun-dun.$k\nDun-dun da-dun-dun.$k\nDr. L: C-could that be...!? The legendary dish, $i! Let me have a look at that.$k\n$d$p handed the $i to the doctor.$k\n$dDr. L: I-I knew it! This is the legendary curry! I'll just eat this up for you!$k"
   },
   {
    "id": "t06kuat03:7",
    "jp": "\nＤｒ．Ｌ「そうじゃな、代わりに\n　この$iを\n　あげよう。$k\nＤｒ．Ｌ「これを　身につけると\n　商売繁盛するという\n　伝説のターバンじゃ。$k\n$d$pは\n$iを\nもらった。$k",
-   "en": ""
+   "en": "\nDr. L: Let me see. In exchange, I'll give you this $i.$k\nDr. L: Wear it, and your business will boom, they say. It's the legendary turban!$k\n$d$p got the $i.$k"
   },
   {
    "id": "t06kuat03:8",
    "jp": "Ｄｒ．Ｌ「わしは　伝説の鉄くず博士。\n　Ｄｒ．Ｌこと、Ｄｒ．レジェンドじゃ。\n　わしに何の用じゃ。",
-   "en": ""
+   "en": "Dr. L: I am the legendary Doctor of Scrap! Dr. L, otherwise known as Dr. Legend! What do you want with me, eh?"
   },
   {
    "id": "t06kuat03:9",
    "jp": "レールの製造\nオデン砲の製造\n戦車の製造\n鉄くず博士？\n用はない",
-   "en": ""
+   "en": "Make Rails\nMake an Oden Cannon\nMake a Tank\nDoctor of Scrap?\nNothing"
   },
   {
    "id": "t06kuat03:10",
    "jp": "Ｄｒ．Ｌ「わしは　鉄くずを　研究しておる\n　伝説の博士じゃ。$k\nＤｒ．Ｌ「伝説では　昔は　鉄くずから\n　何でも　作り出していたのだ。$k\nＤｒ．Ｌ「わしは　そんな伝説を研究し、\n　そして、　鉄くずを　研究しておる。$k\nＤｒ．Ｌ「鉄くず博士。\n　Ｄｒ．Ｌこと、\n　Ｄｒ．レジェンドじゃ。$k",
-   "en": ""
+   "en": "Dr. L: I am the legendary doctor who studies scrap.$k\nDr. L: Legend has it that in the old days, they could make anything at all out of scrap.$k\nDr. L: I study those legends, and so I study scrap!$k\nDr. L: The Doctor of Scrap! Dr. L, otherwise known as Dr. Legend!$k"
   },
   {
    "id": "t06kuat03:11",
    "jp": "$dＤｒ．Ｌ「でんでんででんでん。\n　でんでんででんでん。\n",
-   "en": ""
+   "en": "$dDr. L: Dun-dun da-dun-dun.\nDun-dun da-dun-dun.\n"
   },
   {
    "id": "t06kuat03:12",
    "jp": "　伝説を見つけたらくるがよい。$k",
-   "en": ""
+   "en": " If you find a legend, come and see me.$k"
   },
   {
    "id": "t06kuat03:13",
    "jp": "$dＤｒ．Ｌ「ムムム…。\n　おまえさんから\n　伝説の香りがする。$k\nＤｒ．Ｌ「そ、それは！　伝説の書物。\n",
-   "en": ""
+   "en": "$dDr. L: Hmmm... I smell legend on you, sonny.$k\nDr. L: C-could that be...!? A legendary document!\n"
   },
   {
    "id": "t06kuat03:14",
    "jp": "　オデン砲の設計図ではないか！\n",
-   "en": ""
+   "en": " A blueprint for the Oden Cannon!\n"
   },
   {
    "id": "t06kuat03:15",
    "jp": "　戦車の設計書ではないか！\n",
-   "en": ""
+   "en": " The tank design book!\n"
   },
   {
    "id": "t06kuat03:16",
    "jp": "　わしに　見せてみなさい。$k\n$d$pは\n$iを渡した。$k\n$dＤｒ．Ｌ「や、やはり！　これは\n",
-   "en": ""
+   "en": " Let me have a look at that.$k\n$d$p handed over the $i.$k\n$dDr. L: I-I knew it! This is...\n"
   },
   {
    "id": "t06kuat03:17",
    "jp": "　伝説のオデン砲の設計図じゃ。\n　これは　わしが買い取ろう！$k\n",
-   "en": ""
+   "en": " The legendary Oden Cannon blueprint! I'll buy this off you!$k\n"
   },
   {
    "id": "t06kuat03:18",
    "jp": "　伝説の戦車の設計書じゃ。\n　これは　わしが買い取ろう！$k\n",
-   "en": ""
+   "en": " The legendary tank design book! I'll buy this off you!$k\n"
   },
   {
    "id": "t06kuat03:19",
    "jp": "Ｄｒ．Ｌ「ほれ、$nＧじゃ。$k\nＤｒ．Ｌ「また　伝説の香りがするモノを\n　見つけたら　もってくるがよい。$k",
-   "en": ""
+   "en": "Dr. L: Here you are, $n G.$k\nDr. L: If you find anything else that smells of legend, bring it to me.$k"
   },
   {
    "id": "t06kuat03:20",
    "jp": "Ｄｒ．Ｌ「ほう、伝説のレールを作って\n　ほしいのか。\n　よかろう。$k",
-   "en": ""
+   "en": "Dr. L: Oho, so you want me to make you some legendary rails, eh? Very well.$k"
   },
   {
    "id": "t06kuat03:21",
    "jp": "Ｄｒ．Ｌ「伝説のレールを作るには\n　鉄くずが必要じゃ。$k\nＤｒ．Ｌ「鉄くずを見つけたら、\n　隣の倉庫にいる作業ロボット\n　エリーに渡すとよい。$k\nＤｒ．Ｌ「そのあと、また\n　ここに　来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: To make legendary rails, I need scrap.$k\nDr. L: When you find some, give it to Ellie, the work robot in the warehouse next door.$k\nDr. L: Then come back and see me here.$k"
   },
   {
    "id": "t06kuat03:22",
    "jp": "Ｄｒ．Ｌ「ムムム…。\n　伝説のレールを作るには\n　まだまだ鉄くずが足りぬぞ。$k\nＤｒ．Ｌ「もっと鉄くずを　隣の倉庫にいる\n　エリーに渡してから\n　来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hmmm... There's still not nearly enough scrap to make legendary rails.$k\nDr. L: Give more scrap to Ellie in the warehouse next door, then come and see me.$k"
   },
   {
    "id": "t06kuat03:23",
    "jp": "Ｄｒ．Ｌ「うむ、鉄くずも十分に\n　集めてあるな。\n　よし、早速つくってやろう。$k\nＤｒ．Ｌ「でんでんででんでん。\n　でんでんででんでん。$k\n",
-   "en": ""
+   "en": "Dr. L: Mm-hm, you've gathered plenty of scrap. All right, I'll whip them up right now!$k\nDr. L: Dun-dun da-dun-dun.\nDun-dun da-dun-dun.$k\n"
   },
   {
    "id": "t06kuat03:24",
    "jp": "Ｄｒ．Ｌ「ムムム…。　だめじゃ。　\n　伝説のレールを運ぶには\n　クルマが必要じゃ。$k\nＤｒ．Ｌ「クルマに乗って\n　来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hmmm... No good. You need a vehicle to carry legendary rails.$k\nDr. L: Come back when you're driving one.$k"
   },
   {
    "id": "t06kuat03:25",
    "jp": "Ｄｒ．Ｌ「ムムム…。　だめじゃ。　\n　そのクルマにはもう\n　荷物が積めないではないか。$k\nＤｒ．Ｌ「クルマの荷物に隙間を\n　つくってから\n　また来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hmmm... No good. That vehicle of yours can't hold any more cargo, now can it?$k\nDr. L: Make some room in there, then come back and see me.$k"
   },
   {
    "id": "t06kuat03:26",
    "jp": "Ｄｒ．Ｌ「ムムム…。　だめじゃ。　\n　そのクルマに レールを積んだら\n　重量オーバーではないか。$k\nＤｒ．Ｌ「クルマの総重量を\n　もっと軽くしてから\n　また来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hmmm... No good. Load rails on that vehicle and it'll be overloaded, now won't it?$k\nDr. L: Bring down its total weight, then come back and see me.$k"
   },
   {
    "id": "t06kuat03:27",
    "jp": "$dＤｒ．Ｌ「ほれ、これが\n　伝説のレールじゃ。$k\nＤｒ．Ｌ「他に何かようか。$k",
-   "en": ""
+   "en": "$dDr. L: Here you are, sonny. These are the legendary rails!$k\nDr. L: Anything else you want?$k"
   },
   {
    "id": "t06kuat03:30",
    "jp": "Ｄｒ．Ｌ「さて、何から始めようかの。$k",
-   "en": ""
+   "en": "Dr. L: Now then, where shall we begin, eh?$k"
   },
   {
    "id": "t06kuat03:31",
    "jp": "Ｄｒ．Ｌ「他に何の用じゃ？$k",
-   "en": ""
+   "en": "Dr. L: What else do you want with me, eh?$k"
   },
   {
    "id": "t06kuat03:32",
    "jp": "戦車製造の説明\n戦車の設計\n戦車を作る\n他に用がある",
-   "en": ""
+   "en": "About Tank Making\nDesign a Tank\nBuild the Tank\nSomething Else"
   },
   {
    "id": "t06kuat03:33",
    "jp": "Ｄｒ．Ｌ「伝説の戦車の設計書に\n　さまざまな戦車の設計図が\n　記述されておる。$k\nＤｒ．Ｌ「しかし、これを解読できるのは\n　この伝説の鉄くず博士\n　Ｄｒ．レジェンドだけだ。$k\nＤｒ．Ｌ「そこで　おまえさんのイメージを\n　聞いて、そのイメージにあった\n　戦車をわしが設計してやろう。$k\nＤｒ．Ｌ「戦車の設計ができれば\n　あとは　必要な鉄くずを\n　集めるだけじゃ。$k\nＤｒ．Ｌ「鉄くずが十分に集まれば\n　いつでも　戦車をつくれるぞい。$k",
-   "en": ""
+   "en": "Dr. L: The legendary tank design book is filled with blueprints for all sorts of tanks.$k\nDr. L: But only one man can decipher it: me, Dr. Legend, the legendary Doctor of Scrap!$k\nDr. L: So you tell me what you have in mind, sonny, and I'll design a tank to match it.$k\nDr. L: Once the tank is designed, all that's left is to gather the scrap we need.$k\nDr. L: And once there's enough scrap, I can build your tank any time you like!$k"
   },
   {
    "id": "t06kuat03:35",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat03:36",
    "jp": "Ｄｒ．Ｌ「おまえさんは　すでに　もう\n　戦車は　作っているぞ。$k\nＤｒ．Ｌ「それとも\n　作り直したいのか？\n",
-   "en": ""
+   "en": "Dr. L: You've already had a tank built, sonny.$k\nDr. L: Or do you want it rebuilt, eh?\n"
   },
   {
    "id": "t06kuat03:37",
    "jp": "Ｄｒ．Ｌ「そうであろう。\n　せっかく　作った戦車だ。\n　大事にするがよい。$k",
-   "en": ""
+   "en": "Dr. L: I should think not. We went to all the trouble of building that tank. Take good care of it.$k"
   },
   {
    "id": "t06kuat03:38",
    "jp": "Ｄｒ．Ｌ「そうか。\n　では　戦車を　鉄くずに戻して\n　新しい戦車を作ってもよいな？\n",
-   "en": ""
+   "en": "Dr. L: I see. Then is it all right if I turn your tank back into scrap and build a new one, eh?\n"
   },
   {
    "id": "t06kuat03:39",
    "jp": "Ｄｒ．Ｌ「ん？　わしの作ってやった\n　戦車は　どこじゃ？$k\nＤｒ．Ｌ「わしの作ってやった\n　戦車を　持ってきて\n　そこの印に　置くがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hm? Where's the tank I built for you, eh?$k\nDr. L: Go and get the tank I built for you, and park it on that mark over there.$k"
   },
   {
    "id": "t06kuat03:40",
    "jp": "Ｄｒ．Ｌ「では　戦車を\n　鉄くずに戻すぞい。$k\nＤｒ．Ｌ「装備や荷物はわしが\n　預かっておこう。$k\nＤｒ．Ｌ「でんでんででんでん。\n　でんでんででんでん。$k",
-   "en": ""
+   "en": "Dr. L: All right, back to scrap it goes!$k\nDr. L: I'll hold on to your equipment and cargo for you.$k\nDr. L: Dun-dun da-dun-dun.\nDun-dun da-dun-dun.$k"
   },
   {
    "id": "t06kuat03:41",
    "jp": "Ｄｒ．Ｌ「ん？　この戦車には\n　荷物を　積み込み過ぎじゃ。\n　８コ以下にして　また来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hm? You've got too much cargo packed into this tank. Get it down to 8 items or fewer, then come back and see me.$k"
   },
   {
    "id": "t06kuat03:42",
    "jp": "Ｄｒ．Ｌ「ん？　おまえさんは\n　すでに　設計図を作っておるぞ。\n　できあがる　戦車はこれじゃ。$k",
-   "en": ""
+   "en": "Dr. L: Hm? You already have a blueprint, sonny. This is the tank you'll be getting.$k"
   },
   {
    "id": "t06kuat03:43",
    "jp": "$dＤｒ．Ｌ「それとも、　設計を\n　しなおしたいのかい？\n",
-   "en": ""
+   "en": "$dDr. L: Or do you want to redo the design, eh?\n"
   },
   {
    "id": "t06kuat03:44",
    "jp": "Ｄｒ．Ｌ「であれば、\n　もっと鉄くず集めに\n　専念するがよい。$k",
-   "en": ""
+   "en": "Dr. L: In that case, put your back into gathering more scrap!$k"
   },
   {
    "id": "t06kuat03:45",
    "jp": "Ｄｒ．Ｌ「わかった。\n　では　設計しなおすがよい。$k",
-   "en": ""
+   "en": "Dr. L: All right, then. Let's design it all over again, sonny.$k"
   },
   {
    "id": "t06kuat03:50",
    "jp": "$dＤｒ．Ｌ「では　おまえさんのイメージを\n　いろいろと質問するので\n　答えるがよい。$k",
-   "en": ""
+   "en": "$dDr. L: Now, I'm going to ask you all sorts of questions about what you have in mind. Answer me, sonny.$k"
   },
   {
    "id": "t06kuat03:51",
    "jp": "$dＤｒ．Ｌ「どんな形じゃ？",
-   "en": ""
+   "en": "$dDr. L: What kind of shape, eh?"
   },
   {
    "id": "t06kuat03:52",
    "jp": "スレンダー\nがっしり\nぽっちゃり\nダイナマイト",
-   "en": ""
+   "en": "Slender\nSturdy\nChubby\nDynamite"
   },
   {
    "id": "t06kuat03:53",
    "jp": "Ｄｒ．Ｌ「どれくらいの大きさじゃ？",
-   "en": ""
+   "en": "Dr. L: How big, eh?"
   },
   {
    "id": "t06kuat03:54",
    "jp": "小さめ\n普通\n大きめ\n超デカ",
-   "en": ""
+   "en": "Smallish\nAverage\nBiggish\nSuper Huge"
   },
   {
    "id": "t06kuat03:55",
    "jp": "Ｄｒ．Ｌ「どういう方向性じゃ？",
-   "en": ""
+   "en": "Dr. L: What sort of direction, eh?"
   },
   {
    "id": "t06kuat03:56",
    "jp": "レトロ\n現代的\n未来的\n伝説的",
-   "en": ""
+   "en": "Retro\nModern\nFuturistic\nLegendary"
   },
   {
    "id": "t06kuat03:57",
    "jp": "Ｄｒ．Ｌ「どんな雰囲気じゃ？",
-   "en": ""
+   "en": "Dr. L: What kind of mood, eh?"
   },
   {
    "id": "t06kuat03:58",
    "jp": "クール\nキュート\nセクシー\nファンキー",
-   "en": ""
+   "en": "Cool\nCute\nSexy\nFunky"
   },
   {
    "id": "t06kuat03:60",
    "jp": "　スレンダー",
-   "en": ""
+   "en": " Slender,"
   },
   {
    "id": "t06kuat03:61",
    "jp": "　がっしり",
-   "en": ""
+   "en": " Sturdy,"
   },
   {
    "id": "t06kuat03:62",
    "jp": "　ぽっちゃり",
-   "en": ""
+   "en": " Chubby,"
   },
   {
    "id": "t06kuat03:63",
    "jp": "　ダイナマイト",
-   "en": ""
+   "en": " Dynamite,"
   },
   {
    "id": "t06kuat03:64",
    "jp": "　小さめ　",
-   "en": ""
+   "en": " Smallish, "
   },
   {
    "id": "t06kuat03:65",
    "jp": "　普通　",
-   "en": ""
+   "en": " Average, "
   },
   {
    "id": "t06kuat03:66",
    "jp": "　大きめ　",
-   "en": ""
+   "en": " Biggish, "
   },
   {
    "id": "t06kuat03:67",
    "jp": "　超デカ　",
-   "en": ""
+   "en": " Super Huge, "
   },
   {
    "id": "t06kuat03:68",
    "jp": "\n　レトロ",
-   "en": ""
+   "en": "\n Retro,"
   },
   {
    "id": "t06kuat03:69",
    "jp": "\n　現代的",
-   "en": ""
+   "en": "\n Modern,"
   },
   {
    "id": "t06kuat03:70",
    "jp": "\n　未来的",
-   "en": ""
+   "en": "\n Futuristic,"
   },
   {
    "id": "t06kuat03:71",
    "jp": "\n　伝説的",
-   "en": ""
+   "en": "\n Legendary,"
   },
   {
    "id": "t06kuat03:72",
    "jp": "　クール",
-   "en": ""
+   "en": " Cool"
   },
   {
    "id": "t06kuat03:73",
    "jp": "　キュート",
-   "en": ""
+   "en": " Cute"
   },
   {
    "id": "t06kuat03:74",
    "jp": "　セクシー",
-   "en": ""
+   "en": " Sexy"
   },
   {
    "id": "t06kuat03:75",
    "jp": "　ファンキー",
-   "en": ""
+   "en": " Funky"
   },
   {
    "id": "t06kuat03:76",
    "jp": "Ｄｒ．Ｌ「\n",
-   "en": ""
+   "en": "Dr. L: \n"
   },
   {
    "id": "t06kuat03:77",
    "jp": "だな。$k\nＤｒ．Ｌ「ムムム…。\n　むちゃくちゃなイメージだ。$k\nＤｒ．Ｌ「そんなイメージの\n　戦車の設計は無理じゃ！$k",
-   "en": ""
+   "en": ", eh?$k\nDr. L: Hmmm... That's a complete mess of an idea.$k\nDr. L: There's no designing a tank out of an idea like that!$k"
   },
   {
    "id": "t06kuat03:78",
    "jp": "$dＤｒ．Ｌ「おまえさんのイメージする\n　戦車はこれじゃな。\n",
-   "en": ""
+   "en": "$dDr. L: So this is the tank you have in mind, eh, sonny?\n"
   },
   {
    "id": "t06kuat03:79",
    "jp": "だな。$k\nＤｒ．Ｌ「ムムム…。\n　見えてきた見えてきた…。$k",
-   "en": ""
+   "en": ", eh?$k\nDr. L: Hmmm... It's coming to me, it's coming to me...$k"
   },
   {
    "id": "t06kuat03:80",
    "jp": "Ｄｒ．Ｌ「なに？！\n　イメージと違うじゃと。\n　生意気な奴め。$k",
-   "en": ""
+   "en": "Dr. L: What!? It's not what you had in mind!? Why, you cheeky little pup!$k"
   },
   {
    "id": "t06kuat03:81",
    "jp": "$dＤｒ．Ｌ「どうする？\n　まだ　設計を続けるのか？\n",
-   "en": ""
+   "en": "$dDr. L: Well, what'll it be? Do you want to keep designing?\n"
   },
   {
    "id": "t06kuat03:82",
    "jp": "Ｄｒ．Ｌ「では　また設計したく\n　なったら　来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: Then come back and see me when you feel like designing again.$k"
   },
   {
    "id": "t06kuat03:83",
    "jp": "Ｄｒ．Ｌ「しかたないのう。\n　また　おまえさんの\n　イメージを聞かせるがよい。$k",
-   "en": ""
+   "en": "Dr. L: Oh, very well. Let's hear what you have in mind one more time, sonny.$k"
   },
   {
    "id": "t06kuat03:84",
    "jp": "Ｄｒ．Ｌ「ふふふ。イメージどおりじゃな。\n　このクルマを作るには\n　鉄くずが　$Nｔ必要じゃ。$k\nＤｒ．Ｌ「あとは　鉄くず集めに\n　専念するがよい。$k",
-   "en": ""
+   "en": "Dr. L: Heh heh heh. Exactly what you had in mind, eh? To build this vehicle, I need $N tons of scrap.$k\nDr. L: Now go and put your back into gathering it!$k"
   },
   {
    "id": "t06kuat03:85",
    "jp": "Ｄｒ．Ｌ「その前に　まず\n　どんな戦車を　つくるか\n　設計するのじゃ。$k\n",
-   "en": ""
+   "en": "Dr. L: Before that, we have to design the tank we're going to build!$k\n"
   },
   {
    "id": "t06kuat03:86",
    "jp": "Ｄｒ．Ｌ「設計した戦車を　つくるには\n　まだ　$Nｔ\n　鉄くずが足らないぞい。$k\nＤｒ．Ｌ「もっと　鉄くずを\n　集めて来るがよい。$k",
-   "en": ""
+   "en": "Dr. L: You're still $N tons of scrap short of building the tank we designed.$k\nDr. L: Go and gather more scrap, then come see me.$k"
   },
   {
    "id": "t06kuat03:87",
    "jp": "Ｄｒ．Ｌ「ついに　必要な鉄くずが\n　集まったでは　ないか。\n　よくがんばったぞい　$p。$k\nＤｒ．Ｌ「では　いよいよ！\n　伝説の戦車の復活じゃ！$k\nＤｒ．Ｌ「\n　でんでんででんでん　伝説の戦車！\n　でんでんででんでん　伝説の戦車！\n　でんでんででんでん　伝説の戦車！$k",
-   "en": ""
+   "en": "Dr. L: Well, I'll be! You've finally gathered all the scrap we need! You worked hard for this, $p!$k\nDr. L: And now, at long last! The legendary tank shall live again!$k\nDr. L: \nDun-dun da-dun-dun, legendary tank!\nDun-dun da-dun-dun, legendary tank!\nDun-dun da-dun-dun, legendary tank!$k"
   },
   {
    "id": "t06kuat03:88",
    "jp": "$dＤｒ．Ｌ「やったぞい！\n　伝説の戦車が復活じゃ！$k\nＤｒ．Ｌ「\n　でんでんででんでん　伝説の戦車！$k\n$dＤｒ．Ｌ「\n　でんでんででんでん　伝説の戦車！$k\n$dＤｒ．Ｌ「\n　でんでんででんでん　伝説の戦車！$k\n$dＤｒ．Ｌ「さぁ、その伝説の戦車で\n　思い存分　走り回るがよい！$k",
-   "en": ""
+   "en": "$dDr. L: We did it! The legendary tank lives again!$k\nDr. L: \nDun-dun da-dun-dun, legendary tank!$k\n$dDr. L: \nDun-dun da-dun-dun, legendary tank!$k\n$dDr. L: \nDun-dun da-dun-dun, legendary tank!$k\n$dDr. L: Now get out there in that legendary tank and drive it to your heart's content, sonny!$k"
   },
   {
    "id": "t06kuat03:90",
    "jp": "Ｄｒ．Ｌ「さて、何から始めようかの。\n",
-   "en": ""
+   "en": "Dr. L: Now then, where shall we begin, eh?\n"
   },
   {
    "id": "t06kuat03:91",
    "jp": "オデン砲の説明\nパーツの製造\nパーツの組み替え\n他に用がある",
-   "en": ""
+   "en": "About the Oden Cannon\nMake Parts\nSwap Parts\nSomething Else"
   },
   {
    "id": "t06kuat03:92",
    "jp": "Ｄｒ．Ｌ「オデン砲とは伝説の万能大砲じゃ。\n　４箇所のパーツを組み替える事で\n　さまざまな攻撃ができるのだ。$k\nＤｒ．Ｌ「このオデン砲を作るには　まず\n　各パーツの設計図を見つけ\n　出すのじゃ。$k\nＤｒ．Ｌ「次に　鉄くずを集めて\n　パーツを製造するのじゃ。$k\nＤｒ．Ｌ「十分なパーツを製造すれば\n　オデン砲を完成させる事が\n　できるぞい。$k\nＤｒ．Ｌ「世界に１６種類あるすべての\n　パーツをそろえたとき、それが\n　真のオデン砲の完成じゃ。$k",
-   "en": ""
+   "en": "Dr. L: The Oden Cannon is the legendary do-it-all cannon! Swap around its four parts, and it can attack in all sorts of ways.$k\nDr. L: To make this Oden Cannon, you first have to track down the blueprint for each part.$k\nDr. L: Next, you gather scrap, and we make the parts.$k\nDr. L: Once we've made enough parts, we can put the Oden Cannon together!$k\nDr. L: There are 16 kinds of parts in the world. Only when you have every one of them will the true Oden Cannon be complete!$k"
   },
   {
    "id": "t06kuat03:93",
    "jp": "Ａパーツ\nＢパーツ\nＣパーツ\nＤパーツ\nやめる",
-   "en": ""
+   "en": "Part A\nPart B\nPart C\nPart D\nNever Mind"
   },
   {
    "id": "t06kuat03:94",
    "jp": "Ｄｒ．Ｌ「ほう、オデン砲のパーツを\n　作ってほしいのか。\n　よかろう。\n",
-   "en": ""
+   "en": "Dr. L: Oho, so you want me to make you a part for the Oden Cannon, eh? Very well.\n"
   },
   {
    "id": "t06kuat03:95",
    "jp": "Ａ－１　　０．５ｔ\nＡ－１　　製造済み\nＡ－２　　１．０ｔ\nＡ－２　　製造済み\nＡ－３　　１．５ｔ\nＡ－３　　製造済み\nＡ－４　　１．５ｔ\nＡ－４　　製造済み\n他のパーツ",
-   "en": ""
+   "en": "A-1    0.5 tons\nA-1    Already Made\nA-2    1.0 tons\nA-2    Already Made\nA-3    1.5 tons\nA-3    Already Made\nA-4    1.5 tons\nA-4    Already Made\nOther Parts"
   },
   {
    "id": "t06kuat03:96",
    "jp": "Ｂ－１　　３．０ｔ\nＢ－１　　製造済み\nＢ－２　　２．５ｔ\nＢ－２　　製造済み\nＢ－３　　５．０ｔ\nＢ－３　　製造済み\nＢ－４　　４．０ｔ\nＢ－４　　製造済み\n他のパーツ",
-   "en": ""
+   "en": "B-1    3.0 tons\nB-1    Already Made\nB-2    2.5 tons\nB-2    Already Made\nB-3    5.0 tons\nB-3    Already Made\nB-4    4.0 tons\nB-4    Already Made\nOther Parts"
   },
   {
    "id": "t06kuat03:97",
    "jp": "Ｃ－１　　０．５ｔ\nＣ－１　　製造済み\nＣ－２　　１．５ｔ\nＣ－２　　製造済み\nＣ－３　　２．０ｔ\nＣ－３　　製造済み\nＣ－４　　２．５ｔ\nＣ－４　　製造済み\n他のパーツ",
-   "en": ""
+   "en": "C-1    0.5 tons\nC-1    Already Made\nC-2    1.5 tons\nC-2    Already Made\nC-3    2.0 tons\nC-3    Already Made\nC-4    2.5 tons\nC-4    Already Made\nOther Parts"
   },
   {
    "id": "t06kuat03:98",
    "jp": "Ｄ－１　　０．５ｔ\nＤ－１　　製造済み\nＤ－２　　１．０ｔ\nＤ－２　　製造済み\nＤ－３　　１．５ｔ\nＤ－３　　製造済み\nＤ－４　　２．０ｔ\nＤ－４　　製造済み\n他のパーツ",
-   "en": ""
+   "en": "D-1    0.5 tons\nD-1    Already Made\nD-2    1.0 tons\nD-2    Already Made\nD-3    1.5 tons\nD-3    Already Made\nD-4    2.0 tons\nD-4    Already Made\nOther Parts"
   },
   {
    "id": "t06kuat03:99",
    "jp": "\nＤｒ．Ｌ「ん？！\n　やめるのか。\n　他に何かようか。$k",
-   "en": ""
+   "en": "\nDr. L: Hm!? Changed your mind? Anything else you want, eh?$k"
   },
   {
    "id": "t06kuat03:100",
    "jp": "\nＤｒ．Ｌ「ん？！　そのパーツは\n　すでに製造済みじゃ。\n　他のパーツにしなさい。　$k",
-   "en": ""
+   "en": "\nDr. L: Hm!? That part's already been made. Pick a different one, sonny.$k"
   },
   {
    "id": "t06kuat03:101",
    "jp": "\nＤｒ．Ｌ「ムムム…。\n　そのパーツを作るには\n　鉄くずが足りぬぞ。$k\nＤｒ．Ｌ「もっと鉄くずを　隣の倉庫にいる\n　エリーに渡してから\n　来るがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Hmmm... There's not enough scrap to make that part.$k\nDr. L: Give more scrap to Ellie in the warehouse next door, then come and see me.$k"
   },
   {
    "id": "t06kuat03:102",
    "jp": "\nＤｒ．Ｌ「うむ、鉄くずも十分に\n　集めてあるな。\n　よし、早速つくってやろう。$k\nＤｒ．Ｌ「でんでんででんでん。\n　でんでんででんでん。$k",
-   "en": ""
+   "en": "\nDr. L: Mm-hm, you've gathered plenty of scrap. All right, I'll whip it up right now!$k\nDr. L: Dun-dun da-dun-dun.\nDun-dun da-dun-dun.$k"
   },
   {
    "id": "t06kuat03:103",
    "jp": "\nＤｒ．Ｌ「よし、伝説のオデン砲のパーツ\n　",
-   "en": ""
+   "en": "\nDr. L: There! Legendary Oden Cannon part\n "
   },
   {
    "id": "t06kuat03:104",
    "jp": "Ａ－１",
-   "en": ""
+   "en": "A-1"
   },
   {
    "id": "t06kuat03:105",
    "jp": "Ａ－２",
-   "en": ""
+   "en": "A-2"
   },
   {
    "id": "t06kuat03:106",
    "jp": "Ａ－３",
-   "en": ""
+   "en": "A-3"
   },
   {
    "id": "t06kuat03:107",
    "jp": "Ａ－４",
-   "en": ""
+   "en": "A-4"
   },
   {
    "id": "t06kuat03:108",
    "jp": "Ｂ－１",
-   "en": ""
+   "en": "B-1"
   },
   {
    "id": "t06kuat03:109",
    "jp": "Ｂ－２",
-   "en": ""
+   "en": "B-2"
   },
   {
    "id": "t06kuat03:110",
    "jp": "Ｂ－３",
-   "en": ""
+   "en": "B-3"
   },
   {
    "id": "t06kuat03:111",
    "jp": "Ｂ－４",
-   "en": ""
+   "en": "B-4"
   },
   {
    "id": "t06kuat03:112",
    "jp": "Ｃ－１",
-   "en": ""
+   "en": "C-1"
   },
   {
    "id": "t06kuat03:113",
    "jp": "Ｃ－２",
-   "en": ""
+   "en": "C-2"
   },
   {
    "id": "t06kuat03:114",
    "jp": "Ｃ－３",
-   "en": ""
+   "en": "C-3"
   },
   {
    "id": "t06kuat03:115",
    "jp": "Ｃ－４",
-   "en": ""
+   "en": "C-4"
   },
   {
    "id": "t06kuat03:116",
    "jp": "Ｄ－１",
-   "en": ""
+   "en": "D-1"
   },
   {
    "id": "t06kuat03:117",
    "jp": "Ｄ－２",
-   "en": ""
+   "en": "D-2"
   },
   {
    "id": "t06kuat03:118",
    "jp": "Ｄ－３",
-   "en": ""
+   "en": "D-3"
   },
   {
    "id": "t06kuat03:119",
    "jp": "Ｄ－４",
-   "en": ""
+   "en": "D-4"
   },
   {
    "id": "t06kuat03:120",
    "jp": "の完成じゃ。\n　これは　わしが預かっておこう。$k",
-   "en": ""
+   "en": " is complete! I'll hold on to it for you.$k"
   },
   {
    "id": "t06kuat03:121",
    "jp": "\nＤｒ．Ｌ「おぉ！　これで　ついに\n　オデン砲を作るのに\n　十分なパーツがそろったぞい。$k\nＤｒ．Ｌ「さっそく、オデン砲を\n　つくろうではないか。$k\nＤｒ．Ｌ「オデン砲は４つのパーツを\n　組み合わせてつくるのだ。$k\nＤｒ．Ｌ「おまえさんが好きなように\n　組み替えて\n　オデン砲を完成させるのだ。$k",
-   "en": ""
+   "en": "\nDr. L: Ohhh! At long last, we have enough parts to make an Oden Cannon!$k\nDr. L: Let's get right to it and build that Oden Cannon, eh?$k\nDr. L: An Oden Cannon is made by combining four parts.$k\nDr. L: Swap them around any way you like, sonny, and complete your Oden Cannon!$k"
   },
   {
    "id": "t06kuat03:122",
    "jp": "\nＤｒ．Ｌ「次は　何をしようかの。\n",
-   "en": ""
+   "en": "\nDr. L: What shall we do next, eh?\n"
   },
   {
    "id": "t06kuat03:123",
    "jp": "Ｄｒ．Ｌ「そのパーツを作るには\n　$Nｔの　鉄くずが必要じゃが…。$k",
-   "en": ""
+   "en": "Dr. L: To make that part, I need $N tons of scrap, but...$k"
   },
   {
    "id": "t06kuat03:125",
    "jp": "\nＤｒ．Ｌ「ほう、オデン砲のパーツの\n　組み替えをしてほしいのか。\n　よかろう。$k\nＤｒ．Ｌ「好きなように\n　組み替えるがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Oho, so you want the parts of your Oden Cannon swapped, eh? Very well.$k\nDr. L: Swap them any way you like.$k"
   },
   {
    "id": "t06kuat03:126",
    "jp": "$dＤｒ．Ｌ「ほうほう。\n　面白い組み合わせじゃ。$k\nＤｒ．Ｌ「　では、さっそく　オデン砲を\n　組み替えよう。$k",
-   "en": ""
+   "en": "$dDr. L: Oho, oho. Now that's an interesting combination!$k\nDr. L: Then let's get right to it and refit that Oden Cannon.$k"
   },
   {
    "id": "t06kuat03:127",
    "jp": "\nＤｒ．Ｌ「ムムム…。　だめじゃ。　\n　オデン砲を積み込むには\n　クルマが必要じゃ。$k\nＤｒ．Ｌ「クルマに乗って\n　来るがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Hmmm... No good. You need a vehicle to load an Oden Cannon on.$k\nDr. L: Come back when you're driving one.$k"
   },
   {
    "id": "t06kuat03:128",
    "jp": "\nＤｒ．Ｌ「ムムム…。　だめじゃ。　\n　そのクルマにはもう\n　荷物が積めないではないか。$k\nＤｒ．Ｌ「クルマの荷物に隙間を\n　つくってから\n　また来るがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Hmmm... No good. That vehicle of yours can't hold any more cargo, now can it?$k\nDr. L: Make some room in there, then come back and see me.$k"
   },
   {
    "id": "t06kuat03:129",
    "jp": "\nＤｒ．Ｌ「ムムム…。　だめじゃ。　\n　そのクルマでは　重量オーバーに\n　なってしまうぞい。$k\nＤｒ．Ｌ「クルマの総重量を\n　もっと軽くしてから\n　また来るがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Hmmm... No good. That vehicle of yours would be overloaded!$k\nDr. L: Bring down its total weight, then come back and see me.$k"
   },
   {
    "id": "t06kuat03:130",
    "jp": "\nＤｒ．Ｌ「ムムム…。　\n　オデン砲は　どこじゃ。$k\nＤｒ．Ｌ「オデン砲を持ってこないと\n　組み替えなぞできんぞい。\n　オデン砲を持って来るがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Hmmm... Where's the Oden Cannon, eh?$k\nDr. L: I can't very well swap its parts if you don't bring it! Come back with your Oden Cannon.$k"
   },
   {
    "id": "t06kuat03:131",
    "jp": "Ｄｒ．Ｌ「ムムム…。　だめじゃ。　\n　その組み合わせでは　オデン砲が\n　重くなり　重量オーバーじゃ。$k\nＤｒ．Ｌ「別の組み合わせにするがよい。$k",
-   "en": ""
+   "en": "Dr. L: Hmmm... No good. That combination makes the Oden Cannon so heavy, you'd be overloaded.$k\nDr. L: Pick a different combination.$k"
   },
   {
    "id": "t06kuat03:132",
    "jp": "\nＤｒ．Ｌ「でんでんででんでん　オデン砲。\n　でんでんででんでん　オデン砲。\n　でんでんででんでん　オデン砲。$k",
-   "en": ""
+   "en": "\nDr. L: Dun-dun da-dun-dun, Oden Cannon!\nDun-dun da-dun-dun, Oden Cannon!\nDun-dun da-dun-dun, Oden Cannon!$k"
   },
   {
    "id": "t06kuat03:133",
    "jp": "\nＤｒ．Ｌ「ついに完成じゃ。\n　これが　伝説のオデン砲じゃ。\n　さ、受け取るがよい！！$k\n$d$pは　オデン砲を\n$tに　積み込んだ。$k\n$dＤｒ．Ｌ「でんでんででんでん　オデン砲。\n　その伝説のオデン砲で\n　戦いまくるがよい。$k",
-   "en": ""
+   "en": "\nDr. L: Complete at last! This is the legendary Oden Cannon! Go on, sonny, take it!!$k\n$d$p loaded the Oden Cannon onto $t.$k\n$dDr. L: Dun-dun da-dun-dun, Oden Cannon! Now go and fight like mad with that legendary Oden Cannon!$k"
   },
   {
    "id": "t06kuat03:134",
    "jp": "\nＤｒ．Ｌ「よし、これで　組み替え完了だ。\n　その新たなオデン砲で\n　戦いまくるがよい。$k",
-   "en": ""
+   "en": "\nDr. L: There, all refitted! Now go and fight like mad with that new Oden Cannon!$k"
   },
   {
    "id": "t06kuat03:150",
    "jp": "$Nｔね。$k",
-   "en": ""
+   "en": "$N tons, then.$k"
   }
  ]
 }

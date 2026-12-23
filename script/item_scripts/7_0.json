@@ -4,12 +4,12 @@
   {
    "id": "item/7_0:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/7_0:1",
    "jp": "#SEL_ITEMを「ＯＦＦ」にした。",
-   "en": ""
+   "en": "switched the #SEL_ITEM \"OFF\"."
   }
  ]
 }

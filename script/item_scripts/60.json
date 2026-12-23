@@ -4,27 +4,27 @@
   {
    "id": "item/60:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/60:1",
    "jp": "#SEL_ITEMを見た。",
-   "en": ""
+   "en": "looked at the #SEL_ITEM."
   },
   {
    "id": "item/60:3",
    "jp": "「ＰＡＲＲＯＴ　ＲＥＰＴＩＬＩＡ",
-   "en": ""
+   "en": "\"PARROT REPTILIA"
   },
   {
    "id": "item/60:4",
    "jp": "ＨＵＭＭＩＮＧＢＩＲＤ",
-   "en": ""
+   "en": "HUMMINGBIRD"
   },
   {
    "id": "item/60:5",
    "jp": "ＣＯＮＤＯＲ」と書かれている。",
-   "en": ""
+   "en": "CONDOR\" is written on it."
   }
  ]
 }

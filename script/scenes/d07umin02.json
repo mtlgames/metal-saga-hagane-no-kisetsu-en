@@ -4,257 +4,257 @@
   {
    "id": "d07umin02:1",
    "jp": "「ちっ！\n　エサかなにかで\n　おびきよせねーとダメか。$k",
-   "en": ""
+   "en": "Damn! Guess it won't come out unless I lure it with some bait or somethin'.$k"
   },
   {
    "id": "d07umin02:2",
    "jp": "レオーニ「ちくしょう！\n　相棒が、俺のフライパンが\n　海の底に・・・。$k\nレオーニ「早く取りに行かねーと\n　サビちまうぜっ！$k\nレオーニ「くっ！　ダメだ！$k\nレオーニ「さっきのイカに殴られたせいで\n　足がしびれやがる。$k\nレオーニ「しばらく動けそうもねーな。\n　まいったぜ！$k",
-   "en": ""
+   "en": "Leoni: Damn it! My partner, my frying pan, it's down at the bottom of the sea...$k\nLeoni: If I don't get it back quick, it's gonna rust!$k\nLeoni: Ngh! It's no good!$k\nLeoni: That squid walloped me, and now my legs are all numb.$k\nLeoni: Doesn't look like I'll be moving for a while. What a mess!$k"
   },
   {
    "id": "d07umin02:3",
    "jp": "レオーニ「フライパンは　砂の中だろうな。\n　金属探知機でもねーと\n　見つけらんねーだろうな。$k\nレオーニ「ふんだり、けったりだ\n　ちくしょうめ！$k",
-   "en": ""
+   "en": "Leoni: My frying pan's gotta be down in the sand. Nobody's gonna find it without a Metal Detector.$k\nLeoni: First I get whacked, then I lose my partner. To hell with this day!$k"
   },
   {
    "id": "d07umin02:4",
    "jp": "イー「やべーー！\n　大イカだ！\n　逃げろーー！$k$d",
-   "en": ""
+   "en": "Yi: Oh, craaap! It's the giant squid! Ruuun!$k$d"
   },
   {
    "id": "d07umin02:5",
    "jp": "アル「兄貴　まってくれー！$k$d",
-   "en": ""
+   "en": "Er: Bro, wait for meee!$k$d"
   },
   {
    "id": "d07umin02:6",
    "jp": "サン「ひぃーー！$k",
-   "en": ""
+   "en": "San: Eeeeek!$k"
   },
   {
    "id": "d07umin02:7",
    "jp": "サン「ひぃーーー！\n　食われる！$k",
-   "en": ""
+   "en": "San: Eeeeeeek! It's gonna eat me!$k"
   },
   {
    "id": "d07umin02:8",
    "jp": "レオーニ「ここは俺がなんとかする。\n　サン　早く逃げろ！$k$d",
-   "en": ""
+   "en": "Leoni: I'll handle this. San, get outta here, quick!$k$d"
   },
   {
    "id": "d07umin02:9",
    "jp": "サン「ひ、ひぃーー！$k",
-   "en": ""
+   "en": "San: Ee, eeeeek!$k"
   },
   {
    "id": "d07umin02:10",
    "jp": "レオーニ「来やがれ！\n　怪物イカめ！$k",
-   "en": ""
+   "en": "Leoni: Come and get it, you overgrown calamari!$k"
   },
   {
    "id": "d07umin02:11",
    "jp": "レオーニ「うわぁーーー！$k",
-   "en": ""
+   "en": "Leoni: Gwaaaaaah!$k"
   },
   {
    "id": "d07umin02:12",
    "jp": "レオーニ「おお！それは俺の相棒！\n　ありがてぇ。$k\nレオーニ「おまえさんには\n　恩ができたな。$k\nレオーニ「礼がしてぇ！\n　俺ができる事なら\n　なんでも　言ってくれ！",
-   "en": ""
+   "en": "Leoni: Ohhh! That's my partner! Bless you, pal.$k\nLeoni: I owe you one now.$k\nLeoni: And I wanna pay you back! If there's anything I can do, anything at all, just say the word!"
   },
   {
    "id": "d07umin02:13",
    "jp": "料理を作って\n気持ちだけで",
-   "en": ""
+   "en": "Cook for me\nThe thought's enough"
   },
   {
    "id": "d07umin02:14",
    "jp": "$dレオーニ「その心意気。\n　ますます気にいった。$k\nレオーニ「礼がしてぇ！\n　俺ができる事なら\n　なんでも　言ってくれ！",
-   "en": ""
+   "en": "$dLeoni: Now that's what I call spirit. I like you more and more.$k\nLeoni: I wanna pay you back! If there's anything I can do, anything at all, just say the word!"
   },
   {
    "id": "d07umin02:15",
    "jp": "$dレオーニ「料理？！\n　なんだそんな事でいいのか！\n　で、なにを作ってほしい。$k$d",
-   "en": ""
+   "en": "$dLeoni: Cook!? Hell, is that all you want? So, what am I making you?$k$d"
   },
   {
    "id": "d07umin02:16",
    "jp": "$hは　イオン船長のために\n海鳴みそスープを　つくって\nほしいと頼んだ。$k$d",
-   "en": ""
+   "en": "$h asked him to make some Seasong Miso Soup, for Captain Ion's sake.$k$d"
   },
   {
    "id": "d07umin02:17",
    "jp": "レオーニ「な、なんて奴だ。\n　お前さんって奴は！$k\nレオーニ「ますます気にいったぜ！\n　俺は　お前さんに\n　ついて行く事に決めた！$k\nレオーニ「しかし、困ったぜ！\n　海鳴みそスープは\n　海鳴コンブがねぇーとな。$k\nレオーニ「やっと手にいれた\n　海鳴コンブも　イー兄弟に\n　持っていかれちまった。$k",
-   "en": ""
+   "en": "Leoni: Wh-what a guy. You're really something, you know that!?$k\nLeoni: I like you more and more, pal! That settles it. I'm coming with you!$k\nLeoni: But damn, we've got a problem! There's no making Seasong Miso Soup without Seasong kelp.$k\nLeoni: And the Seasong kelp I finally got my hands on, those Yi brothers went and made off with it.$k"
   },
   {
    "id": "d07umin02:18",
    "jp": "\nレオーニ「ん？！　待てよ！\n　やつらの事だ。　海鳴コンブは\n　トロの市場に売るにちがいねー。$k\nレオーニ「それを　買い戻すしかねーな。\n　しかし、とんでもない\n　値段だったよな。$k\nレオーニ「そうだ！　賞金だ！\n　ここに棲む大イカでも倒して\n　賞金をいただき、その金で！$k\nレオーニ「そうと決まりゃ善は急げだ！\n　早速、大イカ退治だ！\n　いくぜ、お前さん！$k",
-   "en": ""
+   "en": "\nLeoni: Hm!? Wait a second! Knowing those guys, they're sure to sell that Seasong kelp at the market in Toro.$k\nLeoni: Guess we'll just have to buy it back. But the price on that stuff was insane.$k\nLeoni: I've got it! A bounty! We take down something like that giant squid that lives here, collect the bounty, and use the money!$k\nLeoni: Well, no time like the present! We've got a giant squid to fry! Let's go, pal!$k"
   },
   {
    "id": "d07umin02:19",
    "jp": "$dレオーニは料理人です。\n料理人は料理の特技を\n持っています。$k\n料理をつくるには\nレシピとそれに書かれた\n材料が必要です。$k\n「とくぎ」コマンド内の\n「料理」の特技を使用する事で\nいろいろな料理をつくれます。",
-   "en": ""
+   "en": "$dLeoni is a Cook. Cooks have the Cooking skill.$k\nTo cook a dish, you need a recipe and the ingredients written in it.$k\nUse the \"Cooking\" skill from the \"Skills\" command to make all kinds of dishes."
   },
   {
    "id": "d07umin02:20",
    "jp": "え？！なんだって\nへー、すごいね",
-   "en": ""
+   "en": "Huh!? Say that again?\nWow, that's neat"
   },
   {
    "id": "d07umin02:21",
    "jp": "$dレオーニ「料理人なら　これくらいできて\n　当り前の朝飯前だ。$k",
-   "en": ""
+   "en": "$dLeoni: Any cook worth his salt could whip this up before breakfast.$k"
   },
   {
    "id": "d07umin02:22",
    "jp": "「ちっ！\n　なかなかいいエサが\n　手にはいらねーぜ！$k",
-   "en": ""
+   "en": "Damn! Good bait sure is hard to come by!$k"
   },
   {
    "id": "d07umin02:23",
    "jp": "アル「最近、海鳴コンブが\n　高値で売れるんでな。\n　俺たちも採りにきたんだ。$k\nアル「それにしても　レオーニの野郎。\n　それならそうと最初から\n　言えばいいんだ。$k$d",
-   "en": ""
+   "en": "Er: Seasong kelp's been selling for a pretty penny lately, see. So we came to grab some too.$k\nEr: Still, that damn Leoni. If that's what he wanted it for, he should've said so in the first place.$k$d"
   },
   {
    "id": "d07umin02:24",
    "jp": "イー「アル！　何を話してる！\n　さっさといくぞ！$k　",
-   "en": ""
+   "en": "Yi: Er! What are you blabbing about? Get a move on already!$k "
   },
   {
    "id": "d07umin02:25",
    "jp": "サン「そうだ！そうだ！$k",
-   "en": ""
+   "en": "San: Yeah, yeah!$k"
   },
   {
    "id": "d07umin02:26",
    "jp": "「なに？！\n　ブラスバンシーを\n　倒しただと！$k\n「まさか。\n　ガキがイカを　倒すとはな。\n　信じらんねーぜ。",
-   "en": ""
+   "en": "What!? You beat the Brass Banshee!?$k\nNo way. A brat like you, beating that squid? I don't buy it."
   },
   {
    "id": "d07umin02:27",
    "jp": "ホントだよ\nうそぷー",
-   "en": ""
+   "en": "It's true\nJust kidding"
   },
   {
    "id": "d07umin02:28",
    "jp": "$d「ふっ。\n　ホントかどうかは　おまえの目を\n　みればわかるさ。$k\n「おっと、あいさつが\n　なかったな。$k\n「俺は　ファング。\n　エターナル・ファングだ。\n　人は　白い牙と呼ぶがな。$k\nファング「縁があったら、\n　また、会う事になるだろうぜ。\n　じゃーな！$k",
-   "en": ""
+   "en": "$dHeh. One look in your eyes, and I can tell if it's true or not.$k\nOh, right. Never introduced myself.$k\nName's Fang. Eternal Fang. Though folks call me the White Fang.$k\nFang: If it's in the cards, we'll be running into each other again. See ya!$k"
   },
   {
    "id": "d07umin02:29",
    "jp": "$d「はっ！やっぱりな。\n　お前みたいなガキに\n　あの大イカが倒せるかよ。$k",
-   "en": ""
+   "en": "$dHah! Knew it. Like a brat like you could ever beat that giant squid.$k"
   },
   {
    "id": "d07umin02:30",
    "jp": "ブラスバンシーを\nおびきよせるには\nえさが　必要なようだ。$k\nえさを　投げ込みますか？",
-   "en": ""
+   "en": "It looks like you'll need bait to lure out the Brass Banshee.$k\nThrow in some bait?"
   },
   {
    "id": "d07umin02:31",
    "jp": "$dブラスバンシーの\nえさといえば？",
-   "en": ""
+   "en": "$dAnd what makes good Brass Banshee bait?"
   },
   {
    "id": "d07umin02:32",
    "jp": "鉄くず\nレオーニ\n臭い物",
-   "en": ""
+   "en": "Scrap\nLeoni\nSomething smelly"
   },
   {
    "id": "d07umin02:33",
    "jp": "$dおいおい！\nそれはくえないだろ！$k$d",
-   "en": ""
+   "en": "$dHey, hey! It can't eat that!$k$d"
   },
   {
    "id": "d07umin02:34",
    "jp": "$dレオーニ「俺は　えさかい！！$k$d",
-   "en": ""
+   "en": "$dLeoni: What am I, chopped squid bait!?$k$d"
   },
   {
    "id": "d07umin02:35",
    "jp": "$d……。\nしかし、レオーニは\nつっこんでくれなかった…。$k$d",
-   "en": ""
+   "en": "$d... But no snappy comeback came from Leoni...$k$d"
   },
   {
    "id": "d07umin02:36",
    "jp": "$d臭い物と言えば？",
-   "en": ""
+   "en": "$dAnd what's something smelly?"
   },
   {
    "id": "d07umin02:37",
    "jp": "とりのふん\nねえさんのタオル\nぬめぬめしたもの",
-   "en": ""
+   "en": "Bird Droppings\nBig Sis's Towel\nSomething slimy"
   },
   {
    "id": "d07umin02:38",
    "jp": "$dそりゃ、くさそうだけど\nなんかちがうだろ！$k\n",
-   "en": ""
+   "en": "$dSure, that's gotta stink, but it's not quite right, now is it!$k\n"
   },
   {
    "id": "d07umin02:39",
    "jp": "$dそんなこと言って\nばれたらしらないぞ！$k\n",
-   "en": ""
+   "en": "$dKeep talking like that, and don't come crying to me when she finds out!$k\n"
   },
   {
    "id": "d07umin02:40",
    "jp": "$dぬめぬめしたものと\n言えば？",
-   "en": ""
+   "en": "$dAnd what's something slimy?"
   },
   {
    "id": "d07umin02:41",
    "jp": "なまりたけ\nぬめぬめ細胞\nポチの毛",
-   "en": ""
+   "en": "Leadshroom\nSlimy Cells\nPochi's fur"
   },
   {
    "id": "d07umin02:42",
    "jp": "$dぬめぬめしてそうだけど\nちょっと無理あるぞ！$k\n",
-   "en": ""
+   "en": "$dIt does look kinda slimy, but that's a bit of a stretch!$k\n"
   },
   {
    "id": "d07umin02:43",
    "jp": "$dポチ「わうーん！\n　わんわん！$k\n",
-   "en": ""
+   "en": "$dPochi: Wuh-rooof! Woof woof!$k\n"
   },
   {
    "id": "d07umin02:44",
    "jp": "$d……。\nしかし、ポチは\nつっこんでくれなかった…。$k\n",
-   "en": ""
+   "en": "$d... But no snappy comeback came from Pochi...$k\n"
   },
   {
    "id": "d07umin02:45",
    "jp": "$dよし、それだ。$k\n",
-   "en": ""
+   "en": "$dBingo. That's the stuff.$k\n"
   },
   {
    "id": "d07umin02:46",
    "jp": "ぬめぬめ細胞を\nほおり投げた！$k",
-   "en": ""
+   "en": "Tossed in the Slimy Cells!$k"
   },
   {
    "id": "d07umin02:47",
    "jp": "しかし、$pは\nぬめぬめ細胞を\n持っていなかった…。$k",
-   "en": ""
+   "en": "But $p didn't have any Slimy Cells...$k"
   },
   {
    "id": "d07umin02:48",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d07umin02:49",
    "jp": "$dえさを　なげるのを\nやめた。$k",
-   "en": ""
+   "en": "$dDecided not to throw in any bait.$k"
   },
   {
    "id": "d07umin02:50",
    "jp": "$dレオ－ニ「オレたちは\n　ウソなんてつかねぇ。\n　本当に　ブラスバンシーを　倒したんだ。$k\nレオ－ニ「信じない奴は　ここで　一生\n　イカの餌でも　探しているんだな。$k",
-   "en": ""
+   "en": "$dLeoni: We don't tell lies. We really did beat the Brass Banshee.$k\nLeoni: Anybody who doesn't believe it can stay here and look for squid bait for the rest of his life.$k"
   },
   {
    "id": "d07umin02:51",
    "jp": "$d$pは　じっと\n男を　みつめた。$k",
-   "en": ""
+   "en": "$d$p stared hard at the man.$k"
   }
  ]
 }

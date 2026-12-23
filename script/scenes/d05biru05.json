@@ -4,17 +4,17 @@
   {
    "id": "d05biru05:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d05biru05:2",
    "jp": "何階に行きますか？",
-   "en": ""
+   "en": "Which floor?"
   },
   {
    "id": "d05biru05:3",
    "jp": "４Ｆ\n５Ｆ\n６Ｆ\nやめる",
-   "en": ""
+   "en": "4F\n5F\n6F\nCancel"
   }
  ]
 }

@@ -4,62 +4,62 @@
   {
    "id": "h01oasi00:1",
    "jp": "「ここはオアシス。\n　渇きをいやしていくといい。$k",
-   "en": ""
+   "en": "This is the Oasis. Go ahead and quench your thirst.$k"
   },
   {
    "id": "h01oasi00:2",
    "jp": "「ああっ！$k\n「水がおいしい～っ！\n　生き返った気分だわァ！$k",
-   "en": ""
+   "en": "Aaah!$k\nOh my, this water is soooo good! I feel like a new woman!$k"
   },
   {
    "id": "h01oasi00:3",
    "jp": "「ときどき　泉のふちに\n　オアシスわさびが\n　生えてることが　あるみたいヨ。$k",
-   "en": ""
+   "en": "Y'know, sometimes there's Oasis Wasabi growing at the edge of the spring.$k"
   },
   {
    "id": "h01oasi00:4",
    "jp": "「この樹は　マデラ砂漠じゃ\n　いちばん　古くて　大きな\n　樹だと思いますよ。$k",
-   "en": ""
+   "en": "I believe this is the oldest and biggest tree in the whole Madera Desert.$k"
   },
   {
    "id": "h01oasi00:5",
    "jp": "「おお！\n　旅のお方！\n　あんたがた・・・・$k\n「何か　この水を汲んで運ぶ\n　タンクみたいなものを\n　持っとりゃーす？\n",
-   "en": ""
+   "en": "Well, hey there, travelers! Say...$k\nY'all wouldn't happen to have some kinda tank for haulin' this here water, would ya?\n"
   },
   {
    "id": "h01oasi00:6",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h01oasi00:7",
    "jp": "$d「がっかり・・・・。\n　ああ、\n　水が汲みてゃー！$k",
-   "en": ""
+   "en": "$dAw, shoot... Lordy, how I wanna haul me some water!$k"
   },
   {
    "id": "h01oasi00:8",
    "jp": "$d「おお！\n　どんなもんでもええで。\n　早よー、わたしてちょ！$k\n",
-   "en": ""
+   "en": "$dHot dog! Anything'll do. Now hurry up 'n' hand it over!$k\n"
   },
   {
    "id": "h01oasi00:9",
    "jp": "$dおばあさんに何かわたしますか？\n",
-   "en": ""
+   "en": "$dGive something to the old woman?\n"
   },
   {
    "id": "h01oasi00:10",
    "jp": "$d「これじゃぁ\n　水は汲めんでしょ～！？$k\n",
-   "en": ""
+   "en": "$dNow how'm I s'posed to haul water in this!?$k\n"
   },
   {
    "id": "h01oasi00:11",
    "jp": "$d「おお！\n　これなら　たっぷり\n　水が汲めそうだがや！$k\n「ありがとうねえ！\n　旅のお方！$k\n「お礼にこれ、あげるから\n　持って行きんさい！$k\n$d$pは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "$dWell, I'll be! This'll hold a whole heap o' water!$k\nThank ya kindly, travelers!$k\nHere, take this for your trouble!$k\n$d$p got the $i!$k"
   },
   {
    "id": "h01oasi00:12",
    "jp": "「ありがとうねえ！\n　旅のお方！\n　おかげで水が汲めるでよ～！$k",
-   "en": ""
+   "en": "Thank ya kindly, travelers! Thanks to y'all, I can haul my water!$k"
   }
  ]
 }

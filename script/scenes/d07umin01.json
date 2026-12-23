@@ -4,42 +4,42 @@
   {
    "id": "d07umin01:1",
    "jp": "「ちっ！\n　ココじゃ、姿は見えても\n　戦えねー。$k",
-   "en": ""
+   "en": "Damn! I can see the thing from here, but I can't fight it!$k"
   },
   {
    "id": "d07umin01:2",
    "jp": "「この先もダメか・・・。\n　どうにか、このアーチの上に\n　いけねーもんか。$k",
-   "en": ""
+   "en": "No good this way either... There's gotta be some way to get up on top of this arch.$k"
   },
   {
    "id": "d07umin01:3",
    "jp": "レオーニ「それは俺の大切な相棒なんだ。\n　頼む、ここまで持ってきてくれ！$k",
-   "en": ""
+   "en": "Leoni: That's my precious partner! I'm beggin' you, bring it over here!$k"
   },
   {
    "id": "d07umin01:4",
    "jp": "ベコ「あっれーー！\n　こりゃぁ、まよっちまったべ！$k",
-   "en": ""
+   "en": "Beko: Aw, shoooot! Reckon I've gone an' got myself lost!$k"
   },
   {
    "id": "d07umin01:5",
    "jp": "ベコ「えーー！\n　イカを倒したべか？$k\nベコ「すげーなー。\n　やっぱり、都会のハンターは\n　違うべ。$k\nベコ「やっぱ、\n　おらァは田舎へ帰るベ。$k\nベコ「お、そうだ！\n　おらにはもう　\n　これは必要ねーべ。$k\nベコ「おみゃーさんたちに\n　やるべ。$k$d",
-   "en": ""
+   "en": "Beko: Whaaat!? Y'all went an' whupped that squid?$k\nBeko: Well, I'll be. You big-city Hunters sure are somethin' else.$k\nBeko: Reckon I'll just head on back home to the country.$k\nBeko: Oh, that's right! I ain't got no more use for these here.$k\nBeko: Y'all can have 'em.$k$d"
   },
   {
    "id": "d07umin01:6",
    "jp": "$hは\n$i　５コと\n",
-   "en": ""
+   "en": "$h got $i x5,\n"
   },
   {
    "id": "d07umin01:7",
    "jp": "$i　１０コと$k\n",
-   "en": ""
+   "en": "$i x10,$k\n"
   },
   {
    "id": "d07umin01:8",
    "jp": "$i　５コをもらった。$k",
-   "en": ""
+   "en": "and $i x5.$k"
   }
  ]
 }

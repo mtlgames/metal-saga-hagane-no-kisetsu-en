@@ -4,32 +4,32 @@
   {
    "id": "d08roke03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d08roke03:2",
    "jp": "メグ「あ！　あそこに\n　固定レーザー砲があるわ。\n　はやく、あれで！$k",
-   "en": ""
+   "en": "Meg: Ah! There's a mounted laser cannon over there! Quick, let's use that!$k"
   },
   {
    "id": "d08roke03:3",
    "jp": "\nメグ「あ～ん。だめぇ！\n　これ壊れてるわ。\n　もぉ！$k",
-   "en": ""
+   "en": "\nMeg: Awww, no good! This thing's broken. Oh, come on!$k"
   },
   {
    "id": "d08roke03:4",
    "jp": "\nメグ「メグが修理するから、\n　そのちっちゃいメカは\n　よろしくね。$k\nメグ「修理が終ったら\n　呼ぶから、それまで\n　頑張ってね。$k",
-   "en": ""
+   "en": "\nMeg: Meg's gonna fix it, so you take care of those teeny little machines, okay?$k\nMeg: I'll call you when it's done. Hang in there till then!$k"
   },
   {
    "id": "d08roke03:5",
    "jp": "メグ「修理は終ったわ。\n　もういいわよ。$k",
-   "en": ""
+   "en": "Meg: Repairs are done! You can stop now.$k"
   },
   {
    "id": "d08roke03:6",
    "jp": "メグ「まだ修理中よ。\n　そんなにせかさないで。$k",
-   "en": ""
+   "en": "Meg: I'm still fixing it! Don't rush me like that.$k"
   }
  ]
 }

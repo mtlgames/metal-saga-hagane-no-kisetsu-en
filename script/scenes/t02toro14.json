@@ -4,47 +4,47 @@
   {
    "id": "t02toro14:1",
    "jp": "「貴方は　$hさん。\n　僕が今こうしていられるのも\n　$hさんのお陰です。$k\n「これは　お約束の御礼です！$k$d",
-   "en": ""
+   "en": "You must be $h-san. It is thanks to you, $h-san, that I'm standing here today.$k\nPlease, this is the reward I promised you!$k$d"
   },
   {
    "id": "t02toro14:2",
    "jp": "$hは\n１０００Ｇ　もらった。$k",
-   "en": ""
+   "en": "$h got 1,000 G.$k"
   },
   {
    "id": "t02toro14:3",
    "jp": "「工場は　僕が守っていきます。\n　それが　父の願いですから！$k",
-   "en": ""
+   "en": "I'll be looking after the factory from now on. That was my father's wish, after all!$k"
   },
   {
    "id": "t02toro14:4",
    "jp": "「困った…。\n　下水道に　大ワニが\n　出るようになってね。$k\n「襲われて、ケガをした人も\n　現れてね。\n　誰か退治してくれないかね。$k",
-   "en": ""
+   "en": "Oh, dear... A giant crocodile has started turning up in the sewers.$k\nIt's attacked people, and some of them were hurt. If only someone would get rid of it.$k"
   },
   {
    "id": "t02toro14:5",
    "jp": "「なんと！　大ワニを\n　退治してくれたのか！\n　ありがとう！$k\n「これは　少ないけど\n　お礼だ！\n　うけとってくれ。$k$d",
-   "en": ""
+   "en": "My goodness! You got rid of the giant crocodile for us? Thank you!$k\nIt isn't much, but this is your reward! Please, take it.$k$d"
   },
   {
    "id": "t02toro14:6",
    "jp": "$hは\n１０００００Ｇ　受け取った。$k",
-   "en": ""
+   "en": "$h received 100,000 G.$k"
   },
   {
    "id": "t02toro14:7",
    "jp": "どうやら、\n鍵がかかっているようだ。$k",
-   "en": ""
+   "en": "It seems to be locked.$k"
   },
   {
    "id": "t02toro14:8",
    "jp": "どうやら、この鍵は\nロックハッカーには\n登録されていないようだ。$k",
-   "en": ""
+   "en": "It seems the key to this lock isn't registered in the Lock Hacker.$k"
   },
   {
    "id": "t02toro14:9",
    "jp": "難しい本がたくさん\n並んでいる。$k",
-   "en": ""
+   "en": "The shelves are full of difficult books.$k"
   }
  ]
 }

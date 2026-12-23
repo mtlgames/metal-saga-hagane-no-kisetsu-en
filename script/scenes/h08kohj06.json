@@ -4,92 +4,92 @@
   {
    "id": "h08kohj06:1",
    "jp": "$d「レッドバレーで　鉄くずを集めてよ。\n　それを　鉄の穴のDr.Ｌっていう\n　博士にレールにしてもらうのよ。$k",
-   "en": ""
+   "en": "$dYa gather up scrap in Red Valley, see? Then ya have this professor in Quattro Hole, name of Dr. L, turn it into rails for ya.$k"
   },
   {
    "id": "h08kohj06:2",
    "jp": "$d「おぉ、それはレールじゃねーか！\n　持ってきてくれたんだな。$k\n「$n本だな。$k",
-   "en": ""
+   "en": "$dWell, hey, if those ain't rails! Ya brought 'em for us!$k\nThat makes $n.$k"
   },
   {
    "id": "h08kohj06:3",
    "jp": "　よし、$nＧで\n　引き取ろう。$k",
-   "en": ""
+   "en": " All right, I'll take the lot for $n G.$k"
   },
   {
    "id": "h08kohj06:4",
    "jp": "$d「ほれ、レール代だ。\n　レールはもらっておくぜ。$k",
-   "en": ""
+   "en": "$dHere, your rail money. And I'll take the rails.$k"
   },
   {
    "id": "h08kohj06:5",
    "jp": "「心配がなくなったら\n　暴れたくなったきたぜ！$k",
-   "en": ""
+   "en": "Now that I got nothin' to worry about, I'm itchin' for a brawl!$k"
   },
   {
    "id": "h08kohj06:6",
    "jp": "$d「ん？！　お前強そうだな。\n　どうだ、俺と勝負しねぇか？",
-   "en": ""
+   "en": "$dHm!? You look tough. How 'bout you and me go a round?"
   },
   {
    "id": "h08kohj06:7",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h08kohj06:8",
    "jp": "$d「へへへ。そうこうねぇとな！$k\n　いいか、武器や道具は\n　使いっこなしだぜ。$k",
-   "en": ""
+   "en": "$dHeh heh heh. That's the spirit!$k\nNow listen up: no weapons and no items.$k"
   },
   {
    "id": "h08kohj06:9",
    "jp": "$d「なんだ、見かけだおしか。\n　ふんっ！$k",
-   "en": ""
+   "en": "$dWhat, you're all show? Hmph!$k"
   },
   {
    "id": "h08kohj06:10",
    "jp": "$d「ま、参った。　勘弁してくれ。$k\n　俺もまだまだだな。\n　もっと、鍛えねーとな！$k",
-   "en": ""
+   "en": "$dI-I give. Have mercy!$k\nGuess I still got a ways to go. Gotta train harder!$k"
   },
   {
    "id": "h08kohj06:11",
    "jp": "$d「なんだ、見かけだしか。$k\n　俺ならいつでも相手をするぜ！\n　鍛えなおしてきな！$k",
-   "en": ""
+   "en": "$dWhat, you're all show?$k\nI'll take ya on any time! Go toughen up and come back!$k"
   },
   {
    "id": "h08kohj06:12",
    "jp": "「やれほれ、やれほれ♪$k\n　レールをつなげ♪$k\n　つないだ先には夢がある♪$k",
-   "en": ""
+   "en": "Yo-ho, heave-ho♪$k\nLay them rails end to end♪$k\nThere's a dream a-waitin' round the bend♪$k"
   },
   {
    "id": "h08kohj06:13",
    "jp": "「弟達が　見つかったのに\n　ファングの元気がないんだよ。\n　どうしたのかね。$k",
-   "en": ""
+   "en": "We found his little brothers, but Fang's still down in the dumps. Wonder what's eatin' him.$k"
   },
   {
    "id": "h08kohj06:14",
    "jp": "ファング「また　お前に助けられたな。\n　この仕事も　もう潮時かもな。\n　はぁ…。$k",
-   "en": ""
+   "en": "Fang: You bailed me out again, huh? Maybe it's about time I quit this job. Haah...$k"
   },
   {
    "id": "h08kohj06:15",
    "jp": "「ファングの弟達が来たんだが\n　レッドバレーに行ったきり\n　戻ってこないんだ。$k\n「みんな心配で仕事に\n　手がつかないんだ。$k",
-   "en": ""
+   "en": "Fang's little brothers came by, but they went off to Red Valley and never came back.$k\nEverybody's so worried, we can't keep our minds on the job.$k"
   },
   {
    "id": "h08kohj06:16",
    "jp": "ファング「ここの仕事をやめることに\n　したんだ。\n　お前にも世話になった。$k\nファング「みんなはもう先の現場に\n　向かったよ。\n　よろしく言っといてくれ。$k",
-   "en": ""
+   "en": "Fang: I decided to quit this job. Thanks for everything.$k\nFang: The others already went on to the next site. Tell 'em I said so long.$k"
   },
   {
    "id": "h08kohj06:17",
    "jp": "「子供達が心配だよ…。\n　仕事も楽しくない…。\n　ふがーーー！$k",
-   "en": ""
+   "en": "I'm worried about those kids... Even work's no fun... Gaaaah!$k"
   },
   {
    "id": "h08kohj06:18",
    "jp": "「ファングは　弟達を探しに\n　この近くのレッドバレーに\n　行ったよ。$k",
-   "en": ""
+   "en": "Fang went to look for his brothers in Red Valley, just near here.$k"
   }
  ]
 }

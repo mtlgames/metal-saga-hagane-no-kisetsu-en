@@ -4,42 +4,42 @@
   {
    "id": "t08sant06:1",
    "jp": "「あんた、外の世界から\n　来たんだってな。$k\n「頼みがあるんだ。\n　聞いてくれるか？",
-   "en": ""
+   "en": "I hear ya came here from the outside world.$k\nI got a favor to ask. Will ya hear me out?"
   },
   {
    "id": "t08sant06:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t08sant06:3",
    "jp": "$d「そうだよな。\n　いや、今の話は\n　忘れてくれ。$k",
-   "en": ""
+   "en": "$dYeah, I figured. Nah, just forget I said anything.$k"
   },
   {
    "id": "t08sant06:4",
    "jp": "$d「そ、そうか！　ありがてぇ！\n　これを　トロの町に住む\n　アニーっていう娘に渡してくれ。$k$d",
-   "en": ""
+   "en": "$dY-ya will!? Bless ya! Give this to a girl named Annie. She lives over in the town of Toro.$k$d"
   },
   {
    "id": "t08sant06:5",
    "jp": "$hは　$iを\n受け取った。$k",
-   "en": ""
+   "en": "$h took the $i.$k"
   },
   {
    "id": "t08sant06:6",
    "jp": "「アニーはトロの町に\n　住んでるはずだ。\n　頼んだぞ！$k",
-   "en": ""
+   "en": "Annie oughta be living in the town of Toro. I'm counting on ya!$k"
   },
   {
    "id": "t08sant06:7",
    "jp": "「あんたのおかげで\n　娘とふたりで暮せるように\n　なりました。$k\n「もうなんて感謝すれば\n　よいか…。$k",
-   "en": ""
+   "en": "Thanks to you, my daughter and I can live together, just the two of us.$k\nI don't know how I can ever thank ya enough...$k"
   },
   {
    "id": "t08sant06:8",
    "jp": "「私よ、アニーよ。\n　ここで　父とふたりで\n　暮す事にしたわ。$k\n「ここの洋服も\n　気にいっちゃったしね。\n　どう似合う？$k",
-   "en": ""
+   "en": "It's me, Annie! I've decided to live here with my father, just the two of us.$k\nI've taken a liking to the clothes here, too. So, how do I look?$k"
   }
  ]
 }

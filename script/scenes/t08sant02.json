@@ -4,52 +4,52 @@
   {
    "id": "t08sant02:1",
    "jp": "「ここは水瓶置き場だ。\n　最近、聖なる泉に怪物が\n　出るせいでな。$k\n「水の調達ができんのだ。\n　そして、残りの水も　もうわずか…。\n　このままでは、村は全滅だ。$k",
-   "en": ""
+   "en": "This is where we keep the water jars. Lately there's a monster at the Holy Spring, see.$k\nSo we can't fetch any water, and there's barely a drop left... At this rate, the whole village is done for.$k"
   },
   {
    "id": "t08sant02:2",
    "jp": "「あなたは　伝説のサンタ様ですね。\n　こんなところで　よろしければ\n　ぜひ、泊まっていってください。",
-   "en": ""
+   "en": "You're the legendary Santa-sama, aren't you? It isn't much of a place, but please, do stay the night."
   },
   {
    "id": "t08sant02:3",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t08sant02:4",
    "jp": "$d「ゆっくりしていってください。$k",
-   "en": ""
+   "en": "$dPlease, make yourself at home.$k"
   },
   {
    "id": "t08sant02:5",
    "jp": "$d「そうですね。\n　こんなところでは\n　ゆっくりもできませんね。$k",
-   "en": ""
+   "en": "$dNo, of course. Nobody could get any rest in a place like this.$k"
   },
   {
    "id": "t08sant02:6",
    "jp": "「このカベには　まだまだ\n　洞穴があちこちにあるんだ。$k\n「その洞穴を　この$iで\n　探しているってわけよ。$k\n「どうだい？\n　あんたも一つ　500Ｇで\n　買っていくかい？",
-   "en": ""
+   "en": "There are still hollows hidden all over these walls.$k\nAnd I'm hunting for them with this $i here.$k\nHow about it? Want to buy one for yourself? Just 500 G."
   },
   {
    "id": "t08sant02:7",
    "jp": "$d「ほい。\n　これで　空洞を探しまくると\n　いいよ。$k",
-   "en": ""
+   "en": "$dHere you go. Now get out there and hunt for hollows to your heart's content.$k"
   },
   {
    "id": "t08sant02:8",
    "jp": "$d「ざんねん！！\n　お金がたりないよー。$k",
-   "en": ""
+   "en": "$dToo bad!! You don't have enough money.$k"
   },
   {
    "id": "t08sant02:9",
    "jp": "$d「ざんねん！！\n　空洞探しは楽しいのになぁ。$k",
-   "en": ""
+   "en": "$dToo bad!! And hunting for hollows is such fun, too.$k"
   },
   {
    "id": "t08sant02:10",
    "jp": "「もう水の心配はないよ。\n　これも　伝説のサンタ様の\n　おかげです。$k",
-   "en": ""
+   "en": "We don't have to worry about water anymore. And it's all thanks to you, legendary Santa-sama.$k"
   }
  ]
 }

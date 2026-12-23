@@ -4,352 +4,352 @@
   {
    "id": "t03fura04:1",
    "jp": "「うわーーー！\n　タ、タンスゴンだ！$k\n「って、ウソウソ！\n　タンスゴンは　$pって言う\n　ハンターが倒したって噂だぜ！$k",
-   "en": ""
+   "en": "Waaaah! I-It's the Wardrobeast!$k\nHa, just kiddin'! Word is, a Hunter named $p already took the Wardrobeast down!$k"
   },
   {
    "id": "t03fura04:2",
    "jp": "「どの冷蔵庫にしようかしら。\n　迷うわ～。$k",
-   "en": ""
+   "en": "Which refrigerator should I get? Ohh, I just can't decide.$k"
   },
   {
    "id": "t03fura04:3",
    "jp": "「ここでこうやって\n　ただで寝れるのに　ベッドを\n　買う奴の気がしれないよ。$k\n「あー、気持ちいい。$k",
-   "en": ""
+   "en": "You can sleep right here for free. Who in their right mind would buy a bed?$k\nAaah, this feels good.$k"
   },
   {
    "id": "t03fura04:4",
    "jp": "「ようこそ\n　インテリアショップへ。$k\n「わずかな　ご予算で\n　あなたの　お住まいを\n　美しく　飾れますデス。$k\n「なにか　お買い上げに\n　なられますか？",
-   "en": ""
+   "en": "Welcome to the Interior Shop.$k\nOn even a modest budget, you may furnish your home most beautifully, yes indeed.$k\nWould you care to purchase something, sir?"
   },
   {
    "id": "t03fura04:5",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura04:6",
    "jp": "$d「さようで　ございますか。$k\n",
-   "en": ""
+   "en": "$dVery good, sir.$k\n"
   },
   {
    "id": "t03fura04:7",
    "jp": "$d「おやめに　なりますか。$k\n",
-   "en": ""
+   "en": "$dYou have changed your mind, sir?$k\n"
   },
   {
    "id": "t03fura04:8",
    "jp": "「では　またの　おこしを\n　おまち　もうしあげて\n　おりますデス。$k",
-   "en": ""
+   "en": "Then we shall look forward to your next visit, yes indeed.$k"
   },
   {
    "id": "t03fura04:9",
    "jp": "$d「$Iで\n　よろしゅう　ございますか？",
-   "en": ""
+   "en": "$dThe $I, sir? Will that be all right?"
   },
   {
    "id": "t03fura04:10",
    "jp": "$d「もうしわけございませんが\n　ご予算が　少々\n　足らないようで　ございます。$k\n",
-   "en": ""
+   "en": "$dI am terribly sorry, sir, but your budget appears to be just a touch short.$k\n"
   },
   {
    "id": "t03fura04:11",
    "jp": "$d「ありがとうございます。$k\n",
-   "en": ""
+   "en": "$dThank you very much, sir.$k\n"
   },
   {
    "id": "t03fura04:12",
    "jp": "「では　どこへ\n　お届け　いたしましょう？",
-   "en": ""
+   "en": "Now, where shall we deliver it?"
   },
   {
    "id": "t03fura04:13",
    "jp": "カレン\nタニア",
-   "en": ""
+   "en": "Karen\nTania"
   },
   {
    "id": "t03fura04:14",
    "jp": "$d「$S様に　お届けして\n　よろしゅう　ございますか？\n",
-   "en": ""
+   "en": "$dWe are to deliver it to $S-sama. Is that correct, sir?\n"
   },
   {
    "id": "t03fura04:15",
    "jp": "$d「しょうち　いたしました。$k\n「では　責任を　もって\n　$S様に\n　お届けいたします。$k\n「ほかに　なにか\n　おかいあげに　なられますか？",
-   "en": ""
+   "en": "$dCertainly, sir.$k\nWe shall take full responsibility for delivering it to $S-sama.$k\nWould you care to purchase anything else?"
   },
   {
    "id": "t03fura04:16",
    "jp": "$d「では　ごゆっくりと\n　おえらびください。$k\n",
-   "en": ""
+   "en": "$dThen please take your time choosing, sir.$k\n"
   },
   {
    "id": "t03fura04:17",
    "jp": "カレン",
-   "en": ""
+   "en": "Karen"
   },
   {
    "id": "t03fura04:18",
    "jp": "タニア",
-   "en": ""
+   "en": "Tania"
   },
   {
    "id": "t03fura04:19",
    "jp": "「なんだ、てめえは！\n　あっちいけ！\n　しっしっ！$k",
-   "en": ""
+   "en": "Who the hell are you!? Get lost! Shoo, shoo!$k"
   },
   {
    "id": "t03fura04:20",
    "jp": "ドアには\nカギがかかっているようだ。$k\nノックしてみますか？",
-   "en": ""
+   "en": "The door seems to be locked.$k\nTry knocking?"
   },
   {
    "id": "t03fura04:21",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura04:22",
    "jp": "$d$hは\nドアをノックした。$k",
-   "en": ""
+   "en": "$d$h knocked on the door.$k"
   },
   {
    "id": "t03fura04:23",
    "jp": "だが、何の反応もない。$k",
-   "en": ""
+   "en": "But there was no answer at all.$k"
   },
   {
    "id": "t03fura04:24",
    "jp": "タニア「来てくれたのね！\n　さ、入って！$k",
-   "en": ""
+   "en": "Tania: You came! Here, come on in!$k"
   },
   {
    "id": "t03fura04:25",
    "jp": "タニア「階段のそばに\n　チンピラがいたでしょ？",
-   "en": ""
+   "en": "Tania: There was a punk by the stairs, wasn't there?"
   },
   {
    "id": "t03fura04:26",
    "jp": "いた\nしらない",
-   "en": ""
+   "en": "Yeah\nDidn't notice"
   },
   {
    "id": "t03fura04:27",
    "jp": "$dタニア「パパの命令で\n　あたしのこと　見張ってるの。\n　ヤな感じよね。$k\n",
-   "en": ""
+   "en": "$dTania: Daddy's got him keeping an eye on me. Creepy, right?$k\n"
   },
   {
    "id": "t03fura04:28",
    "jp": "$dタニア「あっそ。\n　ま、どーでもいいわよね、\n　あんなヤツのことは。$k\n",
-   "en": ""
+   "en": "$dTania: Whatever. I mean, who cares about a guy like that.$k\n"
   },
   {
    "id": "t03fura04:29",
    "jp": "タニア「さて、と。\n　ここが　あたしの部屋よ。\n　悪くないでしょ？$k",
-   "en": ""
+   "en": "Tania: Well, then. This is my place. Not bad, huh?$k"
   },
   {
    "id": "t03fura04:30",
    "jp": "タニア「$p・・・・。\n　たしか　そんな名前\n　だったわよね。$k\nタニア「ガッポーネの娘の部屋に\n　遊びに来るような命知らずは・・・・\n　あなたが初めてかも。$k\nタニア「・・・・。\n　ねえ、\n　キスして。",
-   "en": ""
+   "en": "Tania: $p... That was your name, wasn't it?$k\nTania: Visiting the room of Gappone's daughter... You might be the first guy with that much of a death wish.$k\nTania: ... Hey, kiss me."
   },
   {
    "id": "t03fura04:31",
    "jp": "キスする\nキスしない",
-   "en": ""
+   "en": "Kiss her\nDon't kiss her"
   },
   {
    "id": "t03fura04:32",
    "jp": "$dタニア「あァん・・・・。\n　じらす気・・・・？\n　イジワルね・・・・。",
-   "en": ""
+   "en": "$dTania: Aww... Are you teasing me...? You're so mean..."
   },
   {
    "id": "t03fura04:33",
    "jp": "$p「・・・・。$k$d",
-   "en": ""
+   "en": "$p: ...$k$d"
   },
   {
    "id": "t03fura04:34",
    "jp": "タニア「・・・・。$k",
-   "en": ""
+   "en": "Tania: ...$k"
   },
   {
    "id": "t03fura04:35",
    "jp": "タニア「知らないわよ！\n　ガッポーネに殺されても。$k",
-   "en": ""
+   "en": "Tania: Don't blame me if Gappone kills you!$k"
   },
   {
    "id": "t03fura04:36",
    "jp": "タニア「せっかくだから、\n　ゆっくりしていけば？$k\nタニア「泊まっていっても\n　よくってよ♪",
-   "en": ""
+   "en": "Tania: Since you came all this way, why not stay a while?$k\nTania: You can even spend the night, if you like♪"
   },
   {
    "id": "t03fura04:37",
    "jp": "泊まる\nまた今度",
-   "en": ""
+   "en": "Stay the night\nMaybe next time"
   },
   {
    "id": "t03fura04:38",
    "jp": "$dタニア「あっそ。\n　じゃ、帰れば？$k\n",
-   "en": ""
+   "en": "$dTania: Whatever. Go home, then.$k\n"
   },
   {
    "id": "t03fura04:39",
    "jp": "$dタニア「まあ！\n　命知らずなんだからっ！$k",
-   "en": ""
+   "en": "$dTania: Oh, my! You really do have a death wish!$k"
   },
   {
    "id": "t03fura04:40",
    "jp": "タニア「あいかわらず、元気そうね。\n　その顔見ると　なんか\n　楽しくなっちゃう♪$k\n",
-   "en": ""
+   "en": "Tania: Lively as ever, I see. Just looking at that face of yours cheers me up♪$k\n"
   },
   {
    "id": "t03fura04:41",
    "jp": "タニア「あ、そうそう！\n　$Iを\n　ありがとう！$k\n",
-   "en": ""
+   "en": "Tania: Oh, that's right! Thanks for the $I!$k\n"
   },
   {
    "id": "t03fura04:42",
    "jp": "タニア「あなたって\n　面白い趣味してるわね。\n　気にいっちゃった！$k",
-   "en": ""
+   "en": "Tania: You've got some funny taste, you know that? I love it!$k"
   },
   {
    "id": "t03fura04:43",
    "jp": "タニア「でも、あんまり\n　ムダづかいしないでね。\n　気がとがめるから。$k",
-   "en": ""
+   "en": "Tania: But don't go wasting too much money, okay? It makes me feel guilty.$k"
   },
   {
    "id": "t03fura04:44",
    "jp": "タニア「ねえ、\n　$p～！",
-   "en": ""
+   "en": "Tania: Heeey, $p!"
   },
   {
    "id": "t03fura04:45",
    "jp": "なんだい？\n無視する",
-   "en": ""
+   "en": "What is it?\nIgnore her"
   },
   {
    "id": "t03fura04:46",
    "jp": "$dタニア「あァん、\n　もう・・・・！$k",
-   "en": ""
+   "en": "$dTania: Aww, c'mon...!$k"
   },
   {
    "id": "t03fura04:47",
    "jp": "$dタニア「ふふっ。\n　かーわいいっ！$k\nタニア「ねえ、\n　こっち向いて！$k",
-   "en": ""
+   "en": "$dTania: Heehee. You're so cuuute!$k\nTania: Hey, look over here!$k"
   },
   {
    "id": "t03fura04:48",
    "jp": "タニア「ねえ・・・・。\n　このさいだから　あたしたち・・・・\n　結婚してみない？",
-   "en": ""
+   "en": "Tania: Hey... Now that we've come this far, why don't we... try getting married?"
   },
   {
    "id": "t03fura04:49",
    "jp": "しよう！\nまだ早いよ",
-   "en": ""
+   "en": "Let's do it!\nIt's too soon"
   },
   {
    "id": "t03fura04:50",
    "jp": "$dタニア「そう・・・・。\n　そうよね。$k\nタニア「あたしったら・・・・、\n　あなたに夢中ね。$k\nタニア「あなたといると、\n　ガッポーネが父親だってこと\n　つい忘れちゃうの。フフフ。$k\n",
-   "en": ""
+   "en": "$dTania: Oh... Yeah. You're right.$k\nTania: Listen to me... I'm just crazy about you.$k\nTania: When I'm with you, I end up forgetting that Gappone's my father. Heehee.$k\n"
   },
   {
    "id": "t03fura04:51",
    "jp": "$dタニア「ほんと！？\n　じゃぁ、これまでの　あたしたちの\n　愛の思い出を　記録する？",
-   "en": ""
+   "en": "$dTania: Really!? Then shall we save all the memories of our love so far?"
   },
   {
    "id": "t03fura04:52",
    "jp": "する\nやっぱりやめよう",
-   "en": ""
+   "en": "Save them\nOn second thought, no"
   },
   {
    "id": "t03fura04:53",
    "jp": "$dタニア「え・・・・？$k\n$dタニア「そう・・・・。\n　そうよね。$k\nタニア「あたしったら・・・・、\n　あなたに夢中ね。$k\nタニア「あなたといると、\n　ガッポーネが父親だってこと\n　つい忘れちゃうの。フフフ。$k",
-   "en": ""
+   "en": "$dTania: Huh...?$k\n$dTania: Oh... Yeah. You're right.$k\nTania: Listen to me... I'm just crazy about you.$k\nTania: When I'm with you, I end up forgetting that Gappone's my father. Heehee.$k"
   },
   {
    "id": "t03fura04:54",
    "jp": "$dタニア「じゃ、どこに記録する？$k",
-   "en": ""
+   "en": "$dTania: So, where should we save them?$k"
   },
   {
    "id": "t03fura04:55",
    "jp": "$dどのセーブファイルに\nセーブしますか？$k$d",
-   "en": ""
+   "en": "$dWhich save file do you want to save to?$k$d"
   },
   {
    "id": "t03fura04:56",
    "jp": "$dこのセーブファイルで\nよろしいですか？\n",
-   "en": ""
+   "en": "$dIs this save file all right?\n"
   },
   {
    "id": "t03fura04:57",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura04:58",
    "jp": "$dセーブしました$k",
-   "en": ""
+   "en": "$dSaved.$k"
   },
   {
    "id": "t03fura04:59",
    "jp": "タニア「もし、\n　パパがあなたを殺したら、\n　あたしもいっしょに死ぬわ！$k\nタニア「天国でも地獄でも\n　ずっといっしょにいましょ、\n　あ、な、た！$k",
-   "en": ""
+   "en": "Tania: If Daddy ever kills you, I'll die right along with you!$k\nTania: Heaven or hell, let's be together forever, my dar-ling hub-by!$k"
   },
   {
    "id": "t03fura04:60",
    "jp": "こうして$pは\nガッポーネの娘、\nタニアと結婚した。$k\n",
-   "en": ""
+   "en": "And so $p married Gappone's daughter, Tania.$k\n"
   },
   {
    "id": "t03fura04:61",
    "jp": "ガッポーネはやがて\n部下たちの信頼を失い、$k\n娘婿の$pが\nその跡目を継いだ。$k\n",
-   "en": ""
+   "en": "In time, Gappone lost the trust of his men,$k\nand his son-in-law $p took his place.$k\n"
   },
   {
    "id": "t03fura04:62",
    "jp": "フラミンゴ・ヴィルは\nドン・$pのもとで$k\nけっこういい町として\n平和と繁栄を謳歌した。$k",
-   "en": ""
+   "en": "Under Don $p, Flamingo Ville$k\nbecame a pretty nice town, and enjoyed peace and prosperity.$k"
   },
   {
    "id": "t03fura04:63",
    "jp": "ドン・$pは\n妻のタニアと末永く\n幸せに暮らしたという・・・・。$k\n　　　　　　　　　　　　　　（つづく）",
-   "en": ""
+   "en": "Don $p and his wife Tania lived happily ever after, or so they say...$k\n                          (To be continued)"
   },
   {
    "id": "t03fura04:64",
    "jp": "タニア「・・・・。$k$d",
-   "en": ""
+   "en": "Tania: ...$k$d"
   },
   {
    "id": "t03fura04:65",
    "jp": "$p「・・・・。$k",
-   "en": ""
+   "en": "$p: ...$k"
   },
   {
    "id": "t03fura04:66",
    "jp": "セーブを中断します。$k\n",
-   "en": ""
+   "en": "Save canceled.$k\n"
   },
   {
    "id": "t03fura04:100",
    "jp": "主人公の状態",
-   "en": ""
+   "en": "Hero's Status"
   },
   {
    "id": "t03fura04:101",
    "jp": "生存\n麻痺\n死亡",
-   "en": ""
+   "en": "Alive\nNumb\nDead"
   },
   {
    "id": "t03fura04:102",
    "jp": "乱数＝$n$k\n",
-   "en": ""
+   "en": "Random number = $n$k\n"
   },
   {
    "id": "t03fura04:103",
    "jp": "好感度＝$n$k",
-   "en": ""
+   "en": "Affection = $n$k"
   }
  ]
 }

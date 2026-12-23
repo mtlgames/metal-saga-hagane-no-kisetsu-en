@@ -4,82 +4,82 @@
   {
    "id": "t08sant00:1",
    "jp": "「あ、あぶないから\n　押すなって！$k",
-   "en": ""
+   "en": "H-hey, that's dangerous! Quit pushing!$k"
   },
   {
    "id": "t08sant00:2",
    "jp": "「あぶないよーー！\n　死ぬかと思ったよーー。$k",
-   "en": ""
+   "en": "That was way too clooose! I thought I was gonna dieee!$k"
   },
   {
    "id": "t08sant00:3",
    "jp": "「ここはサンタ・ピークという町よ。\n　ここでは　皆、伝説のサンタ様と\n　同じ格好をしているのよ。$k\n「でも、わたしはもっと\n　キラキラしたステキな服が\n　着たいわ。$k",
-   "en": ""
+   "en": "This is the town of Santa Peak. Everybody here dresses just like the legendary Santa-sama.$k\nBut me, I'd rather wear something gorgeous, with a lot more sparkle.$k"
   },
   {
    "id": "t08sant00:4",
    "jp": "「あ！　それステキ！\n　そのキラキラした服を\n　わたしに　くださいっ！",
-   "en": ""
+   "en": "Ah! That's gorgeous! Please, please give me that sparkly outfit!"
   },
   {
    "id": "t08sant00:5",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t08sant00:6",
    "jp": "$d「いいな、ほちいな。\n　その服、ステキだな～。$k",
-   "en": ""
+   "en": "$dNo fair! Me want it, me want it! That outfit's so gorgeous...$k"
   },
   {
    "id": "t08sant00:7",
    "jp": "$d「え、いいの？\n　ありがとう！$k\n「ちょっとまって。\n　すぐ　着替えてくるから。$k",
-   "en": ""
+   "en": "$dHuh, really? Thank you!$k\nWait right there. I'll go change this very minute.$k"
   },
   {
    "id": "t08sant00:8",
    "jp": "「どう、ステキでしょ！$k\n「あ、これはもういらないから\n　あなたにあげるわ。$k$d",
-   "en": ""
+   "en": "Well? Gorgeous, isn't it!$k\nOh, I don't need this anymore, so you can have it.$k$d"
   },
   {
    "id": "t08sant00:9",
    "jp": "$d$hは\n$iを\nもらった。$k",
-   "en": ""
+   "en": "$d$h got the $i.$k"
   },
   {
    "id": "t08sant00:10",
    "jp": "「ここはサンタ・ピークという町よ。\n　それより、どう？\n　わたしの服、ステキでしょ！$k",
-   "en": ""
+   "en": "This is the town of Santa Peak. But never mind that. What do you think? Isn't my outfit gorgeous!$k"
   },
   {
    "id": "t08sant00:11",
    "jp": "「ここの野菜は最高だよ。\n　でも、こう水不足だと\n　せっかくの畑もおしまいだ…。$k",
-   "en": ""
+   "en": "Our vegetables are the best there is. But with the water this short, these fine fields are done for...$k"
   },
   {
    "id": "t08sant00:12",
    "jp": "「ここの野菜は最高だよ。\n　野菜鍋もいいけど、\n　$iが一番だね。$k",
-   "en": ""
+   "en": "Our vegetables are the best there is. Vegetable stew's good, too, but nothing beats $i.$k"
   },
   {
    "id": "t08sant00:13",
    "jp": "\n「特に$iを\n　使えば、強力に\n　さいっこうだよ！$k$d",
-   "en": ""
+   "en": "\nAnd if you make it with $i, it's mighty, mighty deee-licious!$k$d"
   },
   {
    "id": "t08sant00:14",
    "jp": "$iの\nレシピを覚えた。$k",
-   "en": ""
+   "en": "Learned the recipe for $i.$k"
   },
   {
    "id": "t08sant00:15",
    "jp": "「あーん、待ってよー。$k",
-   "en": ""
+   "en": "Waaah, wait for meee!$k"
   },
   {
    "id": "t08sant00:16",
    "jp": "「あーーーーーっ！\n　サ、サンタがやって来た！！\n　伝説のサンタだっ！$k\n「た、大変だ！！\n　みんなに知らせないと！$k",
-   "en": ""
+   "en": "Aaaaaah! S-Santa's here!! It's the legendary Santa!$k\nTh-this is big!! I've gotta tell everybody!$k"
   }
  ]
 }

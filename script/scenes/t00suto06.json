@@ -4,42 +4,42 @@
   {
    "id": "t00suto06:1",
    "jp": "「だっ・・・、誰か！\n　助けに行ってやってくれっ！\n　ごほっ、ごほっ・・・・。$k\n「まだ仲間が・・・・\n　沼に・・・・\n　お客も一緒なんだ・・・・$k",
-   "en": ""
+   "en": "S-somebody! Please, go help them! *cough* *cough*...$k\nMy people are still... in the swamp... There are passengers with them...$k"
   },
   {
    "id": "t00suto06:2",
    "jp": "「汚染沼で\n　ヌマンバにやられたみたい。\n　かわいそうに・・・・。",
-   "en": ""
+   "en": "Looks like Swamba got him, out in the Polluted Swamp. Poor man..."
   },
   {
    "id": "t00suto06:3",
    "jp": "汚染沼？\nヌマンバ？",
-   "en": ""
+   "en": "Polluted Swamp?\nSwamba?"
   },
   {
    "id": "t00suto06:4",
    "jp": "$d「あんた、まさか、\n　助けに行く気？$k\n「やめときなさいよ！\n　もう人が死ぬのは　たくさん！$k",
-   "en": ""
+   "en": "$dDon't tell me you're thinking of going out there to help?$k\nDon't you do it! I've had my fill of people dying!$k"
   },
   {
    "id": "t00suto06:5",
    "jp": "$d「モンスターのことが\n　知りたいなら、\n　ハンターオフィスに行けば？$k\n「金とか名声とかに　目のくらんだ\n　ハンターたちが、もう何人も\n　あの怪物にやられてるわ。$k\n「あんたは　そんな\n　バカな連中とは\n　ちがう気がするけど。$k",
-   "en": ""
+   "en": "$dIf you want to know about monsters, why don't you try the Hunter's Office?$k\nThat beast has already killed I don't know how many Hunters, all blinded by money and fame.$k\nYou don't strike me as one of those fools, though.$k"
   },
   {
    "id": "t00suto06:6",
    "jp": "返事がない。$k\nどうやら、\n生きてはいないようだ。$k",
-   "en": ""
+   "en": "There's no answer.$k\nIt seems he's no longer alive.$k"
   },
   {
    "id": "t00suto06:7",
    "jp": "「ええっ！？\n　ヌマンバをやっつけたの！？\n　あんたが・・・・！？$k\n「なんだか\n　ウソくさい話だけど\n　もしそれが本当なら・・・・$k\n「これでこの人も\n　浮かばれるってものよね。$k\n「さっさと　賞金もらいに\n　行きなさいよ。$k\n「この人の亡骸は\n　わたしが葬っておくから。$k",
-   "en": ""
+   "en": "Whaaat!? You beat Swamba!? You did...!?$k\nSounds like a tall tale to me, but if it's true...$k\nThen this man can finally rest in peace.$k\nGo on, hurry up and get your bounty.$k\nI'll see that he gets a proper burial.$k"
   },
   {
    "id": "t00suto06:8",
    "jp": "「ゲシィだかベシィだかって\n　ハンターが、カタキを討って\n　くれたらしいわよ・・・・。$k\n「化けて出たりせずに、\n　きっちり\n　成仏してちょうだいね。$k",
-   "en": ""
+   "en": "Some Hunter called Gessie or Bessie or something avenged you, I hear...$k\nSo no coming back to haunt us. You go and rest in peace like you're supposed to, all right?$k"
   }
  ]
 }

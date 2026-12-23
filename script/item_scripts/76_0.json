@@ -4,27 +4,27 @@
   {
    "id": "item/76_0:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/76_0:1",
    "jp": "伝説のプレゼントを",
-   "en": ""
+   "en": "took the Legendary Present"
   },
   {
    "id": "item/76_0:2",
    "jp": "あけてみた。",
-   "en": ""
+   "en": "and opened it up."
   },
   {
    "id": "item/76_0:4",
    "jp": "しかし、なかは",
-   "en": ""
+   "en": "But inside,"
   },
   {
    "id": "item/76_0:5",
    "jp": "からっぽだった。",
-   "en": ""
+   "en": "it was empty."
   }
  ]
 }

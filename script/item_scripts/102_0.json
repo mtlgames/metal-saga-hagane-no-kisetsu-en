@@ -4,12 +4,12 @@
   {
    "id": "item/102_0:0",
    "jp": "戦車に乗らないと",
-   "en": ""
+   "en": "You have to be in a tank"
   },
   {
    "id": "item/102_0:1",
    "jp": "使用できません。",
-   "en": ""
+   "en": "to use that."
   }
  ]
 }

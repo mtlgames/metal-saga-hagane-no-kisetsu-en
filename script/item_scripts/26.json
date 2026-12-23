@@ -4,17 +4,17 @@
   {
    "id": "item/26:1",
    "jp": "#TRG_NAMEに",
-   "en": ""
+   "en": "For #TRG_NAME,"
   },
   {
    "id": "item/26:2",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/26:5",
    "jp": "さん状態から回復した。",
-   "en": ""
+   "en": "Recovered from the acid."
   }
  ]
 }

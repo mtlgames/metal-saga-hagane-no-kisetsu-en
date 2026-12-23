@@ -4,22 +4,22 @@
   {
    "id": "skill/20_1:1",
    "jp": "修理成功！",
-   "en": ""
+   "en": "Repair successful!"
   },
   {
    "id": "skill/20_1:4",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "skill/20_1:5",
    "jp": "ダメージが#TRG_NUM回復した。",
-   "en": ""
+   "en": "had #TRG_NUM damage repaired."
   },
   {
    "id": "skill/20_1:6",
    "jp": "状態が#TEMPになった。",
-   "en": ""
+   "en": "Condition is now #TEMP."
   }
  ]
 }

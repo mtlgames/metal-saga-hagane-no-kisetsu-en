@@ -4,62 +4,62 @@
   {
    "id": "d05biru04:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d05biru04:2",
    "jp": "何階に行きますか？",
-   "en": ""
+   "en": "Which floor?"
   },
   {
    "id": "d05biru04:3",
    "jp": "Ｂ１\n１Ｆ\n２Ｆ\n３Ｆ\n４Ｆ\nやめる",
-   "en": ""
+   "en": "B1\n1F\n2F\n3F\n4F\nCancel"
   },
   {
    "id": "d05biru04:4",
    "jp": "４Ｆ\n５Ｆ\n６Ｆ\nやめる",
-   "en": ""
+   "en": "4F\n5F\n6F\nCancel"
   },
   {
    "id": "d05biru04:5",
    "jp": "「シンニュウシャ　ハッケン！$k\n　シンニュウシャニ\n　ケイコク　スル！$k\n「タダチニ　タイキョ　セヨ！$k\n　サモナクバ　キョウセイテキニ\n　ハイジョ　スル！",
-   "en": ""
+   "en": "INTRUDER DETECTED!$k\nWARNING TO INTRUDER!$k\nLEAVE AT ONCE!$k\nOTHERWISE YOU WILL BE REMOVED BY FORCE!"
   },
   {
    "id": "d05biru04:6",
    "jp": "もどる\n進む",
-   "en": ""
+   "en": "Go back\nGo on"
   },
   {
    "id": "d05biru04:7",
    "jp": "ジェシィ「こいつが　うわさの\n　安全神話って　化け物か・・・・。$k\nジェシィ「オレたちを\n　ハイジョできるか　どーか、\n　試してみやがれ！$k",
-   "en": ""
+   "en": "Jesse: So this is that Safety Myth monster everybody's talkin' about...$k\nJesse: Remove us, huh? Let's see ya try it, ya rust bucket!$k"
   },
   {
    "id": "d05biru04:8",
    "jp": "ジェシィ「ふぅう・・・・。\n　なんとか　なるもんだ。",
-   "en": ""
+   "en": "Jesse: Phewww... Whaddaya know, we pulled it off."
   },
   {
    "id": "d05biru04:9",
    "jp": "ジェシィ「へっ。\n　楽勝だぜ。",
-   "en": ""
+   "en": "Jesse: Heh. Piece of cake."
   },
   {
    "id": "d05biru04:10",
    "jp": "ジェシィ「へっ、ざまぁ見ろ！\n　てめえが　ハイジョされるとは、\n　思ってなかったか、安全神話め！",
-   "en": ""
+   "en": "Jesse: Heh, serves ya right! Never figured you'd be the one gettin' removed, did ya, Safety Myth!"
   },
   {
    "id": "d05biru04:11",
    "jp": "$k$dジェシィ「腕を上げたな、$p！\n　なかなか　いいチームに\n　なってきたじゃねーか。ふふふ。$k",
-   "en": ""
+   "en": "$k$dJesse: You're gettin' good, $p! We're shapin' up to be one hell of a team, ain't we? Heh heh heh.$k"
   },
   {
    "id": "d05biru04:12",
    "jp": "ジェシィ「$p・・・・。$k\nジェシィ「無茶しやがって・・・・。$k\n　おまえには　まだちょいと\n　荷が重かったか・・・・。$k",
-   "en": ""
+   "en": "Jesse: $p...$k\nJesse: Ya crazy kid, pushin' yourself like that...$k\nGuess this one was still a little too much for ya...$k"
   }
  ]
 }

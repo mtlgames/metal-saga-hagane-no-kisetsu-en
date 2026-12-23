@@ -4,507 +4,507 @@
   {
    "id": "h02raku00:1",
    "jp": "ユウヤケ「あ！　犬だ！\n　こいつも流れ着いたのかな！？$k\nユウヤケ「え・・・・？\n　この犬、お兄ちゃんの犬なのっ？$k\nユウヤケ「とにかく、\n　ヤシノキのおじさんの家に運んで\n　休ませてやろうよ！",
-   "en": ""
+   "en": "Sunset: Hey! A dog! I wonder if he washed up here too!$k\nSunset: Huh...? He's your dog, mister?$k\nSunset: Anyway, let's carry him to Mr. Palmtree's house and let him rest!"
   },
   {
    "id": "h02raku00:2",
    "jp": "そうしよう\nあとで",
-   "en": ""
+   "en": "Let's do that\nLater"
   },
   {
    "id": "h02raku00:3",
    "jp": "$dユウヤケ「・・・・。\n　まあ、いいけど・・・・。\n　かわいそうじゃないの～？$k",
-   "en": ""
+   "en": "$dSunset: ... Well, okay, I guess... But don't you feel sorry for him?$k"
   },
   {
    "id": "h02raku00:4",
    "jp": "$dユウヤケ「おいらが運んでいい？\n　犬って　かわいいね！$k",
-   "en": ""
+   "en": "$dSunset: Can I carry him? Dogs are so cute!$k"
   },
   {
    "id": "h02raku00:5",
    "jp": "ユウヤケ「あ、ここにも誰か\n　流れ着いてる！$k\nユウヤケ「え・・・・？\n　お兄ちゃんの仲間なのっ？$k\nユウヤケ「とにかく、\n　ヤシノキのおじさんの家に運んで\n　休ませてあげようよ！",
-   "en": ""
+   "en": "Sunset: Hey, somebody else washed up here too!$k\nSunset: Huh...? This is a friend of yours, mister?$k\nSunset: Anyway, let's carry 'em to Mr. Palmtree's house and let 'em rest!"
   },
   {
    "id": "h02raku00:6",
    "jp": "$dユウヤケ「んじゃ、おいらも\n　運ぶの　手伝ってあげるよ！$k",
-   "en": ""
+   "en": "$dSunset: Okay, I'll help you carry 'em!$k"
   },
   {
    "id": "h02raku00:7",
    "jp": "「いや～、ここはホントに\n　楽園ですじゃ♪$k\n「欲を言えば、これでもうチョイと\n　涼しけりゃ、楽園どころか\n　極楽なんじゃが。$k\n「何か、いつでもどこでも\n　チョイと涼しくしてくれる機械とか、\n　ないもんですかな～？",
-   "en": ""
+   "en": "Ahhh, this place really is paradise, I tell ya♪$k\nThough if I'm allowed to be greedy, make it just a touch cooler and it'd be better than paradise. It'd be heaven!$k\nYou wouldn't happen to know of some machine that'll cool a fella down a bit, any time, any place, eh?"
   },
   {
    "id": "h02raku00:8",
    "jp": "あるよ\nないない",
-   "en": ""
+   "en": "I've got one\nNo such thing"
   },
   {
    "id": "h02raku00:9",
    "jp": "$d「そうか～。\n　まぁ、そんな便利なものが\n　あるわけないですの～。$k",
-   "en": ""
+   "en": "$dI see... Well, no. I don't suppose anything that handy could exist.$k"
   },
   {
    "id": "h02raku00:10",
    "jp": "$d「ぬぁにっ！？\n　そんな機械を持っておらっしゃる！？\n　ぜひ、わしにゆずってくだされ！",
-   "en": ""
+   "en": "$dWhaaat!? You've got a machine like that!? Oh, please, you've gotta let me have it!"
   },
   {
    "id": "h02raku00:11",
    "jp": "機械をあげる\nまた今度",
-   "en": ""
+   "en": "Give him the machine\nMaybe next time"
   },
   {
    "id": "h02raku00:12",
    "jp": "$d「ほほ～う・・・・。\n　なんとも、\n　感じワルい若者じゃのう！$k",
-   "en": ""
+   "en": "$dOh ho hooo... What a thoroughly nasty young man you are!$k"
   },
   {
    "id": "h02raku00:13",
    "jp": "$dおじいさんに何かあげますか？",
-   "en": ""
+   "en": "$dGive something to the old man?"
   },
   {
    "id": "h02raku00:14",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h02raku00:15",
    "jp": "$d「年寄りをからかう気かの？\n　死んだら\n　化けて出てやりますぞい！$k",
-   "en": ""
+   "en": "$dMaking fun of the elderly, are we? When I die, I'll come back and haunt you!$k"
   },
   {
    "id": "h02raku00:16",
    "jp": "$d「おお！\n　これがその・・・・？\n　どれどれ・・・・$k\n「うわはぅう～！\n　こりゃええ！\n　ヒッジョーに　スズシ～ッ！$k\n「では、わしからも、\n　とっておきの宝物を\n　あんさんにあげよう！$k\n「ほれ！\n　受けとってくだされ！$k$d",
-   "en": ""
+   "en": "$dOh! So this is the...? Let me see, let me see...$k\nWa-hooooo! Now that is the stuff! It is EXTREEEMELY cool!$k\nWell then, allow me to give you my most prized treasure!$k\nHere! Please, take it!$k$d"
   },
   {
    "id": "h02raku00:17",
    "jp": "$hは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "$h got the $i!$k"
   },
   {
    "id": "h02raku00:18",
    "jp": "「いや～、極楽、極楽！\n　やっぱ人間、\n　長生きした者の勝ちですじゃ！$k",
-   "en": ""
+   "en": "Ahhh, heaven, heaven! When all is said and done, those who live longest win!$k"
   },
   {
    "id": "h02raku00:19",
    "jp": "ユウヤケ「砂浜には\n　いろんなものが\n　打ち上げられるんだ。$k\nユウヤケ「あ、そっか。\n　お兄ちゃんも　コーリーも\n　そうだったもんね！　ははは！$k",
-   "en": ""
+   "en": "Sunset: All kinds of stuff washes up on the beach.$k\nSunset: Oh, right. You did too, mister, and so did Cowrie! Ha ha ha!$k"
   },
   {
    "id": "h02raku00:20",
    "jp": "ユウヤケ「その船は\n　ザショーしちゃったんだって。\n　ヤシノキのおじさんが言ってた。$k\nユウヤケ「ちゃんと修理すれば\n　まだ動きそうだけど～・・・・。$k",
-   "en": ""
+   "en": "Sunset: That ship did a \"run aground.\" That's what Mr. Palmtree says.$k\nSunset: I bet it'd still go if somebody fixed it up right, though...$k"
   },
   {
    "id": "h02raku00:21",
    "jp": "ユウヤケ「$iを\n　さがしてるの？",
-   "en": ""
+   "en": "Sunset: You looking for the $i?"
   },
   {
    "id": "h02raku00:22",
    "jp": "そうだよ\nちがうよ",
-   "en": ""
+   "en": "Yeah\nNope"
   },
   {
    "id": "h02raku00:23",
    "jp": "$dユウヤケ「なかなか\n　みつからないね・・・・$k\nユウヤケ「今日はもう寝て\n　また明日　調べにこようよ！$k",
-   "en": ""
+   "en": "$dSunset: We just can't find it, huh...$k\nSunset: Let's go to bed and come look again tomorrow!$k"
   },
   {
    "id": "h02raku00:24",
    "jp": "$dユウヤケ「な～んだ、\n　ちがうのか。$k",
-   "en": ""
+   "en": "$dSunset: Oh. You're not? Aw, shucks.$k"
   },
   {
    "id": "h02raku00:25",
    "jp": "このあたりで座礁したらしい。\n船底は砂に埋もれはじめている。$k\nかなり傷んではいるが、\n修理すれば乗れそうだ。$k",
-   "en": ""
+   "en": "It seems the ship ran aground around here. Its hull is starting to sink into the sand.$k\nIt's pretty battered, but it could probably sail again with some repairs.$k"
   },
   {
    "id": "h02raku00:26",
    "jp": "ユウヤケ「あ！\n　コーリーだ！$k",
-   "en": ""
+   "en": "Sunset: Hey! It's Cowrie!$k"
   },
   {
    "id": "h02raku00:27",
    "jp": "ユウヤケ「コーリー！\n　きょうは　何をして\n　遊んでるの？$k\n",
-   "en": ""
+   "en": "Sunset: Cowrie! What're you playing today?$k\n"
   },
   {
    "id": "h02raku00:28",
    "jp": "ユウヤケ「お兄ちゃんも\n　こっちにおいでよ！$k\nユウヤケ「コーリーも\n　お兄ちゃんと同じように\n　ここに流れ着いたんだよ！$k",
-   "en": ""
+   "en": "Sunset: You come over here too, mister!$k\nSunset: Cowrie washed up here, just like you did!$k"
   },
   {
    "id": "h02raku00:29",
    "jp": "コーリー「こんにちは！\n　きょうも\n　とってもいい　お天気ね！$k\nコーリー「はじめまして！\n　あなたは\n　ユウヤケのお友だちなの？",
-   "en": ""
+   "en": "Cowrie: Hello! What lovely weather we're having again today!$k\nCowrie: Nice to meet you! Are you Sunset's friend?"
   },
   {
    "id": "h02raku00:30",
    "jp": "！！！\n？？？",
-   "en": ""
+   "en": "!!!\n???"
   },
   {
    "id": "h02raku00:31",
    "jp": "$d$pは、驚きのあまり\nしばらく声を出せずにいた。$k\n目の前で　ユウヤケという少年と\n無邪気にたわむれているのは、\nどう見ても、イングリッドその人だ。$k\nだがイングリッドの顔には\n幸せそうな微笑みがあふれ、\n何のかげりも見えない・・・・$k$d",
-   "en": ""
+   "en": "$d$p was so shocked that for a while he couldn't make a sound.$k\nThe woman romping so innocently with the boy named Sunset... No matter how he looked at her, it was Ingrid herself.$k\nBut Ingrid's face was bright with happy smiles, without a hint of a shadow...$k$d"
   },
   {
    "id": "h02raku00:32",
    "jp": "コーリー「あはは！\n　ユウヤケの友だちったら・・・・、\n　変な友だち！$k",
-   "en": ""
+   "en": "Cowrie: Ahaha! Oh, Sunset, your friend is... such a funny friend!$k"
   },
   {
    "id": "h02raku00:33",
    "jp": "ユウヤケ「コーリーってさ、\n　世の中のこと、\n　何にも知らないんだよ！$k\nユウヤケ「もう大人なのに！\n　ヘンなの！\n　ははは！$k",
-   "en": ""
+   "en": "Sunset: Y'know, Cowrie doesn't know anything about the world!$k\nSunset: And she's a grown-up! She's so weird! Ha ha ha!$k"
   },
   {
    "id": "h02raku00:34",
    "jp": "コーリー「きょうは\n　いいお天気だから・・・・、\n　お魚を釣って食べよっかな～。$k",
-   "en": ""
+   "en": "Cowrie: The weather's so nice today... Maybe I'll catch some fish and eat them!$k"
   },
   {
    "id": "h02raku00:35",
    "jp": "コーリー「こんにちは！\n　きょうはね、\n　勇気を出して・・・・$k\nコーリー「泳いでみようかと\n　思ってるの！\n　フフフ。$k\nコーリー「ユウヤケが\n　泳ぎかたを\n　教えてくれるんだって！$k",
-   "en": ""
+   "en": "Cowrie: Hello! Today, I'm going to be brave...$k\nCowrie: ...and try swimming! Heehee.$k\nCowrie: Sunset says he'll teach me how!$k"
   },
   {
    "id": "h02raku00:36",
    "jp": "サージ「ちょっと待ってよ！\n　ねえ！$k\nサージ「今の女の人、\n　イングリッドさんじゃないの！？",
-   "en": ""
+   "en": "Surge: Whoa, wait a sec! Hey!$k\nSurge: That woman just now... Wasn't that Ingrid-san!?"
   },
   {
    "id": "h02raku00:37",
    "jp": "そうだよ\nちがう",
-   "en": ""
+   "en": "That's right\nNo"
   },
   {
    "id": "h02raku00:38",
    "jp": "$dサージ「やっぱり！$k\nサージ「・・・・って、でも・・・・、\n　じゃあなんで、あんな・・・・？？？$k",
-   "en": ""
+   "en": "$dSurge: I knew it!$k\nSurge: ...Wait, but... then why's she acting so...???$k"
   },
   {
    "id": "h02raku00:39",
    "jp": "$dサージ「うそだ～！\n　あんなに　似てるのに？",
-   "en": ""
+   "en": "$dSurge: No waaay! But she looks just like her!"
   },
   {
    "id": "h02raku00:40",
    "jp": "ちがうったら！\nじつは本人",
-   "en": ""
+   "en": "I said no!\nActually, it's her"
   },
   {
    "id": "h02raku00:41",
    "jp": "$dサージ「お・・・・、\n　怒らなくたって\n　いいじゃないかぁ～。$k",
-   "en": ""
+   "en": "$dSurge: Y-you don't hafta get mad about it...$k"
   },
   {
    "id": "h02raku00:42",
    "jp": "$dサージ「やっぱり！$k\nサージ「でも、なんで\n　$p・・・・、\n　ちがうなんて言ったの？$k",
-   "en": ""
+   "en": "$dSurge: I knew it!$k\nSurge: But then how come you told me no, $p...?$k"
   },
   {
    "id": "h02raku00:43",
    "jp": "$d$pは、イングリッドが\n記憶をなくし、ここで幸せに\n暮らしていることを話した。$k$d",
-   "en": ""
+   "en": "$d$p explained that Ingrid had lost her memory and was living happily here.$k$d"
   },
   {
    "id": "h02raku00:44",
    "jp": "サージ「・・・・。\n　そっか・・・・。$k\nサージ「つまり$pは、\n　イングリッドさんをこのまま\n　そっとしておいてあげたいんだね。$k\nサージ「たしかに・・・・\n　さっきのイングリッドさん、\n　すっごく幸せそうだったなぁ。$k\nサージ「ようし！\n　おいら、\n　$pに賛成するよ！$k\nサージ「でも・・・・、\n　ノアシードの行方だけは\n　何とかして　たしかめなきゃね・・・・$k",
-   "en": ""
+   "en": "Surge: ... Oh. Okay...$k\nSurge: So you wanna leave Ingrid-san in peace, just like she is. Right, $p?$k\nSurge: Yeah... She did look super happy just now.$k\nSurge: All right! I'm with you, $p!$k\nSurge: But... we've still gotta find out what happened to the Noah Seed somehow...$k"
   },
   {
    "id": "h02raku00:45",
    "jp": "メグ「ちょっと、$p！\n　待って！$k\nメグ「今の女の人・・・・、\n　イングリッドに\n　そっくりだったけど・・・・？？？",
-   "en": ""
+   "en": "Meg: Hey, $p! Wait up!$k\nMeg: That woman just now... She looked exactly like Ingrid, but...???"
   },
   {
    "id": "h02raku00:46",
    "jp": "メグ「そうだよ・・・・って・・・・。\n　$p！？\n　それ、どーゆーこと？？？$k",
-   "en": ""
+   "en": "Meg: What do you mean, \"that's right\"...? $p!? What's going on here???$k"
   },
   {
    "id": "h02raku00:47",
    "jp": "$dメグ「うっそ～。\n　あれは\n　どう見ても・・・・$k",
-   "en": ""
+   "en": "$dMeg: No waaay. I mean, any way you look at it, that's...$k"
   },
   {
    "id": "h02raku00:48",
    "jp": "$dメグ「何よ～。\n　怒らなくたって\n　いいじゃな～い。$k",
-   "en": ""
+   "en": "$dMeg: Geez! You don't have to get all mad about iiit.$k"
   },
   {
    "id": "h02raku00:49",
    "jp": "$dメグ「やっぱり～！$k\nメグ「じゃ、なんで\n　ちがうなんて言うの～？\n　$p・・・・？$k",
-   "en": ""
+   "en": "$dMeg: I knew iiit!$k\nMeg: Then why'd you tell me no? $p...?$k"
   },
   {
    "id": "h02raku00:50",
    "jp": "メグ「そーなんだ・・・・。\n　そっか。\n　それで　あんなに・・・・。$k\nメグ「あのひとのこと・・・・、\n　このまま\n　そっとしておいてあげたいのね？$k\nメグ「キミってけっこう\n　やさしいんだね～、\n　$p。$k\nメグ「ちょっと、びっくり。\n　ウフフ。$k\nメグ「わたしはいいよ！\n　それで！$k\nメグ「でもさ・・・・、\n　ノアシードは\n　どうするの？$k",
-   "en": ""
+   "en": "Meg: Sooo that's it... I see. That's why she was so...$k\nMeg: You want to leave her in peace, just the way she is, don't you?$k\nMeg: You're actually pretty sweet, you know that, $p?$k\nMeg: Kinda surprised me there. Teehee.$k\nMeg: It's okay with me! Let's do that!$k\nMeg: But, um... what about the Noah Seed?$k"
   },
   {
    "id": "h02raku00:51",
    "jp": "マリオン「$p！\n　今の女・・・・\n　イングリッドじゃないのか！？",
-   "en": ""
+   "en": "Marion: $p! That woman... Wasn't that Ingrid!?"
   },
   {
    "id": "h02raku00:52",
    "jp": "$dマリオン「・・・・。\n　いったい・・・・、\n　どういうことなんだ？？？$k",
-   "en": ""
+   "en": "$dMarion: ... What the hell is going on here???$k"
   },
   {
    "id": "h02raku00:53",
    "jp": "$dマリオン「・・・・。\n　$p？\n　あれはどう見ても・・・・$k",
-   "en": ""
+   "en": "$dMarion: ... $p? Any way you look at it, that was...$k"
   },
   {
    "id": "h02raku00:54",
    "jp": "$dマリオン「・・・・。\n　ずいぶん感情的になってるね。\n　どういうことなんだい？$k",
-   "en": ""
+   "en": "$dMarion: ... You're getting awfully emotional. What's this about?$k"
   },
   {
    "id": "h02raku00:55",
    "jp": "$dマリオン「そうか。$k\nマリオン「何か\n　事情がありそうだね・・・・。$k",
-   "en": ""
+   "en": "$dMarion: I see.$k\nMarion: Sounds like there's a story there...$k"
   },
   {
    "id": "h02raku00:56",
    "jp": "マリオン「なるほど。\n　そういうことか。$k\nマリオン「イングリッドを、\n　このまま\n　そっとしておいてやりたいと・・・・$k\nマリオン「気持ちはわかるよ。\n　あんな笑顔を\n　見せられちゃうとな。$k\nマリオン「$pの\n　思うとおりにしなよ。\n　あたしはそれでＯＫさ。$k\nマリオン「ただし、\n　ノアシードをどうするか\n　考えないとね。$k",
-   "en": ""
+   "en": "Marion: Right. So that's how it is.$k\nMarion: You want to leave Ingrid in peace, just as she is...$k\nMarion: I get it. Hard not to, after a smile like that.$k\nMarion: Do what you think is right, $p. That's good enough for me.$k\nMarion: But we do have to figure out what to do about the Noah Seed.$k"
   },
   {
    "id": "h02raku00:57",
    "jp": "レオーニ「ちょっと待った～！\n　待ってくれっ！$k\nレオーニ「オレには　今の女、\n　イングリッドそっくりに\n　見えたんだが・・・・？？？",
-   "en": ""
+   "en": "Leoni: Hold it right theeere! Hold everything!$k\nLeoni: That woman just now... Looked to me like the spittin' image of Ingrid...???"
   },
   {
    "id": "h02raku00:58",
    "jp": "$dレオーニ「そうだよ・・・って、\n　$p！\n　何がどうなってんだ～！？$k",
-   "en": ""
+   "en": "$dLeoni: Whaddaya mean, \"that's right\"!? $p! What in the hell is goin' on!?$k"
   },
   {
    "id": "h02raku00:59",
    "jp": "$dレオーニ「おいおい、\n　マジで言ってんのか、\n　それ・・・・$k",
-   "en": ""
+   "en": "$dLeoni: Hey, hey, you serious about that...?$k"
   },
   {
    "id": "h02raku00:60",
    "jp": "$dレオーニ「なんだぁ？\n　急にどうした？\n　何　怒ってんだ？$k",
-   "en": ""
+   "en": "$dLeoni: Huh? What's got into you all of a sudden? What're ya mad about?$k"
   },
   {
    "id": "h02raku00:61",
    "jp": "$dレオーニ「だよな～。\n　でなきゃ、オレの目が\n　どーかしてるってことになる。$k\nレオーニ「けど$p、\n　なんで\n　ちがうなんて言ったんだ？$k",
-   "en": ""
+   "en": "$dLeoni: Thought so. Otherwise there'd be somethin' wrong with my eyes.$k\nLeoni: But why'd ya tell me no, $p?$k"
   },
   {
    "id": "h02raku00:62",
    "jp": "レオーニ「なるほど。\n　そういうことか。$k\nレオーニ「つまりイングリッドを\n　このまま\n　そっとしておいてやりたいわけか。$k\nレオーニ「ちきしょーめ！\n　泣かせやがるぜ！$k\nレオーニ「そうだな。\n　それがいい！$k\nレオーニ「だけど・・・・、\n　ノアシードはどうする？$k",
-   "en": ""
+   "en": "Leoni: Got it. So that's the story.$k\nLeoni: You wanna leave Ingrid in peace, just the way she is.$k\nLeoni: Aw, dammit! You're gonna make a grown man cry!$k\nLeoni: Yeah. That's the way to go!$k\nLeoni: But... what do we do about the Noah Seed?$k"
   },
   {
    "id": "h02raku00:63",
    "jp": "ユウヤケ「ホントに\n　泳いでみる気～？$k$d",
-   "en": ""
+   "en": "Sunset: You're really gonna try swimming?$k$d"
   },
   {
    "id": "h02raku00:64",
    "jp": "コーリー「うん！\n　泳ぎかた、\n　教えてくれるんでしょ？$k$d",
-   "en": ""
+   "en": "Cowrie: Yes! You'll teach me how, won't you?$k$d"
   },
   {
    "id": "h02raku00:65",
    "jp": "ユウヤケ「しょうがないなあ、もう！\n　じゃあ、ちょっと深いところに\n　行くよ～。$k$d",
-   "en": ""
+   "en": "Sunset: Oh, all right, jeez! Then let's go out where it's a little deeper.$k$d"
   },
   {
    "id": "h02raku00:66",
    "jp": "コーリー「きゃあ～っ！$k$d",
-   "en": ""
+   "en": "Cowrie: Eeeek!$k$d"
   },
   {
    "id": "h02raku00:67",
    "jp": "ユウヤケ「どしたの！\n　コーリー！？$k$d",
-   "en": ""
+   "en": "Sunset: What's wrong!? Cowrie!?$k$d"
   },
   {
    "id": "h02raku00:68",
    "jp": "コーリー「何これ？\n　何これ？\n　何これ？$k$d",
-   "en": ""
+   "en": "Cowrie: What is this? What is this? What is this?$k$d"
   },
   {
    "id": "h02raku00:69",
    "jp": "ユウヤケ「それ、ナマコだよ！\n　コーリーったら、ははは！\n　何にも知らないんだから！$k$d",
-   "en": ""
+   "en": "Sunset: That's a sea cucumber! Jeez, Cowrie! Ha ha ha! You don't know anything!$k$d"
   },
   {
    "id": "h02raku00:70",
    "jp": "コーリー「刺したり\n　噛んだりしないの？？？\n　ナマコって？$k$d",
-   "en": ""
+   "en": "Cowrie: And they don't sting or bite??? These sea cucumbers?$k$d"
   },
   {
    "id": "h02raku00:71",
    "jp": "ヤシノキ「その岩礁のあたりを\n　調べてみるといい。$k\nヤシノキ「ただし、\n　何度も何度も、\n　しつこく、な。$k\nヤシノキ「わしが埋めたんじゃ。\n　二度と見つける気にならんくらい\n　深く、な。$k\nヤシノキ「だから\n　すぐには見つからんだろうよ。$k",
-   "en": ""
+   "en": "Palmtree: Try searching around that reef there.$k\nPalmtree: But you'll have to go over it again and again, stubborn as a mule.$k\nPalmtree: I'm the one who buried it, see. So deep I'd never feel like finding it again.$k\nPalmtree: So don't expect it to turn up right away.$k"
   },
   {
    "id": "h02raku00:72",
    "jp": "船に$iを\n取り付けますか？",
-   "en": ""
+   "en": "Attach the $i to the ship?"
   },
   {
    "id": "h02raku00:73",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h02raku00:74",
    "jp": "$d何をどうすればいいのか、\nよくわからない・・・・。$k\n船についての\n専門的な知識がないと、\n取り付けられそうにない。$k",
-   "en": ""
+   "en": "$dIt's hard to tell what needs to be done...$k\nWithout expert knowledge of ships, there seems to be no way to attach it.$k"
   },
   {
    "id": "h02raku00:75",
    "jp": "ヤシノキ「おお！\n　まさしくこの$i！\n　なつかしいのう・・・・。$k\nヤシノキ「どれ。\n　貸してみさない。\n　わしが取り付けてやろう。$k",
-   "en": ""
+   "en": "Palmtree: Ohh! This is it, the very same $i! That takes me back...$k\nPalmtree: Here, let me see it. I'll put it on for you.$k"
   },
   {
    "id": "h02raku00:76",
    "jp": "ヤシノキ「これであの船は\n　動くはずだ。\n　試してみるといい。$k",
-   "en": ""
+   "en": "Palmtree: That ought to get the ship moving. Go on and try it out.$k"
   },
   {
    "id": "h02raku00:77",
    "jp": "$pは\n$iを　手に入れた！$k",
-   "en": ""
+   "en": "$p got the $i!$k"
   },
   {
    "id": "h02raku00:78",
    "jp": "出航しますか？",
-   "en": ""
+   "en": "Set sail?"
   },
   {
    "id": "h02raku00:79",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h02raku00:80",
    "jp": "$dヤシノキ「いいから、下りずに\n　船を動かしてみろ！\n　そうそう！　そんな感じだ！$k",
-   "en": ""
+   "en": "$dPalmtree: Never mind that, stay aboard and get her moving! That's it! Just like that!$k"
   },
   {
    "id": "h02raku00:81",
    "jp": "ヤシノキ「おおお！\n　動いた動いた！\n　はっはっは！$k\nヤシノキ「わしの腕も\n　まだまだ\n　捨てたもんじゃないな！$k",
-   "en": ""
+   "en": "Palmtree: Ohhh! She's moving, she's moving! Ha ha ha!$k\nPalmtree: Looks like I've still got the touch!$k"
   },
   {
    "id": "h02raku00:82",
    "jp": "コーリー「待って！$k\nコーリー「これを！\n　あなたに！$k",
-   "en": ""
+   "en": "Cowrie: Wait!$k\nCowrie: This! It's for you!$k"
   },
   {
    "id": "h02raku00:83",
    "jp": "$p「・・・・！？$k",
-   "en": ""
+   "en": "$p: ...!?$k"
   },
   {
    "id": "h02raku00:84",
    "jp": "$dコーリー「これ！\n　持っていって！$k\nコーリー「なぜだか　わからない・・・・\n　あなたが持ち主のような\n　気がするの・・・・$k$d",
-   "en": ""
+   "en": "$dCowrie: This! Please take it with you!$k\nCowrie: I don't know why... but I have a feeling it belongs to you...$k$d"
   },
   {
    "id": "h02raku00:85",
    "jp": "ユウヤケ「あ！　それ！\n　コーリーが、\n　すっごく大事にしてたヤツだ～！$k\nユウヤケ「おいらには\n　くれなかったのに～！\n　いいな～っ！$k$d",
-   "en": ""
+   "en": "Sunset: Hey! That's the thing Cowrie always took such good care of!$k\nSunset: She wouldn't even give it to me! No faaair! You're so lucky!$k$d"
   },
   {
    "id": "h02raku00:86",
    "jp": "$dコーリー「なんだか、\n　頭が痛くて・・・・\n　胸が苦しい・・・・$k\nコーリー「持っていって！\n　きっと　あなたのものなの！",
-   "en": ""
+   "en": "$dCowrie: I don't know why, but my head hurts... and my chest feels tight...$k\nCowrie: Take it with you! I'm sure it's yours!"
   },
   {
    "id": "h02raku00:87",
    "jp": "受けとる\nことわる",
-   "en": ""
+   "en": "Take it\nRefuse"
   },
   {
    "id": "h02raku00:88",
    "jp": "$d$pは、コーリーの手から\n$iを受けとった。$k$d",
-   "en": ""
+   "en": "$d$p took the $i from Cowrie's hand.$k$d"
   },
   {
    "id": "h02raku00:89",
    "jp": "コーリー「ありがとう！$k",
-   "en": ""
+   "en": "Cowrie: Thank you!$k"
   },
   {
    "id": "h02raku00:90",
    "jp": "コーリー「またね！\n　元気で！$k",
-   "en": ""
+   "en": "Cowrie: See you! Take care!$k"
   },
   {
    "id": "h02raku00:91",
    "jp": "ユウヤケ「待ってよ～！\n　コーリー！$k",
-   "en": ""
+   "en": "Sunset: Wait uuup! Cowrie!$k"
   },
   {
    "id": "h02raku00:92",
    "jp": "ヤシノキ「・・・・。$k\nヤシノキ「コーリーは・・・・\n　あんたたちの\n　仲間なんじゃないのかい？$k\nヤシノキ「あんたたち本当は、\n　彼女を連れもどしに\n　来たんだろ？",
-   "en": ""
+   "en": "Palmtree: ...$k\nPalmtree: Cowrie... She's one of your people, isn't she?$k\nPalmtree: The truth is, you came to take her back with you, didn't you?"
   },
   {
    "id": "h02raku00:93",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h02raku00:94",
    "jp": "$dヤシノキ「・・・・。\n　どうしても？",
-   "en": ""
+   "en": "$dPalmtree: ... You're really that set on it?"
   },
   {
    "id": "h02raku00:95",
    "jp": "$dヤシノキ「えっ・・・・？\n　じゃあ・・・・\n　コーリーは・・・・$k\nヤシノキ「コーリーはあのまま\n　ここで暮らしてていいのかい？",
-   "en": ""
+   "en": "$dPalmtree: Huh...? Then... Cowrie can...$k\nPalmtree: You mean Cowrie can just go on living here the way she is?"
   },
   {
    "id": "h02raku00:96",
    "jp": "そういうこと\nそうでもない",
-   "en": ""
+   "en": "That's the idea\nNot exactly"
   },
   {
    "id": "h02raku00:97",
    "jp": "$dヤシノキ「いいいい、いったい\n　どっちなんだよ！\n　もう！$k\nヤシノキ「コーリーはあのまま\n　ここで暮らしてていいのかい？",
-   "en": ""
+   "en": "$dPalmtree: W-w-w-well, which is it, then!? For crying out loud!$k\nPalmtree: You mean Cowrie can just go on living here the way she is?"
   },
   {
    "id": "h02raku00:98",
    "jp": "$dヤシノキ「おお・・・・。\n　おお、おお！\n　ありがとう・・・・！$k\nヤシノキ「わしはコーリーに\n　この島から\n　去ってほしくなかった・・・・。$k\nヤシノキ「ユウヤケも彼女に\n　なついてしもうたし。$k\nヤシノキ「彼女が来てから\n　この島は本当の楽園に\n　なったような気がしてな・・・・$k\n",
-   "en": ""
+   "en": "$dPalmtree: Oh... Oh, my. Oh, my! Thank you...!$k\nPalmtree: I didn't want Cowrie to leave this island...$k\nPalmtree: And Sunset's gotten so attached to her, too.$k\nPalmtree: Ever since she came, it's felt like this island turned into a real paradise...$k\n"
   },
   {
    "id": "h02raku00:99",
    "jp": "ヤシノキ「だが、ひょっとしたら\n　ある日　突然　彼女の記憶が\n　よみがえるかもしれん・・・・$k\nヤシノキ「すべては\n　運命が決めること・・・・。\n　そう考えることにしよう。$k\nヤシノキ「では、達者でな！\n　いつでもこの楽園の小島に\n　遊びに来てくだされ！$k",
-   "en": ""
+   "en": "Palmtree: But it could be that one day, out of the blue, her memory will come back...$k\nPalmtree: It's all up to fate... That's how I'm going to look at it.$k\nPalmtree: Well, take care of yourself! Come visit us here on Paradise Isle any time!$k"
   },
   {
    "id": "h02raku00:100",
    "jp": "コーリー「あぁ～！\n　今日もいいお天気！$k\nコーリー「少しだけど、\n　泳げるようになったの！$k\nコーリー「こんどはね、\n　ユウヤケが　魚のとりかたを\n　教えてくれるって！$k",
-   "en": ""
+   "en": "Cowrie: Ahhh! What lovely weather again today!$k\nCowrie: I learned how to swim! Just a little!$k\nCowrie: Next, Sunset's going to teach me how to catch fish!$k"
   },
   {
    "id": "h02raku00:101",
    "jp": "ユウヤケ「おいら、\n　コーリーが大好きなんだ！$k\nユウヤケ「おいらの母ちゃんが\n　生きてたら、コーリーみたいな\n　感じだったのかな～？$k",
-   "en": ""
+   "en": "Sunset: I love Cowrie soooo much!$k\nSunset: If my mom was still alive, I wonder if she'd be kinda like Cowrie...$k"
   }
  ]
 }

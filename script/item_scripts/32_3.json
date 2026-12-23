@@ -4,52 +4,52 @@
   {
    "id": "item/32_3:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/32_3:1",
    "jp": "#SEL_ITEMの中を見た。",
-   "en": ""
+   "en": "looked inside the #SEL_ITEM."
   },
   {
    "id": "item/32_3:3",
    "jp": "カトールが",
-   "en": ""
+   "en": "Skeeterkill:"
   },
   {
    "id": "item/32_3:4",
    "jp": "５個入っていた",
-   "en": ""
+   "en": "5 inside"
   },
   {
    "id": "item/32_3:6",
    "jp": "てりゅうだんが",
-   "en": ""
+   "en": "Grenades:"
   },
   {
    "id": "item/32_3:7",
    "jp": "３個入っていた",
-   "en": ""
+   "en": "3 inside"
   },
   {
    "id": "item/32_3:9",
    "jp": "いれずみシールが",
-   "en": ""
+   "en": "Tattoo Sticker:"
   },
   {
    "id": "item/32_3:10",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   },
   {
    "id": "item/32_3:12",
    "jp": "ガスマスクが",
-   "en": ""
+   "en": "Gas Mask:"
   },
   {
    "id": "item/32_3:13",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   }
  ]
 }

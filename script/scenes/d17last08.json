@@ -4,52 +4,52 @@
   {
    "id": "d17last08:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d17last08:2",
    "jp": "－ＷＡＲＰ　ＭＯＶＥ－\n\n現在　",
-   "en": ""
+   "en": "-WARP MOVE-\n\nCurrently set to "
   },
   {
    "id": "d17last08:3",
    "jp": "１Ｆ\nＢ２\nＢ４",
-   "en": ""
+   "en": "1F\nB2\nB4"
   },
   {
    "id": "d17last08:4",
    "jp": "１Ｆ",
-   "en": ""
+   "en": "1F"
   },
   {
    "id": "d17last08:5",
    "jp": "Ｂ２",
-   "en": ""
+   "en": "B2"
   },
   {
    "id": "d17last08:6",
    "jp": "Ｂ４",
-   "en": ""
+   "en": "B4"
   },
   {
    "id": "d17last08:7",
    "jp": "に設定されています。",
-   "en": ""
+   "en": "."
   },
   {
    "id": "d17last08:8",
    "jp": "　　　　　◆ＥＸＩＴ　ロック◆",
-   "en": ""
+   "en": "                           ◆EXIT LOCK◆"
   },
   {
    "id": "d17last08:9",
    "jp": "ＯＮ\nＯＦＦ",
-   "en": ""
+   "en": "ON\nOFF"
   },
   {
    "id": "d17last08:10",
    "jp": "　　　＊ＥＸＩＴ アクティベータ＊$k\n",
-   "en": ""
+   "en": "                         *EXIT ACTIVATOR*$k\n"
   },
   {
    "id": "d17last08:11",
@@ -74,12 +74,12 @@
   {
    "id": "d17last08:15",
    "jp": "\n　　　　　　Ｕｎｌｏｃｋｅｄ$k\n",
-   "en": ""
+   "en": "\n                                Unlocked$k\n"
   },
   {
    "id": "d17last08:16",
    "jp": "\n　　　　　　　Ｌｏｃｋｅｄ$k\n",
-   "en": ""
+   "en": "\n                                  Locked$k\n"
   },
   {
    "id": "d17last08:17",
@@ -89,12 +89,12 @@
   {
    "id": "d17last08:18",
    "jp": "サージ「あれが出口だ！\n　あのワープゾーンに入れば、\n　元の世界に戻れるよ！$k",
-   "en": ""
+   "en": "Surge: That's the exit! If we step into that warp zone, we can go back to our own world!$k"
   },
   {
    "id": "d17last08:19",
    "jp": "すでにＯＮになっている。$k",
-   "en": ""
+   "en": "It's already ON.$k"
   }
  ]
 }

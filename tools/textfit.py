@@ -24,6 +24,10 @@ BATTLE = {"monster": 104, "member": 62, "target": 104, "weapon": 118, "item": 11
           "skill:": 112, "num": 36}
 
 
+# strings whose %s is no item name: what the game puts there
+FILLED = {"arm9:0E96D4": "1", "arm9:0ED394": ""}  # slot number; the text already in the line
+
+
 def boxes():
     """{group: (px, lines)}"""
     rows = [ln.split("\t") for ln in (ROOT / "docs/boxes.tsv").read_text("utf-8").splitlines() if ln and ln[0] != "#"]
@@ -97,6 +101,8 @@ def problems(sid, groups, jp, en, box):
     if unknown := set(re.findall(r"#[A-Z_]+", en)) - textlayout.HASH.keys():
         out.append(f"unknown codes {sorted(unknown)}")
     laid = textlayout.layout(groups, en, arm9)
+    if sid in FILLED:
+        laid = laid.replace("%s", FILLED[sid])
     for group in groups:
         px, most = box[group]
         if group in ("battle_log", "battle_ammo") and TOKEN.search(jp + en) or group == "battle_log":
@@ -113,7 +119,8 @@ def problems(sid, groups, jp, en, box):
             filled = size(re.sub(r"#[A-Z_]+", "", en)) + 30 * len(re.findall(r"#[A-Z_]+", en))
             if filled > SCRIPT_BYTES:
                 out.append(f"script_line: {filled} bytes when filled in, the game's buffer holds {SCRIPT_BYTES}")
-        if n > most:
+        hidden = group == "choice" and n == jp.strip("\n").count("\n") + 1  # more than fit: the scene shows some of them
+        if n > most and not hidden:
             out.append(f"{group}: {n} lines, room for {most}")
         wide = max(lines, key=textlayout.width)
         if textlayout.width(wide) > px:

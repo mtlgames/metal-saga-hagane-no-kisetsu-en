@@ -4,97 +4,97 @@
   {
    "id": "h03baro04:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h03baro04:2",
    "jp": "シリング「来たか・・・・。\n　あんたたちが欲しいのは\n　アレじゃろ、つまり・・・・",
-   "en": ""
+   "en": "Shilling: So you came... What you folks want is you-know-what, eh? In other words..."
   },
   {
    "id": "h03baro04:3",
    "jp": "ノアシード\n黄金の入れ歯\nお宝探知機\nアレって？",
-   "en": ""
+   "en": "The Noah Seed\nThe golden dentures\nThe Loot Detector\nYou-know-what?"
   },
   {
    "id": "h03baro04:4",
    "jp": "$dシリング「？？？\n　そんなもの、わしゃしらんぞ。\n　そうでなくて、アレじゃろうが。",
-   "en": ""
+   "en": "$dShilling: ??? Never heard of any such thing. No, not that. You-know-what, I tell ya."
   },
   {
    "id": "h03baro04:5",
    "jp": "$dシリング「おお！\n　黄金の入れ歯！$k\nシリング「わしも欲しいぞ！\n　それは！$k\nシリング「そうじゃなくて、\n　アレじゃろうが！\n　つまり・・・・",
-   "en": ""
+   "en": "$dShilling: Ohh! Golden dentures!$k\nShilling: Why, I'd like some o' those myself!$k\nShilling: No, not that! You-know-what, I tell ya! In other words..."
   },
   {
    "id": "h03baro04:6",
    "jp": "$dシリング「わしをさがして\n　ここまで来といて、\n　トボける気かィ？",
-   "en": ""
+   "en": "$dShilling: You came all this way lookin' for me, and now you're gonna play dumb?"
   },
   {
    "id": "h03baro04:7",
    "jp": "$dシリング「やはりな。\n　その話・・・・\n　誰に聞いた？",
-   "en": ""
+   "en": "$dShilling: Reckoned as much. And that story... Who'd you hear it from?"
   },
   {
    "id": "h03baro04:8",
    "jp": "シリソゲ\nシリング\nツリソゲ",
-   "en": ""
+   "en": "Shelling\nShilling\nSkilling"
   },
   {
    "id": "h03baro04:9",
    "jp": "$dシリング「・・・・。\n　知らん名だ・・・・。\n　似た名前の男は知ってるが・・・・。",
-   "en": ""
+   "en": "$dShilling: ... Don't know that name... Though I do know a man with one a lot like it..."
   },
   {
    "id": "h03baro04:10",
    "jp": "$dシリング「そりゃ\n　わしじゃ！$k\nシリング「もったいぶらずに\n　誰に聞いたか教えてくれ。",
-   "en": ""
+   "en": "$dShilling: That's me!$k\nShilling: Quit beatin' around the bush and tell me who you heard it from."
   },
   {
    "id": "h03baro04:11",
    "jp": "$dシリング「ツリソゲじゃと！？\n　バカな！$k\nシリング「ヤツは死んだ！\n　わしは知っとる！$k\nシリング「恐ろしい怪物に出会って、\n　わしはヤツを見捨てて\n　逃げだしてしもうたんじゃ！$k\nシリング「あのとき逃げたこと・・・・\n　どれだけ悔やんでも\n　悔やみきれん！$k\nシリング「ヤツはハンター、\n　わしはメカニック・・・・\n　最高のパートナーじゃったのに！$k\nシリング「臆病者のわしは\n　人生で最高の親友を失った・・・・。\n　いや人生そのものを失ったんじゃ！",
-   "en": ""
+   "en": "$dShilling: Skilling, you say!? That's nonsense!$k\nShilling: He's dead! I know he is!$k\nShilling: We ran into a terrible monster, and I ran off and left him to die!$k\nShilling: Runnin' away that day... I could regret it all my life, and it'd never be enough!$k\nShilling: He was the Hunter, and I was the Mechanic... We were the best partners there ever were!$k\nShilling: Coward that I am, I lost the best friend of my life... No, I lost my life itself!"
   },
   {
    "id": "h03baro04:12",
    "jp": "大げさ！\nうそじゃないよ",
-   "en": ""
+   "en": "You're exaggerating!\nI'm not lying"
   },
   {
    "id": "h03baro04:13",
    "jp": "$dシリング「大げさなもんか！\n　友を見殺しにする・・・・\n　かけがえのない親友を・・・・$k\nシリング「それがどれほど\n　愚かなことか・・・・、\n　若いあんたらにはわかるまい！",
-   "en": ""
+   "en": "$dShilling: Exaggeratin', my foot! Leavin' a friend to die... A friend who can't ever be replaced...$k\nShilling: How foolish a thing that is... You youngsters couldn't understand!"
   },
   {
    "id": "h03baro04:14",
    "jp": "$dシリング「では・・・・\n　まさか・・・・\n　あいつが生きてるというのか！？",
-   "en": ""
+   "en": "$dShilling: Then... It can't be... You mean he's alive!?"
   },
   {
    "id": "h03baro04:15",
    "jp": "生きてる\n死んだも同然",
-   "en": ""
+   "en": "He's alive\nHe's as good as dead"
   },
   {
    "id": "h03baro04:16",
    "jp": "$dシリング「おおお！\n　そうなのか！\n　ヤツが！　まだ！　生きとる！$k",
-   "en": ""
+   "en": "$dShilling: Ohhh! Is that so! That fella! Is still! Alive!$k"
   },
   {
    "id": "h03baro04:17",
    "jp": "$dシリング「・・・・？\n　ちゅうことはつまり、まだ\n　生きていると・・・・！？$k",
-   "en": ""
+   "en": "$dShilling: ...? But that means, in other words, he's still alive...!?$k"
   },
   {
    "id": "h03baro04:18",
    "jp": "$dシリング「わしは見捨てて逃げたが\n　ツリソゲのヤツは\n　生き延びたんじゃな！$k\nシリング「よかった！\n　よかったのう～！\n　あのアホウは生きとるのか～！$k",
-   "en": ""
+   "en": "$dShilling: I ran off and left him, but that Skilling made it out alive, eh!$k\nShilling: Thank goodness! Oh, thank goodness! That old fool's aliiive!$k"
   },
   {
    "id": "h03baro04:19",
    "jp": "シリング「お宝探知機のありかに\n　案内しよう。\n　ついてきなされ。$k",
-   "en": ""
+   "en": "Shilling: I'll show you where the Loot Detector is. Come along with me.$k"
   }
  ]
 }

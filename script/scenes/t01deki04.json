@@ -4,197 +4,197 @@
   {
    "id": "t01deki04:1",
    "jp": "「おおっ！\n　釣れたっ・・・・！$k\n「ん～・・・・？\n　こりゃ　なんと　大昔の\n　ナイロンのストッキングか！？$k\n「伝線しとるよーじゃが・・・・\n　高く売れるかもしれんのう！$k",
-   "en": ""
+   "en": "Whoa! Caught something...!$k\nHmm...? Well, I'll be! Is this a nylon stocking from way back when!?$k\nIt's got a run in it, but... I betcha it'd fetch a good price, eh?$k"
   },
   {
    "id": "t01deki04:2",
    "jp": "「うっ・・・・、ぐああっ！\n　このままじゃ　皆殺しだ・・・・！\n　にっ、逃げろ～っ！$k\n$dどうやら、\nうなされているようだ。$k",
-   "en": ""
+   "en": "Ugh... Gaaah! At this rate, we're all dead...! R-Run for iiit!$k\n$dSomebody's having a nightmare, it seems.$k"
   },
   {
    "id": "t01deki04:3",
    "jp": "「床なんて　いっそ\n　全部ぬけちまえば　いいのよ！$k",
-   "en": ""
+   "en": "Oh, the whole floor can just cave in, for all I care!$k"
   },
   {
    "id": "t01deki04:4",
    "jp": "「このでかい金庫の中に\n　いったい何が入ってるんだ？？？\n　気になって眠れん！$k",
-   "en": ""
+   "en": "What the heck is inside this huge safe??? It's bugging me so much I can't sleep!$k"
   },
   {
    "id": "t01deki04:5",
    "jp": "「みんな　ずいぶん　いろいろと\n　試したみたい　なんですけどね～。$k\n「どーやったら　この金庫を\n　あけられるのか・・・・\n　誰にもわからないんですよ。$k",
-   "en": ""
+   "en": "Seems like everybody's tried all kinds of things on it.$k\nBut how do you get this safe open...? Nobody has a clue.$k"
   },
   {
    "id": "t01deki04:6",
    "jp": "「う～ん。\n　この発電機・・・・\n　使えそうなんだがなぁ・・・・$k\n「複雑すぎて\n　修理できそうにないなぁ・・・・$k",
-   "en": ""
+   "en": "Hmm. This generator... I bet we could still put it to use...$k\nBut it's too complicated. I don't think I can fix it...$k"
   },
   {
    "id": "t01deki04:7",
    "jp": "「そこの、あなた！\n　ひょっとして、これ、\n　修理できませんか？",
-   "en": ""
+   "en": "Hey, you there! You wouldn't happen to be able to fix this, would you?"
   },
   {
    "id": "t01deki04:8",
    "jp": "$Pは　発電機を調べてみた。$k",
-   "en": ""
+   "en": "$P took a look at the generator.$k"
   },
   {
    "id": "t01deki04:9",
    "jp": "$dもう少し　修理の腕前が上がれば\n修理できそうだ！$k",
-   "en": ""
+   "en": "$dWith a little more repair skill, this could be fixed!$k"
   },
   {
    "id": "t01deki04:10",
    "jp": "$dなんとか修理できそうだ！$k\n$dトンテンカンテン・・・・$k",
-   "en": ""
+   "en": "$dLooks like this can be fixed, just barely!$k\n$dBang, clang, bang, clang...$k"
   },
   {
    "id": "t01deki04:11",
    "jp": "$d$Pは\n発電機の修理に　成功した！$k",
-   "en": ""
+   "en": "$d$P fixed the generator!$k"
   },
   {
    "id": "t01deki04:12",
    "jp": "$d「おお！\n　作動した！\n　いや、お見事！$k",
-   "en": ""
+   "en": "$dOh! It's running! My, nicely done!$k"
   },
   {
    "id": "t01deki04:13",
    "jp": "「まー、このわたしに\n　修理できないんですからね。\n　無理もない。ははは。$k",
-   "en": ""
+   "en": "Well, even I can't fix it, after all. Nobody could blame you. Hahaha.$k"
   },
   {
    "id": "t01deki04:14",
    "jp": "「金庫の中に\n　いったい何が入ってたんだよ～！？$k\n「うおおお！\n　やっぱ\n　気になって眠れん！$k",
-   "en": ""
+   "en": "What the heck was in that safe!?$k\nAaargh! It's still bugging me! I can't sleep!$k"
   },
   {
    "id": "t01deki04:15",
    "jp": "「ぽか～ん・・・・$k\n「あいちまったよ、金庫が・・・・。\n　おったまげ！$k",
-   "en": ""
+   "en": "Buh...$k\nIt's open. The safe's actually open... Well, knock me over!$k"
   },
   {
    "id": "t01deki04:16",
    "jp": "「おおっ！\n　釣れたっ・・・・！$k\n「ん～・・・・？\n　こりゃ　ひょっとして・・・・\n　うわさに聞く　大昔の・・・・$k\n「ぶ・ら・じゃ・あ\n　ってヤツか！？\n　おおおお～！？$k",
-   "en": ""
+   "en": "Whoa! Caught something...!$k\nHmm...? Say, could this be... that thing from way back I've heard tell of...$k\nA \"bra... zee... ear\"!? Ooooh!?$k"
   },
   {
    "id": "t01deki04:17",
    "jp": "「デシーだか　ベシーだかって\n　ハンターが、安全神話を\n　やっつけたらしいな。$k\n「おかげで　キラーヒルズで\n　死ぬ人間は少なくなったよ。$k",
-   "en": ""
+   "en": "I hear some Hunter named Dessie, or Bessie, or something took out the Safety Myth.$k\nThanks to that, not as many people die in Killer Hills anymore.$k"
   },
   {
    "id": "t01deki04:18",
    "jp": "「壊れてた機械が　また元気に\n　動くのを見てると　涙が・・・・。\n　ううう。良かったなぁ！　おい～！$k",
-   "en": ""
+   "en": "Seeing that busted old machine up and running again brings a tear to my eye... *Sniff* Ain't that just great! Waaah!$k"
   },
   {
    "id": "t01deki04:20",
    "jp": "サシバ「この金庫ですね！\n　うわ。こりゃまた\n　ずいぶん年代ものだな～！$k",
-   "en": ""
+   "en": "Crown: So this is the safe! Oh, wow. This one's a real antique!$k"
   },
   {
    "id": "t01deki04:21",
    "jp": "サシバ「たしかこのタイプは\n　これをこうして・・・・\n　あれをああやって・・・・$k",
-   "en": ""
+   "en": "Crown: Now, if I remember right, with this type you do this like so... and that like that...$k"
   },
   {
    "id": "t01deki04:22",
    "jp": "サシバ「ダメだ～。\n　ぜんぜんダメ！$k\nサシバ「お師匠さまなら\n　たぶんアッというまに\n　あけちゃうのに。$k\nサシバ「いちおう開けましたけど、\n　こんなに時間がかかるようじゃ\n　まだまだ、とてもとても！$k\nサシバ「じゃ、ボクはこれで！\n　もうボクたちのこと\n　さがさないでくださいね。$k",
-   "en": ""
+   "en": "Crown: It's no good. No good at all!$k\nCrown: My master probably would've had it open in a heartbeat.$k\nCrown: I did get it open, but if it takes me this long, I've still got such a long, long way to go!$k\nCrown: Well, I'll be off! Please don't come looking for us anymore, okay?$k"
   },
   {
    "id": "t01deki04:23",
    "jp": "$d$pは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "$d$p got the $i!$k"
   },
   {
    "id": "t01deki04:25",
    "jp": "ツナデ「ツナデで～す・・・・。\n　怪物に襲われて・・・・\n　寝こんでま～・・・・す。$k",
-   "en": ""
+   "en": "Tsunade: It's Tsunaaade... A monster got her... and now she's laid up in beeed...$k"
   },
   {
    "id": "t01deki04:26",
    "jp": "怪物？\nがんばれ",
-   "en": ""
+   "en": "A monster?\nHang in there"
   },
   {
    "id": "t01deki04:27",
    "jp": "ツナデ「もンのすっごく大きな・・・・\n　クラゲの化けものです～・・・・。$k\nツナデ「あんなのがいたら、\n　もうこのあたりの海には\n　もぐれないので～す・・・・。$k",
-   "en": ""
+   "en": "Tsunade: It was a reeeally huge... giant jellyfiiish...$k\nTsunade: With that thing around, Tsunade can't dive in these waters anymooore...$k"
   },
   {
    "id": "t01deki04:28",
    "jp": "ツナデ「ありがとう～・・・・。\n　たぶん　もう少ししたら\n　元気が出るかな・・・・。$k\nツナデ「ツナデ、\n　がんばりま～す・・・・♪$k",
-   "en": ""
+   "en": "Tsunade: Thank yooou... Just a little longer, and maybe she'll perk up...$k\nTsunade: Tsunade'll do her beeest...♪$k"
   },
   {
    "id": "t01deki04:29",
    "jp": "ツナデ「あ。こんにちは～！\n　やっと元気に\n　なったので～す！$k\nツナデ「・・・・でも、\n　あれからも　また何人か\n　あの怪物の犠牲者が・・・・。",
-   "en": ""
+   "en": "Tsunade: Oh. Hello theeere! Tsunade's finally all better!$k\nTsunade: ...But since then, that monster's taken a few more victims..."
   },
   {
    "id": "t01deki04:30",
    "jp": "退治してやる！\nがんばれ",
-   "en": ""
+   "en": "I'll take it down!\nHang in there"
   },
   {
    "id": "t01deki04:31",
    "jp": "ツナデ「はいっ！\n　ツナデ　とにかく\n　がんばりま～す！$k",
-   "en": ""
+   "en": "Tsunade: Okaaay! Tsunade's just gonna do her very beeest!$k"
   },
   {
    "id": "t01deki04:32",
    "jp": "ツナデ「寝こんでるあいだに\n　ツナデも　いろいろ\n　考えたんですけど・・・・$k\nツナデ「あの怪物がいるかぎり\n　ハイテク海女として\n　漁にも出ることもできないし・・・・$k\nツナデ「殺された海女たちの\n　敵討ちもしたいです！",
-   "en": ""
+   "en": "Tsunade: While she was stuck in bed, Tsunade did a lot of thinking, too...$k\nTsunade: As long as that monster's around, she can't go out fishing as a high-tech diver...$k\nTsunade: And she wants to avenge the divers it killed, too!"
   },
   {
    "id": "t01deki04:33",
    "jp": "転職したら？\n仇を討とう！",
-   "en": ""
+   "en": "How about a new job?\nLet's avenge them!"
   },
   {
    "id": "t01deki04:34",
    "jp": "ツナデ「ツナデは　もぐること以外に\n　何もできないので～す。\n　海が大好きだし～。",
-   "en": ""
+   "en": "Tsunade: Diving's the only thing Tsunade can dooo. And she loves the sea sooo much!"
   },
   {
    "id": "t01deki04:35",
    "jp": "ツナデ「ツナデが　海にもぐって\n　おとりになって・・・・$k\nツナデ「あの怪物をおびき出すって\n　作戦はどうですか～？\n　手伝ってくれます～？",
-   "en": ""
+   "en": "Tsunade: What if Tsunade dives in and plays the bait...$k\nTsunade: ...and lures that monster out? How's that for a plaaan? Will you help her ooout?"
   },
   {
    "id": "t01deki04:36",
    "jp": "危険すぎる\nやってみよう！",
-   "en": ""
+   "en": "Too dangerous\nLet's try it!"
   },
   {
    "id": "t01deki04:37",
    "jp": "ツナデ「だって、どうせ漁に出れば\n　またあの怪物に　襲われて\n　死ぬかもしれないので～す。",
-   "en": ""
+   "en": "Tsunade: But if she goes out fishing, that monster might get her and kill her anywaaay."
   },
   {
    "id": "t01deki04:38",
    "jp": "ツナデ「ありがとう～！\n　ツナデ、がんばって\n　良いおとりになりま～す！$k",
-   "en": ""
+   "en": "Tsunade: Thank yooou! Tsunade'll work hard and be really good baaait!$k"
   },
   {
    "id": "t01deki04:40",
    "jp": "行き先を選んでください",
-   "en": ""
+   "en": "Please choose a destination"
   },
   {
    "id": "t01deki04:41",
    "jp": "$dキケン！　キケン！\nテンソウジコ　ガ　ハッセイ！\nハッセイ！！$k",
-   "en": ""
+   "en": "$dDANGER! DANGER!\nTELEPORT ACCIDENT DETECTED! DETECTED!!$k"
   },
   {
    "id": "t01deki04:107",
    "jp": "できるかも\n無理無理無理～",
-   "en": ""
+   "en": "Maybe I can\nNo no no no way"
   }
  ]
 }

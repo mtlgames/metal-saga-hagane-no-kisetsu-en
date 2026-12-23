@@ -4,232 +4,232 @@
   {
    "id": "techguid:0",
    "jp": "付近の匂いを嗅ぎ分けて出現するモンスター\nを予測することができる。",
-   "en": ""
+   "en": "Sniffs out the scents nearby to predict which monsters will show up."
   },
   {
    "id": "techguid:1",
    "jp": "クルマに装備している武器で高速に発射する\nことができる。運転レベルが上がると、\n発射する回数も増える。",
-   "en": ""
+   "en": "Fires a weapon equipped on a vehicle at high speed. The higher the driving level, the more shots it fires."
   },
   {
    "id": "techguid:2",
    "jp": "男気のあるパンチを放つ。\n男らしいほど、その威力は増す。",
-   "en": ""
+   "en": "Throws a manly punch. The manlier the puncher, the harder it hits."
   },
   {
    "id": "techguid:3",
    "jp": "クルマで挑発的なドリフトターンをする事で\nモンスターの注意をひきつける。",
-   "en": ""
+   "en": "Pulls a taunting drift turn in a vehicle to draw the monsters' attention."
   },
   {
    "id": "techguid:4",
    "jp": "モンスターの種族や弱点、特徴を\n識別する事ができる。",
-   "en": ""
+   "en": "Identifies a monster's type, weaknesses and traits."
   },
   {
    "id": "techguid:5",
    "jp": "飛び膝蹴りを放つ。\nその威力は走力が高いほど増す。",
-   "en": ""
+   "en": "Delivers a flying knee kick. The faster the runner, the harder it hits."
   },
   {
    "id": "techguid:6",
    "jp": "クルマで残像が残るようなドリフトターンを\nする事で　モンスターの攻撃を\nすばやくかわす事ができる。",
-   "en": ""
+   "en": "Pulls a drift turn in a vehicle so fast it leaves afterimages, to swiftly dodge monster attacks."
   },
   {
    "id": "techguid:7",
    "jp": "クルマに装備している武器をすべて\n一斉に発射することができる。",
-   "en": ""
+   "en": "Fires every weapon equipped on a vehicle at once."
   },
   {
    "id": "techguid:8",
    "jp": "ステキなおどりで　モンスターの注意を\nひきつける。",
-   "en": ""
+   "en": "Draws the monsters' attention with a lovely dance."
   },
   {
    "id": "techguid:9",
    "jp": "武器を乱射する。\n狙ったモンスターは攻撃できないが\nその分、攻撃回数が増える。",
-   "en": ""
+   "en": "Fires wildly. You can't choose which monster to hit, but you get more attacks in return."
   },
   {
    "id": "techguid:10",
    "jp": "しのびあしをする事で モンスターとの\n遭遇率を下げることができる。",
-   "en": ""
+   "en": "Walks on tiptoe to lower the chance of running into monsters."
   },
   {
    "id": "techguid:11",
    "jp": "移動しながら攻撃するので\n広範囲のモンスターにダメージを与えたり\nうまく敵の攻撃をかわす場合もある。",
-   "en": ""
+   "en": "Attacks on the move, so it can damage monsters over a wide area and sometimes dodge enemy attacks, too."
   },
   {
    "id": "techguid:12",
    "jp": "おたけびをあげ、仲間の士気をあげることで\n攻撃力を上昇させる。",
-   "en": ""
+   "en": "Lets out a war cry that fires up the party and raises Attack."
   },
   {
    "id": "techguid:13",
    "jp": "人間の傷を治療する。\n受けているダメージをある程度\n回復させることができる。",
-   "en": ""
+   "en": "Treats a person's wounds. Heals some of the damage they've taken."
   },
   {
    "id": "techguid:14",
    "jp": "モンスターに体当たり攻撃をする。\n自分もダメージを受けるがモンスターにも\nそれ以上のダメージを与える。",
-   "en": ""
+   "en": "Rams a monster. The user gets hurt too, but the monster gets hurt even more."
   },
   {
    "id": "techguid:15",
    "jp": "クルマ用の機銃タイプの武器が装備できる。\nただし、２ｔ未満の重さのモノに限る。",
-   "en": ""
+   "en": "Lets you equip machine guns made for vehicles, but only ones that weigh less than 2 tons."
   },
   {
    "id": "techguid:16",
    "jp": "壊れている機械・コンピュータを\n修理できる。",
-   "en": ""
+   "en": "Repairs broken machines and computers."
   },
   {
    "id": "techguid:17",
    "jp": "色気のあるキックを放つ。\n女らしいほど、その威力は増す。",
-   "en": ""
+   "en": "Delivers a sexy kick. The more feminine the kicker, the harder it hits."
   },
   {
    "id": "techguid:18",
    "jp": "愛用の巨大スパナで攻撃する。\nマシン、タンク系のモンスターには\n効果覿面。",
-   "en": ""
+   "en": "Attacks with a trusty giant spanner. Works wonders on Machine and Tank monsters."
   },
   {
    "id": "techguid:19",
    "jp": "マシン、タンク系のモンスターのねじを\nゆるめることで　その守備力をさげる\nことができる。",
-   "en": ""
+   "en": "Loosens the screws of Machine and Tank monsters to lower their Defense."
   },
   {
    "id": "techguid:20",
    "jp": "修理用の道具を使用せず、修理する。\nそのためか失敗すると、逆にパーツに\nダメージを与える場合もあるようだ。",
-   "en": ""
+   "en": "Repairs without any repair tools. Maybe that's why a failed attempt can damage the part instead."
   },
   {
    "id": "techguid:21",
    "jp": "マシン、タンク系のモンスターの砲弾などを\n抜き取る。モンスターによっては\n行動不能に陥るようだ。",
-   "en": ""
+   "en": "Pulls the shells and such out of Machine and Tank monsters. It seems to leave some of them unable to act."
   },
   {
    "id": "techguid:22",
    "jp": "戦闘中にクルマから降りて\n修理をすることができる。",
-   "en": ""
+   "en": "Lets you get out of your vehicle and repair it during battle."
   },
   {
    "id": "techguid:23",
    "jp": "マシン、タンク系のモンスターを解体する。\nただし、レベルの高いモンスターの解体は\n難しいようだ。",
-   "en": ""
+   "en": "Takes Machine and Tank monsters apart. High-level monsters seem to be hard to dismantle, though."
   },
   {
    "id": "techguid:24",
    "jp": "料理をつくることができる。\nただし、レシピやそれに必要な材料がないと\nできない。",
-   "en": ""
+   "en": "Cooks meals. It can't be done without a recipe and the ingredients it calls for, though."
   },
   {
    "id": "techguid:25",
    "jp": "愛用の巨大フライパンで攻撃する。\n炎に弱いモンスターには効果覿面。",
-   "en": ""
+   "en": "Attacks with a trusty giant frying pan. Works wonders on monsters weak to fire."
   },
   {
    "id": "techguid:26",
    "jp": "モンスターをみじんぎりにする。\nバイオ系のモンスターや分裂するような\nモンスターには効果覿面。",
-   "en": ""
+   "en": "Minces a monster. Works wonders on Bio monsters and the kind that split apart."
   },
   {
    "id": "techguid:27",
    "jp": "大量の煙が発生させて、目くらましをする。\nモンスターの攻撃が当りにくくなるようだ。",
-   "en": ""
+   "en": "Puts up a huge smoke screen. It seems to make monsters' attacks miss more often."
   },
   {
    "id": "techguid:28",
    "jp": "次の攻撃の準備をする。\nこのあとの攻撃はいつもの３倍ほどの\n威力を発揮するようだ。",
-   "en": ""
+   "en": "Gets ready for the next attack, which seems to hit about three times as hard as usual."
   },
   {
    "id": "techguid:29",
    "jp": "高温の油でモンスターを揚げる。\n複数のモンスターにダメージを\n与えることができる。",
-   "en": ""
+   "en": "Deep-fries monsters in hot oil. Can damage several monsters at once."
   },
   {
    "id": "techguid:30",
    "jp": "はでな炎でモンスターを燃やす。\n炎に弱いモンスターには効果覿面。",
-   "en": ""
+   "en": "Burns a monster in showy flames. Works wonders on monsters weak to fire."
   },
   {
    "id": "techguid:31",
    "jp": "モンスターを急速冷凍する。\n冷気に弱いモンスターには効果覿面。",
-   "en": ""
+   "en": "Flash-freezes a monster. Works wonders on monsters weak to cold."
   },
   {
    "id": "techguid:32",
    "jp": "吸出したアプリの登録や削除を行う。\n戦闘時は、登録したアプリで\n攻撃することができる。",
-   "en": ""
+   "en": "Installs and deletes extracted apps. In battle, you can attack with the installed apps."
   },
   {
    "id": "techguid:33",
    "jp": "モンスターの行動パターンの情報を\n盗み出して、バトルパソコン用の\nアプリにする。",
-   "en": ""
+   "en": "Steals data on a monster's behavior patterns and turns it into an app for the Battle Computer."
   },
   {
    "id": "techguid:34",
    "jp": "コンピュータのパスワードなどを解明する。",
-   "en": ""
+   "en": "Cracks computer passwords and the like."
   },
   {
    "id": "techguid:35",
    "jp": "モンスターを目くらましする。\nそのモンスターの攻撃が当りにくく\nなるようだ。",
-   "en": ""
+   "en": "Blinds a monster. It seems to make that monster's attacks miss more often."
   },
   {
    "id": "techguid:36",
    "jp": "マシン、タンク系モンスターを\n一時的に行動不能にする。レベルが高い\nモンスターほどそれは難しいようだ。",
-   "en": ""
+   "en": "Shuts down a Machine or Tank monster for a while. Seems to be harder to pull off on high-level monsters."
   },
   {
    "id": "techguid:37",
    "jp": "バトルパソコンで操作するロボットの\n性能を一時的にアップさせることができる。",
-   "en": ""
+   "en": "Boosts the performance of robots controlled by the Battle Computer for a while."
   },
   {
    "id": "techguid:38",
    "jp": "マシン、タンク系モンスターのコンピュータ\nに侵入して、混乱させる。レベルが高い\nモンスターほどそれは難しいようだ。",
-   "en": ""
+   "en": "Breaks into a Machine or Tank monster's computer and confuses it. Seems to be harder to pull off on high-level monsters."
   },
   {
    "id": "techguid:39",
    "jp": "マシン、タンク系モンスターのコンピュータ\nに電子爆弾を送り込む。その攻撃は他の同系\nのモンスターに感染するときもあるようだ。",
-   "en": ""
+   "en": "Sends an electronic bomb to a Machine or Tank monster's computer. It seems to infect others of its kind at times."
   },
   {
    "id": "techguid:40",
    "jp": "近くにあるキノコのように自生する\n野菜などを匂いを嗅ぎ分けて、探し出す。",
-   "en": ""
+   "en": "Sniffs out mushrooms and other wild vegetables growing nearby."
   },
   {
    "id": "techguid:41",
    "jp": "ポチが気まぐれに行うが\n特別な効果はないようだ。",
-   "en": ""
+   "en": "Pochi does this on a whim, but it doesn't seem to have any special effect."
   },
   {
    "id": "techguid:42",
    "jp": "吠えて、モンスターを威嚇する。\nレベルの低いバイオニック系モンスターが\n行動できなくなったり、逃走したりする。",
-   "en": ""
+   "en": "Barks to scare monsters. Low-level Bio monsters may freeze up or run away."
   },
   {
    "id": "techguid:43",
    "jp": "モンスターにじゃれつく。\nそのモンスターは一時的に\n行動不能になるようだ。",
-   "en": ""
+   "en": "Playfully jumps all over a monster. It seems to leave that monster unable to act for a while."
   },
   {
    "id": "techguid:44",
    "jp": "地面を掘る。\nときどき、アイテムやおカネを発見する。",
-   "en": ""
+   "en": "Digs in the ground. Sometimes turns up items or money."
   },
   {
    "id": "techguid:45",
    "jp": "モンスターに体当たり攻撃をする。\n自分もダメージを受けるがモンスターにも\nそれ以上のダメージを与える。",
-   "en": ""
+   "en": "Rams a monster. The user gets hurt too, but the monster gets hurt even more."
   }
  ]
 }

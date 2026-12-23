@@ -4,397 +4,397 @@
   {
    "id": "d00made00:1",
    "jp": "教授「おお！\n　チミもここに　採集に来たのかね？",
-   "en": ""
+   "en": "Professor: Oho! Have you come here to forage too, my boy?"
   },
   {
    "id": "d00made00:2",
    "jp": "あなたは誰？\n採集って？",
-   "en": ""
+   "en": "Who are you?\nForage?"
   },
   {
    "id": "d00made00:3",
    "jp": "$d教授「わしか？$k\n教授「わしは、世界のごく一部では\n　とっても有名な、\n　ペッパーマン教授じゃよ。$k\n教授「世界中を旅して、\n　珍しいものを\n　採集しておるのじゃ！$k",
-   "en": ""
+   "en": "$dProfessor: Me?$k\nProfessor: Why, I am the terribly famous -- in a few very small corners of the world -- Professor Pepperman!$k\nProfessor: I travel the globe, foraging for all things rare and curious!$k"
   },
   {
    "id": "d00made00:4",
    "jp": "$d教授「たとえばこのマデラ砂漠では、\n　サバクにんじん、シャグイモ、などの\n　食用植物が採集できる。$k\n教授「そうして採集したものは、\n　料理の材料に\n　することができるのじゃよ。$k",
-   "en": ""
+   "en": "$dProfessor: Here in the Madera Desert, for example, one can forage for edible plants such as the Desert Carrot and the Shag Potato.$k\nProfessor: And whatever you forage, my boy, can go straight into your cooking!$k"
   },
   {
    "id": "d00made00:5",
    "jp": "教授「む・・・！\n　そこかぁ～っ！$k",
-   "en": ""
+   "en": "Professor: Hm...! Aha! There you aaare!$k"
   },
   {
    "id": "d00made00:6",
    "jp": "教授「たとえばこれ！\n　この岩の下に生えておる、\n　これがサバクにんじんじゃ！$k\n教授「この破滅した世界にも\n　さまざまな生命が\n　じょじょに適応し始めておる・・・。$k\n教授「まったくもって、\n　素晴らしい驚きじゃろ！\n　うひょひょひょひょ！$k",
-   "en": ""
+   "en": "Professor: Take this, for example! Growing right here under this rock: the Desert Carrot!$k\nProfessor: Even in this ruined world of ours, all manner of life is slowly beginning to adapt...$k\nProfessor: Is that not an absolutely splendid surprise? Oohoohoohoo!$k"
   },
   {
    "id": "d00made00:7",
    "jp": "教授「採集できるモノの中には\n　決まった場所に\n　何度も生えてくるものもあれば・・・$k\n教授「まったくきまぐれな場所に\n　ときどき生えてくるものもある。$k\n教授「チミもあちこち歩いて、\n　採集してみたまえ！$k",
-   "en": ""
+   "en": "Professor: Now, some of the things you can forage grow back in the same spot, time after time...$k\nProfessor: And others pop up now and then, wherever they jolly well please.$k\nProfessor: Have a good wander, my boy, and do some foraging of your own!$k"
   },
   {
    "id": "d00made00:8",
    "jp": "「はじめまして。うふふ。\n　わたくし、Ｂナスと申します。$k\nＢナス「ペッパーマン教授の\n　助手をつとめさせていただいて\n　おりますの。$k",
-   "en": ""
+   "en": "How do you do? Tee-hee. My name is Aubergina.$k\nAubergina: I have the honor of being Professor Pepperman's assistant.$k"
   },
   {
    "id": "d00made00:9",
    "jp": "Ｂナス「ねぇ、教授ゥ～ん！\n　ちょっと休みましょうよ～ん！$k",
-   "en": ""
+   "en": "Aubergina: Oooh, Professor! Let's take a little breeeak!$k"
   },
   {
    "id": "d00made00:10",
    "jp": "Ｂナス「・・・・でも、\n　教授のあの　疲れを知らない感じ。\n　素敵ですわァ～ん。$k",
-   "en": ""
+   "en": "Aubergina: ... But the way the Professor just never, ever gets tired... Isn't he dreeeamy?$k"
   },
   {
    "id": "d00made00:11",
    "jp": "「マデラ砂漠には\n　砂ザメと呼ばれる　恐ろしい\n　怪物がいるってウワサですよ。$k\n「そんな場所を　うろついて\n　採集だなんて・・・・。\n　どーかしてるよ、あの人たち。$k",
-   "en": ""
+   "en": "They say there's a terrible monster in the Madera Desert, a thing called a sand shark.$k\nAnd those two are strolling around out here, foraging... They've got to be out of their minds.$k"
   },
   {
    "id": "d00made00:12",
    "jp": "「今どき、天然の野菜は\n　貴重だからね～。\n　なかなか美味いらしいしさ。$k",
-   "en": ""
+   "en": "Natural vegetables are worth a lot these days, y'see. And I hear they taste pretty darn good, too.$k"
   },
   {
    "id": "d00made00:13",
    "jp": "「ん・・・・？$k\n「それは風のクーフィーヤ！$k\n「ひょっとして、あなた\n　ムルア団長の　知り合いで？",
-   "en": ""
+   "en": "Hm...?$k\nThat's the Keffiyeh of the Wind!$k\nDon't tell me... You know Chief Mulua?"
   },
   {
    "id": "d00made00:14",
    "jp": "ちょっとね\nマブダチ",
-   "en": ""
+   "en": "Sort of\nWe're best buds"
   },
   {
    "id": "d00made00:15",
    "jp": "$d「このあたりの　トレーダーは\n　みんな　団長を尊敬してます。$k",
-   "en": ""
+   "en": "$dAll the Traders around here look up to the Chief.$k"
   },
   {
    "id": "d00made00:16",
    "jp": "$d「え～っ！　マジで！？\n　そりゃ　お見それいたしました～！$k",
-   "en": ""
+   "en": "$dWhaaat!? For real!? Well, pardon me all over the place!$k"
   },
   {
    "id": "d00made00:17",
    "jp": "「ノドがからからだぜ～！\n　砂漠のどこかに\n　オアシスがあると　聞いたんだが。$k",
-   "en": ""
+   "en": "Man, my throat's dry as a boooone! I heard there's an oasis somewhere in this desert, but...$k"
   },
   {
    "id": "d00made00:18",
    "jp": "教授「おお、チミか！$k\n教授「何か採集できたかね？",
-   "en": ""
+   "en": "Professor: Oho, it's you, my boy!$k\nProfessor: Have you foraged anything yet?"
   },
   {
    "id": "d00made00:19",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d00made00:20",
    "jp": "$d教授「そうか、そうか。\n　これからも　その調子で\n　がんばりなさい！$k",
-   "en": ""
+   "en": "$dProfessor: Good, good. Splendid! Keep it up, my boy!$k"
   },
   {
    "id": "d00made00:21",
    "jp": "$d教授「う～む。\n　それはイカンな！$k\n教授「まずは　注意深く\n　周囲に目を配ることじゃ。$k\n教授「ちょっとした変化や\n　何かありそうな場所を見つけたら\n　すかさず　調べる！$k\n教授「これで　チミも\n　採集名人になれること\n　まちがいナシじゃ！$k",
-   "en": ""
+   "en": "$dProfessor: Hmmm. Now, that won't do at all!$k\nProfessor: First, you must keep a sharp eye on your surroundings.$k\nProfessor: The moment you spot some little change, or a place that looks promising, examine it at once!$k\nProfessor: Do that, my boy, and you'll be a master forager in no time. I guarantee it!$k"
   },
   {
    "id": "d00made00:22",
    "jp": "教授「おお、チミか！$k\n教授「わしらはそろそろ\n　ほかの場所を探検に\n　行こうかと思うとるんじゃ。$k\n教授「いくぞ！\n　Ｂナス君！$k\n$dＢナス「はい、教授！$k\n$d教授「いずれまた\n　どこかで会おう、若者よ！\n　達者でな！$k",
-   "en": ""
+   "en": "Professor: Oho, it's you, my boy!$k\nProfessor: We were just thinking it's about time we went off to explore somewhere new.$k\nProfessor: Come along, Aubergina-kun!$k\n$dAubergina: Coming, Professor!$k\n$dProfessor: We shall meet again someday, somewhere, young man! Take good care of yourself!$k"
   },
   {
    "id": "d00made00:23",
    "jp": "「ダメだわァ・・・・\n　まるで動きゃしない・・・・\n",
-   "en": ""
+   "en": "Oh, it's no use... This thing won't budge an inch...\n"
   },
   {
    "id": "d00made00:24",
    "jp": "どうしたの？\nがんばれ",
-   "en": ""
+   "en": "What's wrong?\nHang in there"
   },
   {
    "id": "d00made00:25",
    "jp": "$d「何よ、あんたたち～！$k\n「うら若き乙女が\n　困ってるっていうのに、\n　助けてくれないの～？$k",
-   "en": ""
+   "en": "$dHey, what's with you guys!?$k\nHere's a maiden in the bloom of youth, in distress, and you're not even gonna heeelp?$k"
   },
   {
    "id": "d00made00:26",
    "jp": "$d「クルマのエンジンが\n　イカれちゃったみたい。$k\n「修理キットがあれば\n　修理できるんだけどな～。\n　持ってない？\n",
-   "en": ""
+   "en": "$dI think my car's engine is shot.$k\nI could fix it if I had a Repair Kit... You wouldn't have one, would you?\n"
   },
   {
    "id": "d00made00:27",
    "jp": "持ってるよ\n持ってない",
-   "en": ""
+   "en": "I've got one\nI don't"
   },
   {
    "id": "d00made00:28",
    "jp": "$d$hは、修理キットを\n女の子にわたした。$k\n「もらっちゃっていいの！？\n　あんた、いいひとね！\n　ありがとう～！$k",
-   "en": ""
+   "en": "$d$h gave the girl a Repair Kit.$k\nI can keep it!? Oh, you're so nice! Thank youuu!$k"
   },
   {
    "id": "d00made00:29",
    "jp": "「こんなものしか\n　あげられるものがないけど・・・・\n　お礼よ！　受けとって！$k\n$pは、からのポリタンクを\n手に入れた！$k",
-   "en": ""
+   "en": "This is all I've got to give you, but... It's a thank-you present! Here!$k\n$p got an empty Polytank!$k"
   },
   {
    "id": "d00made00:30",
    "jp": "$d「何よ～！\n　修理キットなんて\n　持ってないじゃな～い！$k",
-   "en": ""
+   "en": "$dHeeey! You don't have any Repair Kit!$k"
   },
   {
    "id": "d00made00:31",
    "jp": "$d「修理キットも持たずに\n　旅してるなんて、\n　あきれた人たちね～！$k\n",
-   "en": ""
+   "en": "$dTraveling around without even a Repair Kit... You people are unbelievable!$k\n"
   },
   {
    "id": "d00made00:32",
    "jp": "「それとも\n　ケチで冷たいだけ？\n　渡る世間は鬼ばかりだもんね～。$k",
-   "en": ""
+   "en": "Or are you just cold-hearted cheapskates? It's a mean old world out there, they always say.$k"
   },
   {
    "id": "d00made00:33",
    "jp": "「これでもクルマのことには\n　詳しいんだから。\n　ひとりで大丈夫よ。$k\n「ありがとう。\n　さ、もう行って。$k",
-   "en": ""
+   "en": "I know a lot about cars, believe it or not. I'll be fine on my own.$k\nThanks. Go on, get going.$k"
   },
   {
    "id": "d00made00:34",
    "jp": "「おかしいわね～。\n　これでちゃんと\n　修理できてるはずなんだけどな・・・・$k\n「んもう。\n　こんなところでグズグズしてたら\n　スナザメに食べられちゃいそう。$k\n",
-   "en": ""
+   "en": "That's funny... I'm sure I fixed it right...$k\nOh, come on! If I hang around here much longer, I'm gonna end up as sand shark food.$k\n"
   },
   {
    "id": "d00made00:35",
    "jp": "「え？　あんたたちが\n　スナザメを倒した？$k\n「またまた～！\n　男ってなんでそう　くだらない\n　冗談が好きなの～？$k$d",
-   "en": ""
+   "en": "Huh? You guys beat the sand shark?$k\nYeah, riiight! Why do men always think dumb jokes like that are funny?$k$d"
   },
   {
    "id": "d00made00:36",
    "jp": "返事がない・・・・。\nどうやらスナザメに襲われた\n犠牲者のようだ・・・・。$k\n",
-   "en": ""
+   "en": "There's no answer... It looks like a victim of the sand shark...$k\n"
   },
   {
    "id": "d00made00:37",
    "jp": "死体のそばになにか落ちている。$k\n$iを手に入れた！$k",
-   "en": ""
+   "en": "Something is lying next to the body.$k\nGot the $i!$k"
   },
   {
    "id": "d00made00:38",
    "jp": "「いやいや、見つけた野菜で\n　料理を作ってみたら、\n　これがまた　おいしくてね！$k\n「もうすっかり\n　採集のとりこですよ。\n　はっはっは！$k\n「砂ザメが怖くて\n　砂漠で暮らせるかってんだ、\n　ねえ！$k",
-   "en": ""
+   "en": "So I tried cooking up some of the veggies I found, and boy, were they ever delicious!$k\nI'm completely hooked on foraging now. Ha ha ha!$k\nCan't live in the desert if you're gonna be scared of a few sand sharks, now can you!$k"
   },
   {
    "id": "d00made00:39",
    "jp": "手には、ひからびた\nサバクにんじんを\nしっかりと　にぎりしめている。$k\nどうやら採集中を\n砂ザメに襲われたようだ。$k",
-   "en": ""
+   "en": "The hand is still clutching a shriveled Desert Carrot, good and tight.$k\nLooks like a sand shark struck in mid-forage.$k"
   },
   {
    "id": "d00made00:40",
    "jp": "「ん・・・・？$k\n「それは風のクーフィーヤ！$k\n「ひょっとして、あなた\n　ムルア団長の　知り合いで？\n",
-   "en": ""
+   "en": "Hm...?$k\nThat's the Keffiyeh of the Wind!$k\nDon't tell me... You know Chief Mulua?\n"
   },
   {
    "id": "d00made00:41",
    "jp": "ちょっとね\nマブダチ",
-   "en": ""
+   "en": "Sort of\nWe're best buds"
   },
   {
    "id": "d00made00:42",
    "jp": "$d「このあたりの　トレーダーは\n　みんな　団長を尊敬してます。$k",
-   "en": ""
+   "en": "$dAll the Traders around here look up to the Chief.$k"
   },
   {
    "id": "d00made00:43",
    "jp": "$d「え～っ！　マジで！？\n　そりゃ　お見それいたしました～！$k",
-   "en": ""
+   "en": "$dWhaaat!? For real!? Well, pardon me all over the place!$k"
   },
   {
    "id": "d00made00:100",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d00made00:101",
    "jp": "「ここは　クルマの\n　修理屋だ。$k\n「どこか　イカれたのか？",
-   "en": ""
+   "en": "This here's a car repair shop.$k\nSomethin' busted on ya?"
   },
   {
    "id": "d00made00:102",
    "jp": "$d「直したい　クルマが　あったら\n　いつでも　声を　かけてくれ！\n　格安で　直して　やるからよ！$k",
-   "en": ""
+   "en": "$dYou ever got a ride needs fixin', just holler! I'll patch it up for ya dirt cheap!$k"
   },
   {
    "id": "d00made00:103",
    "jp": "$d「どれ　みせてみな。$k\n",
-   "en": ""
+   "en": "$dAll right, lemme have a look.$k\n"
   },
   {
    "id": "d00made00:104",
    "jp": "「どうした？！\n　クルマは？$k\n「修理したいクルマがあったら\n　乗ってくるか　牽引してくるか\n　してくるんだな。",
-   "en": ""
+   "en": "What gives!? Where's your car?$k\nYou got a ride needs fixin', ya gotta drive it here or tow it here."
   },
   {
    "id": "d00made00:105",
    "jp": "わかった\n牽引？",
-   "en": ""
+   "en": "Got it\nTow it?"
   },
   {
    "id": "d00made00:106",
    "jp": "$d「じゃあ　まってるぜ！$k",
-   "en": ""
+   "en": "$dRight, I'll be waitin'!$k"
   },
   {
    "id": "d00made00:107",
    "jp": "$d「おめぇ　ハンターなのに\n　そんなことも　知らねぇのか！$k\n「牽引ってのな。\n　クルマに乗って　他のクルマを\n　引っ張ることだ。$k\n「そうすれば、動かないクルマも\n　修理屋まで　もっていけるのさ。$k\n「自分のクルマが１台しかないときは\n　レンタルタンク屋で　クルマを\n　借りるといいぜ！$k",
-   "en": ""
+   "en": "$dYou're a Hunter, and ya don't even know that!?$k\nTowin', see, that's when you're drivin' one car and pullin' another one behind ya.$k\nThat way, ya can get even a dead ride over to the repair shop.$k\nIf ya only got one ride to your name, go borrow one from a rental tank shop!$k"
   },
   {
    "id": "d00made00:108",
    "jp": "$d「うわぁ～！\n　こいつぁ～　ひでぇ～！$k\n「・・・・・・・・・。$k\n「な～んてな。\n　じょうだんだよ！$k\n「大丈夫！\n　どこも　こわれちゃいねぇ。\n　安心して　稼いできな！$k",
-   "en": ""
+   "en": "$dWhoooa! Man, this is uuugly!$k\n...$k\nNaaah. Just pullin' your leg!$k\nYou're fine! Ain't a thing broken. Go on out there and make some money!$k"
   },
   {
    "id": "d00made00:109",
    "jp": "$d「お！おい！\n　このクルマにゃ～\n　エンジンがないじゃねぇか！$k\n",
-   "en": ""
+   "en": "$dH-hey! This car ain't got no Engine in it!$k\n"
   },
   {
    "id": "d00made00:110",
    "jp": "$d「お！おい！\n　このクルマにゃ～\n　Ｃ－ユニットがないじゃねぇか！$k\n",
-   "en": ""
+   "en": "$dH-hey! This car ain't got no C-Unit in it!$k\n"
   },
   {
    "id": "d00made00:111",
    "jp": "「さては、捨てちまったな！$k\n「クルマは\n　エンジンと　Ｃ－ユニットがないと\n　壊れてなくても　はしれねぇぜ！$k\n",
-   "en": ""
+   "en": "Ya went and threw it out, didn't ya!$k\nA car needs an Engine and a C-Unit. Without 'em it ain't goin' nowhere, broken or not!$k\n"
   },
   {
    "id": "d00made00:112",
    "jp": "「今のままじゃ\n　修理しても　はしれねぇが\n　それでも修理するのか？\n",
-   "en": ""
+   "en": "The way it is now, it won't run even if I fix it. Ya still want it fixed?\n"
   },
   {
    "id": "d00made00:113",
    "jp": "「どこかのクルマ用品店で\n　エンジンと　Ｃ－ユニットを\n　そろえるんだぞ！$k",
-   "en": ""
+   "en": "Find a car parts shop somewhere and get yourself an Engine and a C-Unit, ya hear!$k"
   },
   {
    "id": "d00made00:114",
    "jp": "小破",
-   "en": ""
+   "en": "Damaged"
   },
   {
    "id": "d00made00:115",
    "jp": "中破",
-   "en": ""
+   "en": "Badly Damaged"
   },
   {
    "id": "d00made00:116",
    "jp": "大破",
-   "en": ""
+   "en": "Wrecked"
   },
   {
    "id": "d00made00:117",
    "jp": "鉄くず同然",
-   "en": ""
+   "en": "Scrap"
   },
   {
    "id": "d00made00:118",
    "jp": "$d「お！$iが\n　$S！$k\n",
-   "en": ""
+   "en": "$dWhoa! Your $i: $S!$k\n"
   },
   {
    "id": "d00made00:119",
    "jp": "「これを　修理すると\n　$nＧ　かかるが\n　修理するか？\n",
-   "en": ""
+   "en": "Fixin' this'll run ya $n G. Want it done?\n"
   },
   {
    "id": "d00made00:120",
    "jp": "$d「あらよっと！\n",
-   "en": ""
+   "en": "$dAnd... heave-ho!\n"
   },
   {
    "id": "d00made00:121",
    "jp": "「よし！　なおったぜ！$k\n「ま　これからは\n　気をつけて　いきなよ！$k\n「自分ばかり大事にしてると\n　本当に大事なモノを\n　失う事になるぜ！$k",
-   "en": ""
+   "en": "There! Good as new!$k\nWell, you be more careful from now on!$k\nKeep lookin' out for nobody but yourself, and you'll lose what really matters!$k"
   },
   {
    "id": "d00made00:122",
    "jp": "$d「なんだ？！\n　修理しないのか！$k\n「あんまり　むちゃすると\n　とりかえしの\n　つかない事に　なるぜ！$k\n「ま　せいぜい\n　気をつけるこった！$k",
-   "en": ""
+   "en": "$dWhat!? Ya don't want it fixed!?$k\nPush your luck too far, and one day there won't be no fixin' it!$k\nWell, you just watch yourself out there!$k"
   },
   {
    "id": "d00made00:123",
    "jp": "$d「ん？！　カネがたりねぇな！\n　どこかで　稼いで\n　出直して　きな！$k",
-   "en": ""
+   "en": "$dHm!? Ya ain't got enough money! Go earn some someplace and come back!$k"
   },
   {
    "id": "d00made00:124",
    "jp": "$d「うわぁ～！\n　こいつぁ～　ひでぇ～！$k",
-   "en": ""
+   "en": "$dWhoooa! Man, this is uuugly!$k"
   },
   {
    "id": "d00made00:125",
    "jp": "$d「どこを直すんだ？",
-   "en": ""
+   "en": "$dWhat am I fixin'?"
   },
   {
    "id": "d00made00:126",
    "jp": "$d「これを　全部　直すとなると\n　$nＧ　かかるけど\n　いいか？",
-   "en": ""
+   "en": "$dFixin' the whole lot'll run ya $n G. That okay?"
   },
   {
    "id": "d00made00:127",
    "jp": "$d「ようし！\n　すぐ　直してやるからな！\n　ちょっと　待ってな！\n",
-   "en": ""
+   "en": "$dAll righty! I'll have it fixed in a jiffy! Hang on just a sec!\n"
   },
   {
    "id": "d00made00:128",
    "jp": "「よし！ 直ったぜ！$k\n「え～と　これは　サービスだ！$k\n$hは\n$iを　もらった。$k\n",
-   "en": ""
+   "en": "There! All fixed!$k\nUhh, and this here's on the house!$k\n$h got the $i.$k\n"
   },
   {
    "id": "d00made00:129",
    "jp": "$d「クルマは　こまめに\n　修理するのが\n　生き延びる　秘訣さ！$k\n「ま　これからも\n　よろしくな！$k",
-   "en": ""
+   "en": "$dGet your car fixed early and often. That's the secret to stayin' alive!$k\nWell, come see me again!$k"
   },
   {
    "id": "d00made00:130",
    "jp": "$d「ん？！　おい！\n　カネが　たりねぇぜ！$k\n「どこか　えらんで\n　なおすか？",
-   "en": ""
+   "en": "$dHm!? Hey! Ya ain't got enough money!$k\nWanna pick out just some of it to fix?"
   },
   {
    "id": "d00made00:131",
    "jp": "$d「$iを直すんだな。\n",
-   "en": ""
+   "en": "$dSo it's the $i ya want fixed.\n"
   },
   {
    "id": "d00made00:132",
    "jp": "　$nＧ　かかるが　いいかい？",
-   "en": ""
+   "en": " That'll run ya $n G. Okay?"
   },
   {
    "id": "d00made00:133",
    "jp": "「よし！ 直ったぜ！$k\n",
-   "en": ""
+   "en": "There! All fixed!$k\n"
   },
   {
    "id": "d00made00:134",
    "jp": "$d「ほかにも　えらんで\n　なおすか？",
-   "en": ""
+   "en": "$dWanna pick somethin' else to fix?"
   },
   {
    "id": "d00made00:135",
    "jp": "$d「ん？！　カネがたりねぇな！$k\n「ほかを　えらんで\n　なおすか？",
-   "en": ""
+   "en": "$dHm!? Ya ain't got enough money!$k\nWanna pick somethin' else to fix?"
   }
  ]
 }

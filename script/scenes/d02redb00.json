@@ -4,292 +4,292 @@
   {
    "id": "d02redb00:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d02redb00:2",
    "jp": "ペッパーマン「この荒野には\n　大量の鉄くずが\n　あちこちに埋まっておる。$k\nペッパーマン「しかし\n　所詮鉄くずはクズだ。$k\nペッパーマン「もし見つけたら\n　クアトロホールのＤｒ．レジェンドに\n　持って行ってやるといい。$k",
-   "en": ""
+   "en": "Pepperman: There is a tremendous amount of scrap buried all over this wasteland.$k\nPepperman: But scrap, my boy, is still only a load of crap with an S on it.$k\nPepperman: Should you find any, take it to Dr. Legend in Quattro Hole.$k"
   },
   {
    "id": "d02redb00:3",
    "jp": "Ｂナス「先生は鉄くず探しの\n　名人でもあるのよ。$k\nＢナス「今では　金属探知機なしでも\n　見つけ出せるわ。$k",
-   "en": ""
+   "en": "Aubergina: The Professor is a master at finding scrap too, you know.$k\nAubergina: These days, he can sniff it out without even using a Metal Detector!$k"
   },
   {
    "id": "d02redb00:4",
    "jp": "「がははは！　助かったわい！\n　一時はどうなるかと\n　思ったわい！$k",
-   "en": ""
+   "en": "Gahahaha! Ya saved our hides! I thought we were goners there for a minute!$k"
   },
   {
    "id": "d02redb00:5",
    "jp": "「グラマースターリンに襲われてな。\n　ココまで逃げてきたのはいいが\n　今度は閉じ込められちまった。$k\n「おまえさんのおかげだ。\n　今度、礼がしたいから\n　鉄道工事現場まで来てくれ。$k",
-   "en": ""
+   "en": "We got attacked by Glamour Stalin, see. Made it as far as here all right, but then we got ourselves shut in.$k\nWe owe ya one. I wanna thank ya properly, so come on by the Railway Works.$k"
   },
   {
    "id": "d02redb00:6",
    "jp": "どうやら、この人たちの\nクルマのようだ。$k",
-   "en": ""
+   "en": "This car must belong to these people.$k"
   },
   {
    "id": "d02redb00:7",
    "jp": "親方「おーーーい！　助けてくれ！\n　その大岩にふさがれて\n　出られなくなったのだ！",
-   "en": ""
+   "en": "Boss: Heeeey! Help us out here! That big ol' boulder's blocked the way, and we can't get out!"
   },
   {
    "id": "d02redb00:8",
    "jp": "助ける\nみすてる",
-   "en": ""
+   "en": "Help them\nLeave them"
   },
   {
    "id": "d02redb00:9",
    "jp": "この大岩は　壊せそうだ。\n壊しますか？",
-   "en": ""
+   "en": "This boulder looks breakable. Break it?"
   },
   {
    "id": "d02redb00:10",
    "jp": "$pは\n壊すのをやめた。$k",
-   "en": ""
+   "en": "$p decided not to break it.$k"
   },
   {
    "id": "d02redb00:11",
    "jp": "「ひぃぃぃぃ！　た、助けてくれ。\n　助けてくれたら、料理でも\n　何でもするからよー。",
-   "en": ""
+   "en": "Eeeeek! H-help me! If you help me, I'll cook for ya, I'll do anything, just heeelp!"
   },
   {
    "id": "d02redb00:12",
    "jp": "助ける\n助けない",
-   "en": ""
+   "en": "Help him\nDon't help him"
   },
   {
    "id": "d02redb00:13",
    "jp": "「ふぅ～　助かった。\n　やっぱり　俺は　キッチンの前で\n　料理をしているのが一番だ。$k\n「これから　現場に戻って\n　一生懸命　料理を　つくるよ。$k",
-   "en": ""
+   "en": "Phewww, that was close. Yep, in front of a stove, cookin' away, that's where I belong.$k\nI'm headin' back to the site right now, and I'm gonna cook my heart out.$k"
   },
   {
    "id": "d02redb00:14",
    "jp": "「ギギギギ！$k",
-   "en": ""
+   "en": "Skreee-kee-kee!$k"
   },
   {
    "id": "d02redb00:15",
    "jp": "ファング「せっかく　鉄の塊を\n　見つけたんだが\n　重くて　運べないんだ。$k",
-   "en": ""
+   "en": "Fang: Went and found myself a nice big hunk of iron, but it's too heavy to haul.$k"
   },
   {
    "id": "d02redb00:16",
    "jp": "ファング「さすが、$p！！\n　これなら　少しづつ\n　運べるな。$k　",
-   "en": ""
+   "en": "Fang: That's $p for ya!! Now I can haul it back bit by bit.$k "
   },
   {
    "id": "d02redb00:17",
    "jp": "「こんな　鉄くずも\n　運べないとは…。\n　もっと　鍛えなくては！$k",
-   "en": ""
+   "en": "Can't even carry a little scrap like this... I gotta build up more muscle!$k"
   },
   {
    "id": "d02redb00:18",
    "jp": "「す、すげぇ！！\n　あの鉄の塊を\n　こなごなにしちまうとは！$k\n「俺も鍛えて　いつかは\n　できるように　なってやるぜ！$k",
-   "en": ""
+   "en": "H-holy cow!! You smashed that big hunk of iron to smithereens!$k\nI'm gonna build up my muscles too, and one day I'll be able to do that, just you wait!$k"
   },
   {
    "id": "d02redb00:19",
    "jp": "「うーーんんんんーんん！$k\n「はぁはぁ。\n　無理だ、　びくともせん！$k",
-   "en": ""
+   "en": "Hnnnnnngh!$k\n*pant, pant* No use. It ain't budgin' an inch!$k"
   },
   {
    "id": "d02redb00:20",
    "jp": "「この鉄くずで　レールを造れば\n　また線路が伸ばせるのだ。\n　へへへ。$k\n　",
-   "en": ""
+   "en": "If we make rails out of this scrap, we can push the line out even farther. Heh heh heh.$k\n "
   },
   {
    "id": "d02redb00:21",
    "jp": "この鉄の塊は　壊せそうだ。\n壊しますか？",
-   "en": ""
+   "en": "This hunk of iron looks breakable. Break it?"
   },
   {
    "id": "d02redb00:22",
    "jp": "$pは\n壊すのをやめた。$k",
-   "en": ""
+   "en": "$p decided not to break it.$k"
   },
   {
    "id": "d02redb00:23",
    "jp": "「ファングは　弟達を\n　探しに行ったよ。$k\n「やつら　いったい\n　どこまで　行ったんだ！$k",
-   "en": ""
+   "en": "Fang went off to look for his little brothers.$k\nJust how far did those little rascals go!?$k"
   },
   {
    "id": "d02redb00:24",
    "jp": "ファング「お前にも　心配かけて\n　わるいな。$k\nファング「あいつら　結構　遠くまで\n　行っちまったみたいなんだ。$k",
-   "en": ""
+   "en": "Fang: Got you worryin' about 'em too, huh? Sorry about that.$k\nFang: Looks like the little guys wandered off pretty far.$k"
   },
   {
    "id": "d02redb00:25",
    "jp": "「うわーーん！\n　恐かったよー！$k\n",
-   "en": ""
+   "en": "Waaaaah! I was so scaaared!$k\n"
   },
   {
    "id": "d02redb00:26",
    "jp": "ファング「泣くんじゃない！\n　こんな所まで　来やがって。\n　さ、帰るぞ！$k",
-   "en": ""
+   "en": "Fang: Quit your cryin'! Comin' all the way out to a place like this... C'mon, we're goin' home!$k"
   },
   {
    "id": "d02redb00:27",
    "jp": "$d「う、うん。$k",
-   "en": ""
+   "en": "$dO-okay.$k"
   },
   {
    "id": "d02redb00:28",
    "jp": "「あ！　見つかっちゃった！$k\n",
-   "en": ""
+   "en": "Aw! You found me!$k\n"
   },
   {
    "id": "d02redb00:29",
    "jp": "ファング「お前、いいかげんにしろ！\n　みんなが　どれだけ　心配\n　したと　思ってるんだ！！$k",
-   "en": ""
+   "en": "Fang: Knock it off, you! You got any idea how worried everybody's been!?$k"
   },
   {
    "id": "d02redb00:30",
    "jp": "$d「う、うわーーん！\n　ごめんなさーい。\n　もう、しないよー！$k",
-   "en": ""
+   "en": "$dW-waaaaah! I'm sorryyy! I won't do it agaaain!$k"
   },
   {
    "id": "d02redb00:31",
    "jp": "$dファング「わかれば　いいんだ。\n　わかれば。\n　さ、帰るぞ！$k",
-   "en": ""
+   "en": "$dFang: Long as you get it. Long as you get it. C'mon, let's go home!$k"
   },
   {
    "id": "d02redb00:32",
    "jp": "「むにゃむにゃ…。$k\n",
-   "en": ""
+   "en": "Mmmnyum, nyum...$k\n"
   },
   {
    "id": "d02redb00:33",
    "jp": "ファング「ははは・・・。\n　こんなところで寝てるとはな…。\n　こいつは　俺が連れて帰るよ。$k",
-   "en": ""
+   "en": "Fang: Ha ha ha... Of all the places to take a nap... I'll carry this one home.$k"
   },
   {
    "id": "d02redb00:34",
    "jp": "ファング「この辺りは　探したが\n　いないんだ。\n　いったいどこへ？！$k",
-   "en": ""
+   "en": "Fang: Searched all around here, but no luck. Where the heck did they go!?$k"
   },
   {
    "id": "d02redb00:35",
    "jp": "「いやー、助かった。\n　見てくれ　このイモの数。$k\n「いっぱい　取りすぎて\n　動くに動けなくなっちまった。\n　少し持ってくれ。",
-   "en": ""
+   "en": "Whew, you're a lifesaver. Would ya look at all these potatoes!$k\nI went and dug up so many I couldn't move a step. Take some off my hands, will ya?"
   },
   {
    "id": "d02redb00:36",
    "jp": "「そんなーー。$k",
-   "en": ""
+   "en": "Awww, c'mooon.$k"
   },
   {
    "id": "d02redb00:37",
    "jp": "「ありがたい。\n　じゃあ、　これを。$k\n$d$pは　$iを\n１０コ　受け取った。$k",
-   "en": ""
+   "en": "Much obliged. Here, take these, then.$k\n$d$p received $i x10.$k"
   },
   {
    "id": "d02redb00:38",
    "jp": "$dファング「こんな所に　いたんですか！\n　心配しましたぜ、ダンナ！$k",
-   "en": ""
+   "en": "$dFang: So this is where you were! Had us worried, boss!$k"
   },
   {
    "id": "d02redb00:39",
    "jp": "$d「いや、すまない。\n　そうだ、ファングくん。\n　キミもコレを持ってくれ。$k",
-   "en": ""
+   "en": "$dSorry, sorry. Oh, I know! Fang-kun, you carry some of these too.$k"
   },
   {
    "id": "d02redb00:40",
    "jp": "$dファング「な、なんですか、これ？$k",
-   "en": ""
+   "en": "$dFang: Wh-what the heck are these?$k"
   },
   {
    "id": "d02redb00:41",
    "jp": "$d「イモだよ、イモ。\n　さ、帰ろう！$k",
-   "en": ""
+   "en": "$dPotatoes, son, potatoes. C'mon, let's go home!$k"
   },
   {
    "id": "d02redb00:42",
    "jp": "「ここで　鉄くずばぁ\n　探してな。$k\n「クアトロホールにいる\n　Ｄｒ．レジェンドっていう博士に\n　渡すと　レールにしてくれると。$k\n「そのレールを　鉄道工事現場の\n　持っていくと\n　カネばぁ　なると。$k\n「オイどんは　そのカネで\n　クルマを買って\n　ハンターになると。$k",
-   "en": ""
+   "en": "I'm out here huntin' for scrap, I am.$k\nHeard ya can hand it over to some Dr. Legend fella in Quattro Hole, an' he'll turn it into rails for ya.$k\nHeard ya can haul them rails over to the Railway Works an' make a heap o' money.$k\nThen I'm gonna buy me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "d02redb00:43",
    "jp": "「博士が　鉄くずを　いっぱい\n　集めたら、　クルマばぁ\n　作ってくれると。$k\n「オイどんは　鉄くずを集めて\n　クルマを作って\n　ハンターになると。$k",
-   "en": ""
+   "en": "Heard ya can bring that doctor fella a big ol' pile o' scrap, an' he'll build ya a car.$k\nThen I'm gonna gather me some scrap, get me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "d02redb00:44",
    "jp": "「うーん、なかなか\n　狙ったモンスターに\n　会えないと。$k\n「オイどんは　どんどん\n　モンスターを倒して\n　最強のハンターになると。$k",
-   "en": ""
+   "en": "Hmmm, the monsters I'm huntin' for just don't wanna show up.$k\nI'm gonna whup one monster after another an' be the strongest Hunter there is, by gum.$k"
   },
   {
    "id": "d02redb00:45",
    "jp": "「ふぉふぉふぉ。\n　最近の若いもんは\n　元気でいいのう。$k\n「のう、そうおもわんか\n　親方。$k",
-   "en": ""
+   "en": "Fwoh fwoh fwoh. Young folks these days sure have got pep, eh? Does me good to see it.$k\nDon't ya think so, Boss?$k"
   },
   {
    "id": "d02redb00:46",
    "jp": "$d「さ、帰ろう！$k",
-   "en": ""
+   "en": "$dC'mon, let's go home!$k"
   },
   {
    "id": "d02redb00:49",
    "jp": "$nページだよっ☆$k",
-   "en": ""
+   "en": "This is page $n, 'kay☆$k"
   },
   {
    "id": "d02redb00:50",
    "jp": "「あっしは\n　しがない旅の商人でござんす。$k\n「売りものを\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Beggin' your pardon, guv'nor. I'm but a humble travelin' peddler.$k\nWould ya care to cast an eye over me wares?"
   },
   {
    "id": "d02redb00:51",
    "jp": "なる\nならない",
-   "en": ""
+   "en": "Sure\nNo thanks"
   },
   {
    "id": "d02redb00:52",
    "jp": "$d「さようでござんすか。$k",
-   "en": ""
+   "en": "$dRight you are, guv'nor.$k"
   },
   {
    "id": "d02redb00:53",
    "jp": "$d「ダンナの\n　お気に召すものが\n　ありやすかねえ・・・・。\n",
-   "en": ""
+   "en": "$dNow then, I wonder if I've got anythin' to tickle your fancy, guv'nor...\n"
   },
   {
    "id": "d02redb00:54",
    "jp": "「$iで\n　ござんすね！$k\n",
-   "en": ""
+   "en": "The $i, is it, guv'nor!$k\n"
   },
   {
    "id": "d02redb00:55",
    "jp": "「$nＧ\n　いただきますが\n　よろしゅうござんすか？",
-   "en": ""
+   "en": "That'll be $n G, beggin' your pardon. Will that suit ya?"
   },
   {
    "id": "d02redb00:56",
    "jp": "いいとも\nやめとく",
-   "en": ""
+   "en": "Sure thing\nNever mind"
   },
   {
    "id": "d02redb00:57",
    "jp": "$d「お気持ちはありがたいんですが、\n　いささか\n　お金がたりないようで。$k\n",
-   "en": ""
+   "en": "$dMuch as I appreciate the thought, guv'nor, ya seem to be a wee bit short o' money.$k\n"
   },
   {
    "id": "d02redb00:58",
    "jp": "$d「おっと、ダンナ、\n　どうやらそれ以上ものを\n　持てないようでござんすね。$k\n「持ちものをへらしてから\n　また声をかけてやって\n　おくんなさい。$k",
-   "en": ""
+   "en": "$dWhoa there, guv'nor. Looks to me like you can't carry any more'n that.$k\nLighten your load a bit, then give us another holler, if you'd be so kind.$k"
   },
   {
    "id": "d02redb00:59",
    "jp": "$d「おありがとうござ～い！$k\n",
-   "en": ""
+   "en": "$dThank ya kindlyyy, guv'nor!$k\n"
   },
   {
    "id": "d02redb00:60",
    "jp": "「ほかの品物も\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Care to see me other wares, guv'nor?"
   }
  ]
 }

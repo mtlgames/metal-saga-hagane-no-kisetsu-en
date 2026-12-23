@@ -4,17 +4,17 @@
   {
    "id": "item/44:1",
    "jp": "#TRG_NAMEに",
-   "en": ""
+   "en": "For #TRG_NAME,"
   },
   {
    "id": "item/44:2",
    "jp": "#SEL_ITEMを",
-   "en": ""
+   "en": "took out the #SEL_ITEM"
   },
   {
    "id": "item/44:3",
    "jp": "吹きかけた。",
-   "en": ""
+   "en": "sprayed on."
   }
  ]
 }

@@ -4,47 +4,47 @@
   {
    "id": "h03baro03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h03baro03:2",
    "jp": "「出てけよ～！\n　ここは　バロック団の\n　秘密基地なんだぞ～！$k",
-   "en": ""
+   "en": "Get outta here! This is the Baroque Gang's secret hideout!$k"
   },
   {
    "id": "h03baro03:3",
    "jp": "「おなか　へったよ～！$k",
-   "en": ""
+   "en": "I'm hungryyy!$k"
   },
   {
    "id": "h03baro03:4",
    "jp": "「しばらく前から\n　ヘンな連中が　このあたりを\n　うろついてるんだ・・・・$k\n「通行料をせびったら、\n　いきなり撃たれて、\n　死ぬかと思ったよ。$k\n「あいつら・・・・\n　普通の人間じゃなかった。$k\n「たぶん、あれがうわさに聞く\n　ミュートだな。",
-   "en": ""
+   "en": "There's been some weirdos hangin' around here for a while now...$k\nWe hit 'em up for the toll, and they just started shootin'. Thought I was a goner.$k\nThose guys... They weren't regular people.$k\nI bet those were Mutes, like in the rumors."
   },
   {
    "id": "h03baro03:5",
    "jp": "ミュート？\nうわさ？\nまたな！",
-   "en": ""
+   "en": "Mutes?\nRumors?\nSee ya!"
   },
   {
    "id": "h03baro03:6",
    "jp": "「ロボットみたいなもんだよ。\n　でも機械じゃなくて、\n　生き物なんだ。$k\n「危険な場所で働かせるために\n　作り出された、\n　人造生物なんだって。$k",
-   "en": ""
+   "en": "They're kinda like robots. Only they're not machines, they're alive.$k\nThey're artificial creatures, made to work in dangerous places. That's what I heard.$k"
   },
   {
    "id": "h03baro03:7",
    "jp": "「ミュートは、人間に似てるけど、\n　人間を恨んでるんだってさ。$k\n「だから伝説の大破壊のときも\n　コンピュータや機械たちに味方して、\n　人間を裏切ったってうわさだよ。$k",
-   "en": ""
+   "en": "Mutes look like people, but I hear they've got a grudge against us.$k\nRumor is, that's why they sided with the computers and machines in the legendary Great Destruction, and turned on the humans.$k"
   },
   {
    "id": "h03baro03:8",
    "jp": "「ミュートって\n　薄気味悪い連中だけど・・・・$k\n「オレたちより\n　かわいそうな連中なのかもな・・・・$k",
-   "en": ""
+   "en": "Those Mutes give me the creeps...$k\nBut maybe they've got it even worse than us...$k"
   },
   {
    "id": "h03baro03:9",
    "jp": "「オレも　あんたみたいな\n　強いハンターになりたいよ！\n　あこがれちまうぜ！$k",
-   "en": ""
+   "en": "I wanna be a tough Hunter like you! You're my hero, man!$k"
   }
  ]
 }

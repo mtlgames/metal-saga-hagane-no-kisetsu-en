@@ -4,122 +4,122 @@
   {
    "id": "t03fura03:1",
    "jp": "「この町の近くの森で\n　キノコを採って売ると\n　カネばぁなるって聞いたと。$k\n「オイどんは　そのカネで\n　クルマを買って\n　ハンターになると。$k",
-   "en": ""
+   "en": "Heard you can make a heap o' money pickin' mushrooms in the woods near this town an' sellin' 'em.$k\nThen I'm gonna buy me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "t03fura03:2",
    "jp": "「くかー。\n　くかー。\n　オラのクルマ・・・。$k",
-   "en": ""
+   "en": "Zzzz.\nZzzz.\nMah car...$k"
   },
   {
    "id": "t03fura03:3",
    "jp": "「ガッポーネか　なんかしんねーが\n　そいつのせいで　森ばぁいけんと。\n　そんな勝手な話ねーと。$k",
-   "en": ""
+   "en": "Dunno who this Gappone fella is, but 'cause o' him I can't go in the woods. Ain't no fairness in that, by gum.$k"
   },
   {
    "id": "t03fura03:4",
    "jp": "「この町に　出稼ぎにきたけどよ。\n　コックは　間に合ってるってよ。$k\n「俺の考えた料理は\n　最高にうまいのによ！$k\n「この町の人間は\n　ハンターにも　厳しいけど\n　コックにも　厳しいよ！$k",
-   "en": ""
+   "en": "Came to this town lookin' for work, y'know? And they tell me they've already got a cook.$k\nBut the dishes I come up with are the best damn thing you ever ate!$k\nFolks here are hard on Hunters, but they're hard on cooks too!$k"
   },
   {
    "id": "t03fura03:5",
    "jp": "「この宿屋で　怪物が\n　人を喰っているって。\n　ははは。何バカな事を。$k\n「もし怪物がでてきたら\n　俺の料理を食わしてやるよ！$k",
-   "en": ""
+   "en": "They say a monster's eatin' people in this inn. Ha ha ha. What a load of bull.$k\nIf a monster does show up, I'll feed it my cookin'!$k"
   },
   {
    "id": "t03fura03:6",
    "jp": "「見て、このドレス。\n　わたくしに　似合うでしょ。\n　バカな男が　買ってくれたのよ。$k",
-   "en": ""
+   "en": "Look at this dress. Doesn't it just suit me? Some fool of a man bought it for me.$k"
   },
   {
    "id": "t03fura03:7",
    "jp": "「この宿屋に\n　怪物がでるですって。$k\n「おほほほほ！$k\n「そんなデタラメを言って。\n　どうせ、わたくしの気を\n　ひきたいだけでしょ。$k\n「相手をしてほしいなら\n　何かプレゼントでも\n　買ってくるのね。$k\n「今日もとっても高価な\n　香水をいただいたのよ。\n　わたくしにぴったりの香りだわ。$k",
-   "en": ""
+   "en": "A monster, you say? In this inn?$k\nOh ho ho ho ho!$k\nMaking up such rubbish. You're only trying to get my attention, aren't you?$k\nIf it's my company you want, do go and buy me a present first.$k\nWhy, just today I was given another terribly expensive perfume. The scent is simply made for me.$k"
   },
   {
    "id": "t03fura03:8",
    "jp": "どうやら、ここの客が\n着ていた赤いドレスのようだ。$k\nん？！\nドレスから香水の香りが\nぷんぷんと匂ってくる。$k",
-   "en": ""
+   "en": "It seems to be the red dress a guest here was wearing.$k\nHm!?\nThe dress reeks of perfume.$k"
   },
   {
    "id": "t03fura03:9",
    "jp": "$hは\n$iを　手に入れた！$k",
-   "en": ""
+   "en": "$h got the $i!$k"
   },
   {
    "id": "t03fura03:10",
    "jp": "「うーん・・・。\n　あん、眠いの・・・。\n　まだ寝かせて・・・。$k",
-   "en": ""
+   "en": "Mmm... Ohh, I'm sleepy... Let me sleep a little longer...$k"
   },
   {
    "id": "t03fura03:11",
    "jp": "「うーん・・・。\n　美味しいわ、この肉・・・。\n　すやすや・・・。$k",
-   "en": ""
+   "en": "Mmm... This meat's delicious... Zzz...$k"
   },
   {
    "id": "t03fura03:12",
    "jp": "「うーん・・・。\n　もう食べれないわ、勘弁し・・・。\n　すやすや・・・。$k",
-   "en": ""
+   "en": "Mmm... I can't eat another bite, have mer... Zzz...$k"
   },
   {
    "id": "t03fura03:100",
    "jp": "「ふん。$k\n　で　なんの　ようだ！\n",
-   "en": ""
+   "en": "Hmph.$k\nSo, whaddaya want!?\n"
   },
   {
    "id": "t03fura03:101",
    "jp": "酒をたのむ\n話をする\nおだいじん\n用はない",
-   "en": ""
+   "en": "Order a drink\nTalk\nDrinks on me!\nNothing"
   },
   {
    "id": "t03fura03:102",
    "jp": "「ふん・・・。$k",
-   "en": ""
+   "en": "Hmph...$k"
   },
   {
    "id": "t03fura03:103",
    "jp": "「ふん！\n　おまえと　話すことなんて\n　オレには　ねーよ！$k",
-   "en": ""
+   "en": "Hmph! I got nothin' to say to the likes of you!$k"
   },
   {
    "id": "t03fura03:104",
    "jp": "「なにを　のむ・・・。\n",
-   "en": ""
+   "en": "What'll it be...?\n"
   },
   {
    "id": "t03fura03:105",
    "jp": "「$aか・・・？\n",
-   "en": ""
+   "en": "$a, huh...?\n"
   },
   {
    "id": "t03fura03:106",
    "jp": "「ふん？\n　やめんのか・・・。\n　はっきり　しねえヤツだ。$k",
-   "en": ""
+   "en": "Hmph? Ya don't want it...? Make up your damn mind.$k"
   },
   {
    "id": "t03fura03:107",
    "jp": "「カネが　たりねぇな！\n　でなおしてきな！$k",
-   "en": ""
+   "en": "Ya ain't got the cash! Come back when ya do!$k"
   },
   {
    "id": "t03fura03:108",
    "jp": "「で　だれが　飲むんだ？\n",
-   "en": ""
+   "en": "So, who's drinkin'?\n"
   },
   {
    "id": "t03fura03:109",
    "jp": "「てっきり　ミルクでも\n　飲むのかと　おもったぜ。$k\n「おらよ！　$P$k\n",
-   "en": ""
+   "en": "Had ya figured for a milk drinker.$k\nHere ya go, $P!$k\n"
   },
   {
    "id": "t03fura03:110",
    "jp": "「ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t03fura03:111",
    "jp": "ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t03fura03:112",
@@ -129,92 +129,92 @@
   {
    "id": "t03fura03:113",
    "jp": "「死んでる　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Dead folks can't drink booze!$k\n"
   },
   {
    "id": "t03fura03:114",
    "jp": "「まひしている　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Folks who've gone numb can't drink booze!$k\n"
   },
   {
    "id": "t03fura03:115",
    "jp": "「ほかのヤツが　飲むか？\n",
-   "en": ""
+   "en": "Somebody else drinkin'?\n"
   },
   {
    "id": "t03fura03:116",
    "jp": "$aを　飲みほした！$k\n「けっこうな\n　のみっぷりじゃねーか！\n　もう　一杯　やるか？\n",
-   "en": ""
+   "en": "drank the $a to the last drop!$k\nYou sure can put it away! Have another?\n"
   },
   {
    "id": "t03fura03:117",
    "jp": "「ふん。\n　じゃあ　またな。$k",
-   "en": ""
+   "en": "Hmph. See ya around, then.$k"
   },
   {
    "id": "t03fura03:118",
    "jp": "「なに？！　おだいじん！\n　この店に　いる　客全員に\n　おごるって　いうのか？\n",
-   "en": ""
+   "en": "What!? Drinks on you!? You mean you're treatin' every last customer in the joint?\n"
   },
   {
    "id": "t03fura03:119",
    "jp": "「ま、そーだろーな。\n　デキもしねーことを\n　口にすんなよ！$k",
-   "en": ""
+   "en": "Yeah, that's what I figured. Don't go sayin' things you can't back up!$k"
   },
   {
    "id": "t03fura03:120",
    "jp": "「で　いくらぐらい\n　おごるんだ？\n",
-   "en": ""
+   "en": "So how much are you plannin' to spend?\n"
   },
   {
    "id": "t03fura03:121",
    "jp": "「そんな　はした金じゃ\n　だれも　よろこばね～ぜ！$k\n",
-   "en": ""
+   "en": "Nobody's gonna get excited over that kinda pocket change!$k\n"
   },
   {
    "id": "t03fura03:122",
    "jp": "「ほ～。$nＧも\n　おごるってのか！$k\n「じゃ $nＧ\n　先に　もらうぜ！\n",
-   "en": ""
+   "en": "Ohooo. You're puttin' up $n G, huh!$k\nThen I'll take the $n G up front!\n"
   },
   {
    "id": "t03fura03:123",
    "jp": "「こいつ　カネもねぇのに\n　おだいじんなんて\n　いってるぜ！　みんな！$k\n「がはははははははーーっ！$k\n",
-   "en": ""
+   "en": "Get this, everybody! This joker's flat broke, and he says the drinks are on him!$k\nGah hah hah hah hah hah haaah!$k\n"
   },
   {
    "id": "t03fura03:124",
    "jp": "「おーい！　みんな！\n　この$hさんの\n　おごりだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! The drinks are on $h-san here!$k"
   },
   {
    "id": "t03fura03:125",
    "jp": "「おーい！　みんな！\n　すごい　ニュースだ！$k\n「なんと　この$hさんが\n　$nも　おごって\n　くださったぜ！$k\n「これで　朝まで\n　どんちゃん　さわぎだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! I got some big news!$k\n$h-san here just put up $n G to buy us all drinks!$k\nWe're gonna whoop it up till mornin'!$k"
   },
   {
    "id": "t03fura03:126",
    "jp": "「あんまり　見栄はんなよ！\n　だれも　あんたに　おごって\n　もらおうなんて　おもってねーよ！$k",
-   "en": ""
+   "en": "Quit tryin' to look like a big shot! Nobody here's expectin' you to buy 'em a drink!$k"
   },
   {
    "id": "t03fura03:127",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura03:128",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t03fura03:129",
    "jp": "「一杯飲んでくれや。\n　話はそれからだ。\n　へへへ。$k",
-   "en": ""
+   "en": "Have a drink with me first. Then we'll talk. Heh heh heh.$k"
   },
   {
    "id": "t03fura03:130",
    "jp": "「ここの宿屋はやばいぜ！\n　なんでも、人を喰う魔物が\n　棲んでるって話だぜ！$k",
-   "en": ""
+   "en": "This inn's bad news! They say there's some man-eatin' monster livin' in here!$k"
   }
  ]
 }

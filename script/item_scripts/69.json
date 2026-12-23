@@ -4,27 +4,27 @@
   {
    "id": "item/69:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/69:1",
    "jp": "#SEL_ITEMを見た。",
-   "en": ""
+   "en": "looked at the #SEL_ITEM."
   },
   {
    "id": "item/69:4",
    "jp": "#TEMPをガッポーネに",
-   "en": ""
+   "en": "A message to Gappone, giving #TEMP"
   },
   {
    "id": "item/69:5",
    "jp": "紹介している内容が",
-   "en": ""
+   "en": "a proper introduction,"
   },
   {
    "id": "item/69:6",
    "jp": "書かれている。",
-   "en": ""
+   "en": "is written on it."
   }
  ]
 }

@@ -4,177 +4,177 @@
   {
    "id": "t00suto01:1",
    "jp": "「なぁ、あんた・・・・。$k\n「１Ｇめぐんでくれよ。",
-   "en": ""
+   "en": "Hey, buddy...$k\nSpare me 1 G, would ya?"
   },
   {
    "id": "t00suto01:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto01:3",
    "jp": "$d「うそ！\n　ホントにくれるのかよ！？\n　あっ、あんた、名前は！？",
-   "en": ""
+   "en": "$dNo way! You're really gonna give it to me!? Wh-what's your name!?"
   },
   {
    "id": "t00suto01:4",
    "jp": "名のる\n名のらない",
-   "en": ""
+   "en": "Give your name\nKeep it to yourself"
   },
   {
    "id": "t00suto01:5",
    "jp": "$d「$hさん、バンザーイ！\n　$hさん、バンザーイ！\n　$hさん、バンザーイ！$k",
-   "en": ""
+   "en": "$dHooray for $h-san! Hooray for $h-san! Hooray for $h-san!$k"
   },
   {
    "id": "t00suto01:6",
    "jp": "$d「か・・・、カッコいいっ！\n　あんた、最高にカッコいいよぉ！$k",
-   "en": ""
+   "en": "$dS-so... so cool! You are, like, the coolest ever!$k"
   },
   {
    "id": "t00suto01:7",
    "jp": "$d「なんでぇ、どケチ！\n　カネの亡者！\n　守銭奴！$k",
-   "en": ""
+   "en": "$dWhat the hell, ya cheapskate! Money-grubber! Skinflint!$k"
   },
   {
    "id": "t00suto01:8",
    "jp": "「このほら穴には\n　昔の人の幽霊が出るとか言って\n　誰も近よらないんだ。$k",
-   "en": ""
+   "en": "They say there's ghosts of people from the old days in this cave, so nobody ever comes near it.$k"
   },
   {
    "id": "t00suto01:9",
    "jp": "「きゃはは！\n　イゴール！\n　こっちこっち！$k\n「イゴールって\n　子どもみたいなんだ！\n　きゃはは！$k",
-   "en": ""
+   "en": "Kyahaha! Igor! Over here, over here!$k\nIgor's just like a little kid! Kyahaha!$k"
   },
   {
    "id": "t00suto01:10",
    "jp": "ミンチ「おお！\n　そのせつは世話になったな！$k\nミンチ「キミたちのおかげで\n　死体にならずにすんだわい。$k\nミンチ「わしが死体になったら\n　シャレにならんからな！\n　わっはっは！$k\nミンチ「しばらくは　ここに落ち着いて\n　研究に　はげむことにしたのじゃよ！\n　というわけで・・・$k\n",
-   "en": ""
+   "en": "Minchi: Ohh! You were such a help to me back there!$k\nMinchi: Thanks to you fellows, I got by without becoming a corpse.$k\nMinchi: Me, a corpse! Now that would be no laughing matter! Wahaha!$k\nMinchi: I've decided to settle in here for a spell and devote myself to my research! And so...$k\n"
   },
   {
    "id": "t00suto01:11",
    "jp": "イゴール「ふんがー！$k",
-   "en": ""
+   "en": "Igor: Hngaaah!$k"
   },
   {
    "id": "t00suto01:12",
    "jp": "ローラ「ほほほ！\n　わたしはローラ！$k\n「世界一きれいな\n　脳みそなのよ！\n　ほーほほほ！$k",
-   "en": ""
+   "en": "Laura: Ohohoho! I'm Laura!$k\nThe most beautiful brain in all the world! Ohhh-hohoho!$k"
   },
   {
    "id": "t00suto01:13",
    "jp": "$d「なんだよ！　すかんぴんかよ！\n　期待させやがって！\n　あっち行け、貧乏人！$k",
-   "en": ""
+   "en": "$dWhat! You're flat broke!? Gettin' my hopes up like that! Beat it, ya pauper!$k"
   },
   {
    "id": "t00suto01:14",
    "jp": "$dミンチ「電撃ベッドの\n　向こう側から\n　話かけるのじゃ！$k",
-   "en": ""
+   "en": "$dMinchi: Speak to me from the far side of the electroshock bed!$k"
   },
   {
    "id": "t00suto01:15",
    "jp": "ミンチ「わしが　偉大な天才科学者\n　ドクター・ミンチじゃ！$k\nミンチ「ところで　このわしに\n　なんのようじゃな？\n　ひっひっひ。",
-   "en": ""
+   "en": "Minchi: I am the great scientific genius, Dr. Minchi!$k\nMinchi: Now then, what might you want with me? Heh heh heh."
   },
   {
    "id": "t00suto01:16",
    "jp": "死体を見せる\n話をする\n用はない",
-   "en": ""
+   "en": "Show a Corpse\nTalk\nNothing"
   },
   {
    "id": "t00suto01:17",
    "jp": "$dミンチ「なにっ！\n　死体は　どこじゃ？\n　みっ、みせて　みなさい！",
-   "en": ""
+   "en": "$dMinchi: What! Where's the corpse? L-let me see it!"
   },
   {
    "id": "t00suto01:18",
    "jp": "$dミンチ「おお！　こりゃまた\n　なんと　活きのいい\n　実験材料じゃ！$k\nミンチ「これなら　きっと\n　成功するぞ！\n　いひひひひひ！$k\n",
-   "en": ""
+   "en": "$dMinchi: Ohh! My, my, what a lively piece of test material!$k\nMinchi: This one's sure to be a success! Heh heh heh heh heh!$k\n"
   },
   {
    "id": "t00suto01:19",
    "jp": "ミンチ「さあ！\n　よみがえるのじゃ！\n　この　電撃でぇーっ！$k\n",
-   "en": ""
+   "en": "Minchi: Now! Rise from the dead! By the power of this electric shooock!$k\n"
   },
   {
    "id": "t00suto01:20",
    "jp": "ミンチ「おお！　なんと！\n　成功して　しまったぞ！$k\n",
-   "en": ""
+   "en": "Minchi: Ohh! Good heavens! It's gone and worked!$k\n"
   },
   {
    "id": "t00suto01:21",
    "jp": "ミンチ「君！　ほかにも\n　死体は　あるかね？",
-   "en": ""
+   "en": "Minchi: You there! Have you got any other corpses?"
   },
   {
    "id": "t00suto01:22",
    "jp": "ミンチ「・・・・・・・・。$k\n",
-   "en": ""
+   "en": "Minchi: ...$k\n"
   },
   {
    "id": "t00suto01:23",
    "jp": "$dミンチ「う～む、\n　残念じゃのう。$k\nミンチ「だれか　死んだら\n　ぜひ　また　きなさい！\n　まっとるぞい！　ひひひ！$k",
-   "en": ""
+   "en": "$dMinchi: Hmmmm, what a pity.$k\nMinchi: If anybody dies, do come again! I'll be waiting! Heh heh heh!$k"
   },
   {
    "id": "t00suto01:24",
    "jp": "$dミンチ「なんじゃ　みせて　くれんのか？\n　死体が　ないのか？$k\nミンチ「それとも　わしを\n　信じて　おらんのか？$k\nミンチ「せっかく　死体を\n　よみがえらせて\n　あげるんじゃがのう。$k",
-   "en": ""
+   "en": "$dMinchi: What, you won't show me? Haven't you got a corpse?$k\nMinchi: Or is it that you don't trust me?$k\nMinchi: And here I'm offering to bring your corpse back to life, too.$k"
   },
   {
    "id": "t00suto01:25",
    "jp": "$dミンチ「なんじゃ　この死体は！\n　まだ　生きとるじゃないか！$k\nミンチ「もっと　ちゃんとした\n　死体は　ないのかね？",
-   "en": ""
+   "en": "$dMinchi: What's the matter with this corpse! It's still alive!$k\nMinchi: Don't you have a more respectable corpse?"
   },
   {
    "id": "t00suto01:26",
    "jp": "ある\nない",
-   "en": ""
+   "en": "I do\nNo"
   },
   {
    "id": "t00suto01:27",
    "jp": "$dミンチ「そ～か、\n　残念じゃのう。$k\nミンチ「また　遊びに　きなさい！\n　まっとるぞい！　ひひひ！$k",
-   "en": ""
+   "en": "$dMinchi: Is thaaat so. What a pity.$k\nMinchi: Come and visit me again! I'll be waiting! Heh heh heh!$k"
   },
   {
    "id": "t00suto01:28",
    "jp": "$dミンチ「わしは　死体を　よみがえらせる\n　研究をしているのじゃ！\n　ひひひ。$k\nミンチ「世間の連中は　わしのことを\n　変人扱いするが・・・・・・$k\nミンチ「天才は　いつも　世の中には\n　理解されない　ものなのじゃよ。\n　ひひひ。$k",
-   "en": ""
+   "en": "$dMinchi: I'm researching how to bring corpses back to life! Heh heh heh.$k\nMinchi: The world treats me like some sort of crackpot, but...$k\nMinchi: A genius is never understood in his own time, you see. Heh heh heh.$k"
   },
   {
    "id": "t00suto01:29",
    "jp": "$dミンチ「墓場の死体は\n　古くていかん！$k\nミンチ「新鮮な死体を　みつけたら\n　ぜひ　わしの所へ　持って来てくれ！$k",
-   "en": ""
+   "en": "$dMinchi: Graveyard corpses are no good. Much too old!$k\nMinchi: If you find a fresh one, by all means, bring it to me!$k"
   },
   {
    "id": "t00suto01:30",
    "jp": "$dミンチ「ん・・・・？\n　何だね、チミ！？\n　この紙っきれは！？$k\nミンチ「・・・・。\n　おお、こりゃまた・・・・！\n　ふむふむ！　ほうほう！$k\nミンチ「何のことやら\n　わしにはさっぱり　わからんのう！\n　はっはっは！$k\nミンチ「つまり専門がちがう、と。\n　ま、そーゆーわけじゃな！\n　そういえば・・・・$k\n",
-   "en": ""
+   "en": "$dMinchi: Hm...? What's this, my dear fellow!? This scrap of paper!?$k\nMinchi: ... Ohh, now this is...! Mm-hm! I see, I see!$k\nMinchi: I haven't the foggiest idea what it's about! Hahaha!$k\nMinchi: Not my field, in other words. And there you have it! Come to think of it...$k\n"
   },
   {
    "id": "t00suto01:31",
    "jp": "ミンチ「こっち関係はたしか\n　ゲバ・・・・、いやちがうな、\n　なんというたか・・・・$k\nミンチ「デバ・・・・、いやいや、\n　あれはたしか、ケバ・・・・？\n　それとも、ヘバ・・・・？",
-   "en": ""
+   "en": "Minchi: For this sort of thing, there's that... Geva... No, that's not it. What was the name...$k\nMinchi: Deva... No, no. I believe it was Keva...? Or was it Heva...?"
   },
   {
    "id": "t00suto01:32",
    "jp": "エバ？\nペッパー？",
-   "en": ""
+   "en": "Eva?\nPepper?"
   },
   {
    "id": "t00suto01:33",
    "jp": "$dミンチ「ああ、そうそう！\n　って、いや、ちがうな！\n　あれはたしか、メガ・・・・",
-   "en": ""
+   "en": "$dMinchi: Ah, yes, yes! Er, no, that's not it! I believe it was Mega..."
   },
   {
    "id": "t00suto01:34",
    "jp": "$dミンチ「ああ、それじゃ！\n　エバ・ブレイとかいう女博士が\n　有名じゃったような気がするぞ！$k\nミンチ「この設計図、\n　彼女のところへ\n　持って行ったらどうじゃな？$k\nミンチ「彼女はたしか・・・・\n　幻の渚にある、怪しい洋館に\n　住んどるといううわさじゃが・・・・$k\nミンチ「もし万一、彼女が\n　すでに死んでしもうとったら、\n　死体を持ってくるがええ！$k",
-   "en": ""
+   "en": "$dMinchi: Ah, that's the one! I seem to recall a famous lady scientist by the name of Eva Bray!$k\nMinchi: This blueprint here. Why not take it to her?$k\nMinchi: Rumor has it she lives in... a creepy old mansion on the Phantom Shore...$k\nMinchi: And if by some chance she's already dead, just bring me the corpse!$k"
   },
   {
    "id": "t00suto01:35",
    "jp": "$hは本棚から\n一冊の本を手にとった。$k\n『Ｄｒ．ミンチ自伝　電撃とわし\n　～死んでたらアカン！\n　奇跡を呼ぶ電撃蘇生学～』$k\nどうやら、\nまだ書きかけのようだ。$k",
-   "en": ""
+   "en": "$h took a book from the shelf.$k\n\"The Autobiography of Dr. Minchi: Electroshock and Me ~Dead Is No Way to Be! The Miraculous Science of Electric Revival~\"$k\nIt seems he's still writing it.$k"
   }
  ]
 }

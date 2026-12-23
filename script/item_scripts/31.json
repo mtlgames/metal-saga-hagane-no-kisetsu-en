@@ -4,27 +4,27 @@
   {
    "id": "item/31:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/31:1",
    "jp": "せいすいの匂いを",
-   "en": ""
+   "en": "took the Holy Water"
   },
   {
    "id": "item/31:2",
    "jp": "嗅いでみた。",
-   "en": ""
+   "en": "and gave it a sniff."
   },
   {
    "id": "item/31:4",
    "jp": "なんとなく虫除け液と",
-   "en": ""
+   "en": "Somehow, it smelled"
   },
   {
    "id": "item/31:5",
    "jp": "同じ匂いがした。",
-   "en": ""
+   "en": "just like bug repellent."
   }
  ]
 }

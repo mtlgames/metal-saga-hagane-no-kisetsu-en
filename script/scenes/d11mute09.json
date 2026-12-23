@@ -4,27 +4,27 @@
   {
    "id": "d11mute09:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d11mute09:2",
    "jp": "電源スイッチのようだ。\n操作しますか？",
-   "en": ""
+   "en": "It looks like a power switch.\nFlip it?"
   },
   {
    "id": "d11mute09:3",
    "jp": "反応がない。\n電源が入っていないようだ。$k",
-   "en": ""
+   "en": "No response. The power seems to be off.$k"
   },
   {
    "id": "d11mute09:4",
    "jp": "スイッチをＯＦＦにした。$k",
-   "en": ""
+   "en": "Turned the switch OFF.$k"
   },
   {
    "id": "d11mute09:5",
    "jp": "スイッチをＯＮにした。$k",
-   "en": ""
+   "en": "Turned the switch ON.$k"
   }
  ]
 }

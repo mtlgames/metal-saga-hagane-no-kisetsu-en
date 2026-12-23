@@ -4,667 +4,667 @@
   {
    "id": "t03fura06:1",
    "jp": "「ここは　おまえみたいな\n　ガキが来るところじゃないぜ！\n　さっさと　帰りな！$k",
-   "en": ""
+   "en": "This ain't a place for brats like you! Go on, beat it!$k"
   },
   {
    "id": "t03fura06:2",
    "jp": "「おまえか。\n　早く　$iを\n　探してくるんだ。$k",
-   "en": ""
+   "en": "Oh, it's you. Hurry up and find the $i.$k"
   },
   {
    "id": "t03fura06:3",
    "jp": "「おまえ、それは？！\n　よし、通っていいぞ！$k",
-   "en": ""
+   "en": "Hey, is that...!? All right, you can go in!$k"
   },
   {
    "id": "t03fura06:4",
    "jp": "「ここは　ガッポーネ様の許可の\n　ないものは　入れない。\n　あきらめて、帰るんだ。$k",
-   "en": ""
+   "en": "Nobody gets in here without Gappone-sama's permission. Give it up and go home.$k"
   },
   {
    "id": "t03fura06:5",
    "jp": "「$iを　持ってこないと\n　ここを　通すわけには\n　行かないよ。$k",
-   "en": ""
+   "en": "Can't let ya through here till you bring the $i.$k"
   },
   {
    "id": "t03fura06:6",
    "jp": "「なんと！？\n　$iを　持ってきたのか！\n　しかたない　通っていいぞ！$k",
-   "en": ""
+   "en": "What!? You brought the $i!? Guess I got no choice. You can go in!$k"
   },
   {
    "id": "t03fura06:7",
    "jp": "「ほう、あのファングの紹介か。\n　ガッポーネ様に会わしてやる。\n　こっちへついて来い。$k",
-   "en": ""
+   "en": "Huh, so Fang sent ya. I'll take ya to see Gappone-sama. Follow me.$k"
   },
   {
    "id": "t03fura06:8",
    "jp": "旅の男「頼む。助けてくれー。\n　サブワイが魔物に\n　襲われたんだ！$k$d",
-   "en": ""
+   "en": "Traveler: Please, help us! Monsters have attacked Subwai!$k$d"
   },
   {
    "id": "t03fura06:9",
    "jp": "ガッポーネ「何で俺様が\n　あんなチンケな町を\n　助けなきゃいけないんだぁ。$k\nガッポーネ「あー？$k$d",
-   "en": ""
+   "en": "Gappone: And why should yours truly go savin' some two-bit town like thaaat?$k\nGappone: Huuuh?$k$d"
   },
   {
    "id": "t03fura06:10",
    "jp": "旅の男「か、カネなら用意する。\n　だから、助けてくれー。$k$d",
-   "en": ""
+   "en": "Traveler: I-I can get you money. So please, help us!$k$d"
   },
   {
    "id": "t03fura06:11",
    "jp": "マリオン「カネを用意すると\n　言っているんだ。\n　助けてあげたら。$k$d",
-   "en": ""
+   "en": "Marion: He says he'll get you the money. Why not help him?$k$d"
   },
   {
    "id": "t03fura06:12",
    "jp": "ガッポーネ「ダメだ、ダメだ、ダメだ！\n　この世界に後払いは\n　ないんだよ！$k\nガッポーネ「おい。この目障りな奴を\n　連れ出せ！$k$d",
-   "en": ""
+   "en": "Gappone: No, no, no! There's no payin' later in this world!$k\nGappone: Hey. Get this eyesore outta here!$k$d"
   },
   {
    "id": "t03fura06:13",
    "jp": "旅の男「お、お願いだー。\n　町を　町を　助けてくれー。$k$d",
-   "en": ""
+   "en": "Traveler: P-please! My town... Help my town!$k$d"
   },
   {
    "id": "t03fura06:14",
    "jp": "「ガッポーネ様、お客人です。\n　あのファングの紹介です。$k$d",
-   "en": ""
+   "en": "Gappone-sama, you have a visitor. Fang sent him.$k$d"
   },
   {
    "id": "t03fura06:15",
    "jp": "ガッポーネ「あー、ファングの紹介だぁ。\n　あいつ、いつからそんなに\n　偉くなったんだぁ。$k\nガッポーネ「で、おまえがその紹介で\n　ノコノコやってきた奴か。$k\nガッポーネ「このガッポーネ様に\n　何の用だ？",
-   "en": ""
+   "en": "Gappone: Aaah, Fang sent him? Since when's that guy such a big shooot?$k\nGappone: So you're the one who came waltzin' in here on his say-so.$k\nGappone: What do you want with the great Gappone-sama?"
   },
   {
    "id": "t03fura06:16",
    "jp": "許可が欲しい\n用はない",
-   "en": ""
+   "en": "I want permission\nNothing"
   },
   {
    "id": "t03fura06:17",
    "jp": "$dガッポーネ「俺様の許可が欲しいのか。$k\n",
-   "en": ""
+   "en": "$dGappone: So you want my permission.$k\n"
   },
   {
    "id": "t03fura06:18",
    "jp": "ガッポーネ「いいよ、許可してやるよ。\n　あのファングの紹介だしなぁ。\n　しかーーし！$k\nガッポーネ「条件がある。\n　俺の頼みを　ひとつだけ\n　聞いてくれたらだ。$k\nガッポーネ「どうだ、\n　やってくれるか？",
-   "en": ""
+   "en": "Gappone: Sure, I'll give you permission. Fang did send you, after all. Buuut!$k\nGappone: There's one condition. You gotta do me one little favor.$k\nGappone: How about it? Will you do it?"
   },
   {
    "id": "t03fura06:19",
    "jp": "$dガッポーネ「あー、ここまで来て\n　用はないはないだろ？$k\nガッポーネ「わかってるよ。\n　俺の許可がほしいんだろ。$k\n",
-   "en": ""
+   "en": "$dGappone: Aww, you came all this way and you want nothin'?$k\nGappone: I know, I know. You want my permission.$k\n"
   },
   {
    "id": "t03fura06:20",
    "jp": "はい\nどんな頼み？",
-   "en": ""
+   "en": "Yes\nWhat favor?"
   },
   {
    "id": "t03fura06:21",
    "jp": "$dガッポーネ「ははは。やけに素直だね。\n　ま、そのまえに\n　用件を聞きな。$k\n",
-   "en": ""
+   "en": "$dGappone: Ha ha ha. Awful obedient, aren't you? Well, hear me out first.$k\n"
   },
   {
    "id": "t03fura06:22",
    "jp": "ガッポーネ「スモールグリーンと\n　呼ばれる島にな。\n　$iがあるって噂だ。$k\nガッポーネ「あんたには　それを\n　探し出してほしい。$k\n",
-   "en": ""
+   "en": "Gappone: There's an island called Small Green. Rumor has it the $i is there.$k\nGappone: I want you to go find it for me.$k\n"
   },
   {
    "id": "t03fura06:23",
    "jp": "$dガッポーネ「スモールグリーンと\n　呼ばれる島にな。\n　$iがあるって噂だ。$k\nガッポーネ「あんたには　それを\n　探し出してほしい。$k\n",
-   "en": ""
+   "en": "$dGappone: There's an island called Small Green. Rumor has it the $i is there.$k\nGappone: I want you to go find it for me.$k\n"
   },
   {
    "id": "t03fura06:24",
    "jp": "ガッポーネ「あとは　そこの男が\n　案内してくれる。$k\nガッポーネ「ザギ、あとは　頼んだぞ。\n　いつもどおりな。$k$d",
-   "en": ""
+   "en": "Gappone: That man there'll show you the way.$k\nGappone: Zagi, the rest is yours. You know, the usual.$k$d"
   },
   {
    "id": "t03fura06:25",
    "jp": "ザギ「はっ！\n　了解しました。\n　ガッポーネ様！$k\nザギ「では、俺について来い！$k$d",
-   "en": ""
+   "en": "Zagi: Yes, sir! Understood, Gappone-sama!$k\nZagi: All right, you, come with me!$k$d"
   },
   {
    "id": "t03fura06:26",
    "jp": "$pたちは\nガッポーネの部下に\n連れていかれた。$k",
-   "en": ""
+   "en": "$p and company were led away by Gappone's men.$k"
   },
   {
    "id": "t03fura06:27",
    "jp": "ガッポーネ「あ、あんたか。\n　もう許可をしたから\n　俺には用はないだろ？$k\nガッポーネ「この町では　自由に\n　やってくれ。\n　へへへ。$k",
-   "en": ""
+   "en": "Gappone: Oh, i-it's you. I already gave you permission, so you don't need me, right?$k\nGappone: Do whatever you like in this town. Heh heh heh.$k"
   },
   {
    "id": "t03fura06:28",
    "jp": "ガッポーネ「もう許可をしたから\n　いいだろ！\n　許してくれ。$k",
-   "en": ""
+   "en": "Gappone: I already gave you permission, so we're good, right!? Have a heart!$k"
   },
   {
    "id": "t03fura06:29",
    "jp": "「・・・・・・・。$k$d",
-   "en": ""
+   "en": "...$k$d"
   },
   {
    "id": "t03fura06:30",
    "jp": "返事がない。\n踊りに陶酔している\nようだ。$k",
-   "en": ""
+   "en": "No answer. Too lost in the dance, it seems.$k"
   },
   {
    "id": "t03fura06:31",
    "jp": "旅の男「サブワイの町はここです。\n　お願いします。$k$d",
-   "en": ""
+   "en": "Traveler: This is where Subwai is. Please, I'm begging you.$k$d"
   },
   {
    "id": "t03fura06:32",
    "jp": "マリオン「わかった。\n　必ず助けに行くわ。$k$d",
-   "en": ""
+   "en": "Marion: Got it. I'll come help. Count on it.$k$d"
   },
   {
    "id": "t03fura06:33",
    "jp": "ガッポーネの部下「マリオン！\n　もうすぐ出番だぞ！\n　早くしろ！$k$d",
-   "en": ""
+   "en": "Gappone's Man: Marion! You're on soon! Hurry it up!$k$d"
   },
   {
    "id": "t03fura06:34",
    "jp": "マリオン「わかってるわよ。\n　うるさいわねー。$k\nマリオン「少し野暮用を済まして\n　くるわ。でも、必ず\n　助けに行きます。$k$d",
-   "en": ""
+   "en": "Marion: I know, I know. Quit yapping.$k\nMarion: I've got a little business to finish first. But I will come help. I promise.$k$d"
   },
   {
    "id": "t03fura06:35",
    "jp": "旅の男「お願いします。$k",
-   "en": ""
+   "en": "Traveler: We're counting on you.$k"
   },
   {
    "id": "t03fura06:36",
    "jp": "「あら、あなたは\n　日焼けクリームをくれた人ね。$k\n「見て！\n　私のセクシーな肌と踊りを。\n　これもあなたのおかげよ。$k",
-   "en": ""
+   "en": "Oh, you're the one who gave me that tanning cream.$k\nLook! My sexy skin, my sexy dancing. It's all thanks to you.$k"
   },
   {
    "id": "t03fura06:37",
    "jp": "サトミ「きゃーーー！\n　もぉ　さいてー！！$k",
-   "en": ""
+   "en": "Satomi: Eeeek! Ugh, you're the wooorst!!$k"
   },
   {
    "id": "t03fura06:38",
    "jp": "サトミ「えーん、えーん。\n　アソコの客が\n　私のお尻を触ったのよ。$k",
-   "en": ""
+   "en": "Satomi: Waaah, waaah. That customer over there touched my butt.$k"
   },
   {
    "id": "t03fura06:39",
    "jp": "サトミ「もう、トオルったら。\n　ツンツンっ！$k$d",
-   "en": ""
+   "en": "Satomi: Oh, Toru, you! Poke, poke!$k$d"
   },
   {
    "id": "t03fura06:40",
    "jp": "トオル「こいつうぅ。\n　ツンツンっ！$k",
-   "en": ""
+   "en": "Toru: Why, youuu. Poke, poke!$k"
   },
   {
    "id": "t03fura06:41",
    "jp": "イー「へへへ。\n　また逃げちまいやがった！$k\nイー「次の女はどうした！\n　はやく連れて来い！$k",
-   "en": ""
+   "en": "Yi: Heh heh heh. Another one ran off on me!$k\nYi: Where's the next girl!? Bring her out already!$k"
   },
   {
    "id": "t03fura06:42",
    "jp": "イー「サブワイって町で\n　いい稼ぎができる\n　らしいぜ！$k\nイー「どんな稼ぎかって？\n　そんなことは\n　おしえられねーよ。$k",
-   "en": ""
+   "en": "Yi: Word is there's good money to be made in a town called Subwai!$k\nYi: What kinda money? Like I'd tell ya that.$k"
   },
   {
    "id": "t03fura06:43",
    "jp": "アル「酒はうまいし、女も美人。\n　この町は最高だぜ！$k",
-   "en": ""
+   "en": "Er: Good booze, gorgeous girls. This town's the best!$k"
   },
   {
    "id": "t03fura06:44",
    "jp": "アル「兄貴、そろそろカネが\n　尽きてきた。\n　またひと稼ぎしようぜ！$k",
-   "en": ""
+   "en": "Er: Bro, we're startin' to run outta cash. Let's go rake in some more!$k"
   },
   {
    "id": "t03fura06:45",
    "jp": "サン「そうだ、そうだ！$k",
-   "en": ""
+   "en": "San: Yeah, yeah!$k"
   },
   {
    "id": "t03fura06:46",
    "jp": "旅の男「あなた　ハンターかい？\n　頼む、助けてくれ。$k\n旅の男「私の町サブワイが\n　モンスターの群れに\n　襲われてるんだ。$k\n旅の男「サブワイの町に\n　助けに行ってやって\n　くれないか。頼む。",
-   "en": ""
+   "en": "Traveler: Are you a Hunter? Please, help us.$k\nTraveler: My town, Subwai, is under attack by a horde of monsters.$k\nTraveler: Won't you go to Subwai and help them? Please."
   },
   {
    "id": "t03fura06:47",
    "jp": "わかった\nいやだ",
-   "en": ""
+   "en": "Okay\nNo way"
   },
   {
    "id": "t03fura06:48",
    "jp": "$d旅の男「え！　ホントですか。\n　ありがたい。$k\n旅の男「それでは、これを。$k$d",
-   "en": ""
+   "en": "$dTraveler: Oh! Really? Thank you so much.$k\nTraveler: Then please take this.$k$d"
   },
   {
    "id": "t03fura06:49",
    "jp": "$hは\n$iを\n受け取った。$k$d",
-   "en": ""
+   "en": "$h received $i.$k$d"
   },
   {
    "id": "t03fura06:50",
    "jp": "旅の男「サブワイは　石像の森を\n　抜けた先にあります。\n　どうかお願いします。$k",
-   "en": ""
+   "en": "Traveler: Subwai is on the far side of the Forest of Statues. Please help us.$k"
   },
   {
    "id": "t03fura06:51",
    "jp": "$d「そうですよね。\n　無理言ってすいません。\n　他を探します。$k",
-   "en": ""
+   "en": "$dI see. Of course. Sorry to ask so much of you. I'll look for someone else.$k"
   },
   {
    "id": "t03fura06:52",
    "jp": "「アイカね。\n　バッグが欲しいって\n　言ったのに～$k\n「この間のお客さんがくれたのが\n　このただの袋なのよ～\n　さいあくじゃない？$k",
-   "en": ""
+   "en": "So, like, Aika said she wanted a handbaaag, right?$k\nAnd what does her last customer give her? This plain old sack! Isn't that, like, the wooorst?$k"
   },
   {
    "id": "t03fura06:53",
    "jp": "\n「あ、それ。\n　アイカが欲しかったバッグ。\n　ねぇ、ほちい。",
-   "en": ""
+   "en": "\nOh, that! That's the handbag Aika wanted! C'mon, gimme, pwease?"
   },
   {
    "id": "t03fura06:54",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t03fura06:55",
    "jp": "$d「えーー、けちぃ。\n　もうしらない。\n　ぷい！$k",
-   "en": ""
+   "en": "$dAwww, stingyyy. Fine, forget you. Hmph!$k"
   },
   {
    "id": "t03fura06:56",
    "jp": "$d「えーー、ホントに～。\n　アイカうれちい。$k\n「じゃあ、代わりに\n　これあげるぅ。$k$d",
-   "en": ""
+   "en": "$dOhhh, weally? Aika's so happyyy!$k\nThen you can have this insteaaad.$k$d"
   },
   {
    "id": "t03fura06:57",
    "jp": "$hは　$iと\n",
-   "en": ""
+   "en": "$h traded the $i\n"
   },
   {
    "id": "t03fura06:58",
    "jp": "$iを　交換した。$k$d",
-   "en": ""
+   "en": "for the $i.$k$d"
   },
   {
    "id": "t03fura06:59",
    "jp": "「ね、なにか　たのむ？",
-   "en": ""
+   "en": "So, wanna order something?"
   },
   {
    "id": "t03fura06:60",
    "jp": "「マリオンがこの店に来るまでは\n　私がこの店で一番の\n　踊り子だったのよ！$k\n「あんな女のどこが\n　いいのかしら？$k",
-   "en": ""
+   "en": "Till Marion came to this club, I was its number one dancer!$k\nWhat's so great about a woman like that?$k"
   },
   {
    "id": "t03fura06:61",
    "jp": "「ねぇ、聞いて。\n　マリオンがお店を\n　やめたのよー。$k\n「これで　わたしの時代が\n　やってくるわ。$k",
-   "en": ""
+   "en": "Hey, guess what. Marion quit the cluuub!$k\nNow it's finally gonna be my time to shine.$k"
   },
   {
    "id": "t03fura06:62",
    "jp": "「ガラの悪い三人組の客がいてね。\n　私たちは　迷惑してるのよ。$k",
-   "en": ""
+   "en": "We get these three rough customers in here. They're a real nuisance to us girls.$k"
   },
   {
    "id": "t03fura06:63",
    "jp": "「そんな事で\n　泣くんじゃないよ、サトミ。$k\n「わかったから、\n　もう泣くのはおよし。$k\n「定期船もまた来てるから\n　サトミのいい人も\n　また来てくれるわよ。$k$d",
-   "en": ""
+   "en": "That's no reason to cry, Satomi.$k\nOkay, okay, now stop your cryin'.$k\nThe ferry's runnin' again, so that fella of yours'll come back to see you.$k$d"
   },
   {
    "id": "t03fura06:64",
    "jp": "サトミ「ダメよ、あの人は。\n　プレゼントを間違って\n　買ってくるんだから。$k",
-   "en": ""
+   "en": "Satomi: No, he's hopeless. He always buys the wrong present.$k"
   },
   {
    "id": "t03fura06:65",
    "jp": "「アニー？\n　あー、ついこの間まで\n　うちで踊り子をしてたわよ。$k\n「あの娘なら、サブワイに\n　行ったんじゃないかしら。$k",
-   "en": ""
+   "en": "Annie? Oh, she was dancing here until just a little while ago.$k\nI think that girl went off to Subwai.$k"
   },
   {
    "id": "t03fura06:66",
    "jp": "「マリオンちゃんは\n　最高の踊り子だね。$k\n「あれで、女ソルジャーって\n　いうんだから\n　信じられないねー。$k",
-   "en": ""
+   "en": "Marion-chan's the best dancer there is.$k\nAnd to think she's a soldier. Hard to believe, huh?$k"
   },
   {
    "id": "t03fura06:67",
    "jp": "「え？！　マリオンちゃん\n　お店　やめちゃうの？$k",
-   "en": ""
+   "en": "Huh!? Marion-chan's quitting the club?$k"
   },
   {
    "id": "t03fura06:68",
    "jp": "「この店で最高の踊り子は\n　今踊っているマリオンだよ。$k\n「彼女の踊りは　美しさと\n　なぜか、鬼気迫るものが\n　あるね。$k",
-   "en": ""
+   "en": "The best dancer in this club is Marion, the one dancing right now.$k\nHer dancing is beautiful, and yet, somehow, there's something ferocious about it.$k"
   },
   {
    "id": "t03fura06:69",
    "jp": "「なんだ、なんだ？\n　どうなってんだ？\n　あれ？　マリオンは？$k",
-   "en": ""
+   "en": "What, what? What's goin' on? Huh? Where's Marion?$k"
   },
   {
    "id": "t03fura06:70",
    "jp": "「ガッポーネ様の前だぞ。\n　用があるなら\n　さっさと話せ！$k",
-   "en": ""
+   "en": "You're standin' before Gappone-sama. If you've got business, spit it out!$k"
   },
   {
    "id": "t03fura06:71",
    "jp": "「何をうろちょろしている。\n　用がないなら\n　立ち去れ！$k",
-   "en": ""
+   "en": "What're you loiterin' around for? If you've got no business here, scram!$k"
   },
   {
    "id": "t03fura06:72",
    "jp": "ガッポーネ「あ？！　$i？\n　おまえ　誰だ？$k$d",
-   "en": ""
+   "en": "Gappone: Huh!? The $i? Who the hell are you?$k$d"
   },
   {
    "id": "t03fura06:73",
    "jp": "子分「ガッポーネ様　この間、\n　島送りにした奴です。$k\n子分「どうやら、無事帰って\n　きたようです。$k$d",
-   "en": ""
+   "en": "Henchman: Gappone-sama, that's the one we sent to the island the other day.$k\nHenchman: Looks like he made it back in one piece.$k$d"
   },
   {
    "id": "t03fura06:74",
    "jp": "ガッポーネ「・・・・・・。\n　おー、お前たちか。\n　さすが、ハンターさんだ。$k\nガッポーネ「で、ハンターさんのその腕を\n　見込んで、もうひとつ仕事を\n　してほしいんだけどな。$k\nガッポーネ「どうだ、やってくれるかい？",
-   "en": ""
+   "en": "Gappone: ... Ohhh, it's you guys. Well, well, now that's a real Hunter for ya.$k\nGappone: So, Mr. Hunter, seein' how good you are, there's one more job I'd like you to do.$k\nGappone: How about it? Will you do it?"
   },
   {
    "id": "t03fura06:75",
    "jp": "やる\nやらない",
-   "en": ""
+   "en": "I'll do it\nI won't"
   },
   {
    "id": "t03fura06:76",
    "jp": "$dガッポーネ「そうかい、そりゃ残念だ。\n　それじゃ、許可も\n　あげられないね。$k\nガッポーネ「約束が違う？\n　なんの約束だ？$k\nガッポーネ「だから、もう１回だけ\n　仕事してくれたら\n　許可をするって言ってるんだ。$k\nガッポーネ「どうだ、やってくれるかい？",
-   "en": ""
+   "en": "$dGappone: That so? Well, that's a shame. Then I can't give you my permission, either.$k\nGappone: I broke my promise? What promise?$k\nGappone: Like I'm tellin' you, do just one more job and I'll give you permission.$k\nGappone: How about it? Will you do it?"
   },
   {
    "id": "t03fura06:77",
    "jp": "$dガッポーネ「へへへ。\n　そうこなくっちゃ！$k$d",
-   "en": ""
+   "en": "$dGappone: Heh heh heh. Now that's more like it!$k$d"
   },
   {
    "id": "t03fura06:78",
    "jp": "マリオン「あはははは！\n　ガッポーネもバカだけど\n　あんたもバカだね。$k\nマリオン「そんな奴の言う事を\n　聞いても　損をするだけだよ。$k$d",
-   "en": ""
+   "en": "Marion: Ahahahaha! Gappone's a fool, but you're a fool too, huh.$k\nMarion: Do what he says and you'll only come out the loser.$k$d"
   },
   {
    "id": "t03fura06:79",
    "jp": "ガッポーネ「マリオン、お前はだまってろ！$k$d",
-   "en": ""
+   "en": "Gappone: Marion, you shut your mouth!$k$d"
   },
   {
    "id": "t03fura06:80",
    "jp": "マリオン「ま、わたしには\n　関係ないけどね。$k\nマリオン「それに　わたしは　今日で\n　店をやめるよ。\n　野暮用ができたんでね。$k$d",
-   "en": ""
+   "en": "Marion: Well, it's got nothing to do with me.$k\nMarion: Besides, I'm quitting the club today. A little business came up.$k$d"
   },
   {
    "id": "t03fura06:81",
    "jp": "ガッポーネ「何？！　お前、それじゃ\n　話が違うぞ！！\n　約束を破る気か！$k$d",
-   "en": ""
+   "en": "Gappone: What!? Hey, that's not what we agreed!! You gonna break your promise!?$k$d"
   },
   {
    "id": "t03fura06:82",
    "jp": "マリオン「約束破りのガッポーネさんから\n　約束って言葉が出てくるとはね。\n　お笑い種だよ。$k\nマリオン「ま、あたしはこれで\n　失礼するよ！$k$d",
-   "en": ""
+   "en": "Marion: Gappone-san the promise-breaker, talking about promises. That's a laugh.$k\nMarion: Well, I'm out of here!$k$d"
   },
   {
    "id": "t03fura06:83",
    "jp": "ガッポーネ「ま、待ちやがれ！$k$d",
-   "en": ""
+   "en": "Gappone: H-hold it right there!$k$d"
   },
   {
    "id": "t03fura06:84",
    "jp": "マリオン「何、わたしの体に勝手に\n　触ってるんだよ！\n　はなしな！$k$d",
-   "en": ""
+   "en": "Marion: Who said you could put your hands on me!? Let go!$k$d"
   },
   {
    "id": "t03fura06:85",
    "jp": "バチーーン！$k$d",
-   "en": ""
+   "en": "SMAAACK!$k$d"
   },
   {
    "id": "t03fura06:86",
    "jp": "ガッポーネ「痛っ！\n　このアマァ！$k$d",
-   "en": ""
+   "en": "Gappone: Ow! Why, you damn broad!$k$d"
   },
   {
    "id": "t03fura06:87",
    "jp": "ガッポーネ「おい！お前！\n　早速仕事だ！\n　この女をとっ捕まえろ！",
-   "en": ""
+   "en": "Gappone: Hey! You! Time to go to work! Grab this woman!"
   },
   {
    "id": "t03fura06:88",
    "jp": "わかった\nいやだ！",
-   "en": ""
+   "en": "Got it\nNo way!"
   },
   {
    "id": "t03fura06:89",
    "jp": "$dガッポーネ「お前も　俺に逆らう気か！\n　最初から　お前は\n　気にくわなかったんだ！$k\nガッポーネ「野郎ども　こいつらと\n　マリオンを　やっちまえ！$k",
-   "en": ""
+   "en": "$dGappone: So you're crossin' me too! I never liked you from the start!$k\nGappone: Boys, get 'em! And get Marion too!$k"
   },
   {
    "id": "t03fura06:90",
    "jp": "$dマリオン「あんたも　ほんっとにバカだね。\n　そんな奴の言う事を聞いて\n　わたしとやる気かい？",
-   "en": ""
+   "en": "$dMarion: You really, truly are a fool too, huh. You'd do what he says and take me on?"
   },
   {
    "id": "t03fura06:91",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura06:92",
    "jp": "$dガッポーネ「何をやっている！\n　さっさと　マリオンを\n　捕まえろ！",
-   "en": ""
+   "en": "$dGappone: What're you doin'!? Hurry up and grab Marion!"
   },
   {
    "id": "t03fura06:93",
    "jp": "ガッポーネ「ひいぃぃーー！\n　わ、わかった。\n　もうお前たちの好きにしろ。$k\nガッポーネ「許可も出すし、マリオンお前も\n　どこにでも行っていいぞ。$k$d",
-   "en": ""
+   "en": "Gappone: Eeeeek! O-okay, okay! Do whatever you want, all of you.$k\nGappone: You get my permission. And Marion, you can go anywhere you like too.$k$d"
   },
   {
    "id": "t03fura06:94",
    "jp": "マリオン「言われなくても\n　そうさしてもらうさ。$k\nマリオン「あんたも　もうガッポーネには\n　関わらないほうがいいわよ。\n　じゃーね。$k",
-   "en": ""
+   "en": "Marion: I was going to anyway.$k\nMarion: You'd better stay away from Gappone from now on too. See you.$k"
   },
   {
    "id": "t03fura06:95",
    "jp": "$pは\nガッポーネの許可を得た。$k",
-   "en": ""
+   "en": "$p got Gappone's permission.$k"
   },
   {
    "id": "t03fura06:96",
    "jp": "「どうぞ、お通りください。$k",
-   "en": ""
+   "en": "Please, go right in.$k"
   },
   {
    "id": "t03fura06:97",
    "jp": "「いらしゃ～い。\n　きょうは　なんに　する？",
-   "en": ""
+   "en": "Welcooome! What'll it be today?"
   },
   {
    "id": "t03fura06:98",
    "jp": "おつまみをたのむ\n話をする\n酒をおごる\n用はない",
-   "en": ""
+   "en": "Order a snack\nTalk\nBuy her a drink\nNothing"
   },
   {
    "id": "t03fura06:99",
    "jp": "$d「あら　そう。\n　じゃ　また　きてね。$k",
-   "en": ""
+   "en": "$dOh, okay. Come see me again, 'kay?$k"
   },
   {
    "id": "t03fura06:100",
    "jp": "$d「あ、そうそう。\n　ねぇ、聞いてくれるぅ。$k$d",
-   "en": ""
+   "en": "$dOh, that's right. Hey, lemme tell you somethiiing.$k$d"
   },
   {
    "id": "t03fura06:101",
    "jp": "$hは　たわいもない話を\nさんざん　聞かされた。$k$d",
-   "en": ""
+   "en": "$h had to sit through a whole lot of idle chatter.$k$d"
   },
   {
    "id": "t03fura06:102",
    "jp": "「・・・だったのよ。\n　もう　さいあくでしょ？$k\n「ね、なにか　たのむ？",
-   "en": ""
+   "en": "...and that's what happened. Isn't that, like, the worst?$k\nSo, wanna order something?"
   },
   {
    "id": "t03fura06:103",
    "jp": "$d「おつまみネ。\n　なに　たべる？\n",
-   "en": ""
+   "en": "$dA snack, huh? What'll you have?\n"
   },
   {
    "id": "t03fura06:104",
    "jp": "$d「あら?　いらないの。\n　そぉ～。$k\n",
-   "en": ""
+   "en": "$dOh? You don't want anything? 'Kaaay.$k\n"
   },
   {
    "id": "t03fura06:105",
    "jp": "「ねぇ。\n　つぎ　なんに　する？",
-   "en": ""
+   "en": "Hey. What do you want next?"
   },
   {
    "id": "t03fura06:106",
    "jp": "「$iネ。\n",
-   "en": ""
+   "en": "The $i, huh?\n"
   },
   {
    "id": "t03fura06:107",
    "jp": "　$nＧよ。　いいぃ？",
-   "en": ""
+   "en": " That's $n G. 'Kaaay?"
   },
   {
    "id": "t03fura06:108",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura06:109",
    "jp": "$d「やだぁ！\n　お金が　足らないわ。$k\n「・・・・・・・・。$k\n",
-   "en": ""
+   "en": "$dOh, nooo! You don't have enough money.$k\n...$k\n"
   },
   {
    "id": "t03fura06:110",
    "jp": "$d「はい！　$iヨ。\n　あ～～～ん　してぇ。",
-   "en": ""
+   "en": "$dHere! Your $i. Say ahhh."
   },
   {
    "id": "t03fura06:111",
    "jp": "あ～ん\nいいよ",
-   "en": ""
+   "en": "Ahhh\nNo, thanks"
   },
   {
    "id": "t03fura06:112",
    "jp": "$d「そぉ？\n　せっかく　サービスして\n　あげてるのにぃ～。$k\n「ぱく・・・\n",
-   "en": ""
+   "en": "$dOh? And here I was giving you special service.$k\nNom...\n"
   },
   {
    "id": "t03fura06:113",
    "jp": "　ぱく・・・\n",
-   "en": ""
+   "en": " Nom...\n"
   },
   {
    "id": "t03fura06:115",
    "jp": "$d$hは\n$iを　全部\n自分で　食べた。$k\nちょっぴり\n大人の味が　した！$k$d",
-   "en": ""
+   "en": "$d$h ate all of the $i without any help.$k\nIt tasted just a little bit grown-up!$k$d"
   },
   {
    "id": "t03fura06:116",
    "jp": "$d「あ～ん",
-   "en": ""
+   "en": "$dSay ahhh."
   },
   {
    "id": "t03fura06:117",
    "jp": "食べ終わった\nまだ途中",
-   "en": ""
+   "en": "All gone\nStill chewing"
   },
   {
    "id": "t03fura06:118",
    "jp": "$d$hは\n$iを　全部\n食べさしてもらった。$k\nすっごく\nあま～い味が　した！$k$d",
-   "en": ""
+   "en": "$d$h was fed all of the $i.$k\nIt tasted suuuper sweet!$k$d"
   },
   {
    "id": "t03fura06:119",
    "jp": "$d「はい！　もう　ひとつ\n　あ～～～ん　してぇ。",
-   "en": ""
+   "en": "$dHere! One more bite. Say ahhh."
   },
   {
    "id": "t03fura06:120",
    "jp": "あ～ん\nもういいよ",
-   "en": ""
+   "en": "Ahhh\nThat's enough"
   },
   {
    "id": "t03fura06:121",
    "jp": "$d「あら？　もう　いいのぉ。\n　そんなに　てれなくても\n　いいのにぃ。$k\n「$hって\n　かわいいぃ！$k\n「ぱく・・・\n",
-   "en": ""
+   "en": "$dOh? Had enough alreadyyy? You don't have to be so shy.$k\n$h, you're so cuuute!$k\nNom...\n"
   },
   {
    "id": "t03fura06:122",
    "jp": "$d$hは\n$iの　残りを\n自分で　食べた。$k\nちょっぴり\nあまずっぱい味が　した！$k$d",
-   "en": ""
+   "en": "$d$h ate the rest of the $i without any help.$k\nIt tasted just a little bittersweet!$k$d"
   },
   {
    "id": "t03fura06:123",
    "jp": "$d「お酒を　おごって　くれるの。\n　じゃねぇ　わたしは～$k\n「$aを\n　飲みたいなぁ　いいぃ？",
-   "en": ""
+   "en": "$dOoh, you're buying me a drink? Then, ummm...$k\nI'd just love some $a. 'Kaaay?"
   },
   {
    "id": "t03fura06:124",
    "jp": "$d「えー！\n　$hって　いがいと\n　ケチなのね。$k\n",
-   "en": ""
+   "en": "$dWhaaat! $h, you're such a cheapskate. Who knew?$k\n"
   },
   {
    "id": "t03fura06:125",
    "jp": "$d「わたし\n　これ　だいすきなのぉ。$k$d",
-   "en": ""
+   "en": "$dI just looove this stuff.$k$d"
   },
   {
    "id": "t03fura06:126",
    "jp": "$dこく　こく・・・・・・$k\n女の子は　おいしそうに\nお酒を　飲みほした。$k$d",
-   "en": ""
+   "en": "$dGlug, glug...$k\nThe girl happily drank down every last drop.$k$d"
   },
   {
    "id": "t03fura06:127",
    "jp": "$d「アイカね。\n　バッグが欲しいって\n　言ったのに～$k\n「この間のお客さんがくれたのが\n　このただの袋なのよ～\n　さいあくじゃない？$k\n「ね、なにか　たのむ？",
-   "en": ""
+   "en": "$dSo, like, Aika said she wanted a handbaaag, right?$k\nAnd what does her last customer give her? This plain old sack! Isn't that, like, the wooorst?$k\nSo, wanna order something?"
   },
   {
    "id": "t03fura06:128",
    "jp": "$d「あ、それ。\n　アイカが欲しかったバッグ。\n　ねぇ、ほちい。",
-   "en": ""
+   "en": "$dOh, that! That's the handbag Aika wanted! C'mon, gimme, pwease?"
   },
   {
    "id": "t03fura06:129",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t03fura06:130",
    "jp": "$d「えーー、けちぃ。\n　もうしらない。\n　ぷい！$k",
-   "en": ""
+   "en": "$dAwww, stingyyy. Fine, forget you. Hmph!$k"
   },
   {
    "id": "t03fura06:131",
    "jp": "$d「えーー、ホントに～。\n　アイカうれちい。$k\n「じゃあ、代わりに\n　これあげるぅ。$k$d",
-   "en": ""
+   "en": "$dOhhh, weally? Aika's so happyyy!$k\nThen you can have this insteaaad.$k$d"
   },
   {
    "id": "t03fura06:132",
    "jp": "$hは　$iと\n",
-   "en": ""
+   "en": "$h traded the $i\n"
   },
   {
    "id": "t03fura06:133",
    "jp": "$iを　交換した。$k$d",
-   "en": ""
+   "en": "for the $i.$k$d"
   },
   {
    "id": "t03fura06:134",
    "jp": "「ね、なにか　たのむ？",
-   "en": ""
+   "en": "So, wanna order something?"
   }
  ]
 }

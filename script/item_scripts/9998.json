@@ -4,12 +4,12 @@
   {
    "id": "item/9998:0",
    "jp": "#TRG_NAMEは死んでいるので、",
-   "en": ""
+   "en": "#TRG_NAME is dead,"
   },
   {
    "id": "item/9998:1",
    "jp": "アイテムを使えません。",
-   "en": ""
+   "en": "so items can't be used."
   }
  ]
 }

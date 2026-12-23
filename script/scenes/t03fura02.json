@@ -4,72 +4,72 @@
   {
    "id": "t03fura02:1",
    "jp": "「明日、虎狩りに行く予定だ。\n　その前に　鋭気を養わないとな。$k",
-   "en": ""
+   "en": "I'm going on a tiger hunt tomorrow. Gotta rest up and get my strength back first.$k"
   },
   {
    "id": "t03fura02:2",
    "jp": "「ちくしょう！\n　クルマがねーと、森には\n　通してくれねーとよ！$k\n「明日、レンタルタンクでも\n　借りて　出直すさ！$k",
-   "en": ""
+   "en": "Damn it! They won't let ya into the forest without a vehicle!$k\nTomorrow I'll get me a rental tank or somethin' and try again!$k"
   },
   {
    "id": "t03fura02:3",
    "jp": "「レンタルタンクは　全部\n　レンタル中だとよ！$k\n「これじゃ、八方ふさがりだぜ！\n　ちくしょう！$k",
-   "en": ""
+   "en": "They say every last rental tank is rented out!$k\nI'm stuck whichever way I turn! Damn it!$k"
   },
   {
    "id": "t03fura02:4",
    "jp": "「レンタルタンクは　全部\n　修理中だとよ！$k\n「これじゃ、八方ふさがりだぜ！\n　ちくしょう！$k\n「そういえば、ロケット墓場に\n　クルマがあるっていう噂を\n　聞いたな。$k\n「それでも　探しに行くか！$k",
-   "en": ""
+   "en": "They say every last rental tank is in for repairs!$k\nI'm stuck whichever way I turn! Damn it!$k\nCome to think of it, I did hear a rumor there's a vehicle in the Rocket Graveyard.$k\nMaybe I'll go look for that, then!$k"
   },
   {
    "id": "t03fura02:5",
    "jp": "「ロケット墓場のクルマも\n　誰かが手に入れたって噂だぜ！\n　けっ！　やってらんねーぜ！$k",
-   "en": ""
+   "en": "Rumor has it somebody already nabbed the vehicle in the Rocket Graveyard too! Pah! What's the damn point!$k"
   },
   {
    "id": "t03fura02:6",
    "jp": "「この辺じゃ　もうする事ねーな！\n　他の街へも　行くとするか！$k",
-   "en": ""
+   "en": "Nothin' left to do around here! Guess I'll move on to some other town!$k"
   },
   {
    "id": "t03fura02:7",
    "jp": "「この宿屋に泊まると\n　帰ってこない者がいるらしい。$k\n「仕方なく泊まったのはいいが\n　恐くて眠れない。$k",
-   "en": ""
+   "en": "They say some people who stay at this inn never come back.$k\nI had no choice but to stay here, but I'm too scared to sleep.$k"
   },
   {
    "id": "t03fura02:8",
    "jp": "「さっき、隣の部屋から\n　悲鳴が聞こえなかったか？！\n　やっぱり何かあるよ、ここ。$k\n「こんな所、おっかなくって\n　おちおち眠れないよ。$k",
-   "en": ""
+   "en": "Didn't you hear a scream from the next room just now!? I knew it, there's something wrong with this place.$k\nIt's too creepy here to get a decent night's sleep.$k"
   },
   {
    "id": "t03fura02:9",
    "jp": "「なんだよ、この部屋。\n　俺様はもっといい部屋を\n　頼んだのによ！$k\n「こんなだっせー部屋じゃ\n　寝る気もしねーぜ！$k",
-   "en": ""
+   "en": "What's with this room? Yours truly asked for a better one than this!$k\nI don't even feel like sleepin' in a dump like this!$k"
   },
   {
    "id": "t03fura02:10",
    "jp": "どうやら、服のようだ。\n しかし、なぜ服だけが・・・。$k\nん？！\n服から香水のような\n香りがしている。$k",
-   "en": ""
+   "en": "Looks like somebody's clothes. But why only the clothes...?$k\nHm!?\nThe clothes give off a scent like perfume.$k"
   },
   {
    "id": "t03fura02:11",
    "jp": "「ぎゃーーーー！！$k$d",
-   "en": ""
+   "en": "Gyaaaaah!!$k$d"
   },
   {
    "id": "t03fura02:12",
    "jp": "隣の部屋からの悲鳴で\n$hは　目をさました。$k",
-   "en": ""
+   "en": "$h was woken by a scream from the next room.$k"
   },
   {
    "id": "t03fura02:13",
    "jp": "上の階からの悲鳴で\n$hは　目をさました。$k",
-   "en": ""
+   "en": "$h was woken by a scream from the floor above.$k"
   },
   {
    "id": "t03fura02:14",
    "jp": "どうやら、服のようだ。\nしかし、なぜ服だけが・・・。$k\nん？！\n服から香水のような\n香りがしている。$k",
-   "en": ""
+   "en": "Looks like somebody's clothes. But why only the clothes...?$k\nHm!?\nThe clothes give off a scent like perfume.$k"
   }
  ]
 }

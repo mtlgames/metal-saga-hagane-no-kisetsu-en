@@ -4,17 +4,17 @@
   {
    "id": "item/49:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/49:1",
    "jp": "#SEL_ITEMを見てみた。",
-   "en": ""
+   "en": "took a look at the #SEL_ITEM."
   },
   {
    "id": "item/49:3",
    "jp": "しかし、さっぱり理解できなかった。",
-   "en": ""
+   "en": "But it made no sense whatsoever."
   }
  ]
 }

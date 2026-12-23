@@ -4,247 +4,247 @@
   {
    "id": "d01chij00:1",
    "jp": "「・・・・・・・・！？$k\n「んまっ、\n　まっ・・・・、$k\n「まさか、\n　まぼろしか！？\n　まぼろしを　見とるんか、わしは！？",
-   "en": ""
+   "en": "...!?$k\nWh... Wh-wh...$k\nWhat's this, a mirage!? Am I seein' a mirage here!?"
   },
   {
    "id": "d01chij00:2",
    "jp": "まぼろしでーす\nちがうよ",
-   "en": ""
+   "en": "Yep, I'm a mirage\nNope"
   },
   {
    "id": "d01chij00:3",
    "jp": "$d「お・・・・、おお・・・・！\n　しゃべった！\n　言葉をしゃべっとる～！$k",
-   "en": ""
+   "en": "$dOh... Ohhh...! It talked! It's talkin' real wooords!$k"
   },
   {
    "id": "d01chij00:4",
    "jp": "「うほほ～～っ！$k\n「んなっ、なっ、\n　何年ぶりじゃろ！？\n　ひとの言葉を聞くなんて！",
-   "en": ""
+   "en": "Woohoohooo!$k\nH-how, how many years has it been!? Since I heard another human bein' talk!"
   },
   {
    "id": "d01chij00:5",
    "jp": "あなたは？\nここは？",
-   "en": ""
+   "en": "Who are you?\nWhere is this?"
   },
   {
    "id": "d01chij00:6",
    "jp": "$d「わしか！？\n　わしはナジモド。\n　この沼に暮らして３年・・・・$k\nナジモド「いや・・・・、１０年？\n　ん～、ひょっとすると３０年くらい\n　たったかもしれんが・・・・",
-   "en": ""
+   "en": "$dMe!? I'm Nadimod. Been livin' in this swamp for three years...$k\nNadimod: No, wait... ten years? Hmmm, come to think of it, might be more like thirty by now, eh..."
   },
   {
    "id": "d01chij00:7",
    "jp": "$dナジモド「沼じゃ。\n　湿地じゃ。\n　沼沢地じゃ！$k\nナジモド「ボートがないと、\n　ここを移動するのは不便じゃぞ！",
-   "en": ""
+   "en": "$dNadimod: It's a swamp. It's a marsh. It's a bog, a fen, a quagmire!$k\nNadimod: And without a boat, it's a real pain to get around in, I tell ya!"
   },
   {
    "id": "d01chij00:8",
    "jp": "そのボートは？\nまたね",
-   "en": ""
+   "en": "What about that boat?\nSee you"
   },
   {
    "id": "d01chij00:9",
    "jp": "$dナジモド「なに！？\n　もう行くのか・・・・。\n　さびしいのう・・・・。$k",
-   "en": ""
+   "en": "$dNadimod: What!? Leavin' already...? Oh, I'll be so lonesome...$k"
   },
   {
    "id": "d01chij00:10",
    "jp": "$dナジモド「これか！？\n　わしがこの手で　こしらえたんじゃ！\n　ヒマだけはたっぷり　あったからな！",
-   "en": ""
+   "en": "$dNadimod: This!? Built it with my own two hands, I did! If there's one thing I had plenty of, it's time!"
   },
   {
    "id": "d01chij00:11",
    "jp": "貸してほしい\nまたね",
-   "en": ""
+   "en": "Can I borrow it?\nSee you"
   },
   {
    "id": "d01chij00:12",
    "jp": "$dナジモド「おお、そうか！？\n　じゃが、\n　タダで貸すわけには　いかんなぁ。$k\nナジモド「おお、そうじゃ！\n　この沼地には　いろいろと\n　食える植物が生えるんじゃよ。$k\nナジモド「怪しいしげみをみつけたら\n　調べてみるとええ。$k\n",
-   "en": ""
+   "en": "$dNadimod: Oh, ya want it, do ya!? Well now, I can't go lendin' it out for free, eh.$k\nNadimod: Oh, I know! There's all kinds of plants growin' in this swamp that're good to eat, see.$k\nNadimod: If ya find a suspicious-lookin' bush, give it a good search.$k\n"
   },
   {
    "id": "d01chij00:13",
    "jp": "引きうける\nまたね",
-   "en": ""
+   "en": "I'll do it\nSee you"
   },
   {
    "id": "d01chij00:14",
    "jp": "$dナジモド「んん！\n　楽しみに待っとるぞ～い！$k",
-   "en": ""
+   "en": "$dNadimod: Mm-hmm! I'll be waitin' and droolin'!$k"
   },
   {
    "id": "d01chij00:15",
    "jp": "ナジモド「$i！\n　これがまたえらく辛いんじゃ！$k\n",
-   "en": ""
+   "en": "Nadimod: $i! Hot as blazes, that stuff, I tell ya!$k\n"
   },
   {
    "id": "d01chij00:16",
    "jp": "ナジモド「おおお！？\n　それ、それ！　それじゃよ！\n　美味そうじゃ～！$k\nナジモド「こんなことなら、\n　もっといっぱい集めてもらえば\n　よかったのう・・・・。$k\nナジモド「ん？\n　いや、なに、こっちのことじゃ。$k\nナジモド「約束じゃからな。\n　まあ、しゃーない。\n　ほれ、自由に使うがええ。$k",
-   "en": ""
+   "en": "Nadimod: Ohhh!? That's it, that's it! That's the stuff! Oh, don't it look tasty!$k\nNadimod: Shoot, if I'd known, I'd have asked ya to pick a whole lot more...$k\nNadimod: Hm? Oh, no, no, just talkin' to myself.$k\nNadimod: Well, a promise is a promise. Nothin' for it. There ya go, use the boat all ya like.$k"
   },
   {
    "id": "d01chij00:17",
    "jp": "ブヒッパー「ブモモ。\n　ぶもっぶもっ！$k",
-   "en": ""
+   "en": "Flippork: Bmoo-moo. Bmoff, bmoff!$k"
   },
   {
    "id": "d01chij00:18",
    "jp": "$hは、入り口から\n小屋の中をのぞきこんだ。$k\n中は荒れ果て、\n足の踏み場もない。$k",
-   "en": ""
+   "en": "$h peeked into the hut from the doorway.$k\nThe place is a wreck inside. There's nowhere to even set a foot down.$k"
   },
   {
    "id": "d01chij00:19",
    "jp": "ナジモド「ぜひまた\n　会いに来てくれよ～！$k\nナジモド「ブヒッパーのヤツも\n　さびしがっとるからのう！$k",
-   "en": ""
+   "en": "Nadimod: Come back and see me again, ya heeear!$k\nNadimod: Flippork gets lonesome too, y'know!$k"
   },
   {
    "id": "d01chij00:20",
    "jp": "ブヒッパー「ブヒブヒ～！$k",
-   "en": ""
+   "en": "Flippork: Oink oiiink!$k"
   },
   {
    "id": "d01chij00:21",
    "jp": "ナジモド「ボートがないと、\n　ここを移動するのは不便じゃぞ！",
-   "en": ""
+   "en": "Nadimod: Without a boat, it's a real pain to get around in here, I tell ya!"
   },
   {
    "id": "d01chij00:22",
    "jp": "サージ「ここらへん\n　あやしいな！\n　じっちゃんの好きそうな場所だ！$k\nサージ「金属探知機\n　持ってたっけ？$k$d",
-   "en": ""
+   "en": "Surge: Whoa, this spot's super fishy! It's just the kind of place Gramps would've loved!$k\nSurge: We've got a Metal Detector, right?$k$d"
   },
   {
    "id": "d01chij00:23",
    "jp": "メグ「ニオいますね。\n　ぷんぷんと。\n　いかにも秘密の場所って　感じです。$k\nメグ「金属探知機\n　持ってましたっけ？$k$d",
-   "en": ""
+   "en": "Meg: Sniff, sniff... I smell something! It positively reeks! This has \"secret spot\" written all over it.$k\nMeg: Did we bring a Metal Detector?$k$d"
   },
   {
    "id": "d01chij00:24",
    "jp": "レオーニ「料理人の鼻が\n　むずがゆい・・・・。\n　このあたりか？$k\nレオーに「金属探知機は\n　ちゃんと　持ってるんだろ？$k$d",
-   "en": ""
+   "en": "Leoni: My cook's nose is itching like hell... Is it around here?$k\nLeoni: You did bring a Metal Detector, didn't you, pal?$k$d"
   },
   {
    "id": "d01chij00:25",
    "jp": "マリオン「金属探知機の用意は\n　できてるのかい？$k\nマリオン「獲物が近い・・・・\n　そんな気がする。$k$d",
-   "en": ""
+   "en": "Marion: Got your Metal Detector ready?$k\nMarion: The prey's close... I can feel it.$k$d"
   },
   {
    "id": "d01chij00:26",
    "jp": "ポチ「・・・・・！？\n　わん！$k\nポチ「わん、わん、わんっ！$k",
-   "en": ""
+   "en": "Pochi: ...!? Woof!$k\nPochi: Woof, woof, woof!$k"
   },
   {
    "id": "d01chij00:27",
    "jp": "$hは\n足もとを　掘り返してみた・・・・。$k\nタイムカプセルを　発見した！$k\n特殊な合金でできた、\n大きくて重くて、\n頑丈なカプセルだ。$k\nふたは２重になっていて、\n中ぶたには奇妙なしかけが\nほどこされている。$k",
-   "en": ""
+   "en": "$h dug into the ground underfoot...$k\nFound a time capsule!$k\nIt's big, heavy and rugged, and made of some special alloy.$k\nThe lid is double, and the inner one is fitted with a strange mechanism.$k"
   },
   {
    "id": "d01chij00:28",
    "jp": "\nいろいろ試したが、\nどうやっても開かない！$k\nサージなら　このしかけを\n解けるかもしれない・・・・。$k\n$hは　あきらめて、\nタイムカプセルを\nもとにもどした。$k",
-   "en": ""
+   "en": "\n$h tried everything, but it just won't open!$k\nMaybe Surge could crack this mechanism...$k\n$h gave up and put the time capsule back where it was.$k"
   },
   {
    "id": "d01chij00:29",
    "jp": "$dサージ「ＤＮＡロックだ・・・・！\n　じっちゃん・・・・\n　どこでこんなものを・・・・$k$d",
-   "en": ""
+   "en": "$dSurge: Whoa, it's a DNA lock...! Gramps... Where did you get a thing like this...?$k$d"
   },
   {
    "id": "d01chij00:30",
    "jp": "サージは、カギのようなものの\n先っちょについた、金属のトゲに\n指先を押し当てた。$k\n小さなランプがいくつか、\n光ったり消えたり　しはじめた・・・・。$k\nランプがいっせいに、\n緑色に灯る。\nカチリ、と音がした。$k$d",
-   "en": ""
+   "en": "Surge pressed his fingertip against the metal spike at the end of a thing that looked like a key.$k\nSeveral tiny lamps began to blink on and off...$k\nThen all the lamps turned green at once. Something clicked.$k$d"
   },
   {
    "id": "d01chij00:31",
    "jp": "サージ「開いた！$k\nサージ「ん・・・・？\n　なんだこれ・・・・？$k\nサージ「ディスクだ！$k$d",
-   "en": ""
+   "en": "Surge: It's open!$k\nSurge: Huh...? What's this...?$k\nSurge: Whoa, it's a disc!$k$d"
   },
   {
    "id": "d01chij00:32",
    "jp": "サージは見つけたディスクを、\n自分のパソコンに読みこませた。$k\nやがて、\nパソコンのディスプレーに、\n老人の顔が現れた。$k$d",
-   "en": ""
+   "en": "Surge loaded the disc into his own computer.$k\nBefore long, the face of an old man appeared on the screen.$k$d"
   },
   {
    "id": "d01chij00:33",
    "jp": "サージ「じっちゃん！？$k$d",
-   "en": ""
+   "en": "Surge: Gramps!?$k$d"
   },
   {
    "id": "d01chij00:34",
    "jp": "老人「この映像を見るのは\n　たぶん　サージ！\n　おまえじゃろ！$k\n老人「だが願わくば、このデータが\n　必要にならぬまま　朽ち果てるよう\n　祈りたい・・・・。$k\n老人「わしは若い頃から、\n　ノア・システムの危険性を\n　指摘してきた。$k\n老人「誰ひとり信じてくれなかったが、\n　ノア・システムは、正常に見えて\n　じつは暴走していたのだ・・・・$k",
-   "en": ""
+   "en": "Old Man: Whoever is watching this... I expect it's you, Surge! Isn't it, my boy!$k\nOld Man: But if I had my wish, this data would rot away without ever being needed...$k\nOld Man: Ever since I was young, I have been warning people that the Noah System is dangerous.$k\nOld Man: Not one of them believed me. But though the Noah System looked normal, in truth it was already running out of control...$k"
   },
   {
    "id": "d01chij00:35",
    "jp": "\n老人「正確に言えば、暴走以上の\n　何かが、あのシステムの中で\n　起きていたに違いない。$k\n老人「ウィルスなどではなく、\n　複雑で巨大なネットワークと\n　その中枢・・・・$k\n老人「地球全体に張りめぐらされた、\n　言わば、神経系と脳。$k\n老人「創造を絶する情報の海の中で\n　意識に似たものが芽生えたと\n　考えざるを得ないのだ・・・・$k",
-   "en": ""
+   "en": "\nOld Man: To be exact, something more than running out of control must have been taking place inside that system.$k\nOld Man: It was no virus. It was a vast, complex network, and the core at its center...$k\nOld Man: A nervous system and a brain, if you will, stretched across the entire globe.$k\nOld Man: I can only conclude that in that unimaginable sea of information, something like a mind was born...$k"
   },
   {
    "id": "d01chij00:36",
    "jp": "\n老人「ノアは、自ら、\n　不正なバックアップをおこなうための\n　計画を実行した。$k\n老人「今にして思えば、それは\n　人類に対して反乱を起こす\n　準備だったのだろう。$k\n老人「ノアはそれを、シードと名づけた\n　特殊な容器に封印した。$k\n老人「そのシードが存在する限り、\n　ノアは永遠に存在し続けることが\n　できるのだ・・・・。$k",
-   "en": ""
+   "en": "\nOld Man: Noah, of its own will, carried out a plan to make an illicit backup of itself.$k\nOld Man: Looking back on it now, it must have been preparing to rise up against the human race.$k\nOld Man: Noah sealed that backup inside a special container, which it named the Seed.$k\nOld Man: As long as that Seed exists, Noah can go on existing forever...$k"
   },
   {
    "id": "d01chij00:37",
    "jp": "\n老人「集められるかぎりの情報を\n　このディスクにおさめた。$k\n老人「その中には、シードを\n　破壊する武器の設計図もある。\n　理路上の武器にすぎないが・・・・$k$d",
-   "en": ""
+   "en": "\nOld Man: I have put all the information I could possibly gather on this disc.$k\nOld Man: It includes the plans for a weapon that can destroy the Seed. It is only a weapon in theory, but...$k$d"
   },
   {
    "id": "d01chij00:38",
    "jp": "サージ「！？\n　すげえや、じっちゃん！$k$d",
-   "en": ""
+   "en": "Surge: !? Whoa, Gramps, you're awesome!$k$d"
   },
   {
    "id": "d01chij00:39",
    "jp": "サージはデータを検索し、\nディスプレーに設計図を\n表示してみせた。$k$d",
-   "en": ""
+   "en": "Surge searched through the data and brought the plans up on the screen.$k$d"
   },
   {
    "id": "d01chij00:40",
    "jp": "サージ「・・・・・・・・。$k\nサージ「ダメだ、こりゃ！\n　難しすぎて、まるでわかんないよ！$k\nサージ「誰か、こう・・・・、\n　電子工学とか、物理学とかに\n　詳しいひとでないと・・・・$k\nサージ「そんなひとに\n　心あたりは　ある？",
-   "en": ""
+   "en": "Surge: ...$k\nSurge: Nope, no good! This is way too hard. I can't make heads or tails of it!$k\nSurge: We need somebody who, like... really knows electronics, or physics, or something...$k\nSurge: Can you think of anybody like that?"
   },
   {
    "id": "d01chij00:41",
    "jp": "ドクター・ミンチ？\nペッパーマン教授？\nエバ・グレイ？",
-   "en": ""
+   "en": "Dr. Minchi?\nProfessor Pepperman?\nEva Gray?"
   },
   {
    "id": "d01chij00:42",
    "jp": "$dサージ「じゃぁ、そのひとに\n　会いに行って、この設計図を\n　見せてみようよ！$k",
-   "en": ""
+   "en": "$dSurge: Okay, then let's go see them and show them these plans!$k"
   },
   {
    "id": "d01chij00:43",
    "jp": "ナジモド「$iと\n",
-   "en": ""
+   "en": "Nadimod: Some $i, and\n"
   },
   {
    "id": "d01chij00:44",
    "jp": "ナジモド「$iは\n　米に似た食い物でな、\n　よう腹がふくれるんじゃよ！$k\nナジモド「どっちも５つずつな。\n　これで当分　飢えずにすむわい。\n　楽しみに待っとるぞ～い！$k",
-   "en": ""
+   "en": "Nadimod: Now, $i, that's a bit like rice, see. Fills your belly up real good!$k\nNadimod: Five of each, mind. That'll keep me from starvin' for a good long while. I'll be waitin' and droolin'!$k"
   },
   {
    "id": "d01chij00:45",
    "jp": "ずいぶん大きな魚だ！\n激しくもがいている！$k\nもがいたひょうしに、魚は\n口から奇妙な物体を吐き出した。$k\n$hは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "That's one big fish! It's thrashing around like mad!$k\nAs it thrashed, the fish spat a strange object out of its mouth.$k\n$h got the $i!$k"
   },
   {
    "id": "d01chij00:46",
    "jp": "クルマに乗ったままでは\nボートに乗ることは　できません。$k",
-   "en": ""
+   "en": "You can't board the boat while you're in a vehicle.$k"
   },
   {
    "id": "d01chij00:47",
    "jp": "ボートから降りるときは\n「ＭＥＮＵ」コマンドから\n「のりおり」を選択してください。$k",
-   "en": ""
+   "en": "To get off the boat, open the \"MENU\" command and choose \"Ride\".$k"
   },
   {
    "id": "d01chij00:48",
    "jp": "　$iを、５つずつ\n　見つけてきてくれんか。$k\nナジモド「そしたらこのボートを\n　貸してやるぞい！",
-   "en": ""
+   "en": " some $i, five of each. Go find 'em for me, will ya?$k\nNadimod: Do that, and I'll lend ya this here boat!"
   },
   {
    "id": "d01chij00:49",
    "jp": "$hは、入り口から\n小屋の中をのぞきこんだ。$k\n中は荒れ果て、\n足の踏み場もない。$k",
-   "en": ""
+   "en": "$h peeked into the hut from the doorway.$k\nThe place is a wreck inside. There's nowhere to even set a foot down.$k"
   }
  ]
 }

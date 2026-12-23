@@ -4,52 +4,52 @@
   {
    "id": "item/32_2:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/32_2:1",
    "jp": "#SEL_ITEMの中を見た。",
-   "en": ""
+   "en": "looked inside the #SEL_ITEM."
   },
   {
    "id": "item/32_2:3",
    "jp": "回復カプセルが",
-   "en": ""
+   "en": "Healing Capsules:"
   },
   {
    "id": "item/32_2:4",
    "jp": "５個入っていた",
-   "en": ""
+   "en": "5 inside"
   },
   {
    "id": "item/32_2:6",
    "jp": "回復ドリンクが",
-   "en": ""
+   "en": "Healing Drinks:"
   },
   {
    "id": "item/32_2:7",
    "jp": "３個入っていた",
-   "en": ""
+   "en": "3 inside"
   },
   {
    "id": "item/32_2:9",
    "jp": "ドーピング・タブが",
-   "en": ""
+   "en": "Doping Tab:"
   },
   {
    "id": "item/32_2:10",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   },
   {
    "id": "item/32_2:12",
    "jp": "アースのちょんまげが",
-   "en": ""
+   "en": "Grounding Topknot:"
   },
   {
    "id": "item/32_2:13",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   }
  ]
 }

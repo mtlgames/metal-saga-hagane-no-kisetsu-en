@@ -4,42 +4,42 @@
   {
    "id": "t00suto32:1",
    "jp": "「ねえねえ、\n　あの機械って\n　なにする機械なんでちゅか？$k",
-   "en": ""
+   "en": "Hey, hey, that machine there, what'th it do?$k"
   },
   {
    "id": "t00suto32:2",
    "jp": "「あれ～？？？\n　あなたたち\n　どこから来たんでちゅ？",
-   "en": ""
+   "en": "Huuuh??? Where did you guyth come from?"
   },
   {
    "id": "t00suto32:3",
    "jp": "ひみちゅ\nあの世",
-   "en": ""
+   "en": "It'th a thecret\nThe afterlife"
   },
   {
    "id": "t00suto32:4",
    "jp": "$d「ふーんだ！\n　いいもん、おちえてくれなくて！\n　あっかんべー！$k",
-   "en": ""
+   "en": "$dHmph! Fine! Don't tell me, thee if I care! Bleeeh!$k"
   },
   {
    "id": "t00suto32:5",
    "jp": "$d「・・・・！？$k\n「そっ・・・・、そんなの\n　あるわけないもん！\n　ううう。ぐすん。$k",
-   "en": ""
+   "en": "$d...!?$k\nTh-that'th not even a real place! Waaah. *sniff*$k"
   },
   {
    "id": "t00suto32:6",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto32:7",
    "jp": "行き先を選んでください",
-   "en": ""
+   "en": "Please choose a destination"
   },
   {
    "id": "t00suto32:8",
    "jp": "$dキケン！　キケン！\nテンソウジコ　ガ　ハッセイ！\nハッセイ！！$k",
-   "en": ""
+   "en": "$dDANGER! DANGER!\nTELEPORT ACCIDENT DETECTED! DETECTED!!$k"
   }
  ]
 }

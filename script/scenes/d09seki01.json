@@ -4,22 +4,22 @@
   {
    "id": "d09seki01:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d09seki01:2",
    "jp": "マリオン「てこづってるね。\n　こういう相手は　本体を\n　ねらうんだよ！$k",
-   "en": ""
+   "en": "Marion: Having trouble, huh? With this kind, you aim for the main body!$k"
   },
   {
    "id": "d09seki01:3",
    "jp": "マリオン「じゃあ、お先に失礼するよ。\n　そうそう、蟻塚には\n　気をつけなよ。$k",
-   "en": ""
+   "en": "Marion: Well, I'm off. Oh, and watch out for the anthills.$k"
   },
   {
    "id": "d09seki01:4",
    "jp": "ウゥ～～～$k\nワンワン！$k",
-   "en": ""
+   "en": "Grrrrrrr...$k\nWoof, woof!$k"
   }
  ]
 }

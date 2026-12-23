@@ -4,47 +4,47 @@
   {
    "id": "d04inun01:1",
    "jp": "「わんわんわわん！$k",
-   "en": ""
+   "en": "Woof woof wuh-woof!$k"
   },
   {
    "id": "d04inun01:2",
    "jp": "「わんわん！$k$d",
-   "en": ""
+   "en": "Woof woof!$k$d"
   },
   {
    "id": "d04inun01:3",
    "jp": "どうやら、ぬめぬめ細胞を\n欲しがっているようだ。\nあげますか？",
-   "en": ""
+   "en": "The dog seems to want some Slimy Cells. Give it some?"
   },
   {
    "id": "d04inun01:4",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d04inun01:5",
    "jp": "$d$hはぬめぬめ細胞を\n犬にあげた。$k\n犬は喜んで、食べはじめた。$k",
-   "en": ""
+   "en": "$d$h gave the dog some Slimy Cells.$k\nThe dog happily dug in.$k"
   },
   {
    "id": "d04inun01:6",
    "jp": "「わんわん！$k",
-   "en": ""
+   "en": "Woof woof!$k"
   },
   {
    "id": "d04inun01:7",
    "jp": "$d「くーん…。",
-   "en": ""
+   "en": "$dWhine..."
   },
   {
    "id": "d04inun01:8",
    "jp": "このカベは壊せそうである。\n壊しますか？",
-   "en": ""
+   "en": "This wall looks breakable. Break it?"
   },
   {
    "id": "d04inun01:9",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   }
  ]
 }

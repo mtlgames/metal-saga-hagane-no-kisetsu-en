@@ -4,12 +4,12 @@
   {
    "id": "item/103_0:0",
    "jp": "#SEL_ITEMの",
-   "en": ""
+   "en": "The #SEL_ITEM"
   },
   {
    "id": "item/103_0:1",
    "jp": "スイッチを「ＯＦＦ」にした。",
-   "en": ""
+   "en": "was switched \"OFF\"."
   }
  ]
 }

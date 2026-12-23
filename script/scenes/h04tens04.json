@@ -4,217 +4,217 @@
   {
    "id": "h04tens04:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h04tens04:2",
    "jp": "「財宝の地図を探しているだと？\n　売ってやってもよいぞ。$k\n「その前に、$iでつくった",
-   "en": ""
+   "en": "Lookin' for a Treasure Map, are ya? I might just sell ya one.$k\nBut first, there's the $i..."
   },
   {
    "id": "h04tens04:3",
    "jp": "\n　$iが\n　食いたいのう。$k",
-   "en": ""
+   "en": "\nI've got a hankerin' for the $i you make from it.$k"
   },
   {
    "id": "h04tens04:4",
    "jp": "「おー、それじゃ、それ。$k\n「その$iを食わして\n　くれたら、財宝の地図を\n　売ってやるぞ。",
-   "en": ""
+   "en": "Ohh, that's it, that's the one.$k\nFeed me that $i and I'll sell ya a Treasure Map."
   },
   {
    "id": "h04tens04:5",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "h04tens04:6",
    "jp": "「なんじゃ、ケチだのう。\n　それなら、わしも\n　なんも売ってやらんぞい。$k",
-   "en": ""
+   "en": "Hmph, what a skinflint! Then I ain't sellin' ya a thing, either.$k"
   },
   {
    "id": "h04tens04:7",
    "jp": "「おー、ありがたや。\n　ありがたや。$k\n$d老婆は　大喜びで\n$iを\n食べた。$k\n$d「で、わしになんのようじゃ？$k",
-   "en": ""
+   "en": "Ohh, bless ya. Bless ya.$k\n$dThe old woman was overjoyed and ate the $i.$k\n$dNow then, what was it ya wanted with me?$k"
   },
   {
    "id": "h04tens04:8",
    "jp": "スイッチはONになっている。$k",
-   "en": ""
+   "en": "The switch is ON.$k"
   },
   {
    "id": "h04tens04:10",
    "jp": "「何か用かい？\n　お若いの？",
-   "en": ""
+   "en": "Need somethin', youngster?"
   },
   {
    "id": "h04tens04:11",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "h04tens04:12",
    "jp": "$d「どっこらしょ、と。\n　んじゃ、またね。$k",
-   "en": ""
+   "en": "$dUpsy-daisy. Well, see ya later.$k"
   },
   {
    "id": "h04tens04:13",
    "jp": "$d「いったい何を\n　売りつけようってんだい？$k$d",
-   "en": ""
+   "en": "$dAnd just what are ya tryin' to sell me?$k$d"
   },
   {
    "id": "h04tens04:14",
    "jp": "$d「で？\n　こいつを　いくつ\n　売りつけようってんだい？\n",
-   "en": ""
+   "en": "$dSo? How many o' these are ya tryin' to sell me?\n"
   },
   {
    "id": "h04tens04:15",
    "jp": "「ほかにも何か\n　欲しいものが\n　あるのかい？\n",
-   "en": ""
+   "en": "Anything else ya want?\n"
   },
   {
    "id": "h04tens04:16",
    "jp": "$d「ひやかしなら\n　おことわりだよ。$k\n",
-   "en": ""
+   "en": "$dIf you're just here to gawk, no thank ya.$k\n"
   },
   {
    "id": "h04tens04:17",
    "jp": "「$iを何個\n　買うんだい？\n",
-   "en": ""
+   "en": "The $i, eh? How many ya buyin'?\n"
   },
   {
    "id": "h04tens04:18",
    "jp": "「なんだい、\n　やめるのかい？$k\n",
-   "en": ""
+   "en": "What, changed your mind?$k\n"
   },
   {
    "id": "h04tens04:19",
    "jp": "「$nコ、と。",
-   "en": ""
+   "en": "$n of 'em, eh."
   },
   {
    "id": "h04tens04:20",
    "jp": "　しめて$nＧだけど\n　いいのかい？\n",
-   "en": ""
+   "en": " That's $n G all told. That all right with ya?\n"
   },
   {
    "id": "h04tens04:21",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h04tens04:22",
    "jp": "「おやおや、\n　金がたりないじゃないのさ。$k\n「ったく、\n　いまどきの若いモンは\n　金勘定もできないんだから。$k\n",
-   "en": ""
+   "en": "Well, well, ya ain't got enough money.$k\nHonestly, youngsters these days can't even count their coins.$k\n"
   },
   {
    "id": "h04tens04:23",
    "jp": "「んじゃ、これ、\n",
-   "en": ""
+   "en": "Here ya go, then.\n"
   },
   {
    "id": "h04tens04:24",
    "jp": "　たしかに　わたしたからね。\n",
-   "en": ""
+   "en": " I've handed it over, fair an' square.\n"
   },
   {
    "id": "h04tens04:25",
    "jp": "「誰が装備するんだい？\n",
-   "en": ""
+   "en": "Who's gonna equip it?\n"
   },
   {
    "id": "h04tens04:26",
    "jp": "「なんだい、\n　やめるのかい？\n　若いくせに煮えきらないねぇ。$k\n「まだ何かあるのかい？\n",
-   "en": ""
+   "en": "What, changed your mind? So young, an' so wishy-washy.$k\nAnything else ya need?\n"
   },
   {
    "id": "h04tens04:27",
    "jp": "「カバンに入れとくよ。$k\n「まだ何かあるのかい？\n",
-   "en": ""
+   "en": "I'll stick it in your bag.$k\nAnything else ya need?\n"
   },
   {
    "id": "h04tens04:28",
    "jp": "「んじゃ、これ、\n　たしかに　わたしたからね、\n　$Pさん！\n",
-   "en": ""
+   "en": "Here ya go, then. I've handed it over, fair an' square, $P-san!\n"
   },
   {
    "id": "h04tens04:29",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "h04tens04:30",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "h04tens04:31",
    "jp": "「$Pさんは　これ\n　装備できないけど？\n　いいのかい？\n",
-   "en": ""
+   "en": "$P-san can't equip this, ya know. That all right with ya?\n"
   },
   {
    "id": "h04tens04:32",
    "jp": "「んじゃ、これ、\n　たしかに　わたしたからね。$k\n「まだ何かあるのかい？\n",
-   "en": ""
+   "en": "Here ya go, then. I've handed it over, fair an' square.$k\nAnything else ya need?\n"
   },
   {
    "id": "h04tens04:33",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "h04tens04:34",
    "jp": "「おやおや、\n　持ちものがいっぱいだねえ。$k\n「持ちものを減らして\n　出なおしといで。$k\n",
-   "en": ""
+   "en": "Well, well, your bag's full.$k\nLighten your load an' come back.$k\n"
   },
   {
    "id": "h04tens04:35",
    "jp": "$d「あ～、ダメダメ。\n　そいつは買い取れないよ。$k\n「ほかに何か\n　ないのかい？$k$d",
-   "en": ""
+   "en": "$dUh-uh, no, no. I can't buy that off ya.$k\nAin't ya got anything else?$k$d"
   },
   {
    "id": "h04tens04:36",
    "jp": "$d「$iを",
-   "en": ""
+   "en": "$dThe $i..."
   },
   {
    "id": "h04tens04:37",
    "jp": "　$nコかい・・・。$k\n",
-   "en": ""
+   "en": " $n of 'em, eh...$k\n"
   },
   {
    "id": "h04tens04:38",
    "jp": "$d「これちょっとイタんでるし、\n　しめて$nＧってとこだね。\n　いいのかい？\n",
-   "en": ""
+   "en": "$dThis is a bit banged up, so let's call it $n G all told. That all right with ya?\n"
   },
   {
    "id": "h04tens04:39",
    "jp": "「ふん。\n　何だか損した気分だよ。$k\n「まだ何か\n　あるのかい？$k\n",
-   "en": ""
+   "en": "Hmph. Feels like I got the short end o' the stick.$k\nAnything else?$k\n"
   },
   {
    "id": "h04tens04:40",
    "jp": "「けっこう毛だらけ、\n　ネコ灰だらけ。$k\n「ほかに何かあるのかい？$k\n",
-   "en": ""
+   "en": "Fine an' dandy, sweet as candy!$k\nAnything else ya need?$k\n"
   },
   {
    "id": "h04tens04:41",
    "jp": "「なんだい、\n　やめるのかい？\n　若いくせに煮えきらないねぇ。$k\n「まだ何かあるのかい？$k$d",
-   "en": ""
+   "en": "What, changed your mind? So young, an' so wishy-washy.$k\nAnything else ya need?$k$d"
   },
   {
    "id": "h04tens04:42",
    "jp": "行き先を選んでください",
-   "en": ""
+   "en": "Please choose a destination"
   },
   {
    "id": "h04tens04:43",
    "jp": "$dキケン！　キケン！\nテンソウジコ　ガ　ハッセイ！\nハッセイ！！$k",
-   "en": ""
+   "en": "$dDANGER! DANGER!\nTELEPORT ACCIDENT DETECTED! DETECTED!!$k"
   },
   {
    "id": "h04tens04:45",
    "jp": "$d$nだよ。$k",
-   "en": ""
+   "en": "$dIt's $n.$k"
   }
  ]
 }

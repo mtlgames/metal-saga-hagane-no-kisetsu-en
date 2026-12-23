@@ -4,12 +4,12 @@
   {
    "id": "item/21_1:0",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/21_1:1",
    "jp": "どこも壊れていないようだ。",
-   "en": ""
+   "en": "doesn't seem to be damaged at all."
   }
  ]
 }

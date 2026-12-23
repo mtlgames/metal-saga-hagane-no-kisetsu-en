@@ -4,17 +4,17 @@
   {
    "id": "item/50:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/50:1",
    "jp": "#SEL_ITEMの中を見た。",
-   "en": ""
+   "en": "looked inside the #SEL_ITEM."
   },
   {
    "id": "item/50:3",
    "jp": "中には何も入っていなかった。",
-   "en": ""
+   "en": "There was nothing inside."
   }
  ]
 }

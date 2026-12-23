@@ -4,1342 +4,1342 @@
   {
    "id": "t03fura00:1",
    "jp": "「キャーーー！\n　誰か助けてー。$k",
-   "en": ""
+   "en": "Eeeeek! Somebody help meee!$k"
   },
   {
    "id": "t03fura00:2",
    "jp": "ファング「ふっ。相変わらずだな。\n　大丈夫だよ、あいつはドジだが\n　泳ぎだけは達者だ。$k\n",
-   "en": ""
+   "en": "Fang: Heh. Same as ever. Don't sweat it. Total klutz, that one, but one hell of a swimmer.$k\n"
   },
   {
    "id": "t03fura00:3",
    "jp": "ファング「じゃーな。$k",
-   "en": ""
+   "en": "Fang: See ya.$k"
   },
   {
    "id": "t03fura00:4",
    "jp": "ファング「どうやら、どこぞの\n　大名行列だぜ！$k$d",
-   "en": ""
+   "en": "Fang: Well, well. Looks like some big shot's grand parade!$k$d"
   },
   {
    "id": "t03fura00:5",
    "jp": "レオーニ「いったい何が始まるんだ？$k$d",
-   "en": ""
+   "en": "Leoni: What in the hell's about to start here?$k$d"
   },
   {
    "id": "t03fura00:6",
    "jp": "ファング「ピクニックっていう訳では\n　なさそうだな。$k",
-   "en": ""
+   "en": "Fang: Doesn't look like they're off on a picnic.$k"
   },
   {
    "id": "t03fura00:7",
    "jp": "ファング「どうやら、この町には\n　いい稼ぎ口がありそうだな。$k",
-   "en": ""
+   "en": "Fang: Seems there's good money to be made in this town.$k"
   },
   {
    "id": "t03fura00:8",
    "jp": "「トロ行きの定期船だ。\n　片道１００Ｇだ。\n　どうするんだ？",
-   "en": ""
+   "en": "This is the ferry to Toro. 100 G, one way. What'll it be?"
   },
   {
    "id": "t03fura00:9",
    "jp": "乗る\n乗らない",
-   "en": ""
+   "en": "Get on\nDon't get on"
   },
   {
    "id": "t03fura00:10",
    "jp": "$d「お、そっか！\n　じゃぁ、１００Ｇだ。$k\n",
-   "en": ""
+   "en": "$dOh, yeah? Then that'll be 100 G.$k\n"
   },
   {
    "id": "t03fura00:11",
    "jp": "「よし！　さっさと乗ってくれ！$k",
-   "en": ""
+   "en": "All right! Get on board, quick!$k"
   },
   {
    "id": "t03fura00:12",
    "jp": "「おい！　金が足りないぞ！$k",
-   "en": ""
+   "en": "Hey! You're short!$k"
   },
   {
    "id": "t03fura00:13",
    "jp": "$d「お、そっか。\n　もうすぐ出港だから\n　乗るんなら、早くしろよ！$k",
-   "en": ""
+   "en": "$dOh, yeah? We're leaving port soon, so if you're coming, make it snappy!$k"
   },
   {
    "id": "t03fura00:14",
    "jp": "「ようこそ　フラミンゴ・ヴィルへ。\n　ここは　人がカネを捨てる町。$k\n「大金を手にした人たちが\n　ここで　ぜーーんぶ\n　使ってしまうの。$k\n「コートの男？\n　名前はジェシィ？$k\n「そういえば、イングリなんとかって\n　言う女ソルジャーを\n　探してたわね。$k",
-   "en": ""
+   "en": "Welcome to Flamingo Ville. This is the town where people throw their money away.$k\nFolks who strike it rich come here and blow every... last... bit of it.$k\nA man in a coat? Named Jesse?$k\nCome to think of it, he was looking for some woman Soldier. Ingri-something.$k"
   },
   {
    "id": "t03fura00:15",
    "jp": "「ようこそ　フラミンゴ・ヴィルへ。\n　ここは　人がカネを捨てる町。$k\n「大金を手にした人たちが\n　ここで　ぜーーんぶ\n　使ってしまうの。$k",
-   "en": ""
+   "en": "Welcome to Flamingo Ville. This is the town where people throw their money away.$k\nFolks who strike it rich come here and blow every... last... bit of it.$k"
   },
   {
    "id": "t03fura00:16",
    "jp": "「ようこそ　フラミンゴ・ヴィルへ。\n　ここは　人がカネを捨てる町。$k\n「大金を手にした人たちが\n　ここで　ぜーーんぶ\n　使ってしまうの。$k\n「アニー？\n　聞いた名前ね…、あ！！\n　酒場で踊り子をしてたわよ。$k",
-   "en": ""
+   "en": "Welcome to Flamingo Ville. This is the town where people throw their money away.$k\nFolks who strike it rich come here and blow every... last... bit of it.$k\nAnnie? I know that name... Oh!! She was a dancer at the bar.$k"
   },
   {
    "id": "t03fura00:17",
    "jp": "「おまえたち　見かけない顔だな。\n　この町では　ガッポーネ様の\n　許可なしでは　不自由だぞ。$k",
-   "en": ""
+   "en": "Haven't seen you lot around before. In this town, you won't get far without Gappone-sama's permission.$k"
   },
   {
    "id": "t03fura00:18",
    "jp": "「いらっしゃいませ。\n　どうぞどうぞ。\n　存分にお楽しみくださいませー。$k",
-   "en": ""
+   "en": "Welcome! Come in, come in. Do enjoy yourselves to your hearts' content!$k"
   },
   {
    "id": "t03fura00:19",
    "jp": "「うぅ。腹へった。\n　あー、おっかぁが作ってくれた\n　$iが　くいてぇ…。$k",
-   "en": ""
+   "en": "Urgh, I'm starvin'. Aww, what I wouldn't give for some $i like my ma used to make...$k"
   },
   {
    "id": "t03fura00:20",
    "jp": "「ん？！　このニオイは！\n　おまえ、$iを\n　持っているな。",
-   "en": ""
+   "en": "Huh!? That smell! You've got some $i on ya, don'tcha?"
   },
   {
    "id": "t03fura00:21",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:22",
    "jp": "$d「おかしいなー。\n　たしかに、$iの\n　ニオイがするのにな…$k",
-   "en": ""
+   "en": "$dThat's funny. I coulda sworn I smelled $i...$k"
   },
   {
    "id": "t03fura00:23",
    "jp": "$d「そ、それを　俺に\n　食わしてくれ。\n　れ、礼はするからよー。",
-   "en": ""
+   "en": "$dL-Lemme eat it. I-I'll make it worth your while, honest."
   },
   {
    "id": "t03fura00:24",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t03fura00:25",
    "jp": "$d「はっ！\n　礼をするって\n　言ってるのによー。$k",
-   "en": ""
+   "en": "$dHah! And here I told ya I'd make it worth your while...$k"
   },
   {
    "id": "t03fura00:26",
    "jp": "$d「ありがてぇーー！\n　さ、さ、さ、\n　はやく　食わしてくれ！$k$d",
-   "en": ""
+   "en": "$dOh, bless youuu! C-C-C'mon, hurry up and lemme eat!$k$d"
   },
   {
    "id": "t03fura00:27",
    "jp": "$hは\n$iを\nあげた。$k$d",
-   "en": ""
+   "en": "$h gave him the $i.$k$d"
   },
   {
    "id": "t03fura00:28",
    "jp": "「こ、これだよー。\n　おっかぁのつくった\n　$iと同じだー。$k$d",
-   "en": ""
+   "en": "Th-This is it! It's just like the $i my ma used to make.$k$d"
   },
   {
    "id": "t03fura00:29",
    "jp": "ぱくぱく。\nぱくぱく。\nぱくぱく。$k$d",
-   "en": ""
+   "en": "Munch, munch.\nMunch, munch.\nMunch, munch.$k$d"
   },
   {
    "id": "t03fura00:30",
    "jp": "「あ、礼だったな。\n　この車庫の中にクルマが\n　あるんだ。$k\n「それを　おまえにやるよ。\n　この扉が開けられたらの\n　話だけどな。$k\n「せいぜい、ガンバレよ！$k",
-   "en": ""
+   "en": "Oh, right, your reward. There's a set of wheels in this garage here.$k\nIt's all yours. If you can get this door open, that is.$k\nWell, good luck with that!$k"
   },
   {
    "id": "t03fura00:31",
    "jp": "「止まれ！\n　ガッポーネ様のご命令で\n　ここから先には行けねーよ！$k\n「どうしても、通りたいなら\n　ガッポーネ様の許可を\n　もらってくるんだな。",
-   "en": ""
+   "en": "Halt! By order of Gappone-sama, nobody goes any farther than this!$k\nYa really wanna get through? Then go get Gappone-sama's permission."
   },
   {
    "id": "t03fura00:32",
    "jp": "許可は得た\n出直す",
-   "en": ""
+   "en": "I've got permission\nI'll come back later"
   },
   {
    "id": "t03fura00:33",
    "jp": "$d「足洗って\n　出直してきな！$k",
-   "en": ""
+   "en": "$dYeah, come back later, once you've cleaned up your act!$k"
   },
   {
    "id": "t03fura00:34",
    "jp": "$d「許可を得ただと？\n　なめてんのか、てめぇ。\n　ウソついても　わかるんだよ！$k",
-   "en": ""
+   "en": "$dGot permission, do ya? You messin' with me, punk? Lie all ya want, I can tell!$k"
   },
   {
    "id": "t03fura00:35",
    "jp": "$d「許可を得ただと？\n　なめてんのか、てめぇ。\n　ウソついても　わかるんだよ！$k\n「兄貴、こいつの許可は\n　ホントにでてるみたいゲス。$k\n「うるせーー！\n　わかってるよ！\n　試しただけだ！$k\n「じゃぁ、通行料として\n　１０００Ｇもらおうか？$k\n「兄貴、そんな事勝手にすると\n　ボスにばれると　やばいよ。$k\n「お前はだまってろ！$k\n「おい、どうした？\n　だすのか？\n　ださねーのか？",
-   "en": ""
+   "en": "$dGot permission, do ya? You messin' with me, punk? Lie all ya want, I can tell!$k\nBoss, sir, looks like this one's really got permission, sir.$k\nShut uuup! I know that! I was just testin' him!$k\nAll right, how's about you pay the toll? 1,000 G.$k\nBoss, if the big boss finds out you're doin' this on your own, we're in trouble.$k\nYou keep your trap shut!$k\nHey, what's it gonna be? Ya payin'? Or ain't ya?"
   },
   {
    "id": "t03fura00:36",
    "jp": "だす\nださない",
-   "en": ""
+   "en": "Pay\nDon't pay"
   },
   {
    "id": "t03fura00:37",
    "jp": "$d「ほう。\n　いい度胸してるじゃねーか。\n　それなら・・・$k\n",
-   "en": ""
+   "en": "$dOh, yeah? You got some guts, don't ya? In that case...$k\n"
   },
   {
    "id": "t03fura00:38",
    "jp": "$d「てめぇ、カネもねーのに\n　いい度胸してるじゃねーか。$k\n",
-   "en": ""
+   "en": "$dYou got some guts, punk, showin' up here with no money.$k\n"
   },
   {
    "id": "t03fura00:39",
    "jp": "$d$hは\n１０００Ｇを　渡した。$k$d",
-   "en": ""
+   "en": "$d$h handed over 1,000 G.$k$d"
   },
   {
    "id": "t03fura00:40",
    "jp": "「素直な奴だ。\n　じゃあ、通ってもいいぜって\n　言うとおもったかーーっ！$k\n",
-   "en": ""
+   "en": "What a good little boy. All right, then, go on through... Did ya really think I'd say thaaat!?$k\n"
   },
   {
    "id": "t03fura00:41",
    "jp": "「てめぇには　もう用はねー。\n　くたばっちまいな！$k",
-   "en": ""
+   "en": "I got no more use for ya, punk. Drop dead!$k"
   },
   {
    "id": "t03fura00:42",
    "jp": "「ひーーー。\n　か、勘弁してくれー。$k\n「兄貴ぃー。\n　おいてかないでくれよー。$k",
-   "en": ""
+   "en": "Eeeek! G-Gimme a break, pleeease!$k\nBosss! Don't leave me behiiind!$k"
   },
   {
    "id": "t03fura00:43",
    "jp": "$hは\n$iを　手に入れた！$k",
-   "en": ""
+   "en": "$h got the $i!$k"
   },
   {
    "id": "t03fura00:44",
    "jp": "「あんた　いいもん\n　手にいれたな。$k\n「その$iがあれば\n　行った事のある町に\n　あっというまに戻れるぜ！$k",
-   "en": ""
+   "en": "Got yourself somethin' good there, didn't ya?$k\nWith that $i, you can zip right back to any town you've been to!$k"
   },
   {
    "id": "t03fura00:45",
    "jp": "「ちくしょう！　誰だ？！\n　ロケット墓場の入り口の扉を\n　ぶっ壊した奴は！$k\n「奥にクルマがあるっていう噂を\n　聞いて、やってきたんだが\n　あれじゃ、入れやしねーぜ！$k",
-   "en": ""
+   "en": "Damn it! Who was it!? Who smashed up the door at the entrance to the Rocket Graveyard!?$k\nI came 'cause I heard there's a vehicle in the back, but there ain't no gettin' in like that!$k"
   },
   {
    "id": "t03fura00:46",
    "jp": "「ここは　見張り台だよ。\n　この仕事って\n　けっこうヒマなんだよね。$k",
-   "en": ""
+   "en": "This is the lookout post. This job leaves you with an awful lot of time on your hands, you know.$k"
   },
   {
    "id": "t03fura00:47",
    "jp": "「この先は　ホタル街と呼ばれている。\n　ミュート族の住処だ。$k\n「行くのは自由だが\n　命の保障はしないぜ！$k",
-   "en": ""
+   "en": "Up ahead is what they call Firefly Row. It's where the Mutes live.$k\nYou're free to go in, but I ain't guaranteein' you'll come out alive!$k"
   },
   {
    "id": "t03fura00:48",
    "jp": "「このホタル街って呼ばれている\n　ガレキを抜けると、\n　船着場があるらしいぜ。$k\n「その船着場から\n　スモールグリーンって呼ばれている\n　島にいけるらしいぜ。$k\n「でも、そこから\n　生きて帰ってきた者は\n　いないって話だ。$k",
-   "en": ""
+   "en": "They say if you get through the rubble they call Firefly Row, there's a dock.$k\nAnd from that dock, they say, you can get to an island called Small Green.$k\nBut word is, nobody's ever come back from there alive.$k"
   },
   {
    "id": "t03fura00:49",
    "jp": "「ガッポーネ様とやらの\n　許可がないと\n　この先には　とおしてくれんと。$k\n「これじゃ　キノコ狩りに\n　いけんばい！$k",
-   "en": ""
+   "en": "They won't let me past here without permission from some Gappone-sama fella.$k\nNow I can't go mushroom pickin', by gum!$k"
   },
   {
    "id": "t03fura00:50",
    "jp": "ペッパーマン「この海岸には\n　いろいろなものが\n　砂に埋まっておる。$k\nペッパーマン「しかし、この$iさえ\n　あれば　掘り出すのは\n　簡単である。$k",
-   "en": ""
+   "en": "Pepperman: All manner of things lie buried in the sand of this beach.$k\nPepperman: But with this $i, my boy, digging them up is simplicity itself!$k"
   },
   {
    "id": "t03fura00:51",
    "jp": "Ｂナス「この$iは\n　先生の開発したものよ。$k\nＢナス「決して、トロの町で\n　買ったものではないわ。$k",
-   "en": ""
+   "en": "Aubergina: This $i was invented by the Professor himself.$k\nAubergina: We most certainly did not buy it in the town of Toro.$k"
   },
   {
    "id": "t03fura00:52",
    "jp": "「何をしてるかって？\n　日光浴よ、マリオンなんかに\n　負けないわ。$k\n「私もセクシーな肌に\n　なってみせるんだから。$k",
-   "en": ""
+   "en": "What am I doing? Sunbathing! I'm not losing to the likes of Marion.$k\nI'm gonna have sexy skin too, just you watch.$k"
   },
   {
    "id": "t03fura00:53",
    "jp": "「あら、あなたそれ。\n　$iじゃない。\n　それをわたしに頂戴。",
-   "en": ""
+   "en": "Oh, hey, what you've got there. Isn't that $i? Give it to me, would you?"
   },
   {
    "id": "t03fura00:54",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t03fura00:55",
    "jp": "$d「なによ！\n　ケチね！$k",
-   "en": ""
+   "en": "$dWhat!? Cheapskate!$k"
   },
   {
    "id": "t03fura00:56",
    "jp": "$d「サンキュー！\n　代わりに　この服を\n　あげるわ。$k$d",
-   "en": ""
+   "en": "$dThank youuu! Here, you can have this outfit in return.$k$d"
   },
   {
    "id": "t03fura00:57",
    "jp": "$hは\n$iを\n受け取った。$k$d",
-   "en": ""
+   "en": "$h received $i.$k$d"
   },
   {
    "id": "t03fura00:58",
    "jp": "「これで　セクシーな肌に\n　なれるわ。\n　ありがと♪$k",
-   "en": ""
+   "en": "Now I'll have sexy skin. Thanks♪$k"
   },
   {
    "id": "t03fura00:59",
    "jp": "「俺はもうダメだ…\n　彼女の欲しがってた物さえ\n　知らなかったんだ…。$k\n「サトミが欲しいがってたのは\n　バッグじゃなくて\n　ドレスだったんだよ…。$k\n「あー、もうダメだ…。$k",
-   "en": ""
+   "en": "I'm finished... I didn't even know what my girl wanted...$k\nIt wasn't a bag Satomi wanted, it was a dress...$k\nAhh, I'm finished...$k"
   },
   {
    "id": "t03fura00:60",
    "jp": "「キミ、それ！$k\n「その$iと\n　僕のこのバッグを\n　交換しないか？",
-   "en": ""
+   "en": "Hey, you! That thing there!$k\nWould you trade me that $i for this bag of mine?"
   },
   {
    "id": "t03fura00:61",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:62",
    "jp": "$d「え！！　ホントに！\n　言ってみるもんだな。\n　じゃ、交換しよう！$k$d",
-   "en": ""
+   "en": "$dWhat!! Really!? Guess it never hurts to ask. Okay, let's trade!$k$d"
   },
   {
    "id": "t03fura00:63",
    "jp": "$hは　$iと\n",
-   "en": ""
+   "en": "$h traded the $i\n"
   },
   {
    "id": "t03fura00:64",
    "jp": "$iを交換した。$k$d",
-   "en": ""
+   "en": "for the $i.$k$d"
   },
   {
    "id": "t03fura00:65",
    "jp": "「これで　サトミも喜ぶよ。\n　ありがとう。$k",
-   "en": ""
+   "en": "Now Satomi will be happy too. Thank you.$k"
   },
   {
    "id": "t03fura00:66",
    "jp": "$d「そっか…。\n　もうカネもないし…。\n　サトミにもフラれるし…。$k\n「もう生きていけない…。$k",
-   "en": ""
+   "en": "$dOh... And I'm out of money... And Satomi's gonna dump me...$k\nI can't go on living...$k"
   },
   {
    "id": "t03fura00:67",
    "jp": "「友達が俺の借金を返すために\n　サブワイに砂金をとりに行って\n　帰ってこないんだ。$k\n「奴が帰ってこないと\n　俺はガッポーネに\n　殺されちまう。$k\n「でも、俺は奴が帰ってくるって\n　信じてるよ！$k",
-   "en": ""
+   "en": "My friend went to Subwai for gold dust to pay off my debt, and he hasn't come back.$k\nIf he doesn't come back, Gappone's gonna kill me.$k\nBut I believe in him. He'll come back!$k"
   },
   {
    "id": "t03fura00:68",
    "jp": "「話は聞いている。\n　準備はいいか？",
-   "en": ""
+   "en": "I've been told about you. Are you ready?"
   },
   {
    "id": "t03fura00:69",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:70",
    "jp": "$d「では、出発するぞ。$k",
-   "en": ""
+   "en": "$dThen we're off.$k"
   },
   {
    "id": "t03fura00:71",
    "jp": "$d「準備ができてから\n　言え！$k",
-   "en": ""
+   "en": "$dTell me when you ARE ready!$k"
   },
   {
    "id": "t03fura00:72",
    "jp": "「島に行きたいのか？$k",
-   "en": ""
+   "en": "You want to go to the island?$k"
   },
   {
    "id": "t03fura00:73",
    "jp": "$d「奇特な奴だ。\n　では、出発するぞ。$k",
-   "en": ""
+   "en": "$dYou're a strange one. All right, we're off.$k"
   },
   {
    "id": "t03fura00:74",
    "jp": "$d「ま、そうだろうな。$k",
-   "en": ""
+   "en": "$dYeah, figured as much.$k"
   },
   {
    "id": "t03fura00:75",
    "jp": "$dザギ「いいか、よく聞け！\n　このゴミの山の奥にある\n　船着場まで行くんだ。$k\nザギ「そこの船着場の男に\n　話せば、島まで\n　連れてってくれる。$k\nザギ「わかったな？",
-   "en": ""
+   "en": "$dZagi: Listen up, and listen good! Behind this mountain of garbage there's a dock. Go there.$k\nZagi: Talk to the man at the dock, and he'll take you to the island.$k\nZagi: You got that?"
   },
   {
    "id": "t03fura00:76",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:77",
    "jp": "$d「あとは勝手にしな。$k",
-   "en": ""
+   "en": "$dThe rest is your problem.$k"
   },
   {
    "id": "t03fura00:78",
    "jp": "レオーニ「俺には　決まった奴が\n　いるんだ。$k",
-   "en": ""
+   "en": "Leoni: Sorry, pal, I'm already spoken for.$k"
   },
   {
    "id": "t03fura00:79",
    "jp": "レオーニ「俺には　決まった奴が\n　いるんだ。$k\nレオーニ「あ、$p！\n　待ってたぜ！\n　俺の力が必要か？",
-   "en": ""
+   "en": "Leoni: Sorry, pal, I'm already spoken for.$k\nLeoni: Oh, $p! I've been waitin' for ya! Ya need my help?"
   },
   {
    "id": "t03fura00:80",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:81",
    "jp": "$dレオーニ「よし、来た！\n　このときを　待ってたぜ！$k",
-   "en": ""
+   "en": "$dLeoni: All right, here we go! This is what I've been waitin' for!$k"
   },
   {
    "id": "t03fura00:82",
    "jp": "$dレオーニ「そうか…。\n　がっくり…$k",
-   "en": ""
+   "en": "$dLeoni: That so... Well, damn...$k"
   },
   {
    "id": "t03fura00:83",
    "jp": "$dしかし、$Pは\n死んでいるので\n別れられない。$k\nストームストーンにいる\nドクター・ミンチに\n生き返らせてもらおう。$k",
-   "en": ""
+   "en": "$dBut $P is dead and can't leave the party.$k\nAsk Dr. Minchi in Storm Stone for a revival.$k"
   },
   {
    "id": "t03fura00:84",
    "jp": "レオーニ「俺は　この町にいる。\n　必要なときは　声を\n　かけてくれ。$k",
-   "en": ""
+   "en": "Leoni: I'll be here in town. Gimme a shout when ya need me.$k"
   },
   {
    "id": "t03fura00:85",
    "jp": "メグ「もう　$pの奴！\n　いっつもメグを　置いてけぼりに\n　するんだから！$k",
-   "en": ""
+   "en": "Meg: Ooh, that $p! Always going off and leaving Meg behind!$k"
   },
   {
    "id": "t03fura00:86",
    "jp": "メグ「もう　$pの奴！\n　いっつもメグを　置いてけぼりに\n　するんだから！$k\nメグ「ほんっと！\n　つかえな…$k\nメグ「あ！$p！\n　メグを　迎えに来てくれたのね。\n　うれしい！",
-   "en": ""
+   "en": "Meg: Ooh, that $p! Always going off and leaving Meg behind!$k\nMeg: I mean, honestly! What a usele...$k\nMeg: Oh! $p! You came to get Meg, didn't you? I'm so happy!"
   },
   {
    "id": "t03fura00:87",
    "jp": "いっしょに行こう\n話かけただけー",
-   "en": ""
+   "en": "Come with me\nJust saying hi"
   },
   {
    "id": "t03fura00:88",
    "jp": "$dメグ「やったー！\n　ね、ね。\n　今度はどこへ行くの。$k",
-   "en": ""
+   "en": "$dMeg: Yaaay! So, so? Where are we going this time?$k"
   },
   {
    "id": "t03fura00:89",
    "jp": "$dメグ「なによそれー！\n　おちょくってんの！$k",
-   "en": ""
+   "en": "$dMeg: What's that supposed to mean!? Are you making fun of me!?$k"
   },
   {
    "id": "t03fura00:90",
    "jp": "メグ「メグは　この町にいるわ。\n　用があるときは\n　声を　かけてね。$k",
-   "en": ""
+   "en": "Meg: Meg'll be here in town. Give me a shout if you need me, okay?$k"
   },
   {
    "id": "t03fura00:91",
    "jp": "マリオン「……。$k",
-   "en": ""
+   "en": "Marion: ...$k"
   },
   {
    "id": "t03fura00:92",
    "jp": "マリオン「……。$k\nマリオン「$pか。\n　久しぶりだな。\n　私に用か？",
-   "en": ""
+   "en": "Marion: ...$k\nMarion: $p, huh. Been a while. You want something?"
   },
   {
    "id": "t03fura00:93",
    "jp": "力を貸して\n用はない",
-   "en": ""
+   "en": "Lend me a hand\nNothing"
   },
   {
    "id": "t03fura00:94",
    "jp": "$dマリオン「$pの頼みなら\n　断れないね。\n　わかったよ。$k",
-   "en": ""
+   "en": "$dMarion: Can't say no when it's you asking, $p. All right.$k"
   },
   {
    "id": "t03fura00:95",
    "jp": "$dマリオン「そうか。\n　用があるなら\n　いつでも　来るといい。$k",
-   "en": ""
+   "en": "$dMarion: I see. If you need something, come by anytime.$k"
   },
   {
    "id": "t03fura00:96",
    "jp": "マリオン「私は　この町にいるわ。\n　私の力が必要になったら\n　いつでも　言って。$k",
-   "en": ""
+   "en": "Marion: I'll be here in town. If you need my strength, just say so.$k"
   },
   {
    "id": "t03fura00:100",
    "jp": "「犬があなたにキャイ～ン♪\n　そんな素敵な品物は\n　いかが？\n",
-   "en": ""
+   "en": "Could I interest you in some lovely goods to make your doggy go yip-yip-yippee♪\n"
   },
   {
    "id": "t03fura00:101",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t03fura00:102",
    "jp": "「去ぬ？$k",
-   "en": ""
+   "en": "Leaving? How ruff.$k"
   },
   {
    "id": "t03fura00:103",
    "jp": "「どんなものを\n　売っていただけますの？$k$d",
-   "en": ""
+   "en": "And what might you be selling me, darling?$k$d"
   },
   {
    "id": "t03fura00:104",
    "jp": "「おいくつ\n　売っていただけまして？\n",
-   "en": ""
+   "en": "And how many might you be selling me?\n"
   },
   {
    "id": "t03fura00:105",
    "jp": "「ほかにご用が\n　ありまして？\n",
-   "en": ""
+   "en": "Might there be anything else, darling?\n"
   },
   {
    "id": "t03fura00:106",
    "jp": "「お気に召すものが\n　ありまして？\n",
-   "en": ""
+   "en": "Does anything strike your fancy?\n"
   },
   {
    "id": "t03fura00:107",
    "jp": "「おいくつ？\n",
-   "en": ""
+   "en": "How many, darling?\n"
   },
   {
    "id": "t03fura00:108",
    "jp": "「あら～。\n　おやめになるのね～。$k\n",
-   "en": ""
+   "en": "Oh, myyy. You've changed your miiind.$k\n"
   },
   {
    "id": "t03fura00:109",
    "jp": "$nコで\n",
-   "en": ""
+   "en": "$n of those comes to\n"
   },
   {
    "id": "t03fura00:110",
    "jp": "　$nＧになりましてよ。\n　よろしいかしら？\n",
-   "en": ""
+   "en": " $n G, darling. Will that be all right?\n"
   },
   {
    "id": "t03fura00:111",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:112",
    "jp": "「あら？\n　お金がたりませんことよ。\n　残念ですワン。$k\n",
-   "en": ""
+   "en": "Oh, dear! You haven't enough money, darling. What a shame, woof.$k\n"
   },
   {
    "id": "t03fura00:113",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t03fura00:114",
    "jp": "「はい、どうぞ！\n",
-   "en": ""
+   "en": "all yours, darling!\n"
   },
   {
    "id": "t03fura00:115",
    "jp": "「ポチちゃんに\n　装備させます？\n",
-   "en": ""
+   "en": "Shall we put it on Pochi-chan?\n"
   },
   {
    "id": "t03fura00:116",
    "jp": "「あら～。\n　おやめになるのね～。\n",
-   "en": ""
+   "en": "Oh, myyy. You've changed your miiind.\n"
   },
   {
    "id": "t03fura00:117",
    "jp": "「じゃ、カバンに\n　入れておきますワン。$k\n「ほかにご用が\n　ありまして？\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag, woof.$k\nMight there be anything else, darling?\n"
   },
   {
    "id": "t03fura00:118",
    "jp": "「はい、どうぞ、\n　$Pさん！\n",
-   "en": ""
+   "en": "Here you are, $P-san!\n"
   },
   {
    "id": "t03fura00:119",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t03fura00:120",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t03fura00:121",
    "jp": "「$Pちゃんは　これ\n　装備できませんけど\n　よろしいかしら？\n",
-   "en": ""
+   "en": "$P-chan can't equip this one, I'm afraid. Will that be all right?\n"
   },
   {
    "id": "t03fura00:122",
    "jp": "「ほかにご用が\n　ありまして？\n",
-   "en": ""
+   "en": "Might there be anything else, darling?\n"
   },
   {
    "id": "t03fura00:123",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t03fura00:124",
    "jp": "「あら？\n　もうそれ以上、\n　持てないみたいですワン。$k\n「持ちものを\n　減らしてらっしゃいな。$k\n",
-   "en": ""
+   "en": "Oh, dear! It seems you can't carry any more, woof.$k\nDo go and lighten your load a little.$k\n"
   },
   {
    "id": "t03fura00:125",
    "jp": "「キャイ～ン！\n　これは買い取って\n　さしあげられないワン。$k\n「ほかに何か\n　ありまして？$k$d",
-   "en": ""
+   "en": "Yip-yip-yipe! I simply can't buy this from you, woof.$k\nMight there be anything else?$k$d"
   },
   {
    "id": "t03fura00:126",
    "jp": "「$iを",
-   "en": ""
+   "en": "The $i,"
   },
   {
    "id": "t03fura00:127",
    "jp": "$nコ、\n",
-   "en": ""
+   "en": " $n of them,\n"
   },
   {
    "id": "t03fura00:128",
    "jp": "　$nＧで\n　よろしいかしら？\n",
-   "en": ""
+   "en": " for $n G. Will that be all right?\n"
   },
   {
    "id": "t03fura00:129",
    "jp": "「あら～。\n　残念ですワン。\n　ほかに何か　ありまして？$k$d",
-   "en": ""
+   "en": "Oh, myyy. What a shame, woof. Might there be anything else?$k$d"
   },
   {
    "id": "t03fura00:130",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t03fura00:131",
    "jp": "「あら～。\n　おやめになるのね～。$k\n「ほかにご用が\n　ありまして？$k$d",
-   "en": ""
+   "en": "Oh, myyy. You've changed your miiind.$k\nMight there be anything else, darling?$k$d"
   },
   {
    "id": "t03fura00:132",
    "jp": "「$i、",
-   "en": ""
+   "en": "$i, "
   },
   {
    "id": "t03fura00:135",
    "jp": "「いい機械が\n　入ってるぜ～、おニィさん！\n　見ていくかい？\n",
-   "en": ""
+   "en": "Got some fiiine machines in stock, mister! Wanna take a look?\n"
   },
   {
    "id": "t03fura00:136",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t03fura00:137",
    "jp": "「もう来ンなよ～。\n　ひひひ。$k",
-   "en": ""
+   "en": "And don't come baaack. Hee hee hee.$k"
   },
   {
    "id": "t03fura00:138",
    "jp": "「何を売ろうってんだヨ？\n　ええ？$k$d",
-   "en": ""
+   "en": "What're ya tryin' to sell me? Huh?$k$d"
   },
   {
    "id": "t03fura00:139",
    "jp": "「いくつ\n　売ってくれるんだ？\n",
-   "en": ""
+   "en": "How many ya sellin' me?\n"
   },
   {
    "id": "t03fura00:140",
    "jp": "「ほかはどうだい？\n　ついでに何か買ってけば？\n",
-   "en": ""
+   "en": "How 'bout anything else? Might as well buy somethin' while you're here, eh?\n"
   },
   {
    "id": "t03fura00:141",
    "jp": "「どうだい？\n　なかなかの品ぞろえだろ？\n",
-   "en": ""
+   "en": "Well? Not a bad selection, huh?\n"
   },
   {
    "id": "t03fura00:142",
    "jp": "「いくつ入り用だい？\n",
-   "en": ""
+   "en": "How many ya need?\n"
   },
   {
    "id": "t03fura00:143",
    "jp": "「なんだよ！\n　やめるのかよ！$k\n",
-   "en": ""
+   "en": "What the hell! You're backin' out!?$k\n"
   },
   {
    "id": "t03fura00:144",
    "jp": "$nコ、\n",
-   "en": ""
+   "en": " $n of them,\n"
   },
   {
    "id": "t03fura00:145",
    "jp": "　しめて$nＧだぜ。\n　いいのかい？\n",
-   "en": ""
+   "en": " that's $n G all told. Okay with ya?\n"
   },
   {
    "id": "t03fura00:146",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:147",
    "jp": "「なんだよ！\n　金持ってねーのかよ！$k\n",
-   "en": ""
+   "en": "What the hell! You ain't got the money!?$k\n"
   },
   {
    "id": "t03fura00:148",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t03fura00:149",
    "jp": "「いい買いものしたなぁ！\n　持ってけドロボー！\n",
-   "en": ""
+   "en": "Now that's a good buy! Go on, take it, ya thief, it's a steal!\n"
   },
   {
    "id": "t03fura00:150",
    "jp": "「誰が装備すんだ？\n",
-   "en": ""
+   "en": "Who's gonna equip it?\n"
   },
   {
    "id": "t03fura00:151",
    "jp": "「なんだよ！\n　やめるのかよ！$k\n「ほかに何か？\n",
-   "en": ""
+   "en": "What the hell! You're backin' out!?$k\nAnything else?\n"
   },
   {
    "id": "t03fura00:152",
    "jp": "「カバンに\n　入れといてやったぜ！$k\n「ほかに何か？\n",
-   "en": ""
+   "en": "I stuck it in your bag for ya!$k\nAnything else?\n"
   },
   {
    "id": "t03fura00:153",
    "jp": "「おらよ！\n　$Pさん！\n",
-   "en": ""
+   "en": "Here ya go, $P-san!\n"
   },
   {
    "id": "t03fura00:154",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t03fura00:155",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t03fura00:156",
    "jp": "「$Pさんは　これ\n　装備できないぜ。\n　いいのかい？\n",
-   "en": ""
+   "en": "$P-san can't equip this one. Okay with ya?\n"
   },
   {
    "id": "t03fura00:157",
    "jp": "「ほかに何か？\n",
-   "en": ""
+   "en": "Anything else?\n"
   },
   {
    "id": "t03fura00:158",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t03fura00:159",
    "jp": "「なんだよ！\n　もうそれ以上\n　持てねーのかよ！$k\n「持ちものを減らして、\n　また来てみやがれ！$k\n",
-   "en": ""
+   "en": "What the hell! Ya can't carry any more!?$k\nDump some of your stuff, then just you try comin' back!$k\n"
   },
   {
    "id": "t03fura00:160",
    "jp": "「何これ？\n　興味ねーな。$k\n「もっと何かねーのかよ？$k$d",
-   "en": ""
+   "en": "What's this? Not interested.$k\nAin't ya got anything better?$k$d"
   },
   {
    "id": "t03fura00:161",
    "jp": "「$iを",
-   "en": ""
+   "en": "The $i,"
   },
   {
    "id": "t03fura00:162",
    "jp": "　$nコ、\n",
-   "en": ""
+   "en": " $n of 'em,\n"
   },
   {
    "id": "t03fura00:163",
    "jp": "　しめて$nＧってとこだ。\n　いいのかい？\n",
-   "en": ""
+   "en": " I'd say $n G for the lot. Okay with ya?\n"
   },
   {
    "id": "t03fura00:164",
    "jp": "「しょーがねーな。\n　ほかは　どうだい？$k$d",
-   "en": ""
+   "en": "Ah, what can ya do. How 'bout anything else?$k$d"
   },
   {
    "id": "t03fura00:165",
    "jp": "「毎度！$k\n「ほかに何か？$k$d",
-   "en": ""
+   "en": "Much obliged!$k\nAnything else?$k$d"
   },
   {
    "id": "t03fura00:166",
    "jp": "「ほかに何か？$k$d",
-   "en": ""
+   "en": "Anything else?$k$d"
   },
   {
    "id": "t03fura00:167",
    "jp": "「いい機械が\n　入ってるぜ～、おネェさん！\n　見ていくかい？\n",
-   "en": ""
+   "en": "Got some fiiine machines in stock, miss! Wanna take a look?\n"
   },
   {
    "id": "t03fura00:168",
    "jp": "「$iを、",
-   "en": ""
+   "en": "$i,"
   },
   {
    "id": "t03fura00:300",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:301",
    "jp": "「ここは　ハンターたちが\n　たたかいの記録を　つける\n　メモリーセンターよ！$k\n「あなたも　ゲームを\n　セーブしてみる？\n",
-   "en": ""
+   "en": "This is the Memory Center, where Hunters record their battles!$k\nWould you like to save your game, too?\n"
   },
   {
    "id": "t03fura00:302",
    "jp": "「ぽん　ぽん　ぽん・・・と。\n",
-   "en": ""
+   "en": "Stamp, stamp, stamp... There.\n"
   },
   {
    "id": "t03fura00:303",
    "jp": "「どのセーブファイルに\n　セーブしますか？$k$d",
-   "en": ""
+   "en": "Which save file do you want to save to?$k$d"
   },
   {
    "id": "t03fura00:304",
    "jp": "「このファイルで　いいわね？\n",
-   "en": ""
+   "en": "Is this save file all right?\n"
   },
   {
    "id": "t03fura00:305",
    "jp": "「では　セーブしますね。$k\n",
-   "en": ""
+   "en": "Then I'll save your game.$k\n"
   },
   {
    "id": "t03fura00:306",
    "jp": "「はい！　セーブ完了！$k\n「まだ　ゲームを　つづけますか？\n",
-   "en": ""
+   "en": "There! All saved!$k\nDo you want to keep playing?\n"
   },
   {
    "id": "t03fura00:307",
    "jp": "「おやすみなさい。\n　$A\n　$pさん！$k",
-   "en": ""
+   "en": "Good night, $A $p-san!$k"
   },
   {
    "id": "t03fura00:308",
    "jp": "「気をつけてね！$k\n「だって　あなたって\n　ちっとも　つよそうに\n　みえないんですもの。　うふふ。$k",
-   "en": ""
+   "en": "Take care out there!$k\nI mean, you don't look the least bit tough. Heehee.$k"
   },
   {
    "id": "t03fura00:309",
    "jp": "「ゲームを　やめるときは\n　ここで　記録をつけてね！$k\n「でないと　せっかくの\n　苦労が　みずのあわよ！$k",
-   "en": ""
+   "en": "When you want to quit the game, make your record here first!$k\nOtherwise, all your hard work goes right down the drain!$k"
   },
   {
    "id": "t03fura00:400",
    "jp": "タニア「ねえ！\n　いま、ヒマって感じ？",
-   "en": ""
+   "en": "Tania: Hey! You look like you've got some free time, am I right?"
   },
   {
    "id": "t03fura00:401",
    "jp": "なんで？\nいそがしい",
-   "en": ""
+   "en": "Why?\nI'm busy"
   },
   {
    "id": "t03fura00:402",
    "jp": "$dタニア「あら、そう。\n　じゃ、行って。$k",
-   "en": ""
+   "en": "$dTania: Oh, okay. Run along, then.$k"
   },
   {
    "id": "t03fura00:403",
    "jp": "$dタニア「ドライブに\n　連れてってよ！",
-   "en": ""
+   "en": "$dTania: Take me for a drive!"
   },
   {
    "id": "t03fura00:404",
    "jp": "いいとも！\nまた今度",
-   "en": ""
+   "en": "You bet!\nSome other time"
   },
   {
    "id": "t03fura00:405",
    "jp": "$dタニア「あたし、\n　キャデラックの\n　オープンカーに乗りたいな。$k\nタニア「風を感じながら\n　海辺を走るの。$k\nタニア「そしたら、きっと・・・・\n　すっごく　気持ち良く\n　なっちゃいそう・・・・。フフフ。$k\nタニア「ここで待ってるから\n　クルマに乗って　迎えに来て。\n　はやくゥ～！$k",
-   "en": ""
+   "en": "$dTania: I wanna ride in a Cadillac. A convertible.$k\nTania: Cruising along the seaside with the wind in my hair.$k\nTania: And then, I just know... it'd feel sooo good... Heehee.$k\nTania: I'll wait right here, so come pick me up in your car. Hurryyy!$k"
   },
   {
    "id": "t03fura00:406",
    "jp": "タニア「あら？\n　ひょっとして　ドライブに\n　誘ってくれてるの？",
-   "en": ""
+   "en": "Tania: Oh? Could it be you're asking me out for a drive?"
   },
   {
    "id": "t03fura00:407",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:408",
    "jp": "$dタニア「んもう。\n　ごめんなさいね。$k\nタニア「あたしって\n　キャデラックのオープンカーにしか\n　乗らないことに決めてるの。$k\nタニア「ほかの子を\n　誘ってあげて。$k",
-   "en": ""
+   "en": "$dTania: Aww. I'm so sorry.$k\nTania: See, I've made up my mind to only ride in Cadillac convertibles.$k\nTania: Go ask some other girl.$k"
   },
   {
    "id": "t03fura00:409",
    "jp": "タニア「わぁ！\n　いいじゃない！\n　このクルマ！$k\nタニア「ところでこれは、\n　ドライブのお誘いかしら？",
-   "en": ""
+   "en": "Tania: Wow! Now that's nice! This car!$k\nTania: So tell me, is this an invitation to go for a drive?"
   },
   {
    "id": "t03fura00:410",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:411",
    "jp": "$dタニア「素敵！\n　・・・・あたし\n　こういうのに乗りたかったの～！$k\nタニア「もちろん\n　ふたりきりで　ドライブよね？",
-   "en": ""
+   "en": "$dTania: Fabulous! I've... always wanted to ride in one of these!$k\nTania: And of course it's just the two of us, right?"
   },
   {
    "id": "t03fura00:412",
    "jp": "$dタニア「うっそー！\n　そんなの、ヤぁだ。$k\nタニア「ふたりきりでなきゃ\n　あたし、行かな～い。",
-   "en": ""
+   "en": "$dTania: No waaay! I don't want that.$k\nTania: If it's not just the two of us, I'm not goiiing."
   },
   {
    "id": "t03fura00:413",
    "jp": "しょーがないな～\nわがまま言うな～",
-   "en": ""
+   "en": "Oh, all right...\nDon't be so selfish!"
   },
   {
    "id": "t03fura00:414",
    "jp": "$dタニア「あっそ。\n　じゃ、お仲間と楽しく\n　ドライブでもすれば？$k",
-   "en": ""
+   "en": "$dTania: Whatever. Then why don't you go have a nice drive with your little friends?$k"
   },
   {
    "id": "t03fura00:415",
    "jp": "$dタニア「じゃ、ほかのひとも犬も\n　ここで待っててね～！\n　すぐに帰ってくるから。$k",
-   "en": ""
+   "en": "$dTania: Okay, everybody else, dogs too, wait right heeere! We'll be back in no time.$k"
   },
   {
    "id": "t03fura00:416",
    "jp": "タニア「さ、行きましょ！$k\nタニア「思いきりぶっとばして！\n　何もかも、忘れさせて！$k",
-   "en": ""
+   "en": "Tania: C'mon, let's go!$k\nTania: Floor it! Make me forget everything!$k"
   },
   {
    "id": "t03fura00:450",
    "jp": "「ここにとりだしましたる\n　この　パイナップル！$k\n「そんじょ　そこらの\n　パイナップルたぁ\n　わけが　ちがう！$k\n「どうだい　そこのひと！\n　１コ　$nＧだよ！\n　買ってくかい？",
-   "en": ""
+   "en": "Step right up and feast your eyes on this here pineapple!$k\nThis ain't your ordinary, everyday, run-o'-the-mill pineapple, no siree!$k\nHow about it, you there! $n G apiece! You buyin'?"
   },
   {
    "id": "t03fura00:451",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:452",
    "jp": "$d「なに！　買わない！\n　さびしいじゃ　ないの！\n　ええ　おまえさん！$k",
-   "en": ""
+   "en": "$dWhat! Not buyin'!? Now ain't that a cryin' shame! Eh, friend?$k"
   },
   {
    "id": "t03fura00:453",
    "jp": "$d「買ってくれるかい！\n　で　いくつ　買ってくれる？\n",
-   "en": ""
+   "en": "$dYou're buyin'! So how many'll it be?\n"
   },
   {
    "id": "t03fura00:454",
    "jp": "$d「なんだぁ～　買わねぇのか！\n　手間かけさせやがって！\n　とっとと　きえてくんなっ！$k",
-   "en": ""
+   "en": "$dWhaaat, you ain't buyin'!? Wastin' my time like that! Go on, beat it!$k"
   },
   {
    "id": "t03fura00:455",
    "jp": "「なんだぁ～　$nコしか\n　買わねぇのか！$k\n「しゃーねぇなー。$k\n",
-   "en": ""
+   "en": "Whaaat, only $n? That's all you're buyin'?$k\nAh, well, what can ya do.$k\n"
   },
   {
    "id": "t03fura00:456",
    "jp": "「$nコですか！\n　まっ　いっか！$k\n",
-   "en": ""
+   "en": "$n, you say! Eh, good enough!$k\n"
   },
   {
    "id": "t03fura00:457",
    "jp": "「おっと　$nコも\n　買ってくれる！\n　ありがたいねぇ～$k\n",
-   "en": ""
+   "en": "Whoa there, you're takin' $n! Much obliged to ya!$k\n"
   },
   {
    "id": "t03fura00:458",
    "jp": "「なんと　$nコも\n　買ってくれるんですか！$k\n「いやぁ～　ありがたいねえ～\n　これで　かみさんに\n　うまいめし　くわせられますよ！$k\n",
-   "en": ""
+   "en": "Holy smokes, you're buyin' $n of 'em!?$k\nHooo, much obliged! Now I can put a decent meal on the table for the missus!$k\n"
   },
   {
    "id": "t03fura00:459",
    "jp": "「するってと　$nコで\n",
-   "en": ""
+   "en": "So that makes $n of 'em\n"
   },
   {
    "id": "t03fura00:460",
    "jp": "　$nＧに\n　なるけど　いいかい？",
-   "en": ""
+   "en": " for $n G. Sound good?"
   },
   {
    "id": "t03fura00:461",
    "jp": "$d「なんと　カネが　足りない！\n　見栄はらねぇで\n　数を　へらして　買うかい？\n",
-   "en": ""
+   "en": "$dHoly smokes, you ain't got enough money! How's about ya swallow your pride and buy fewer?\n"
   },
   {
    "id": "t03fura00:462",
    "jp": "$d「なんと　カネが　足りない！\n　$nＧも　持ってない！\n　おまえさん！　いよっ！貧乏人！$k",
-   "en": ""
+   "en": "$dHoly smokes, you ain't got enough money! Not even $n G! Let's hear it, folks, for Mister Flat Broke!$k"
   },
   {
    "id": "t03fura00:463",
    "jp": "$d「なんと　持ち物が\n　これ以上　持てない！\n　おまえさん！　いよっ！貧乏性！$k",
-   "en": ""
+   "en": "$dHoly smokes, you can't carry any more stuff! Let's hear it, folks, for Mister Pack Rat!$k"
   },
   {
    "id": "t03fura00:464",
    "jp": "$d「あいよ！　特製パイナップル！\n　食べちゃ　ダメだよっ！\n　こわれもんだよ！$k\n「ありがとよ！\n　また　きてくんなっ！$k\n「サルはサルでも\n　たちさるの　サルと\n　きたもぉんだぁ！$k",
-   "en": ""
+   "en": "$dHere ya go! Special pineapple! But no eatin' it! It's fragile!$k\nThank ya kindly! Come back and see me!$k\nWhat do apes do at closin' time? They make like a banana and spliiit!$k"
   },
   {
    "id": "t03fura00:465",
    "jp": "「幸せいっぱい福袋はいかが！\n　開けてびっくり、見てびっくり！\n　得してびっくりだよーっ！$k\n「どうです、そこのあなた。\n　１つ　$nＧですよ。\n　買わないと損だよーっ！",
-   "en": ""
+   "en": "Get your grab bags, chock-full of happiness! A surprise when you open it, a surprise when you look, and a surprising bargaaain!$k\nHow about it, you there? Just $n G for one. You'll be sorry if you don't buyyy!"
   },
   {
    "id": "t03fura00:466",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:467",
    "jp": "$d「早く買わないと\n　なくなっちゃうよーーっ！$k",
-   "en": ""
+   "en": "$dHurry and buy, or they'll be all gooone!$k"
   },
   {
    "id": "t03fura00:468",
    "jp": "$d「はいーっ！　毎度ありーっ！\n　で、いくつ買いますか？\n",
-   "en": ""
+   "en": "$dYesss! Much obliiiged! So, how many would you like?\n"
   },
   {
    "id": "t03fura00:469",
    "jp": "$d「お客さーんっ！\n　ひやかしは　やめてくださいな。\n　わたくし　おこっちゃいますよっ！$k",
-   "en": ""
+   "en": "$dDear customerrr! Kindly do not waste my time. I shall get angry, you know!$k"
   },
   {
    "id": "t03fura00:470",
    "jp": "「おひとつですね！\n　かしこまりましたーっ！$k\n",
-   "en": ""
+   "en": "Just the one! Certainlyyy!$k\n"
   },
   {
    "id": "t03fura00:471",
    "jp": "「おっ！$nコですか！\n　おひとつでも　十分に\n　幸せになれますよっ！$k\n",
-   "en": ""
+   "en": "Ooh! $n, is it! Even one is plenty to make you happy!$k\n"
   },
   {
    "id": "t03fura00:472",
    "jp": "「なんとっ！　$nコも\n　お買いなられますか？！\n　幸せ独占ですねっ！$k\n",
-   "en": ""
+   "en": "My goodness! You're buying $n of them!? You're cornering the market on happiness!$k\n"
   },
   {
    "id": "t03fura00:473",
    "jp": "「な、な、なんとーーっ！！\n　$nコも　お買いになるとはっ！$k\n「この世の幸せをすべて\n　手に入れるおつもりですねっ！$k\n",
-   "en": ""
+   "en": "M-M-My goodnesssss!! To think you'd buy $n of them!$k\nYou must be planning to get hold of all the happiness in the world!$k\n"
   },
   {
    "id": "t03fura00:474",
    "jp": "「$nコですと\n",
-   "en": ""
+   "en": "$n of those comes to\n"
   },
   {
    "id": "t03fura00:475",
    "jp": "　$nＧになります。\n　よろしいですか？",
-   "en": ""
+   "en": " $n G. Is that all right?"
   },
   {
    "id": "t03fura00:476",
    "jp": "$d「なんとっ！\n　おカネがたりませんか！\n　おひとつだけでも　どうですか？\n",
-   "en": ""
+   "en": "$dMy goodness! Not enough money! How about just one, at least?\n"
   },
   {
    "id": "t03fura00:477",
    "jp": "$d「なんとっ！\n　おカネがたりませんか！$k\n「では、次回のご来店を\n　おまちしておりますっ！$k",
-   "en": ""
+   "en": "$dMy goodness! Not enough money!$k\nThen we look forward to your next visit!$k"
   },
   {
    "id": "t03fura00:478",
    "jp": "$d「なんとっ！\n　持ち物がいっぱいですか！$k\n「では、次回のご来店を\n　おまちしておりますっ！$k",
-   "en": ""
+   "en": "$dMy goodness! Your bags are full!$k\nThen we look forward to your next visit!$k"
   },
   {
    "id": "t03fura00:479",
    "jp": "$d「はいーっ！\n　幸せいっぱいの福袋　$nコですっ！$k\n「幸せになること\n　まちがいなしですよーっ！$k\n「また　幸せになりたいときは\n　ご来店くださいませーーっ！$k",
-   "en": ""
+   "en": "$dYesss! $n of our grab bags, chock-full of happiness!$k\nHappiness guaranteeeed!$k\nWhenever you want to be happy again, do come back and see uuus!$k"
   },
   {
    "id": "t03fura00:480",
    "jp": "買う\n買わない",
-   "en": ""
+   "en": "Buy\nDon't buy"
   },
   {
    "id": "t03fura00:481",
    "jp": "「ひひひ。\n　そこのあんさん\n　いい薬があるんだよ。$k\n「今なら、あんさんにだけ\n　特別に　１つ　$nＧで\n　売りますよ。",
-   "en": ""
+   "en": "Hee hee hee. You there, pal. I've got some good drugs here.$k\nBuy right now, and just for you, I'll make it a special $n G apiece."
   },
   {
    "id": "t03fura00:482",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:483",
    "jp": "$d「ここでしか　買えない\n　特別な薬だよ。\n　ひひひ。$k",
-   "en": ""
+   "en": "$dIt's special stuff. Ya can't buy it anywhere but here. Hee hee hee.$k"
   },
   {
    "id": "t03fura00:484",
    "jp": "$d「さすが　わかってらっしゃる。\n　で、いくつ　必要だい？\n",
-   "en": ""
+   "en": "$dAh, somebody who knows what's what. So how many d'ya need?\n"
   },
   {
    "id": "t03fura00:485",
    "jp": "$d「おいおい！\n　あんさん　冗談は\n　やめてくだいな。$k\n「こちとら　そんなに\n　ヒマじゃないんですよ！$k",
-   "en": ""
+   "en": "$dHey, hey! Quit kiddin' around, pal.$k\nI ain't got that kinda time to waste!$k"
   },
   {
    "id": "t03fura00:486",
    "jp": "「ちっ！　ひとつか…。\n　ま、いいや。$k\n",
-   "en": ""
+   "en": "Tch! Just one... Ah, fine.$k\n"
   },
   {
    "id": "t03fura00:487",
    "jp": "「$nコかい。\n　するってぇーと…$k\n",
-   "en": ""
+   "en": "$n, huh? Lessee, that'd be...$k\n"
   },
   {
    "id": "t03fura00:488",
    "jp": "「ひひひ。　$nコか…。\n　さては　あんさん\n　初めてじゃないね。$k\n",
-   "en": ""
+   "en": "Hee hee hee. $n, huh... I'm guessin' this ain't your first time, pal.$k\n"
   },
   {
    "id": "t03fura00:489",
    "jp": "「ひーひっひっひ。\n　$nコも　買うとはねー。\n　どうなっても　責任持たないぜ！$k\n",
-   "en": ""
+   "en": "Heee hee hee hee. Buyin' $n, are ya? Whatever happens, it ain't my fault!$k\n"
   },
   {
    "id": "t03fura00:490",
    "jp": "「$nコだと\n",
-   "en": ""
+   "en": "$n of 'em, that's\n"
   },
   {
    "id": "t03fura00:491",
    "jp": "　$nＧだよ。\n　カネは　あるんだろうね？",
-   "en": ""
+   "en": " $n G. Ya do got the cash, right?"
   },
   {
    "id": "t03fura00:492",
    "jp": "$d「おいおい！\n　カネが　たりねーじゃねーか！$k\n「ま、しかし、ひとつでも\n　買っていって\n　もらえませんかねっ！\n",
-   "en": ""
+   "en": "$dHey, hey! You ain't got enough money!$k\nBut, well, wouldn't ya care to take just one with ya, at least?\n"
   },
   {
    "id": "t03fura00:493",
    "jp": "$d「おいおい！\n　カネが　たりねーじゃねーか！$k\n「ちっ！\n　カネのない奴には\n　用はねーんだよっ！$k",
-   "en": ""
+   "en": "$dHey, hey! You ain't got enough money!$k\nTch! I got no use for a guy with no cash!$k"
   },
   {
    "id": "t03fura00:494",
    "jp": "$d「おいおい！\n　持ち物がいっぱいじゃねーか！$k\n「ちっ！\n　モテない奴には\n　用はねーんだよっ！$k",
-   "en": ""
+   "en": "$dHey, hey! Your bags are full!$k\nTch! I got no use for a guy with that much baggage!$k"
   },
   {
    "id": "t03fura00:495",
    "jp": "$d「ほらよっ！\n　特製のぶっとび薬　$nコだ。$k\n「あんまり、やりすぎるなよっ！\n　ひひひ。$k",
-   "en": ""
+   "en": "$dHere ya go! Special blastoff drug, $n of 'em.$k\nDon't go overdoin' it, now! Hee hee hee.$k"
   },
   {
    "id": "t03fura00:496",
    "jp": "買う\n買わない",
-   "en": ""
+   "en": "Buy\nDon't buy"
   },
   {
    "id": "t03fura00:497",
    "jp": "「今日は何もないよ。\n　また　日を変えて\n　きてくれや。$k",
-   "en": ""
+   "en": "Got nothin' today. Come back some other day.$k"
   },
   {
    "id": "t03fura00:498",
    "jp": "「お客さん。\n　今日はいいもんが入ったんだ。\n　見ていくかい？",
-   "en": ""
+   "en": "Hey, customer. Got somethin' good in today. Wanna take a look?"
   },
   {
    "id": "t03fura00:499",
    "jp": "見ていく\n遠慮する",
-   "en": ""
+   "en": "Take a look\nNo, thanks"
   },
   {
    "id": "t03fura00:500",
    "jp": "$d「おいおい。\n　今買わないと、次来ても\n　ないかもしれないぜ！$k",
-   "en": ""
+   "en": "$dHey, hey. If ya don't buy it now, it might not be here next time!$k"
   },
   {
    "id": "t03fura00:501",
    "jp": "$d「$iだ。\n",
-   "en": ""
+   "en": "$dHere it is: $i.\n"
   },
   {
    "id": "t03fura00:502",
    "jp": "　$nＧで　どうだい？",
-   "en": ""
+   "en": " How's $n G sound?"
   },
   {
    "id": "t03fura00:503",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura00:504",
    "jp": "$d「あはは。\n　欲しいのがわかるが\n　カネがないんじゃねー。$k",
-   "en": ""
+   "en": "$dHa ha ha. I can see ya want it, but not without the money, ya don't.$k"
   },
   {
    "id": "t03fura00:505",
    "jp": "$d「おやおや。\n　欲しいのがわかるが\n　持ち物がモテないんじゃねー。$k",
-   "en": ""
+   "en": "$dMy, my. I can see ya want it, but nobody wants a guy with that much baggage.$k"
   },
   {
    "id": "t03fura00:506",
    "jp": "$d「毎度あり！\n　$iだよ。$k\n「また、いいのがはいるかも\n　しれないから\n　ちょくちょく顔をだしてくれ。$k",
-   "en": ""
+   "en": "$dMuch obliged! $i, all yours.$k\nMore good stuff might come in, so show your face now and then.$k"
   },
   {
    "id": "t03fura00:507",
    "jp": "あんぜんぐつ",
-   "en": ""
+   "en": "Safety Shoes"
   },
   {
    "id": "t03fura00:508",
    "jp": "ワニのながぐつ",
-   "en": ""
+   "en": "Gator Boots"
   },
   {
    "id": "t03fura00:509",
    "jp": "昔のくつ",
-   "en": ""
+   "en": "Ancient Shoes"
   },
   {
    "id": "t03fura00:510",
    "jp": "怒りのターバン",
-   "en": ""
+   "en": "Turban of Rage"
   },
   {
    "id": "t03fura00:511",
    "jp": "超合金ヘッドホン",
-   "en": ""
+   "en": "Superalloy Phones"
   },
   {
    "id": "t03fura00:512",
    "jp": "ぼうだんカツラ",
-   "en": ""
+   "en": "Bulletproof Wig"
   },
   {
    "id": "t03fura00:513",
    "jp": "昔のかぶと",
-   "en": ""
+   "en": "Ancient Helm"
   },
   {
    "id": "t03fura00:514",
    "jp": "メリケンサック",
-   "en": ""
+   "en": "Brass Knuckles"
   },
   {
    "id": "t03fura00:515",
    "jp": "怪力てぶくろ",
-   "en": ""
+   "en": "Superhuman Gloves"
   },
   {
    "id": "t03fura00:516",
    "jp": "迷彩タキシード",
-   "en": ""
+   "en": "Camo Tuxedo"
   },
   {
    "id": "t03fura00:517",
    "jp": "迷彩ビスチェ",
-   "en": ""
+   "en": "Camo Bustier"
   },
   {
    "id": "t03fura00:518",
    "jp": "昔のよろい",
-   "en": ""
+   "en": "Ancient Armor"
   },
   {
    "id": "t03fura00:519",
    "jp": "ガントレット",
-   "en": ""
+   "en": "Gauntlets"
   },
   {
    "id": "t03fura00:520",
    "jp": "ケブラーチャイナ",
-   "en": ""
+   "en": "Kevlar Cheongsam"
   },
   {
    "id": "t03fura00:521",
    "jp": "シールドマント",
-   "en": ""
+   "en": "Shield Cloak"
   },
   {
    "id": "t03fura00:522",
    "jp": "鋼のブラジャー",
-   "en": ""
+   "en": "Steel Brassiere"
   },
   {
    "id": "t03fura00:523",
    "jp": "防虫スーツ",
-   "en": ""
+   "en": "Bugproof Suit"
   },
   {
    "id": "t03fura00:524",
    "jp": "$dタニア「んもう。\n　ごめんなさいね。$k\nタニア「ほかの子を\n　誘ってあげて。$k",
-   "en": ""
+   "en": "$dTania: Aww. I'm so sorry.$k\nTania: Go ask some other girl.$k"
   },
   {
    "id": "t03fura00:525",
    "jp": "$i を発見した！$k\nしかし　クルマに　乗っていないので\nそっと　しておいた。$k",
-   "en": ""
+   "en": "Found the $i!$k\nBut you weren't in a vehicle, so you left it where it was.$k"
   },
   {
    "id": "t03fura00:526",
    "jp": "$i を発見した！$k\nしかし　$tには\nこれ以上　持てなかった。$k",
-   "en": ""
+   "en": "Found the $i!$k\nBut $t couldn't carry any more.$k"
   },
   {
    "id": "t03fura00:527",
    "jp": "$i を発見した！$k\nしかし　$tは\n$Dｔの　重量オーバーに\nなるため　あきらめた。$k",
-   "en": ""
+   "en": "Found the $i!$k\nBut $t would have been $D t overloaded, so you gave up on it.$k"
   }
  ]
 }

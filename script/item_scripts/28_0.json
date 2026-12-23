@@ -4,17 +4,17 @@
   {
    "id": "item/28_0:0",
    "jp": "#TRG_NAMEを",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/28_0:1",
    "jp": "修理する必要は",
-   "en": ""
+   "en": "doesn't seem to need"
   },
   {
    "id": "item/28_0:2",
    "jp": "なさそうだ。",
-   "en": ""
+   "en": "any repairs."
   }
  ]
 }

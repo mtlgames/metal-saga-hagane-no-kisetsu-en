@@ -4,192 +4,192 @@
   {
    "id": "d04inun02:1",
    "jp": "「あんたらも、あの犬たちに\n　捕まったんだな。\n　人間のくせに哀れなもんだ。$k\n「でも、あの犬たちも哀れだぜ。\n　最近、人や犬を襲う怪物が\n　この森に現れたらしくてな。$k\n「あの犬たちも\n　その怪物にとっちゃ、\n　ただのエサってわけよ。$k\n「それにくらべりゃ　俺たちは\n　犬に食われないだけ\n　まだ　ましかもな。$k",
-   "en": ""
+   "en": "So those dogs caught you too, huh? Humans, locked up by dogs. Ain't we a sorry bunch.$k\nThen again, I feel sorry for the dogs, too. Seems some monster's shown up in these woods lately, and it goes after people and dogs alike.$k\nFar as that monster's concerned, those dogs are nothin' but chow.$k\nNext to that, maybe we're the lucky ones. At least the dogs ain't eatin' us.$k"
   },
   {
    "id": "d04inun02:2",
    "jp": "ジェシィ「じたばたしてもしかたねぇ。\n　こういうときぐらい、\n　じっとしてろ！$k",
-   "en": ""
+   "en": "Jesse: No use thrashin' around. Sit tight for once in your life!$k"
   },
   {
    "id": "d04inun02:3",
    "jp": "「ぐぅぐぅ…。$k",
-   "en": ""
+   "en": "Zzz... zzz...$k"
   },
   {
    "id": "d04inun02:4",
    "jp": "「ここで暮らすのも悪くない。\n　どうしてかって？$k\n「三食昼寝付きなんて\n　犬にでも飼われないかぎり\n　ありえないね。$k",
-   "en": ""
+   "en": "Living here isn't half bad. Wanna know why?$k\nThree square meals a day, and naps! Nobody gets a deal like that unless he's somebody's pet. A dog's, for instance.$k"
   },
   {
    "id": "d04inun02:5",
    "jp": "どれくらいの時間が経ったのか。\n$pたちは眠ってしまっていた。$k",
-   "en": ""
+   "en": "Who knows how much time went by. $p and company had fallen asleep.$k"
   },
   {
    "id": "d04inun02:6",
    "jp": "カチャ！$k\nカチャ！カチャ！$k$d",
-   "en": ""
+   "en": "Click!$k\nClick! Click!$k$d"
   },
   {
    "id": "d04inun02:7",
    "jp": "ジェシィ「お犬様が　来たぜ！\n　起きろ　坊主！$k$d",
-   "en": ""
+   "en": "Jesse: His dogship's here! Wake up, kid!$k$d"
   },
   {
    "id": "d04inun02:8",
    "jp": "ポチ「わんわん！$k$d",
-   "en": ""
+   "en": "Pochi: Woof woof!$k$d"
   },
   {
    "id": "d04inun02:9",
    "jp": "ジェシィ「お！　こいつは驚いた！\n　さっき、助けた犬っころじゃねーか！$k$d",
-   "en": ""
+   "en": "Jesse: Whoa! Well, I'll be damned! It's that mutt we helped out back there!$k$d"
   },
   {
    "id": "d04inun02:10",
    "jp": "ポチ「わん！$k$d",
-   "en": ""
+   "en": "Pochi: Woof!$k$d"
   },
   {
    "id": "d04inun02:11",
    "jp": "ジェシィ「ん！　どうやら、俺たちを\n　逃がしてくれるようだぜ。$k\nジェシィ「坊主、このお犬様の\n　気が変わらないうちにいくぞ！$k",
-   "en": ""
+   "en": "Jesse: Hm! Looks like he's bustin' us outta here.$k\nJesse: Kid, let's scram before his dogship changes his mind!$k"
   },
   {
    "id": "d04inun02:12",
    "jp": "「わんわんわわん！$k",
-   "en": ""
+   "en": "Woof woof wuh-woof!$k"
   },
   {
    "id": "d04inun02:13",
    "jp": "「わんわん！$k$d",
-   "en": ""
+   "en": "Woof woof!$k$d"
   },
   {
    "id": "d04inun02:14",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d04inun02:15",
    "jp": "$d$hはぬめぬめ細胞を\n犬にあげた。$k\n犬は喜んで、食べはじめた。$k",
-   "en": ""
+   "en": "$d$h gave the dog some Slimy Cells.$k\nThe dog happily dug in.$k"
   },
   {
    "id": "d04inun02:16",
    "jp": "「わんわん！$k",
-   "en": ""
+   "en": "Woof woof!$k"
   },
   {
    "id": "d04inun02:17",
    "jp": "$d「くーん…。$k",
-   "en": ""
+   "en": "$dWhine...$k"
   },
   {
    "id": "d04inun02:18",
    "jp": "$iが喰いたいわん！\nと言っているようだ。",
-   "en": ""
+   "en": "\"I wanna eat $i, woof!\" ...it seems to say."
   },
   {
    "id": "d04inun02:19",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "d04inun02:20",
    "jp": "$d$hは$iを\n犬にあげた。$k\n犬は喜んで、食べはじめた。$k",
-   "en": ""
+   "en": "$d$h gave the $i to the dog.$k\nThe dog happily dug in.$k"
   },
   {
    "id": "d04inun02:21",
    "jp": "そうだ！　\nお前にコレを　やろう！\nと言っているようだ。$k",
-   "en": ""
+   "en": "\"Oh, I know! Here, you can have this!\" ...it seems to say.$k"
   },
   {
    "id": "d04inun02:22",
    "jp": "「ぐるるるるー！$k",
-   "en": ""
+   "en": "Grrrrrrr!$k"
   },
   {
    "id": "d04inun02:23",
    "jp": "「わんわんわわんわん。$k",
-   "en": ""
+   "en": "Woof woof wuh-woof woof.$k"
   },
   {
    "id": "d04inun02:24",
    "jp": "「わんわんわんうわんおん。\n　わんわわん。$k",
-   "en": ""
+   "en": "Woof woof woof, wuh-roof roof. Woof wuh-woof.$k"
   },
   {
    "id": "d04inun02:25",
    "jp": "「わん！\n　わんわんわわんわん！$k",
-   "en": ""
+   "en": "Woof! Woof woof wuh-woof woof!$k"
   },
   {
    "id": "d04inun02:27",
    "jp": "怪物を倒したのは\nこの少年です。\nと言っているようだ。$k",
-   "en": ""
+   "en": "\"This is the boy who slew the monster.\" ...it seems to say.$k"
   },
   {
    "id": "d04inun02:28",
    "jp": "あなたはもうわしらの友達だ。\nいつでも歓迎しよう。\nと言っているようだ。$k",
-   "en": ""
+   "en": "\"From now on, you are our friend. You will always be welcome here.\" ...it seems to say.$k"
   },
   {
    "id": "d04inun02:29",
    "jp": "あ！\n怪物を倒した少年だ！\nと言っているようだ。$k",
-   "en": ""
+   "en": "\"Hey! It's the boy who beat the monster!\" ...it seems to say.$k"
   },
   {
    "id": "d04inun02:31",
    "jp": "クイーンラフレシア「ぎゃおーー！",
-   "en": ""
+   "en": "Queen Rafflesia: Gyaoooogh!"
   },
   {
    "id": "d04inun02:32",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d04inun02:33",
    "jp": "「・・・・・・。$k$d",
-   "en": ""
+   "en": "...$k$d"
   },
   {
    "id": "d04inun02:34",
    "jp": "「わおーーん！",
-   "en": ""
+   "en": "Awoooo!"
   },
   {
    "id": "d04inun02:35",
    "jp": "「わんわん！$k",
-   "en": ""
+   "en": "Woof woof!$k"
   },
   {
    "id": "d04inun02:36",
    "jp": "このカベは壊せそうである。\n壊しますか？",
-   "en": ""
+   "en": "This wall looks breakable. Break it?"
   },
   {
    "id": "d04inun02:37",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d04inun02:38",
    "jp": "どうやら、ぬめぬめ細胞を\n欲しがっているようだ。\nあげますか？",
-   "en": ""
+   "en": "The dog seems to want some Slimy Cells. Give it some?"
   },
   {
    "id": "d04inun02:39",
    "jp": "$hは\n$iを　手に入れた！$k",
-   "en": ""
+   "en": "$h got the $i!$k"
   },
   {
    "id": "d04inun02:40",
    "jp": "$iが喰いたいわん！\nと言っているようだ。$k",
-   "en": ""
+   "en": "\"I wanna eat $i, woof!\" ...it seems to say.$k"
   }
  ]
 }

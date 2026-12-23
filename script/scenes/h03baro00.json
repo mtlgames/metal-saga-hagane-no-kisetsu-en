@@ -4,317 +4,317 @@
   {
    "id": "h03baro00:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h03baro00:2",
    "jp": "「この橋が\n　バロックブリッジです。$k\n「橋をこえれば、\n　クアトロホールまでは\n　すぐですよ。$k",
-   "en": ""
+   "en": "This here is the Baroque Bridge.$k\nOnce you're across, Quattro Hole is just a stone's throw away.$k"
   },
   {
    "id": "h03baro00:3",
    "jp": "「死んだ仲間の墓ですじゃ。\n　いまだに悔いてばかり。\n　もうずいぶん昔の話じゃが・・・・。$k",
-   "en": ""
+   "en": "This here's the grave of a dead partner of mine. To this day, I've got nothin' but regrets. Though it was all a long, long time ago...$k"
   },
   {
    "id": "h03baro00:4",
    "jp": "「よう！\n　ここは　おいらたち\n　バロック団の　なわばりなんだ。$k",
-   "en": ""
+   "en": "Yo! This here's Baroque Gang turf!$k"
   },
   {
    "id": "h03baro00:5",
    "jp": "払う\n２倍払う\nまけてくれ\nふざけるな！",
-   "en": ""
+   "en": "Pay\nPay double\nGive me a discount\nDon't mess with me!"
   },
   {
    "id": "h03baro00:6",
    "jp": "$dどうやらバロック団は\n逃げ出したらしい。\n通行料は必要ないようだ。$k",
-   "en": ""
+   "en": "$dIt seems the Baroque Gang ran off. No need to pay the toll, then.$k"
   },
   {
    "id": "h03baro00:7",
    "jp": "$d「・・・・。\n　んもう、しょーがねーなぁ！\n　まけてやるよ！$k\n「で、いくらなら払えるんだい？",
-   "en": ""
+   "en": "$d... Aw, maaan! Fine, I'll cut ya a deal!$k\nSo, how much can ya pay?"
   },
   {
    "id": "h03baro00:8",
    "jp": "$d「まあ、いーや。\n　きょうのところは　これで\n　かんべん　しといてやるよ！$k",
-   "en": ""
+   "en": "$dAh, whatever. We'll let ya off with this for today!$k"
   },
   {
    "id": "h03baro00:9",
    "jp": "$d「まあ、いーや。\n　これでかんべん\n　しといてやるよ！$k",
-   "en": ""
+   "en": "$dAh, whatever. We'll let ya off with this!$k"
   },
   {
    "id": "h03baro00:10",
    "jp": "$d「なんだよ、けっきょく、\n　５０Ｇ払うんじゃんか！$k",
-   "en": ""
+   "en": "$dWhat the heck, so you're payin' 50 G after all!$k"
   },
   {
    "id": "h03baro00:11",
    "jp": "$d「えっ・・・・！？\n　は、払ってくれるの？$k\n$d$pは、５０Ｇを\n少年に手わたした。$k",
-   "en": ""
+   "en": "$dHuh...!? Y-you're really gonna pay?$k\n$d$p handed the boy 50 G.$k"
   },
   {
    "id": "h03baro00:12",
    "jp": "$d「やった～！\n　これで今夜は\n　ごちそうだ～！$k",
-   "en": ""
+   "en": "$dAll riiight! We're gonna eat good tonight!$k"
   },
   {
    "id": "h03baro00:13",
    "jp": "$d「こっ・・・・、こんなにっ・・・・！？\n　・・・・なんだか\n　気味が悪いな。$k\n「ひょっとして、何かおいらに\n　訊きたいことでも　あるの？",
-   "en": ""
+   "en": "$dTh-this much...!? ...This is kinda creepy.$k\nIs there maybe somethin' you wanna ask me?"
   },
   {
    "id": "h03baro00:14",
    "jp": "老人のこと\nさいきんの出来事\nとくにない",
-   "en": ""
+   "en": "About an old man\nAbout recent events\nNot really"
   },
   {
    "id": "h03baro00:15",
    "jp": "「老人・・・・\n　て・・・・？",
-   "en": ""
+   "en": "Old man...? What... old man?"
   },
   {
    "id": "h03baro00:16",
    "jp": "ツリソゲ\nシリソゲ\nシリング",
-   "en": ""
+   "en": "Skilling\nShelling\nShilling"
   },
   {
    "id": "h03baro00:17",
    "jp": "「知らないよ、\n　そんな名前のひとは・・・・。",
-   "en": ""
+   "en": "Never heard of anybody with that name..."
   },
   {
    "id": "h03baro00:18",
    "jp": "「・・・・。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "h03baro00:19",
    "jp": "$d「すごく　もったいないけど・・・・\n　このお金、返す！$k\n「老人なんて　いないよ！\n　このあたりには！$k",
-   "en": ""
+   "en": "$dIt's a cryin' shame, but... I'm givin' this money back!$k\nThere's no old man! Not anywhere around here!$k"
   },
   {
    "id": "h03baro00:20",
    "jp": "$d「どうした、マシュー？\n　何か　もめごとかな？$k",
-   "en": ""
+   "en": "$dWhat's all this, Matthew? Some kind of trouble?$k"
   },
   {
    "id": "h03baro00:21",
    "jp": "$dマシュー「・・・・！？$k",
-   "en": ""
+   "en": "$dMatthew: ...!?$k"
   },
   {
    "id": "h03baro00:22",
    "jp": "$d「おおかた、\n　この子たちに　カネでも\n　せびられたんじゃろ？$k\n「許してやってくれんかね。\n　この子たちも、\n　生きていくのに必死なんじゃよ。",
-   "en": ""
+   "en": "$dI reckon these kids here were pesterin' you for money, eh?$k\nCouldn't you forgive 'em? They're doin' all they can just to stay alive."
   },
   {
    "id": "h03baro00:23",
    "jp": "許さん！\nそういうあなたは？",
-   "en": ""
+   "en": "No way!\nAnd who are you?"
   },
   {
    "id": "h03baro00:24",
    "jp": "「まぁまぁ、そう言わずに・・・・。\n　袖すりあうも\n　他生の縁じゃ。",
-   "en": ""
+   "en": "Now, now, don't be like that... Even two strangers brushin' sleeves were fated to meet, as they say."
   },
   {
    "id": "h03baro00:25",
    "jp": "「わしか？\n　ただの通りすがりの　じじいじゃよ。\n　名のるほどのこともない。",
-   "en": ""
+   "en": "Me? Just an old geezer passin' by. Got no name worth mentionin'."
   },
   {
    "id": "h03baro00:26",
    "jp": "ツリソゲさん？\nシソリグさん？\nシリソグさん？",
-   "en": ""
+   "en": "Skilling-san?\nSkelling-san?\nSchilling-san?"
   },
   {
    "id": "h03baro00:27",
    "jp": "$d「む・・・・！\n　あんたたち・・・・$k\n「どうやら、わしをさがして\n　ここへ来たようじゃな。$k\n「アレが欲しいのなら、\n　わしのあとに\n　ついてくるがええ。$k",
-   "en": ""
+   "en": "$dHm...! You folks...$k\nI reckon you came all the way here lookin' for me.$k\nIf it's you-know-what you want, come along and follow me.$k"
   },
   {
    "id": "h03baro00:28",
    "jp": "「ちゅーこーりょー\n　ちょーらい！$k",
-   "en": ""
+   "en": "Toll, pwease! Gimme da toll!$k"
   },
   {
    "id": "h03baro00:29",
    "jp": "「しばらく前から\n　ヘンな連中が　このあたりを\n　うろついてるんだ・・・・$k\n「通行料をせびったら、\n　いきなり撃たれて、\n　死ぬかと思ったよ。$k\n「あいつら・・・・\n　普通の人間じゃなかった。$k\n「たぶん、あれがうわさに聞く\n　ミュートだな。",
-   "en": ""
+   "en": "There's been some weirdos hangin' around here for a while now...$k\nWe hit 'em up for the toll, and they just started shootin'. Thought I was a goner.$k\nThose guys... They weren't regular people.$k\nI bet those were Mutes, like in the rumors."
   },
   {
    "id": "h03baro00:30",
    "jp": "ミュート？\nうわさ？\nまたな！",
-   "en": ""
+   "en": "Mutes?\nRumors?\nSee ya!"
   },
   {
    "id": "h03baro00:31",
    "jp": "「ロボットみたいなもんだよ。\n　でも機械じゃなくて、\n　生き物なんだ。$k\n「危険な場所で働かせるために\n　作り出された、\n　人造生物なんだって。$k",
-   "en": ""
+   "en": "They're kinda like robots. Only they're not machines, they're alive.$k\nThey're artificial creatures, made to work in dangerous places. That's what I heard.$k"
   },
   {
    "id": "h03baro00:32",
    "jp": "「ミュートは、人間に似てるけど、\n　人間を恨んでるんだってさ。$k\n「だから伝説の大破壊のときも\n　コンピュータや機械たちに味方して、\n　人間を裏切ったってうわさだよ。$k",
-   "en": ""
+   "en": "Mutes look like people, but I hear they've got a grudge against us.$k\nRumor is, that's why they sided with the computers and machines in the legendary Great Destruction, and turned on the humans.$k"
   },
   {
    "id": "h03baro00:33",
    "jp": "マシュー「よう！\n　ここは　おいらたち\n　バロック団の　なわばりなんだ。$k\nマシュー「通りたいなら、通行料５０Ｇ\n　払って・・・・$k\nマシュー「なーんだ、あんたかァ！\n　シリングじいさんなら\n　元気にしてるよ！$k",
-   "en": ""
+   "en": "Matthew: Yo! This here's Baroque Gang turf!$k\nMatthew: If ya wanna pass, it's a 50 G toll, so pay...$k\nMatthew: Aw, it's just you! Old man Shilling's doin' fine!$k"
   },
   {
    "id": "h03baro00:34",
    "jp": "「おなか　へったよ～！$k",
-   "en": ""
+   "en": "I'm hungryyy!$k"
   },
   {
    "id": "h03baro00:35",
    "jp": "マシュー「すげえな！\n　あいつらを\n　やっつけちゃうなんて！$k\nマシュー「へへっ！\n　おかげで　おいらたちバロック団も\n　でかいツラができるよ！$k",
-   "en": ""
+   "en": "Matthew: Whoa, awesome! I can't believe ya beat those guys!$k\nMatthew: Heh heh! Thanks to you, us Baroque Gang get to strut around like big shots!$k"
   },
   {
    "id": "h03baro00:36",
    "jp": "「ミュートって\n　薄気味悪い連中だけど・・・・$k\n「オレたちより\n　かわいそうな連中なのかもな・・・・",
-   "en": ""
+   "en": "Those Mutes give me the creeps...$k\nBut maybe they've got it even worse than us..."
   },
   {
    "id": "h03baro00:37",
    "jp": "「オレも　あんたみたいな\n　強いハンターになりたいよ！\n　あこがれちまうぜ！$k",
-   "en": ""
+   "en": "I wanna be a tough Hunter like you! You're my hero, man!$k"
   },
   {
    "id": "h03baro00:38",
    "jp": "「アレが欲しいのなら、\n　わしのあとに\n　ついてくるがええ。$k",
-   "en": ""
+   "en": "If it's you-know-what you want, come along and follow me.$k"
   },
   {
    "id": "h03baro00:40",
    "jp": "デアボラ「やっと来たわねえ、ぼうや！\n　待ちくたびれて、すっかり\n　クビが長くなっちまったよ！\n",
-   "en": ""
+   "en": "Diabola: Here at lassst, boy! I've been waiting so long, I nearly shed my skin!\n"
   },
   {
    "id": "h03baro00:41",
    "jp": "へび女だけに？\n出たなデアボラ一家！\nジャマするな！",
-   "en": ""
+   "en": "Because you're a snake?\nIt's the Diabola Gang!\nOut of our way!"
   },
   {
    "id": "h03baro00:42",
    "jp": "デアボラ「やかましい！\n　ナメた口をきくと\n　しょうちしないよっ！\n",
-   "en": ""
+   "en": "Diabola: Shut up! Give me any more of that lip and you'll be sssorry!\n"
   },
   {
    "id": "h03baro00:43",
    "jp": "出たなデアボラ一家！\nジャマするな！\n",
-   "en": ""
+   "en": "It's the Diabola Gang!\nOut of our way!\n"
   },
   {
    "id": "h03baro00:44",
    "jp": "デアボラ「デアボラ一家て言うな～っ！\n　クラン・デアボリカじゃ！\n　アホンダラが～！$k\n",
-   "en": ""
+   "en": "Diabola: Don't call us the Diabola Gang! It's Clan Diabolica! You dumbasses!$k\n"
   },
   {
    "id": "h03baro00:45",
    "jp": "デアボラ「あの男から\n　受けとったものを\n　わたしてもらおうか！$k\nデアボラ「でなきゃ\n　ここを通すわけには\n　行かないねえ。\n",
-   "en": ""
+   "en": "Diabola: Now hand over what that man gave you!$k\nDiabola: Otherwise, I'm afraid I can't let you passss.\n"
   },
   {
    "id": "h03baro00:46",
    "jp": "あの男？\n退却する",
-   "en": ""
+   "en": "What man?\nRetreat"
   },
   {
    "id": "h03baro00:47",
    "jp": "デアボラ「ほーっほっほ！\n　逃げるのかい！\n　臆病な人間どもめ！$k",
-   "en": ""
+   "en": "Diabola: Ohhh-ho-ho! Running away? Cowardly little humansss!$k"
   },
   {
    "id": "h03baro00:48",
    "jp": "デアボラ「しゅるしゅる、キしゃーっ！\n　しらじらしいトボけかたをしおって！$k\nデアボラ「疾風のジェシィだ！\n　知らないとは言わせないよっ！$k\nデアボラ「だがうわさでは\n　あヤツ、目をやられて\n　ふぬけになっているとか・・・・$k\nデアボラ「ほ～っほっほ！\n　いい気味！\n　胸がす～っとするわ！$k\nデアボラ「おっと、話がそれたわね。\n　おとなしくノアシードをわたすほうが\n　身のためだよ！$k\nデアボラ「わたさぬというなら・・・・\n　お前らを殺して\n　奪うことになるからねえ、ふふふ！\n",
-   "en": ""
+   "en": "Diabola: Ssslither, ssslither, kshaaa! Don't you play dumb with me!$k\nDiabola: Jesse the Gale! Don't you dare sssay you don't know him!$k\nDiabola: Though rumor has it he took it in the eyes, and now he's a gutless wreck...$k\nDiabola: Ohhh-ho-ho! Serves him right! Oh, that feels sssso good!$k\nDiabola: Oops, where was I? Hand over the Noah Seed quietly, if you know what's good for you!$k\nDiabola: And if you won't... we'll just have to kill you and take it. Heh heh heh!\n"
   },
   {
    "id": "h03baro00:49",
    "jp": "奪ってどうする？\nじつは持ってない",
-   "en": ""
+   "en": "Take it and do what?\nActually, I don't have it"
   },
   {
    "id": "h03baro00:50",
    "jp": "デアボラ「キしゃ～ッ！\n　おのれはァ！\n　まだシラを切るかァ～！\n",
-   "en": ""
+   "en": "Diabola: Kshaaa! Why, you...! Ssstill playing innocent!?\n"
   },
   {
    "id": "h03baro00:51",
    "jp": "奪ってどうする？\nホントに持ってないってば",
-   "en": ""
+   "en": "Take it and do what?\nI told you, I really don't have it"
   },
   {
    "id": "h03baro00:52",
    "jp": "デアボラ「知れたこと！\n　ノアを復活させて、\n　人類を絶滅させるのさ！$k\n$dデシャン「我らミュートの\n　人類への恨み・・・・\n　晴らさずにはおかぬ！$k\n$dデウード「ぐがはぁ～っ！\n　デアボラ～っ！\n　さっさとぶっ殺しちまおうぜぇ～っ！$k\n$dデアボラ「ふふふ。しゅるしゅる～っ。\n　どうやらそのほうが\n　話が早そうだねえ。$k\nデアボラ「人間なんて\n　みんなくたばっちまえば\n　いいのさ～っ！$k",
-   "en": ""
+   "en": "Diabola: Isn't it obvious!? We'll bring back Noah and wipe out humanity!$k\n$dDeschamps: The wrongs humanity has done us Mutes... shall not go unavenged!$k\n$dDewood: Grraaah! Diabolaaa! Hurry up and let's kill 'em alreadyyy!$k\n$dDiabola: Heh heh heh. Ssslither. Yesss, that does sound like the quicker way.$k\nDiabola: Humans can all just drop deeead!$k"
   },
   {
    "id": "h03baro00:53",
    "jp": "デアボラ「おのれぇ～っ！\n　これで勝ったと思うなよっ！$k\nデアボラ「デシャン！　デウード！\n　ここはいったん　引くぞ！$k\n$dデウード「フ～～ッ！\n　うぐがががは～ッ！$k\n$dデシャン「我々はあきらめない。\n　地の果てまで追いつめてやる。$k\n$dデアボラ「そうさ。\n　逃がしゃしないよっ！\n",
-   "en": ""
+   "en": "Diabola: Damn youuuu! Don't think this means you've won!$k\nDiabola: Deschamps! Dewood! We're pulling out, for now!$k\n$dDewood: Hrrrgh! Grrr-raaagh!$k\n$dDeschamps: We will not give up. We will hunt you to the ends of the earth.$k\n$dDiabola: That's right. You won't get away from usss!\n"
   },
   {
    "id": "h03baro00:54",
    "jp": "逃げてるのはお前ら\nあばよ",
-   "en": ""
+   "en": "You're the ones running\nSo long"
   },
   {
    "id": "h03baro00:55",
    "jp": "デアボラ「キしゃ～ッ！\n　うるしゃ～～ィッ！！！$k",
-   "en": ""
+   "en": "Diabola: Kshaaa! Ssshut uuuup!!!$k"
   },
   {
    "id": "h03baro00:56",
    "jp": "デアボラ「キしゃ～～ッ！\n　人間どもめ！\n　首を洗って待ってるがいい！$k",
-   "en": ""
+   "en": "Diabola: Kshaaaa! Damn humansss! Sssay your prayers and wait for me!$k"
   },
   {
    "id": "h03baro00:60",
    "jp": "シリング「お宝探知機は\n　もともとはヤツの持ちものじゃ。$k\nシリング「だからわしは、\n　ヤツの墓の中に\n　アレを埋めた・・・・$k\nシリング「さ、これを\n　持って行ってくれ！$k\nシリング「あのアホウが生きとるなら、\n　それを、ヤツに、\n　返してやってくれ！$k\n$d$pは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "Shilling: The Loot Detector belonged to him in the first place.$k\nShilling: That's why I buried it in his grave...$k\nShilling: Here, take it with you!$k\nShilling: If that old fool's alive, then give it back to him for me!$k\n$d$p got the $i!$k"
   },
   {
    "id": "h03baro00:61",
    "jp": "シリング「さて・・・・\n　この墓石・・・・\n　漬け物石にでもするか！$k",
-   "en": ""
+   "en": "Shilling: Now then... This gravestone... Reckon I'll use it to weigh down my pickles!$k"
   },
   {
    "id": "h03baro00:62",
    "jp": "「さいきん　このあたりを、\n　ヘンなカッコした　おっかない連中が\n　うろついてるんだ。$k\n「だから　ときどき　ここから\n　逃げ出したほうがいいのかなって\n　思ったりしてる・・・・。$k\n「おいらたちみたいなガキには\n　行くとこなんてないのにさぁ！$k",
-   "en": ""
+   "en": "Lately there's been some scary guys in weird getups hangin' around here.$k\nSo sometimes I think maybe we oughta get outta this place...$k\nBut kids like us got nowhere to go!$k"
   },
   {
    "id": "h03baro00:63",
    "jp": "$d「おいらたちが\n　金の計算　できないとでも\n　思ってんのかい！$k\n「ガキだと思って\n　バカにすんな～！\n　ちゃんと払え～！$k",
-   "en": ""
+   "en": "$dWhat, ya think we can't count money!?$k\nDon't go treatin' us like dummies just 'cause we're kids! Pay up, all of it!$k"
   },
   {
    "id": "h03baro00:64",
    "jp": "$d「通りたいなら、通行料５０Ｇ\n　払ってもらおうか！",
-   "en": ""
+   "en": "$dIf ya wanna pass, then pay up! The toll's 50 G!"
   },
   {
    "id": "h03baro00:65",
    "jp": "$d「・・・・。\n　本当にィ？$k",
-   "en": ""
+   "en": "$d... For reeeal?$k"
   },
   {
    "id": "h03baro00:66",
    "jp": "$d「すごく　もったいないけど・・・・\n　このお金、返すよ！$k",
-   "en": ""
+   "en": "$dIt's a cryin' shame, but... I'm givin' this money back!$k"
   },
   {
    "id": "h03baro00:67",
    "jp": "「なんか気持ち悪いもん！\n　ここは\n　好きに通っていいよ～！$k",
-   "en": ""
+   "en": "I mean, this is just creepy! Go on, pass all ya want!$k"
   }
  ]
 }

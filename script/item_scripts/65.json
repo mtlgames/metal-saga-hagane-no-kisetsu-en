@@ -4,17 +4,17 @@
   {
    "id": "item/65:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/65:1",
    "jp": "ペンダントのフタをあけた。",
-   "en": ""
+   "en": "opened the lid of the pendant."
   },
   {
    "id": "item/65:3",
    "jp": "静かなメロディが流れる…。",
-   "en": ""
+   "en": "A quiet melody plays..."
   }
  ]
 }

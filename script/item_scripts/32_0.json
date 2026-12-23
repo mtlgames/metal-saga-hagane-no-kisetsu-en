@@ -4,52 +4,52 @@
   {
    "id": "item/32_0:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/32_0:1",
    "jp": "#SEL_ITEMの中を見た。",
-   "en": ""
+   "en": "looked inside the #SEL_ITEM."
   },
   {
    "id": "item/32_0:3",
    "jp": "回復カプセルが",
-   "en": ""
+   "en": "Healing Capsules:"
   },
   {
    "id": "item/32_0:4",
    "jp": "５個入っていた",
-   "en": ""
+   "en": "5 inside"
   },
   {
    "id": "item/32_0:6",
    "jp": "マヒノンが",
-   "en": ""
+   "en": "Unparalyzers:"
   },
   {
    "id": "item/32_0:7",
    "jp": "３個入っていた",
-   "en": ""
+   "en": "3 inside"
   },
   {
    "id": "item/32_0:9",
    "jp": "わんわんグルメが",
-   "en": ""
+   "en": "Bow-Wow Gourmet:"
   },
   {
    "id": "item/32_0:10",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   },
   {
    "id": "item/32_0:12",
    "jp": "進軍ラッパが",
-   "en": ""
+   "en": "Charge Bugle:"
   },
   {
    "id": "item/32_0:13",
    "jp": "１個入っていた",
-   "en": ""
+   "en": "1 inside"
   }
  ]
 }

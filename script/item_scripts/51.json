@@ -4,22 +4,22 @@
   {
    "id": "item/51:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/51:1",
    "jp": "#SEL_ITEMを",
-   "en": ""
+   "en": "took out the #SEL_ITEM"
   },
   {
    "id": "item/51:2",
    "jp": "腕にぬってみた。",
-   "en": ""
+   "en": "and rubbed some on one arm."
   },
   {
    "id": "item/51:4",
    "jp": "なんだか、べたべたする。",
-   "en": ""
+   "en": "It's kind of sticky."
   }
  ]
 }

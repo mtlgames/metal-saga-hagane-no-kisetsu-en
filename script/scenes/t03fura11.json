@@ -4,17 +4,17 @@
   {
    "id": "t03fura11:6",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura11:7",
    "jp": "行き先を選んでください",
-   "en": ""
+   "en": "Please choose a destination"
   },
   {
    "id": "t03fura11:8",
    "jp": "$dキケン！　キケン！\nテンソウジコ　ガ　ハッセイ！\nハッセイ！！$k",
-   "en": ""
+   "en": "$dDANGER! DANGER!\nTELEPORT ACCIDENT DETECTED! DETECTED!!$k"
   }
  ]
 }

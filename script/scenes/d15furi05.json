@@ -4,17 +4,17 @@
   {
    "id": "d15furi05:1",
    "jp": "「た、頼む。助けてくれ。\n　足の持病が痛みだしてな\n　歩けんのだ。$k\n「ビルの中の満タンサービスの\n　隣の宝箱から$iを\n　持って来てくれ！$k",
-   "en": ""
+   "en": "P-please, help me out here. My bad leg's started achin', and I can't walk.$k\nBring me the $i from the treasure chest next to the Fill-Up Service inside the building!$k"
   },
   {
    "id": "d15furi05:2",
    "jp": "「おぉ！　それじゃそれ！\n　コレさえ、飲めば…。\n　ぐびぐび…。$k\n",
-   "en": ""
+   "en": "Ohh! That's it, that's the stuff! Just let me get this down me, and... Glug, glug...$k\n"
   },
   {
    "id": "d15furi05:3",
    "jp": "「いやー、おかげで\n　助かったわい。\n　礼がしたいのう。$k\n「そうだ、今この倉庫にある\n　物をあなたにあげよう。\n　好きに持って行っていいよ。$k",
-   "en": ""
+   "en": "Whew, you saved my hide there, sonny. I oughta thank ya, eh?$k\nI know, I'll give you the things in this storeroom. Take whatever you like.$k"
   }
  ]
 }

@@ -4,17 +4,17 @@
   {
    "id": "t04sabu00:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu00:2",
    "jp": "ベコ「オラの町が・・・。\n　いったい、どうして・・・。$k\nベコ「はっ！\n　おっかぁーー！\n　たろうぉ！　じろうぉ！$k\nベコ「どこ　行っただぁーーー！$k",
-   "en": ""
+   "en": "Beko: My town... How... How'd this happen...?$k\nBeko: Oh, no!\nHoneeey! Tarooo! Jirooo!$k\nBeko: Where'd y'all gooo!?$k"
   },
   {
    "id": "t04sabu00:3",
    "jp": "「砂金を持って帰らないと\n　友達が殺されちまうんだ。\n　でも、もう終りだよ。$k\n「この町では　もう砂金なんて\n　とれないんだよ。$k\n「とれないモノをどうやって\n　持って帰るんだよー。\n　もう終りだよー。",
-   "en": ""
+   "en": "If I don't bring back some gold dust, they're gonna kill my friend. But it's all over now.$k\nThere's no gold dust to be had in this town anymore.$k\nHow am I supposed to bring back something that isn't there? It's all ooover."
   },
   {
    "id": "t04sabu00:4",
@@ -24,47 +24,47 @@
   {
    "id": "t04sabu00:5",
    "jp": "砂金をあげる\n立ち去る",
-   "en": ""
+   "en": "Give him the gold dust\nWalk away"
   },
   {
    "id": "t04sabu00:6",
    "jp": "$d$pは\n砂金の入った袋を\n何もいわず、手渡した。$k\n$d「え！？　これを俺に…。$k\n「あんた、これ！\n　砂金が入ってるじゃないか！\n　いいのかい、ほんとに？",
-   "en": ""
+   "en": "$dWithout a word, $p handed over the bag of gold dust.$k\n$dHuh!? For me...?$k\nHey, wait! There's gold dust in here! Are you sure? Really?"
   },
   {
    "id": "t04sabu00:7",
    "jp": "いいよ\nやっぱり、ダメ",
-   "en": ""
+   "en": "It's yours\nOn second thought, no"
   },
   {
    "id": "t04sabu00:8",
    "jp": "「そ、そんな事…。\n　た、頼む！\n　これを俺にくれ！$k\n「いや、ください。\n　お願いします。\n　友達のためなんです！$k",
-   "en": ""
+   "en": "N-no, wait... P-please! Let me have this!$k\nI mean, may I please have it? I'm begging you. It's for my friend!$k"
   },
   {
    "id": "t04sabu00:9",
    "jp": "あげる\nあげない",
-   "en": ""
+   "en": "Give it\nDon't give it"
   },
   {
    "id": "t04sabu00:10",
    "jp": "「助かるよ！\n　これで、友達も救われる。$k\n「あ、そうだ。\n　代わりといっちゃなんだが\n　これを　もらってください。$k\n$d$pは\n$iを\nもらった。$k\n$d「うちに伝わる\n　秘伝の調味料です。$k\n「おっと！\n　こうしちゃいられねー。\n　俺は奴の所へ戻るよ。$k",
-   "en": ""
+   "en": "You're a lifesaver! Now my friend's saved, too.$k\nOh, right. It's not much of a trade, but please take this.$k\n$d$p received the $i.$k\n$dIt's a secret seasoning, handed down in my family.$k\nWhoops! No time to stand around. I've got to get back to him.$k"
   },
   {
    "id": "t04sabu00:11",
    "jp": "ザブ「このクルマは　ジェシィの兄貴の\n　クルマだ。\n　ちかづくんじゃない！",
-   "en": ""
+   "en": "Zabu: This here's the boss's ride. Jesse's, y'know? So keep your distance!"
   },
   {
    "id": "t04sabu00:12",
    "jp": "クルマを調べる\n立ち去る",
-   "en": ""
+   "en": "Examine the vehicle\nWalk away"
   },
   {
    "id": "t04sabu00:13",
    "jp": "どうみても、父レバンナの形見の\nクルマだが、ジェシィ号と\n書かれている。$k",
-   "en": ""
+   "en": "It's plainly the vehicle your father Rebanna left you, but it has \"The Jesse\" written on it.$k"
   }
  ]
 }

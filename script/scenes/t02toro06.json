@@ -4,827 +4,827 @@
   {
    "id": "t02toro06:1",
    "jp": "「どうだ、いいクルマだろ？\n　乗りたいだろ？",
-   "en": ""
+   "en": "Well? Nice ride, huh? Bet you wanna drive it, huh?"
   },
   {
    "id": "t02toro06:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro06:3",
    "jp": "$d「なら、あんたのその気持ちを\n　金額で表してくれよ！$k",
-   "en": ""
+   "en": "$dThen show me how bad you want it, in cold, hard cash!$k"
   },
   {
    "id": "t02toro06:4",
    "jp": "$d「ほう、$nＧか。$k$d",
-   "en": ""
+   "en": "$dOho, $n G, huh?$k$d"
   },
   {
    "id": "t02toro06:5",
    "jp": "「よーし！\n　おまえのその気持ち。\n　気に入った！$k\n「このクルマを\n　おまえに　$nＧで\n　売ってやろう！",
-   "en": ""
+   "en": "All right! You really want it. I like that!$k\nI'll sell you this car for $n G!"
   },
   {
    "id": "t02toro06:6",
    "jp": "買う\nやめる",
-   "en": ""
+   "en": "Buy\nNever mind"
   },
   {
    "id": "t02toro06:7",
    "jp": "$d「ほら、もう好きに乗っていいぜ！$k",
-   "en": ""
+   "en": "$dThere, now go drive it all you like!$k"
   },
   {
    "id": "t02toro06:8",
    "jp": "$d「なんだ、乗りたくないのか。\n　つまらん奴だ。$k",
-   "en": ""
+   "en": "$dWhat, you don't wanna drive it? You're no fun.$k"
   },
   {
    "id": "t02toro06:9",
    "jp": "$d「金もないのに、\n　見栄をはりやがって。$k\n「おまえのその気持ちだけは\n　わかってやるよ。$k",
-   "en": ""
+   "en": "$dShowing off when you've got no money.$k\nI get how bad you want it, though. That much, I get.$k"
   },
   {
    "id": "t02toro06:10",
    "jp": "$d「なんだ、やめるのか！\n　おまえの気持ちは\n　ウソだったのか？！$k\n「ふん！\n　ひやかしなら\n　よそでやってくれ！$k",
-   "en": ""
+   "en": "$dWhat, you're backing out! So all that wanting was a lie!?$k\nHmph! If you're just here to gawk, go do it someplace else!$k"
   },
   {
    "id": "t02toro06:11",
    "jp": "$d「ほら、もう好きに乗っていいぜ！$k",
-   "en": ""
+   "en": "$dThere, now go drive it all you like!$k"
   },
   {
    "id": "t02toro06:12",
    "jp": "「どうだ、いいクルマだろ！\n　このクルマの高速走行は\n　さいっこうだぜ！$k",
-   "en": ""
+   "en": "Well, nice ride, huh! Once you get this baby up to speed, she's the beeest!$k"
   },
   {
    "id": "t02toro06:13",
    "jp": "「かっこいいなー！\n　ほしいなー！　のりてーなー！$k",
-   "en": ""
+   "en": "Sooo cool! I want one! I wanna drive iiit!$k"
   },
   {
    "id": "t02toro06:14",
    "jp": "「いいなー！\n　かっこいいなー！\n　僕も　のりてーなー！$k",
-   "en": ""
+   "en": "Luckyyy! It's so cool! I wanna drive it tooo!$k"
   },
   {
    "id": "t02toro06:15",
    "jp": "「君は　キャデラックを\n　買った人だよねー！\n　乗ってる所を見せてー！$k",
-   "en": ""
+   "en": "You're the one who bought the Cadillac, right!? Lemme see you drive iiit!$k"
   },
   {
    "id": "t02toro06:16",
    "jp": "「クルマに乗ってないなら\n　ここの店には\n　用はないと思うわよ。$k\n「最近はクルマ乗りがへって\n　商売あがったりだわ。$k",
-   "en": ""
+   "en": "If you're not driving anything, I don't think our shop has much for you.$k\nFewer and fewer people drive these days. Business is just awful.$k"
   },
   {
    "id": "t02toro06:17",
    "jp": "「あら、この辺りでクルマに\n　乗っている人をみるのは\n　ひさしぶりだわ。$k\n「ねぇねぇ。\n　うちの店によって\n　いっておくれ。$k",
-   "en": ""
+   "en": "Oh, it's been ages since I've seen anybody driving around here.$k\nSay, say. Do stop by our shop, won't you?$k"
   },
   {
    "id": "t02toro06:18",
    "jp": "「ちぇっ！\n　カーバイの野郎、調子に\n　乗りやがって！$k\n「５万Ｇでも、\n　うらねぇーと\n　ぬかしやがった！$k",
-   "en": ""
+   "en": "Tch! That Carbuy bastard's gettin' too big for his britches!$k\nSaid he wouldn't sell even for 50,000 G!$k"
   },
   {
    "id": "t02toro06:19",
    "jp": "「お、おまえ！\n　いくらで　それを買った？！$k\n「ちっくしょう！\n　またクルマを\n　手に入れそこねたぜ！$k",
-   "en": ""
+   "en": "H-Hey, you! How much did ya pay for that thing!?$k\nDamn it! That's another car I let slip away!$k"
   },
   {
    "id": "t02toro06:20",
    "jp": "「お、おまえは\n　キャデラックを　買った奴だよね。$k\n「ちくしょう！\n　おまえが買わなきゃ\n　俺の物だったんだ！$k",
-   "en": ""
+   "en": "H-Hey, you're the one who bought the Cadillac, ain't ya.$k\nDamn it! If ya hadn't bought it, it woulda been mine!$k"
   },
   {
    "id": "t02toro06:21",
    "jp": "「ク・ル・マ　だぜ！\n　クルマ！！$k\n「そんなはした金で\n　買えると思ってるのか！$k",
-   "en": ""
+   "en": "This is a C-A-R! A car!$k\nYou think you can buy one with chump change like that!?$k"
   },
   {
    "id": "t02toro06:150",
    "jp": "「いらっしゃい！\n　うちは　クルマ用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for vehicles!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t02toro06:151",
    "jp": "「$iですね！\n",
-   "en": ""
+   "en": "The $i, then!\n"
   },
   {
    "id": "t02toro06:152",
    "jp": "「おや？\n　お客さん　クルマに\n　乗ってきてないんですか？$k\n「自分のクルマに乗って\n　きてくださいね！$k\n「あ、レンタルタンクは\n　ダメですよ。\n　自分のクルマじゃないですから。$k\n",
-   "en": ""
+   "en": "Oh? Didn't you come in your vehicle, sir?$k\nPlease drive here in your own vehicle!$k\nOh, and a rental tank won't do. It isn't your own vehicle, after all.$k\n"
   },
   {
    "id": "t02toro06:153",
    "jp": "「$tには\n　$iは\n　装備できませんよ！$k\n",
-   "en": ""
+   "en": "$t can't be fitted with the $i!$k\n"
   },
   {
    "id": "t02toro06:154",
    "jp": "「おや？\n　$tには\n　もう積みこめませんよ！$k\n「荷物を　へらして\n　また　きてください。$k",
-   "en": ""
+   "en": "Oh? $t can't hold any more cargo!$k\nPlease lighten the load and come back.$k"
   },
   {
    "id": "t02toro06:155",
    "jp": "「おや？$tに\n　この$iを　積みこむと\n　重量オーバーですよ。$k\n「もっと　エンジンの\n　馬力をアップしてから\n　来てくださいね。$k",
-   "en": ""
+   "en": "Oh? If you load the $i onto $t, it'll be overloaded.$k\nPlease boost your Engine's horsepower first, then come back.$k"
   },
   {
    "id": "t02toro06:156",
    "jp": "「はい　$iを\n　$tに\n　積みこんでおきますね。$k\n「ほかにも　何か　買ってください。$k\n",
-   "en": ""
+   "en": "All right, I'll load the $i onto $t for you.$k\nHow about buying something else?$k\n"
   },
   {
    "id": "t02toro06:157",
    "jp": "「それを　売るなんて\n　とんでもない！$k\n「それを　売ると\n　クルマが　うごかなく　なりますよ！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Sell that? Perish the thought!$k\nIf you sell it, your vehicle won't move!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t02toro06:158",
    "jp": "「$iなら\n",
-   "en": ""
+   "en": "For the $i,\n"
   },
   {
    "id": "t02toro06:159",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro06:160",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t02toro06:161",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t02toro06:162",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t02toro06:163",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t02toro06:164",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t02toro06:165",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t02toro06:166",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t02toro06:167",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t02toro06:168",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t02toro06:169",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t02toro06:170",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t02toro06:171",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t02toro06:172",
    "jp": "「いらっしゃい！\n　うちは　クルマ用道具を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in items for vehicles!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t02toro06:180",
    "jp": "「満タンサービスへ\n　ようこそ。$k\n「補給ですか？\n",
-   "en": ""
+   "en": "Welcome to the Fill-Up Service.$k\nAre you here for a refill?\n"
   },
   {
    "id": "t02toro06:181",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro06:182",
    "jp": "「はい　かしこまりました。$k\n",
-   "en": ""
+   "en": "Certainly.$k\n"
   },
   {
    "id": "t02toro06:183",
    "jp": "$d「耐久力がへったり\n　弾がなくなったら\n　うちへ　きてください。$k",
-   "en": ""
+   "en": "$dIf your Durability drops or you run out of ammo, please come and see us.$k"
   },
   {
    "id": "t02toro06:184",
    "jp": "$d「あれ？！おクルマは\n　どこでしょう？$k\n「おクルマに　乗ってきてください。\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dHuh!? Where might your vehicle be?$k\nPlease come back in your vehicle. We'll be waiting.$k"
   },
   {
    "id": "t02toro06:185",
    "jp": "$d「おや？！　お客様。\n　その　おクルマは\n　すでに　満タンですよ。$k\n「またの　おこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dOh!? But sir, that vehicle is already full.$k\nWe look forward to your next visit.$k"
   },
   {
    "id": "t02toro06:186",
    "jp": "$d「ん！？\n　壊れているパーツが　ありますね。$k\n「それらは　修理しないと\n　満タンにできませんよ。$k\n「なので、壊れていないものだけ\n　満タンにしますが\n　よろしいですか？",
-   "en": ""
+   "en": "$dHm!? Some of your parts are broken.$k\nWe can't fill those up until they've been repaired.$k\nSo we'll fill up only what isn't broken. Is that all right?"
   },
   {
    "id": "t02toro06:187",
    "jp": "$d「では　破損箇所を\n　修理しますか？",
-   "en": ""
+   "en": "$dThen would you like the damage repaired?"
   },
   {
    "id": "t02toro06:188",
    "jp": "$d「そうですか。\n　では　また　おこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dI see. We look forward to your next visit.$k"
   },
   {
    "id": "t02toro06:189",
    "jp": "$d「どれを　補給しましょう？\n",
-   "en": ""
+   "en": "$dWhich part shall we refill?\n"
   },
   {
    "id": "t02toro06:190",
    "jp": "$d「おや？\n　おやめに　なるんですね。$k\n「では　またのおこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dOh? Changed your mind?$k\nThen we look forward to your next visit.$k"
   },
   {
    "id": "t02toro06:191",
    "jp": "$d「$iですね。\n　なにを　補給しましょう？\n",
-   "en": ""
+   "en": "$dThe $i, then.\nWhat shall we refill?\n"
   },
   {
    "id": "t02toro06:192",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": ""
+   "en": "Both\nAmmo\nDurability\nNever Mind"
   },
   {
    "id": "t02toro06:193",
    "jp": "$d「おや？\n　おやめになるんですね。$k\n「では　ほかを補給しますか？\n",
-   "en": ""
+   "en": "$dOh? Changed your mind?$k\nThen shall we refill another part?\n"
   },
   {
    "id": "t02toro06:194",
    "jp": "$d「$iの\n　弾薬と　耐久力の\n　両方を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "$dBoth Ammo and Durability for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t02toro06:195",
    "jp": "　しめて　$nＧに　なりますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " a total of $n G.\nIs that all right?\n"
   },
   {
    "id": "t02toro06:196",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\n"
   },
   {
    "id": "t02toro06:197",
    "jp": "「弾薬と耐久力を\n　選んで　補給しますか？\n",
-   "en": ""
+   "en": "Would you like to choose between Ammo and Durability instead?\n"
   },
   {
    "id": "t02toro06:198",
    "jp": "$d「では　なにを　補給しましょう？\n",
-   "en": ""
+   "en": "$dThen what shall we refill?\n"
   },
   {
    "id": "t02toro06:199",
    "jp": "「$i　満タン！\n",
-   "en": ""
+   "en": "$i: full!\n"
   },
   {
    "id": "t02toro06:200",
    "jp": "「チェック　完了！$k\n「はい！\n　お待たせ　しました！$k\n",
-   "en": ""
+   "en": "Check complete!$k\nThere! Thank you for waiting!$k\n"
   },
   {
    "id": "t02toro06:201",
    "jp": "「次は　どこを　補給しましょう？\n",
-   "en": ""
+   "en": "Which part shall we refill next?\n"
   },
   {
    "id": "t02toro06:202",
    "jp": "「もう　補給できる\n　場所はないですね。$k\n「ご利用\n　ありがとう　ございましたー！$k",
-   "en": ""
+   "en": "There's nothing left to refill.$k\nThank you for your business!$k"
   },
   {
    "id": "t02toro06:203",
    "jp": "「$iの\n　弾薬を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "Ammo for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t02toro06:204",
    "jp": "「$i　弾薬満タン！\n",
-   "en": ""
+   "en": "$i: Ammo full!\n"
   },
   {
    "id": "t02toro06:205",
    "jp": "「バラ売りなら\n　１発　$nＧですが\n　補給しますか？\n",
-   "en": ""
+   "en": "If you'd rather buy it loose, it's $n G per round. Would you like some?\n"
   },
   {
    "id": "t02toro06:206",
    "jp": "$d「では　何発　補給しますか？\n",
-   "en": ""
+   "en": "$dThen how many rounds shall we load?\n"
   },
   {
    "id": "t02toro06:207",
    "jp": "$d「$iの　弾薬を\n",
-   "en": ""
+   "en": "$dAmmo for the $i:\n"
   },
   {
    "id": "t02toro06:208",
    "jp": "　$n発　補給ですね。\n　かしこまりました。$k\n「そうしますと　しめて\n",
-   "en": ""
+   "en": " $n-round refill. Certainly.$k\nThat comes to\n"
   },
   {
    "id": "t02toro06:209",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t02toro06:210",
    "jp": "　$n発　補給！\n",
-   "en": ""
+   "en": " -- $n-round refill!\n"
   },
   {
    "id": "t02toro06:211",
    "jp": "$d「$iの\n　耐久力を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "$dDurability for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t02toro06:212",
    "jp": "「$i　耐久力満タン！\n",
-   "en": ""
+   "en": "$i: Durability full!\n"
   },
   {
    "id": "t02toro06:213",
    "jp": "$d「こちらを　すべて　満タンですね。\n",
-   "en": ""
+   "en": "$dA full refill for everything here, then:\n"
   },
   {
    "id": "t02toro06:214",
    "jp": "$d「そうですか。$k\n",
-   "en": ""
+   "en": "$dI see.$k\n"
   },
   {
    "id": "t02toro06:215",
    "jp": "$d「では　どこかを　えらんで\n　補給しますか？\n",
-   "en": ""
+   "en": "$dThen would you like to choose a part to refill?\n"
   },
   {
    "id": "t02toro06:216",
    "jp": "「全補給　完了！$k\n「はい！\n　お待たせ　しました！$k\n「ご利用\n　ありがとう　ございましたー！$k",
-   "en": ""
+   "en": "Full refill complete!$k\nThere! Thank you for waiting!$k\nThank you for your business!$k"
   },
   {
    "id": "t02toro06:217",
    "jp": "「では　ほかを補給しますか？\n",
-   "en": ""
+   "en": "Then shall we refill another part?\n"
   },
   {
    "id": "t02toro06:218",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": ""
+   "en": "Fill Up\nRepair\nNever Mind"
   },
   {
    "id": "t02toro06:230",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro06:231",
    "jp": "「ここは　クルマの\n　修理屋だ。$k\n「どこか　イカれたのか？",
-   "en": ""
+   "en": "This here's a car repair shop.$k\nSomethin' busted on ya?"
   },
   {
    "id": "t02toro06:232",
    "jp": "$d「直したい　クルマが　あったら\n　いつでも　声を　かけてくれ！\n　格安で　直して　やるからよ！$k",
-   "en": ""
+   "en": "$dYou ever got a ride needs fixin', just holler! I'll patch it up for ya dirt cheap!$k"
   },
   {
    "id": "t02toro06:233",
    "jp": "$d「どれ　みせてみな。$k\n",
-   "en": ""
+   "en": "$dAll right, lemme have a look.$k\n"
   },
   {
    "id": "t02toro06:234",
    "jp": "「どうした？！\n　クルマは？$k\n「修理したいクルマがあったら\n　乗ってくるか　牽引してくるか\n　してくるんだな。",
-   "en": ""
+   "en": "What gives!? Where's your car?$k\nYou got a ride needs fixin', ya gotta drive it here or tow it here."
   },
   {
    "id": "t02toro06:235",
    "jp": "わかった\n牽引？",
-   "en": ""
+   "en": "Got it\nTow it?"
   },
   {
    "id": "t02toro06:236",
    "jp": "$d「じゃあ　まってるぜ！$k",
-   "en": ""
+   "en": "$dRight, I'll be waitin'!$k"
   },
   {
    "id": "t02toro06:237",
    "jp": "$d「おめぇ　ハンターなのに\n　そんなことも　知らねぇのか！$k\n「牽引ってのはな。\n　クルマに乗って　他のクルマを\n　引っ張ることだ。$k\n「そうすれば、動かないクルマも\n　修理屋まで　もっていけるのさ。$k\n「自分のクルマが１台しかないときは\n　レンタルタンク屋で　クルマを\n　借りるといいぜ！$k",
-   "en": ""
+   "en": "$dYou're a Hunter, and ya don't even know that!?$k\nTowin' is when ya get in one ride and haul another one behind ya.$k\nThat way, ya can get even a dead ride over to the repair shop.$k\nIf ya only got one ride to your name, go borrow one from a rental tank shop!$k"
   },
   {
    "id": "t02toro06:238",
    "jp": "$d「大丈夫ですね。\n　どこも　こわれてはいませんよ。\n　それではまたお越しください。$k",
-   "en": ""
+   "en": "$dYou're all right. Nothing's broken.\nPlease come again.$k"
   },
   {
    "id": "t02toro06:239",
    "jp": "$d「えーーっ！\n　このクルマには\n　エンジンがありませんよ！$k\n",
-   "en": ""
+   "en": "$dWhaaat!? This vehicle doesn't have an Engine!$k\n"
   },
   {
    "id": "t02toro06:240",
    "jp": "$d「えーーっ！\n　このクルマには\n　Ｃ－ユニットがありませんよ！$k\n",
-   "en": ""
+   "en": "$dWhaaat!? This vehicle doesn't have a C-Unit!$k\n"
   },
   {
    "id": "t02toro06:241",
    "jp": "「さては、捨てちゃいましたね。$k\n「クルマは\n　エンジンと　Ｃ－ユニットがないと\n　壊れてなくても　走れませんよ！$k\n",
-   "en": ""
+   "en": "Aha. You threw it away, didn't you?$k\nWithout an Engine and a C-Unit, a vehicle won't run even if nothing's broken!$k\n"
   },
   {
    "id": "t02toro06:242",
    "jp": "「今のままじゃ\n　修理しても　はしれませんが\n　それでもよろしいですか？\n",
-   "en": ""
+   "en": "As it is now, it won't run even if we repair it. Shall we go ahead anyway?\n"
   },
   {
    "id": "t02toro06:243",
    "jp": "「どこかのクルマ用品店で\n　エンジンと　Ｃ－ユニットを\n　そろえるとよいですよ。$k",
-   "en": ""
+   "en": "You'll want to pick up an Engine and a C-Unit at a vehicle shop somewhere.$k"
   },
   {
    "id": "t02toro06:244",
    "jp": "小破",
-   "en": ""
+   "en": "Damaged"
   },
   {
    "id": "t02toro06:245",
    "jp": "中破",
-   "en": ""
+   "en": "Badly Damaged"
   },
   {
    "id": "t02toro06:246",
    "jp": "大破",
-   "en": ""
+   "en": "Wrecked"
   },
   {
    "id": "t02toro06:247",
    "jp": "鉄くず同然",
-   "en": ""
+   "en": "Scrap"
   },
   {
    "id": "t02toro06:248",
    "jp": "$d「$iが\n　$S！$k\n",
-   "en": ""
+   "en": "$dThe $i is $S!$k\n"
   },
   {
    "id": "t02toro06:249",
    "jp": "「これを　修理しますと\n　$nＧ　かかりますが\n　よろしいですか？\n",
-   "en": ""
+   "en": "Repairing this will cost $n G.\nIs that all right?\n"
   },
   {
    "id": "t02toro06:250",
    "jp": "$d「かしこまりました。\n",
-   "en": ""
+   "en": "$dCertainly.\n"
   },
   {
    "id": "t02toro06:251",
    "jp": "「はい！　修理いたしました！$k\n「パーツは破損するまえに\n　補給するのが基本ですよ。$k\n「補給のさいには\n　また　うちに　来て下さいませ。$k",
-   "en": ""
+   "en": "There! All repaired!$k\nThe golden rule is to refill your parts before they break.$k\nAnd when you need that refill, please come and see us again.$k"
   },
   {
    "id": "t02toro06:252",
    "jp": "$d「え？！\n　修理しないのですか！$k\n「あんまり　むちゃしますと\n　とりかえしの\n　つかない事に　なりますよ。$k\n「修理も補給も大切ですよー。$k　",
-   "en": ""
+   "en": "$dWhat!? You're not going to repair it!?$k\nIf you push it too hard, there'll be no undoing the damage.$k\nRepairs and refills both matter, you know!$k "
   },
   {
    "id": "t02toro06:253",
    "jp": "$d「なんと！\n　お金がたりませんね！\n　ざんねんです。$k",
-   "en": ""
+   "en": "$dOh, my! You don't have enough money! What a shame.$k"
   },
   {
    "id": "t02toro06:254",
    "jp": "$d「うわぁ～！\n　これは　ひどいですねー！$k",
-   "en": ""
+   "en": "$dWhoooa! This is in terrible shape!$k"
   },
   {
    "id": "t02toro06:255",
    "jp": "$d「どこを直しましょう？",
-   "en": ""
+   "en": "$dWhich part shall we fix?"
   },
   {
    "id": "t02toro06:256",
    "jp": "$d「これを　全部　直しますと\n　$nＧ　かかりますが\n　よろしいですか？",
-   "en": ""
+   "en": "$dFixing all of this will cost $n G.\nIs that all right?"
   },
   {
    "id": "t02toro06:257",
    "jp": "$d「はい、かしこまりました！\n　すぐ　修理いたしますので\n　少々お待ちくださいませ。\n",
-   "en": ""
+   "en": "$dYes, certainly! We'll repair it right away, so please wait just a moment.\n"
   },
   {
    "id": "t02toro06:258",
    "jp": "「はい！ 直りました。$k\n「あと　これは　サービスです。$k\n$hは\n$iを　もらった。$k\n",
-   "en": ""
+   "en": "There! All fixed.$k\nOh, and this is on the house.$k\n$h received the $i.$k\n"
   },
   {
    "id": "t02toro06:259",
    "jp": "$d「クルマは　こまめに\n　補給するのことが\n　大事ですよ。$k\n「ま　これからも\n　当店をよろしくお願い致します！$k",
-   "en": ""
+   "en": "$dIt's important to refill your vehicle regularly.$k\nWell, we hope you'll keep on coming to us!$k"
   },
   {
    "id": "t02toro06:260",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n「どこか　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\nWould you like to choose one part to fix?"
   },
   {
    "id": "t02toro06:261",
    "jp": "$d「$iを直すんですね。\n",
-   "en": ""
+   "en": "$dYou want the $i fixed, then.\n"
   },
   {
    "id": "t02toro06:262",
    "jp": "　$nＧ　かかりますが　よろしいですか？\n",
-   "en": ""
+   "en": " That will cost $n G. Is that all right?\n"
   },
   {
    "id": "t02toro06:263",
    "jp": "「はい！ 直りました。$k\n",
-   "en": ""
+   "en": "There! All fixed.$k\n"
   },
   {
    "id": "t02toro06:264",
    "jp": "$d「ほかにも　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dWould you like to choose another part to fix?"
   },
   {
    "id": "t02toro06:265",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n「ほかを　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\nWould you like to choose a different part to fix?"
   },
   {
    "id": "t02toro06:300",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro06:301",
    "jp": "「オレ様は　エンジン改造屋だ。\n　おまえの　エンジンも\n　改造してやろうか？",
-   "en": ""
+   "en": "You're lookin' at the one and only Engine tuner! Want me to modify your Engine, too?"
   },
   {
    "id": "t02toro06:302",
    "jp": "$d「改造もできねぇ\n　根性のねえ奴は\n　帰ってくんな！$k\n「おととい　来やがれ！$k",
-   "en": ""
+   "en": "$dIf ya ain't got the guts to modify, then go on home!$k\nAnd don't come back till hell freezes over!$k"
   },
   {
    "id": "t02toro06:303",
    "jp": "$d「あ～？！\n　おまえ！　クルマはどこだよ？！$k\n「改造する気があるんなら\n　ちゃんと　乗ってこいよなーっ！$k",
-   "en": ""
+   "en": "$dHuuuh!? Hey, you! Where's your ride!?$k\nIf ya wanna modify it, then drive it in here, will yaaa!$k"
   },
   {
    "id": "t02toro06:304",
    "jp": "$d「このクルマだな。$k\n「どのエンジンを\n　改造する気だ？$k",
-   "en": ""
+   "en": "$dThis one, huh.$k\nWhich Engine do ya wanna modify?$k"
   },
   {
    "id": "t02toro06:305",
    "jp": "$d「お～！　$iだな。\n　いいエンジンじゃねぇーか！\n　で　どう改造する気だ？",
-   "en": ""
+   "en": "$dOoooh! The $i, huh. Now that's one fine Engine! So, how do ya want it modified?"
   },
   {
    "id": "t02toro06:306",
    "jp": "馬力をあげたい\n強くしたい\n軽くしたい\nやめる",
-   "en": ""
+   "en": "More horsepower\nMake it stronger\nMake it lighter\nNever mind"
   },
   {
    "id": "t02toro06:307",
    "jp": "$d「あ～？！\n　やめんの？！$k\n「他のエンジンでいいから\n　改造させろよ！$k",
-   "en": ""
+   "en": "$dHuuuh!? You're quittin'!?$k\nAny other Engine'll do, just lemme modify somethin'!$k"
   },
   {
    "id": "t02toro06:308",
    "jp": "$d「いいね～。\n　で　どこを　強くする気だ？",
-   "en": ""
+   "en": "$dNiiice. So, where do ya want it stronger?"
   },
   {
    "id": "t02toro06:309",
    "jp": "$k$d「おいおい～\n　$iは\n　それ以上の改造は無理だなっ！$k\n「それ以上　やる気なら\n　とりあえず　軽くするしねぇーな。",
-   "en": ""
+   "en": "$k$dWhoa, whoooa, the $i can't be modified any more than that!$k\nIf you're set on goin' further, you'll just have to lighten it first."
   },
   {
    "id": "t02toro06:310",
    "jp": "耐久力\n守備力\n弾倉\n攻撃力\n命中率\n回避率\nやめる",
-   "en": ""
+   "en": "Durability\nDefense\nMagazine\nAttack\nAccuracy\nEvasion\nNever mind"
   },
   {
    "id": "t02toro06:311",
    "jp": "耐久力",
-   "en": ""
+   "en": "Durability"
   },
   {
    "id": "t02toro06:312",
    "jp": "守備力",
-   "en": ""
+   "en": "Defense"
   },
   {
    "id": "t02toro06:313",
    "jp": "弾倉",
-   "en": ""
+   "en": "Magazine"
   },
   {
    "id": "t02toro06:314",
    "jp": "攻撃力",
-   "en": ""
+   "en": "Attack"
   },
   {
    "id": "t02toro06:315",
    "jp": "命中率",
-   "en": ""
+   "en": "Accuracy"
   },
   {
    "id": "t02toro06:316",
    "jp": "回避率",
-   "en": ""
+   "en": "Evasion"
   },
   {
    "id": "t02toro06:317",
    "jp": "$d「お～！　$Sだな。\n　いいじゃねぇーか！$k\n「するって～と・・・$k\n",
-   "en": ""
+   "en": "$dOoooh! $S, huh. Now you're talkin'!$k\nSo, lemme see now...$k\n"
   },
   {
    "id": "t02toro06:318",
    "jp": "$d「あ～？！\n　やめんの？！$k\n「他の改造でいいからよ。\n　何か仕事させろよ！",
-   "en": ""
+   "en": "$dHuuuh!? You're quittin'!?$k\nAny other modification'll do. Just gimme some work!"
   },
   {
    "id": "t02toro06:319",
    "jp": "「おいおい～\n　$iの　そこの改造は\n　これ以上は　無理だなっ！$k\n「何事も　やり過ぎは\n　よくねぇぞ！$k\n「ここは　ひとつ\n　他の部分にしときなっ！",
-   "en": ""
+   "en": "Whoa, whoooa, that part of the $i can't be modified any further!$k\nIt ain't good to overdo things, y'know!$k\nHow 'bout ya pick some other part for now!"
   },
   {
    "id": "t02toro06:320",
    "jp": "「おいおい～　その部分を\n　改造すると　$Nｔの\n　重量オーバーだぜ！$k\n「これ以上　改造する気なら\n　荷を　軽くして来るんだなっ！$k",
-   "en": ""
+   "en": "Whoa, whoooa, modify that part and you'll be overloaded by $N tons!$k\nIf ya wanna modify it any more, lighten your load and come back!$k"
   },
   {
    "id": "t02toro06:321",
    "jp": "「$iの\n　$Sを　改造すると\n",
-   "en": ""
+   "en": "Modifyin' the $S on the $i\n"
   },
   {
    "id": "t02toro06:322",
    "jp": "　$nＧだっ！　いいな？",
-   "en": ""
+   "en": " costs $n G! Okay?"
   },
   {
    "id": "t02toro06:323",
    "jp": "$d「オレ様は　親切だからよ。\n　もう一度　聞くけどよ。$k\n「$iの\n　$Sを　改造する。\n　で、いいんだな？",
-   "en": ""
+   "en": "$dI'm one hell of a nice guy, so I'll ask ya one more time.$k\nModify the $S on the $i. That right?"
   },
   {
    "id": "t02toro06:324",
    "jp": "$d「あ～？！\n　カネ　ねぇのかよ！$k\n「改造する気がねえ奴は\n　帰ってくんな！$k\n「おととい　来やがれ！$k",
-   "en": ""
+   "en": "$dHuuuh!? Ya ain't got the money!?$k\nIf ya don't mean to modify, then go on home!$k\nAnd don't come back till hell freezes over!$k"
   },
   {
    "id": "t02toro06:325",
    "jp": "$d「ほいほい！\n　オレ様の腕の見せ所だなっ！$k\n「まぁ、見てなっ！\n　最高のエンジンにして\n　やるからなっ！\n",
-   "en": ""
+   "en": "$dComin' right up! Time for yours truly to show off his skills!$k\nYou just watch! I'm gonna turn this into the best Engine ever!\n"
   },
   {
    "id": "t02toro06:326",
    "jp": "$iの$Sが\n",
-   "en": ""
+   "en": "The $S of the $i\n"
   },
   {
    "id": "t02toro06:327",
    "jp": "$nに　ふえた！\n",
-   "en": ""
+   "en": "went up to $n!\n"
   },
   {
    "id": "t02toro06:328",
    "jp": "$nに　へった！\n",
-   "en": ""
+   "en": "went down to $n!\n"
   },
   {
    "id": "t02toro06:329",
    "jp": "重量が　$Nｔ　ふえた！$k\n",
-   "en": ""
+   "en": "The weight went up by $N tons!$k\n"
   },
   {
    "id": "t02toro06:330",
    "jp": "重量が　$Nｔ　へった！$k\n",
-   "en": ""
+   "en": "The weight went down by $N tons!$k\n"
   },
   {
    "id": "t02toro06:331",
    "jp": "$iは\n",
-   "en": ""
+   "en": "The $i\n"
   },
   {
    "id": "t02toro06:332",
    "jp": "$iになった！\n",
-   "en": ""
+   "en": "became the $i!\n"
   },
   {
    "id": "t02toro06:333",
    "jp": "積載量が　$Nｔになった！$k\n",
-   "en": ""
+   "en": "The Load is now $N tons!$k\n"
   },
   {
    "id": "t02toro06:334",
    "jp": "「ほれ、一丁上がりぃ！$k\n「どうだ、また一段と\n　いいエンジンになっただろ！$k\n「どうだ、もうひと磨き\n　してみねぇーか？",
-   "en": ""
+   "en": "There, one order up!$k\nWell? That's an even better Engine now, huh!$k\nHow 'bout it, wanna polish it up some more?"
   },
   {
    "id": "t02toro06:335",
    "jp": "$d「いいね～。\n　そうこねぇーとね～。$k\n「で　どう改造する気だ？",
-   "en": ""
+   "en": "$dNiiice. Now that's what I like to hear.$k\nSo, how do ya want it modified?"
   },
   {
    "id": "t02toro06:336",
    "jp": "$d「あ～？！\n　やめんの？！\n　これからじゃねぇーかよ。$k\n「ま、しゃーねぇ。\n　また　やる気になったら\n　来てくれやっ！$k",
-   "en": ""
+   "en": "$dHuuuh!? You're quittin'!? We were just gettin' started!$k\nAh well, whaddaya gonna do. Come on back when ya feel like it again!$k"
   },
   {
    "id": "t02toro06:337",
    "jp": "$d「いいね～。\n　軽くするのも大事だ。$k\n「で　どこを　改造する気だ？",
-   "en": ""
+   "en": "$dNiiice. Makin' it lighter matters, too.$k\nSo, where do ya want it modified?"
   },
   {
    "id": "t02toro06:338",
    "jp": "$d「お～！　$Sだな。\n　いいじゃねぇーか！$k\n「するって～と・・・$k\n",
-   "en": ""
+   "en": "$dOoooh! $S, huh. Now you're talkin'!$k\nSo, lemme see now...$k\n"
   },
   {
    "id": "t02toro06:339",
    "jp": "$k$d「おいおい～\n　$iは\n　ひでぇーなっ！$k\n「もうちょいよ、お情けでいいから\n　強くしてやったほうが\n　いいんでないかい？",
-   "en": ""
+   "en": "$k$dWhoa, whoooa, that $i is in sorry shape!$k\nC'mon, have a heart. Don'tcha think ya oughta make it just a li'l bit stronger?"
   },
   {
    "id": "t02toro06:340",
    "jp": "「おいおい～\n　$iの　それは\n　ひでぇーなっ！$k\n「もうちょいよ、お情けでいいから\n　強くしてやったほうが\n　いいんでないかい？",
-   "en": ""
+   "en": "Whoa, whoooa, that part of the $i is in sorry shape!$k\nC'mon, have a heart. Don'tcha think ya oughta make it just a li'l bit stronger?"
   },
   {
    "id": "t02toro06:341",
    "jp": "$d「ほ～！　馬力をあげたいんだな！\n　さては、おまえ　素人じゃねーな！$k\n「改造の基本を\n　わかってるじゃねーか！$k\n「ようし！　オレ様にまかせな！\n　そうするとだな・・・$k\n",
-   "en": ""
+   "en": "$dOhooo! So ya want more horsepower! You ain't no amateur, are ya!$k\nYou know the basics of modifyin'!$k\nAll right! Leave it to yours truly! So, lemme see now...$k\n"
   },
   {
    "id": "t02toro06:342",
    "jp": "「いや～？！　よく　みたら\n　$iの　馬力は\n　もうこれ以上　あげられねえな！$k\n「いやー　いいチューンナップを\n　してあるじゃねーか！$k\n「おー　そうだ！\n　ほかの改造を　させてくれや！",
-   "en": ""
+   "en": "Wait a sec!? Now that I get a good look, the $i can't get any more horsepower than this!$k\nMan, somebody's already done a fine tune-up on this thing!$k\nOh, hey! Lemme do some other modification!"
   },
   {
    "id": "t02toro06:343",
    "jp": "「$iの\n　馬力をあげると\n",
-   "en": ""
+   "en": "Boostin' the horsepower of the $i\n"
   },
   {
    "id": "t02toro06:344",
    "jp": "　$nＧだっ！　いいな？",
-   "en": ""
+   "en": " costs $n G! Okay?"
   },
   {
    "id": "t02toro06:345",
    "jp": "$d「オレ様は　親切だからよ。\n　もう一度　聞くけどよ。$k\n「$iの\n　馬力をあげる　改造する。\n　で、いいんだな？",
-   "en": ""
+   "en": "$dI'm one hell of a nice guy, so I'll ask ya one more time.$k\nBoost the horsepower of the $i. That right?"
   }
  ]
 }

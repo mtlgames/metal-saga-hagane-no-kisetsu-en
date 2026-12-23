@@ -4,492 +4,492 @@
   {
    "id": "t00suto00:1",
    "jp": "ジェシィ「待て、$p！$k",
-   "en": ""
+   "en": "Jesse: Hold it, $p!$k"
   },
   {
    "id": "t00suto00:2",
    "jp": "ジェシィ「レバンナは・・・・\n　おまえの父親は、\n　最高のモンスターハンターだった。$k\nジェシィ「その血が、\n　おまえの体の中にも\n　流れているはずだ。$k\n",
-   "en": ""
+   "en": "Jesse: Rebanna... Your father was the greatest monster Hunter there ever was.$k\nJesse: And that blood's gotta be runnin' in your veins, too.$k\n"
   },
   {
    "id": "t00suto00:3",
    "jp": "ジェシィ「これから　オレが、\n　おまえを一人前のハンターに\n　しこんでやる。$k\nジェシィ「父親に負けない、\n　世界最高のハンターになれ！\n　わかったな！？",
-   "en": ""
+   "en": "Jesse: Startin' now, I'm gonna train you up into a full-fledged Hunter.$k\nJesse: You're gonna be the best Hunter in the world, every bit as good as your father! You got that!?"
   },
   {
    "id": "t00suto00:4",
    "jp": "わかった\nどーでもいーじゃん",
-   "en": ""
+   "en": "Got it\nWho cares?"
   },
   {
    "id": "t00suto00:5",
    "jp": "$dジェシィ「よし！\n　んじゃ、これからは、オレの\n　言いつけを守るよーに！$k\nジェシィ「でもって、\n　しっかりやれよ、相棒！$k",
-   "en": ""
+   "en": "$dJesse: Good! From here on, you do exactly what I tell ya!$k\nJesse: And don't you slack off on me, partner!$k"
   },
   {
    "id": "t00suto00:6",
    "jp": "$dジェシィ「・・・・。\n　おまえ・・・・、\n　意外と　ひねたガキなんだな・・・・。$k\nジェシィ「こんどそんな\n　煮え切らない返事しやがったら\n　ぶっとばすぞ、このくそガキ！$k\nジェシィ「おまえが　ドジを踏んだら\n　オレの命まで　危うくなるんだ。\n　わかってんのか、ええ？$k\n",
-   "en": ""
+   "en": "$dJesse: ... Huh. You're, uh... a more warped kid than I figured, ain'tcha...$k\nJesse: Gimme one more wishy-washy answer like that and I'll knock your block off, you little brat!$k\nJesse: You screw up, and it's my neck on the line, too. You get that, huh?$k\n"
   },
   {
    "id": "t00suto00:7",
    "jp": "「ここは\n　ストームストーンの町だ。$k",
-   "en": ""
+   "en": "This is the town of Storm Stone.$k"
   },
   {
    "id": "t00suto00:8",
    "jp": "「クルマ、ぴかぴか！\n　洗車屋へようこそ！$k\n「あ。でも、今、\n　機械の調子が悪くて、\n　休業中なんス。$k\n「近いうちに、またど～ぞ～！$k",
-   "en": ""
+   "en": "We'll make your car shine, shine, shine! Welcome to the car wash!$k\nOh. But the machine's on the fritz right now, so we're closed, y'know.$k\nCome back again real sooooon!$k"
   },
   {
    "id": "t00suto00:9",
    "jp": "「お前さん、\n　大破壊のことは\n　ごぞんじですかいの？",
-   "en": ""
+   "en": "Say there, sonny, d'you know about the Great Destruction?"
   },
   {
    "id": "t00suto00:10",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto00:11",
    "jp": "$d「この池は、大破壊ンときに\n　爆弾が爆発してできた\n　クレーターだけんども。$k\n「今は　そこにたまった水が\n　わしら人間を　生かしてくれる・・・。\n　何とも不思議な話だて。$k",
-   "en": ""
+   "en": "$dThis here pond's a crater. A bomb went off and made it, back in the Great Destruction.$k\nAnd now the water that's pooled up in it keeps us folks alive... Ain't that a funny ol' thing, eh?$k"
   },
   {
    "id": "t00suto00:12",
    "jp": "$d「うわさでは、ノアという名の\n　コンピューターの親玉が\n　人間に反乱を起こしたんじゃそーな。$k\n「わしはその頃　まだほんの小さな\n　子どもだっただで、\n　あんまりよくは覚えてないが。$k\n「１０年もつづく戦争をやって\n　人間の文明は滅び去った・・・・。$k\n「そんときのことを\n　大破壊といいますんじゃ。$k",
-   "en": ""
+   "en": "$dWay I hear it, the big boss o' the computers, name o' Noah, up and rebelled against us humans.$k\nI was just knee-high to a grasshopper back then, so I don't recall it too well.$k\nThey had themselves a war that went on ten years, and human civilization got wiped clean out...$k\nAnd that there's what we call the Great Destruction, sonny.$k"
   },
   {
    "id": "t00suto00:13",
    "jp": "「そこの大きな岩山が\n　ストームストーンて呼ばれてる\n　大岩なんですって。$k\n「何でも　大昔の人たちは\n　ここで雨乞いの儀式っていうのを\n　してたそうよ。$k",
-   "en": ""
+   "en": "That big rocky hill over there? That's the giant rock they call the Storm Stone.$k\nThey say people used to hold rituals here to pray for rain, way back in the old days.$k"
   },
   {
    "id": "t00suto00:14",
    "jp": "「あいよ！\n　モーターショップは\n　こちらだよ！$k\n「クルマのことなら、\n　なんでもかんでも\n　おのぞみどおり！$k",
-   "en": ""
+   "en": "Yes, sir! Motor shop's right this way!$k\nIf it's about cars, you name it, we do it, just the way you like it!$k"
   },
   {
    "id": "t00suto00:15",
    "jp": "「うるせーなぁ！\n　ちゃんと見張ってるってば。\n　異常ねーってばよ！$k",
-   "en": ""
+   "en": "Aw, pipe down! I'm keepin' watch, I tell ya! Nothin' to report! Nothin'!$k"
   },
   {
    "id": "t00suto00:16",
    "jp": "「見張って、見張られ～て～\n　見張って、見張られ～て～♪\n　ウ～、どっちィにする？$k\n「・・・・。\n　なんだよ？$k\n「鼻歌うたって悪ィのかよ？$k",
-   "en": ""
+   "en": "I'm watchin' you, you're watchin' me~\nI'm watchin' you, you're watchin' me♪\nOoh, which one's it gonna beee?$k\n... What?$k\nAin't a guy allowed to hum?$k"
   },
   {
    "id": "t00suto00:17",
    "jp": "「いましがた\n　旅のトレーダーが\n　モンスターに襲われて・・・$k\n「命からがら、この町に\n　たどりついたみたい。$k\n「宿屋に運ばれたって　聞いたけど\n　だいじょうぶなのかしら？$k",
-   "en": ""
+   "en": "A traveling Trader was just attacked by a monster...$k\nIt sounds like he barely made it to town alive.$k\nI heard they carried him over to the inn, but I wonder if he'll be all right.$k"
   },
   {
    "id": "t00suto00:18",
    "jp": "「クルマ、ぴかぴか！\n　洗車屋へようこそ！$k",
-   "en": ""
+   "en": "We'll make your car shine, shine, shine! Welcome to the car wash!$k"
   },
   {
    "id": "t00suto00:19",
    "jp": "「賞金クビを倒したら、\n　ハンターオフィスで賞金もらうのを\n　忘れるなよ！$k",
-   "en": ""
+   "en": "When you take down a bounty, don't forget to go get your reward at the Hunter's Office!$k"
   },
   {
    "id": "t00suto00:20",
    "jp": "「てめえも\n　しつっこいヤローだな！$k\n「レバンナは　とっくに\n　くたばったって　言ってるだろーが！$k",
-   "en": ""
+   "en": "You just don't know when to quit, do ya!$k\nRebanna croaked ages ago, I keep tellin' ya!$k"
   },
   {
    "id": "t00suto00:21",
    "jp": "「信じられねぇ・・・・。$k\n「んーな話が\n　信じられるわけ　ねーだろ！$k\n「レバンナは・・・・、\n　あの　ノアを倒した、\n　世界最強のハンターのはずだ！$k",
-   "en": ""
+   "en": "I don't believe it...$k\nLike hell I'm gonna believe a story like that!$k\nRebanna... He's the one who beat Noah! He's s'posed to be the strongest Hunter in the world!$k"
   },
   {
    "id": "t00suto00:22",
    "jp": "「なに　わけのわかんねーこと\n　ぶつくさ　言ってやがんだよ、\n　この　すかんぴんの流れ者が！$k\n「酒代、払えねーよーな野郎に\n　飲ます酒は　おいてねーんだよ！$k\n「２度とその　シケた面ァ\n　見せるんじゃねーぞ、ボケ～！$k",
-   "en": ""
+   "en": "What're ya babblin' about, ya flat-broke drifter!$k\nWe got no booze for bums who can't pay for it!$k\nDon't you ever show that sorry mug o' yours in here again, moron!$k"
   },
   {
    "id": "t00suto00:23",
    "jp": "「けっ！$k",
-   "en": ""
+   "en": "Bah!$k"
   },
   {
    "id": "t00suto00:24",
    "jp": "「嘘だろ・・・・。$k\n「レバンナが\n　死んぢまったなんてよ・・・・。$k\n「じゃあ　いったい何のために、\n　オレは　ここまで来たんだよ！$k",
-   "en": ""
+   "en": "You gotta be kiddin' me...$k\nRebanna, dead and gone...$k\nThen what the hell did I come all this way for!$k"
   },
   {
    "id": "t00suto00:25",
    "jp": "「おぢさん・・・・、\n　レバンナを　さがしてるの？$k$d",
-   "en": ""
+   "en": "Old mithter... Are you looking for Rebanna?$k$d"
   },
   {
    "id": "t00suto00:26",
    "jp": "「・・・・！？$k\n「レバンナを　知ってるのか？$k$d",
-   "en": ""
+   "en": "...!?$k\nYou know Rebanna?$k$d"
   },
   {
    "id": "t00suto00:27",
    "jp": "「しらない。$k",
-   "en": ""
+   "en": "Nope.$k"
   },
   {
    "id": "t00suto00:28",
    "jp": "「・・・・・・・・。$k",
-   "en": ""
+   "en": "...$k"
   },
   {
    "id": "t00suto00:29",
    "jp": "\n「ふ・・・・。\n　いい町だ・・・・。\n　最高だぜ！$k$d",
-   "en": ""
+   "en": "\nHeh... Nice town ya got here... Just peachy!$k$d"
   },
   {
    "id": "t00suto00:30",
    "jp": "「いいか、このくそガキ！\n　オレの名は、疾風のジェシィ！$k\nジェシィ「これでも　ちったぁ\n　名の知れた\n　モンスターハンターだ。$k\nジェシィ「こんど気安く\n　おぢさん\n　なんて呼びやがったら・・・・、$k\nジェシィ「尻っぺた\n　しばきまわして\n　３べん泣かすぞ、こらァ！$k$d",
-   "en": ""
+   "en": "Listen up, you little brat! The name's Jesse the Gale!$k\nJesse: You're lookin' at a monster Hunter with a bit of a reputation.$k\nJesse: And if you ever go callin' me \"old mister\" again like we're pals...$k\nJesse: I'll tan your little backside till you've bawled three times over, ya hear me!?$k$d"
   },
   {
    "id": "t00suto00:31",
    "jp": "「でもキキ、\n　レバンナのおうちなら\n　知ってるよ♪$k",
-   "en": ""
+   "en": "But Kiki knowth where Rebanna's houthe is♪$k"
   },
   {
    "id": "t00suto00:32",
    "jp": "ジェシィ「・・・・・・・・。$k",
-   "en": ""
+   "en": "Jesse: ...$k"
   },
   {
    "id": "t00suto00:33",
    "jp": "\nジェシィ「キキっていう\n　名前なんだね、\n　お嬢ちゃん！$k\nジェシィ「おぢさんを　その家まで\n　連れてってくれないかな？\n　ん～？$k",
-   "en": ""
+   "en": "\nJesse: So your name's Kiki, is it, little lady!$k\nJesse: Could you maybe show this old mister the way to that house? Hmmm?$k"
   },
   {
    "id": "t00suto00:34",
    "jp": "ジェシィ「ほう。坊主。\n　生きてたか！\n　運のいい奴だ！$k\nジェシィ「やられたクルマは修理した。\n　もう一度、奴を、ヌマンバを\n　倒しにいくぜ。$k",
-   "en": ""
+   "en": "Jesse: Well, well. Kid. You're alive! You lucky little devil!$k\nJesse: I fixed up the wrecked car. We're goin' out there again, and we're gonna take that Swamba down.$k"
   },
   {
    "id": "t00suto00:35",
    "jp": "「いらっしゃい！\n　ここは　せんしゃ屋です。$k\n「１台　50Ｇで\n　どうだい？",
-   "en": ""
+   "en": "Welcome! We do tanks here.$k\nJust 50 G a tank. How about it?"
   },
   {
    "id": "t00suto00:36",
    "jp": "買う\nいらない\nたのむ",
-   "en": ""
+   "en": "Buy\nNo Thanks\nGo Ahead"
   },
   {
    "id": "t00suto00:37",
    "jp": "$d「買う？\n　違いますよ！　お客さん！$k\n「戦車じゃ　なくて\n　洗車ですよ！$k\n「ですから　戦車は\n　ほかで　手にいれて\n　そのとき　来てください。$k",
-   "en": ""
+   "en": "$dBuy? No, no, sir! You've got it all wrong!$k\nWe don't sell tanks, we wash tanks!$k\nSo go get yourself a tank somewhere else, and then come and see us.$k"
   },
   {
    "id": "t00suto00:38",
    "jp": "$d「そうですか・・・。\n　では　また　どうぞ。$k",
-   "en": ""
+   "en": "$dI see... Well, please come again.$k"
   },
   {
    "id": "t00suto00:39",
    "jp": "$d「あれ？　お金を\n　もっていませんね。$k\n「サイフでも　お忘れですか。\n　残念ですが　またの機会に！$k",
-   "en": ""
+   "en": "$dHuh? You don't have the money, sir.$k\nDid you forget your wallet? That's a shame, but maybe next time!$k"
   },
   {
    "id": "t00suto00:40",
    "jp": "$d「おや？　お客さん\n　クルマは　どこですか？$k\n「もっていましたら、\n　クルマに　乗ってきてください。$k\n「そうでないと\n　洗車できませんから！残念！$k",
-   "en": ""
+   "en": "$dOh? Where's your car, sir?$k\nIf you've got one, please drive it on over.$k\nWe can't wash it if it isn't here! Too bad, so sad!$k"
   },
   {
    "id": "t00suto00:41",
    "jp": "$d「では　まごころを　こめて\n　すみずみまで　ていねいに\n　洗わせて　いただきます。$k",
-   "en": ""
+   "en": "$dThen allow us to wash it with loving care, down to the very last nook and cranny.$k"
   },
   {
    "id": "t00suto00:42",
    "jp": "「ついでに　ワックスも\n　かけときましたから！$k\n「ありがとうございました！\n　ぜひ　また　どうぞーっ！$k",
-   "en": ""
+   "en": "We gave it a coat of wax while we were at it!$k\nThank you very much! Please come agaaain!$k"
   },
   {
    "id": "t00suto00:43",
    "jp": "「ついでに　なまりたけも\n　けずっときましたから！$k\n「ありがとうございました！\n　ぜひ　また　どうぞーっ！$k",
-   "en": ""
+   "en": "We scraped off the Leadshrooms while we were at it!$k\nThank you very much! Please come agaaain!$k"
   },
   {
    "id": "t00suto00:200",
    "jp": "オープニングを見ますか？",
-   "en": ""
+   "en": "Watch the opening?"
   },
   {
    "id": "t00suto00:201",
    "jp": "$dSSオープニングを見ますか？",
-   "en": ""
+   "en": "$dWatch the Storm Stone opening?"
   },
   {
    "id": "t00suto00:300",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto00:301",
    "jp": "「いらっしゃいませー\n　ここは　戦車を　貸し出す\n　レンタルタンクの　お店よ。$k\n",
-   "en": ""
+   "en": "Welcooome! This is the rental tank shop, where we lend out tanks.$k\n"
   },
   {
    "id": "t00suto00:302",
    "jp": "「どのような　ご用件ですか？\n",
-   "en": ""
+   "en": "What can I do for you?\n"
   },
   {
    "id": "t00suto00:303",
    "jp": "戦車を借りる\n戦車を返す\n戦車の性能\nレンタルの決まり\n使用上の注意\n用はない",
-   "en": ""
+   "en": "Rent a Tank\nReturn a Tank\nTank Specs\nRental Rules\nPrecautions\nNothing"
   },
   {
    "id": "t00suto00:304",
    "jp": "$d「あら、そう。\n　では　ご用のときは\n　いつでも　きてくださいね。$k",
-   "en": ""
+   "en": "$dOh, I see. Then come back anytime you need us.$k"
   },
   {
    "id": "t00suto00:305",
    "jp": "「あら　あなた\n　レンタルタンクの契約を　してないわね。$k\n「契約をしてないと\n　レンタルタンクは　貸せないのよ。$k\n「ちなみに　入会金、会費は\n　無料ですよ。\n　契約しますか？\n",
-   "en": ""
+   "en": "Oh, you don't have a rental tank contract with us.$k\nWithout a contract, we can't lend you a rental tank.$k\nBy the way, there's no sign-up fee and no membership fee. Would you like a contract?\n"
   },
   {
    "id": "t00suto00:306",
    "jp": "$d「契約するのね。\n　それじゃ　まず　これを\n　読んでね。$k\n",
-   "en": ""
+   "en": "$dYou'd like a contract! Then read this first, please.$k\n"
   },
   {
    "id": "t00suto00:307",
    "jp": "$d「はい、ご苦労様。\n　では、契約手続きをしますね。$k\n「ポン　ポン　ポン！\n　はい　ＯＫよ。$k\n「では　さっそくだけど\n　どんな　ご用ですか？\n",
-   "en": ""
+   "en": "$dThanks for your patience. Now I'll take care of your contract.$k\nStamp, stamp, stamp! There, you're all set.$k\nSo, what can I do for you today?\n"
   },
   {
    "id": "t00suto00:308",
    "jp": "$d「あら、そう。\n　契約しないと　レンタルタンクは\n　貸せないの。残念だわ。$k\n「その気になったら\n　また　きてね。$k",
-   "en": ""
+   "en": "$dOh, I see. We can't lend you a rental tank without a contract. That's too bad.$k\nIf you change your mind, come and see us again.$k"
   },
   {
    "id": "t00suto00:309",
    "jp": "$d「あら、お気に召しませんか？$k\n",
-   "en": ""
+   "en": "$dOh, isn't it to your liking?$k\n"
   },
   {
    "id": "t00suto00:310",
    "jp": "$d「申し訳ございません。$k\n「$Rは\n　",
-   "en": ""
+   "en": "$dI'm terribly sorry.$k\n$R is "
   },
   {
    "id": "t00suto00:311",
    "jp": "レンタル中",
-   "en": ""
+   "en": "rented out"
   },
   {
    "id": "t00suto00:312",
    "jp": "修理中",
-   "en": ""
+   "en": "under repair"
   },
   {
    "id": "t00suto00:313",
    "jp": "整備中",
-   "en": ""
+   "en": "being serviced"
   },
   {
    "id": "t00suto00:314",
    "jp": "でして\n　現在、お貸しできません。$k\n「他の戦車は\n　いかがでしょうか？$k\n",
-   "en": ""
+   "en": ", so we can't lend it to you right now.$k\nHow about another tank?$k\n"
   },
   {
    "id": "t00suto00:315",
    "jp": "$d「おや？お客様は\n　すでに　レンタルタンクを\n　レンタル中ですよ。$k\n「現在、レンタル中の戦車を\n　返却して　$Rを\n　お借りになりますか？\n",
-   "en": ""
+   "en": "$dOh? But sir, you already have one of our rental tanks.$k\nWould you like to return the one you have now and rent $R?\n"
   },
   {
    "id": "t00suto00:316",
    "jp": "$d「では　現在、レンタル中の\n　$Rを\n　回収いたします。$k\n",
-   "en": ""
+   "en": "$dThen we'll collect the tank you're renting now, $R.$k\n"
   },
   {
    "id": "t00suto00:317",
    "jp": "「積んでいた荷物は　今度\n　同じ戦車を　お借りいただくまで\n　そのまま　お預かりします。$k\n",
-   "en": ""
+   "en": "We'll hold on to the cargo you had on board until the next time you rent the same tank.$k\n"
   },
   {
    "id": "t00suto00:318",
    "jp": "$d「$Rですね。\n　かしこまりました。$k\n",
-   "en": ""
+   "en": "$d$R, then. Certainly.$k\n"
   },
   {
    "id": "t00suto00:319",
    "jp": "「今から　$Rを\n　お出ししますから　少し\n　お待ちください。$k\n",
-   "en": ""
+   "en": "I'll have $R brought out now, so please wait a moment.$k\n"
   },
   {
    "id": "t00suto00:320",
    "jp": "「はい、お待たせしました。\n　もう　自由に　乗り回して\n　大丈夫ですよ。$k\n",
-   "en": ""
+   "en": "Thank you for waiting. It's all yours now, so drive it anywhere you like.$k\n"
   },
   {
    "id": "t00suto00:321",
    "jp": "$d「それでは　ステキな戦車で\n　ステキな旅を　おつづけください。$k",
-   "en": ""
+   "en": "$dThen enjoy the rest of your fabulous trip in your fabulous tank!$k"
   },
   {
    "id": "t00suto00:322",
    "jp": "$d「戦車のご返却ですね。\n　かしこまりました。$k\n",
-   "en": ""
+   "en": "$dYou're returning a tank? Certainly.$k\n"
   },
   {
    "id": "t00suto00:323",
    "jp": "「え？！\n　お客様に　レンタルタンクは\n　お貸ししていないようです。$k\n",
-   "en": ""
+   "en": "Huh!? It doesn't look like we've lent you a rental tank.$k\n"
   },
   {
    "id": "t00suto00:324",
    "jp": "$d「あら？！\n　もう　ご返却ですか。$k\n「それでは　こちらで　かってに\n　回収いたします。$k\n",
-   "en": ""
+   "en": "$dOh!? Returning it already?$k\nThen we'll go ahead and collect it ourselves.$k\n"
   },
   {
    "id": "t00suto00:325",
    "jp": "$d「他に　何か　ご用は\n　ございますか？\n",
-   "en": ""
+   "en": "$dCan I help you with anything else?\n"
   },
   {
    "id": "t00suto00:326",
    "jp": "$d「$Rですね。$k\n",
-   "en": ""
+   "en": "$d$R, then.$k\n"
   },
   {
    "id": "t00suto00:327",
    "jp": "$d「この戦車を　お貸ししましょうか？\n",
-   "en": ""
+   "en": "$dShall we lend you this tank?\n"
   },
   {
    "id": "t00suto00:328",
    "jp": "$d「そうですか。\n　他のは　いかがでしょう？$k",
-   "en": ""
+   "en": "$dI see. How about another one?$k"
   },
   {
    "id": "t00suto00:329",
    "jp": "$d「レンタルタンクは\n　お金が　なくても\n　借りられます。$k\n「その代わり　レンタルタンクを\n　借りている間は・・・$k\n「お客様の　稼いだ　お金の中から\n　ちょっとだけ　わけまえを\n　いただくことに　なります。$k\n「つまり　お客様が　もうかると\n　私達も　もうかると　いう\n　しくみに　なっております。$k",
-   "en": ""
+   "en": "$dYou can rent a rental tank even if you have no money.$k\nBut in return, for as long as you're renting it...$k\nWe take a little share of the money you earn.$k\nIn other words, when you make a profit, we make a profit. That's how it works.$k"
   },
   {
    "id": "t00suto00:330",
    "jp": "$d「レンタルタンクの\n　武器や　装備は\n　変更できません！$k\n「レンタルタンクのシャシーや\n　各パーツの耐久力には\n　お気をつけください。$k\n「シャシーや各パーツの\n　どこかが中破した場合・・・$k\n「レンタルタンクは\n　お客様を　降ろして\n　自動的に　回収されます。$k",
-   "en": ""
+   "en": "$dA rental tank's weapons and equipment can't be changed!$k\nPlease keep an eye on the Durability of its Chassis and parts.$k\nIf the Chassis or any of the parts gets Badly Damaged...$k\nThe rental tank will let you off and be collected automatically.$k"
   },
   {
    "id": "t00suto00:331",
    "jp": "「バルカンハンビーに　４５ミリ砲と\n　９ミリ機銃を２門装備しています。\n　大変お手軽に仕上がってます。$k",
-   "en": ""
+   "en": "This is a Vulcan Humvee fitted with a 45mm Cannon and two 9mm Machine Guns. A very handy little package.$k"
   },
   {
    "id": "t00suto00:332",
    "jp": "「大砲２門、機銃、Ｓ－Ｅを各１門\n　装備した装甲車です。\n　とてもパワフルな仕上がりです。$k",
-   "en": ""
+   "en": "This Armored Car has two cannons, one machine gun and one S-E. It packs a serious punch.$k"
   },
   {
    "id": "t00suto00:333",
    "jp": "「大砲部分にドリル兵器の装備が\n　特徴となるクルマです。$k\n「変わったクルマが好きな方に\n　オススメです。$k",
-   "en": ""
+   "en": "What sets this vehicle apart is the drill weapon mounted where the cannon would be.$k\nWe recommend it to anyone who likes an unusual ride.$k"
   },
   {
    "id": "t00suto00:334",
    "jp": "「Ｓ－Ｅを３門装備した思い切った\n　仕上がりのクルマです。\n　短期間の旅には　これで十分！$k",
-   "en": ""
+   "en": "This vehicle is a daring design, fitted with three S-Es. For a short trip, it's all you need!$k"
   },
   {
    "id": "t00suto00:335",
    "jp": "「Ｓ－Ｅだけでは　心もとない方は\n　こちらの７５ミリ砲を装備した\n　クルマをオススメします。$k",
-   "en": ""
+   "en": "If S-Es alone make you nervous, we recommend this vehicle, fitted with a 75mm Cannon.$k"
   },
   {
    "id": "t00suto00:336",
    "jp": "「とてもバランスよく装備された\n　装甲車です。\n　今なら換気装置も付いています。$k",
-   "en": ""
+   "en": "This Armored Car has very well-balanced equipment. And right now, it even comes with a Ventilator.$k"
   },
   {
    "id": "t00suto00:337",
    "jp": "「Ｓ－Ｅを２門装備した少し重厚な\n　仕上がりの装甲車です。\n　今なら換気装置も付いています。$k",
-   "en": ""
+   "en": "This Armored Car is a slightly heftier design, fitted with two S-Es. And right now, it even comes with a Ventilator.$k"
   },
   {
    "id": "t00suto00:338",
    "jp": "「ハイグレードなクルマを\n　お求めの方は　これがオススメです。$k\n「１２０ミリスパルクに　強力なＳ－Ｅを\n　２門装備しております。$k",
-   "en": ""
+   "en": "If you're looking for a high-grade vehicle, this is the one we recommend.$k\nIt's fitted with a 120mm Spark and two powerful S-Es.$k"
   },
   {
    "id": "t00suto00:339",
    "jp": "「対空仕様にデザインされた\n　クルマです。\n　飛行型モンスターにはうってつけです。$k",
-   "en": ""
+   "en": "This vehicle is designed for anti-air combat. It's just the thing for flying monsters.$k"
   },
   {
    "id": "t00suto00:340",
    "jp": "「とてもスマートな装備の戦車です。\n　換気装置、クーラー、ヒーターが\n　快適な旅を約束してくれます。$k",
-   "en": ""
+   "en": "This tank has very smart equipment. Its Ventilator, Cooler and Heater promise you a comfortable trip.$k"
   },
   {
    "id": "t00suto00:341",
    "jp": "「当社が最強を自負する戦車です。$k\n「強力な兵器だでなく、オートエアコンと\n　迷彩シールドも搭載した\n　至れり尽せりの仕上がりです。$k",
-   "en": ""
+   "en": "This is the tank we proudly call our strongest.$k\nBesides its powerful weapons, it comes with an Auto Air Con and a Camo Shield. It has absolutely everything.$k"
   },
   {
    "id": "t00suto00:500",
    "jp": "「あっしは\n　しがない旅の商人でござんす。$k\n「売りものを\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Beggin' your pardon, guv'nor. I'm but a humble travelin' peddler.$k\nWould ya care to cast an eye over me wares?"
   },
   {
    "id": "t00suto00:501",
    "jp": "なる\nならない",
-   "en": ""
+   "en": "Sure\nNo thanks"
   },
   {
    "id": "t00suto00:502",
    "jp": "$d「さようでござんすか。\n　先を急ぎやすんで。\n　あっしは　これで。$k",
-   "en": ""
+   "en": "$dIs that so, guv'nor? Well, I've a long road ahead o' me, so I'll be takin' my leave.$k"
   },
   {
    "id": "t00suto00:503",
    "jp": "$d「ダンナの\n　お気に召すものが\n　ありやすかねえ・・・・。\n",
-   "en": ""
+   "en": "$dNow then, I wonder if I've got anythin' to tickle your fancy, guv'nor...\n"
   },
   {
    "id": "t00suto00:504",
    "jp": "「$iで\n　ござんすね！$k\n",
-   "en": ""
+   "en": "The $i, is it, guv'nor!$k\n"
   },
   {
    "id": "t00suto00:505",
    "jp": "「$nＧ\n　いただきますが\n　よろしゅうござんすか？",
-   "en": ""
+   "en": "That'll be $n G, beggin' your pardon. Will that suit ya?"
   },
   {
    "id": "t00suto00:506",
    "jp": "いいとも\nやめとく",
-   "en": ""
+   "en": "Sure thing\nNever mind"
   },
   {
    "id": "t00suto00:507",
    "jp": "$d「お気持ちはありがたいんですが、\n　いささか\n　お金がたりないようで。$k\n",
-   "en": ""
+   "en": "$dMuch as I appreciate the thought, guv'nor, ya seem to be a wee bit short o' money.$k\n"
   },
   {
    "id": "t00suto00:508",
    "jp": "$d「おっと、ダンナ、\n　どうやらそれ以上ものを\n　持てないようでござんすね。$k\n「持ちものをへらしてから\n　また声をかけてやって\n　おくんなさい。$k\n「んじゃ、\n　先を急ぎやすんで。\n　あっしは　これで。$k",
-   "en": ""
+   "en": "$dWhoa there, guv'nor. Looks to me like you can't carry any more'n that.$k\nLighten your load a bit, then give us another holler, if you'd be so kind.$k\nWell, I've a long road ahead o' me, so I'll be takin' my leave.$k"
   },
   {
    "id": "t00suto00:509",
    "jp": "$d「おありがとうござ～い！$k\n",
-   "en": ""
+   "en": "$dThank ya kindlyyy, guv'nor!$k\n"
   },
   {
    "id": "t00suto00:510",
    "jp": "「ほかの品物も\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Care to see me other wares, guv'nor?"
   }
  ]
 }

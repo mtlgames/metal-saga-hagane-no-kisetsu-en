@@ -4,37 +4,37 @@
   {
    "id": "d08roke02:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d08roke02:2",
    "jp": "ＩＤカードを\n差し込んでください。$k",
-   "en": ""
+   "en": "Please insert your ID Card.$k"
   },
   {
    "id": "d08roke02:3",
    "jp": "$dしかし、ＩＤカードを\n持っていなかった。$k",
-   "en": ""
+   "en": "$dBut there was no ID Card to insert.$k"
   },
   {
    "id": "d08roke02:4",
    "jp": "$d$pは　ＩＤカードを\n差し込んだ。$k\nチェック　ＯＫ！$k",
-   "en": ""
+   "en": "$d$p inserted the ID Card.$k\nCheck OK!$k"
   },
   {
    "id": "d08roke02:5",
    "jp": "オープン\nクローズ",
-   "en": ""
+   "en": "Open\nClose"
   },
   {
    "id": "d08roke02:6",
    "jp": "現在、そのコマンドは\n受け付けられません！$k",
-   "en": ""
+   "en": "That command cannot be accepted at this time!$k"
   },
   {
    "id": "d08roke02:7",
    "jp": "$pは $iを手に入れた！$k",
-   "en": ""
+   "en": "$p got the $i!$k"
   }
  ]
 }

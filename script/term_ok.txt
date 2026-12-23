@@ -1,0 +1,13 @@
+itemguid:1433	鉄のかたまり	クズ鉄のかたまり is a lump of scrap iron, not the item Lump of Iron
+itemguid:1434	鉄のかたまり	copy of 1433
+itemguid:1435	鉄のかたまり	copy of 1433
+itemguid:1436	鉄のかたまり	copy of 1433
+itemguid:1437	鉄のかたまり	copy of 1433
+itemguid:1438	鉄のかたまり	copy of 1433
+itemguid:1439	鉄のかたまり	copy of 1433
+itemguid:1440	鉄のかたまり	copy of 1433
+itemguid:1441	鉄のかたまり	copy of 1433
+itemguid:1442	鉄のかたまり	copy of 1433
+d07umin03:2	回復カプセル	leftover developer note in brackets after $i; the code itself prints the item name
+d07umin03:2	てりゅうだん	leftover developer note in brackets after $i; the code itself prints the item name
+d07umin03:2	火炎ビン	leftover developer note in brackets after $i; the code itself prints the item name

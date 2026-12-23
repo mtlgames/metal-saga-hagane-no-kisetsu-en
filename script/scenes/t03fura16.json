@@ -4,32 +4,32 @@
   {
    "id": "t03fura16:1",
    "jp": "「人間がこんな所に\n　なんのようだ。\n　死にたいのか？",
-   "en": ""
+   "en": "What's a human doing in a place like this? You want to die?"
   },
   {
    "id": "t03fura16:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura16:3",
    "jp": "$d「じゃあぁーー！\n　死ねえぇーー！$k",
-   "en": ""
+   "en": "$dThen diiie! Diiiiie!$k"
   },
   {
    "id": "t03fura16:4",
    "jp": "$d「じゃあぁーー！\n　出ていけぇーー！$k",
-   "en": ""
+   "en": "$dThen get out! Get ouuut!$k"
   },
   {
    "id": "t03fura16:5",
    "jp": "「人間だ。\n　人間だ。\n　人間が来たぞ。$k",
-   "en": ""
+   "en": "A human. A human. A human's here.$k"
   },
   {
    "id": "t03fura16:6",
    "jp": "「死にたくないなら\n　出て行けー！\n　人間なんて嫌いだ！$k",
-   "en": ""
+   "en": "If you don't want to die, get ouuut! I hate humans!$k"
   }
  ]
 }

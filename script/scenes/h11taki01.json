@@ -4,207 +4,207 @@
   {
    "id": "h11taki01:1",
    "jp": "「さあて、と。\n　今夜のおかずは\n　何にしようかしらね。$k",
-   "en": ""
+   "en": "Now, then. What should I make for supper tonight?$k"
   },
   {
    "id": "h11taki01:2",
    "jp": "「いらっしゃい！\n　採れたての$iは\n　いかがですかな？$k\n「おいしい料理を作るには\n　欠かせない食材ですよ！",
-   "en": ""
+   "en": "Welcome! How about our $i, fresh from the field?$k\nNo tasty dish is complete without it!"
   },
   {
    "id": "h11taki01:3",
    "jp": "買う\nさよなら",
-   "en": ""
+   "en": "Buy\nGoodbye"
   },
   {
    "id": "h11taki01:4",
    "jp": "$d「さすが！\n　舌の肥えた方はちがいますな！\n　わかってらっしゃる！$k\n「さて　$iを\n　いかほど　お買い上げで？\n",
-   "en": ""
+   "en": "$dBravo! There's no fooling a refined palate! You know your stuff!$k\nNow, our $i. How many can I put you down for?\n"
   },
   {
    "id": "h11taki01:5",
    "jp": "「するってェと　合計で\n　$nＧいただきますが\n　よろしいですか？",
-   "en": ""
+   "en": "Let's seeee, that comes to $n G altogether. Is that all right?"
   },
   {
    "id": "h11taki01:6",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h11taki01:7",
    "jp": "$d「そうですか。\n　気がかわったら\n　またどうぞ！$k",
-   "en": ""
+   "en": "$dI see. Come again if you change your mind!$k"
   },
   {
    "id": "h11taki01:8",
    "jp": "「そうですか。\n　気がかわったら\n　またどうぞ！$k",
-   "en": ""
+   "en": "I see. Come again if you change your mind!$k"
   },
   {
    "id": "h11taki01:9",
    "jp": "$d「おっと。\n　フトコロの\n　お具合がお悪いようで。$k\n「お金ができたら\n　またどうぞ！$k",
-   "en": ""
+   "en": "$dWhoops. Looks like your wallet's feeling a little under the weather.$k\nCome again when you've got the money!$k"
   },
   {
    "id": "h11taki01:10",
    "jp": "$d「では$iを",
-   "en": ""
+   "en": "$dHere's your $i, then."
   },
   {
    "id": "h11taki01:11",
    "jp": "$n個、\n　おわたししますね！$k\n「おありがとうござ～い！\n　またどうぞ～！$k",
-   "en": ""
+   "en": " $n in all!$k\nThank you kiiindly! Come agaaain!$k"
   },
   {
    "id": "h11taki01:12",
    "jp": "「いらっしゃい！\n　とれたてのタマネギ・・・・\n　え？$k\n「シリング・・・・？$k\n「ああ！\n　シリングじいさんのことかな？",
-   "en": ""
+   "en": "Welcome! Our fresh-picked onions... Huh?$k\nShilling...?$k\nOh! Do you mean old man Shilling?"
   },
   {
    "id": "h11taki01:13",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h11taki01:14",
    "jp": "$d「ちがう？\n　う～ん。そのほかには\n　心当たりがないですな～。$k\n「ところで・・・・、\n　とれたての$iは\n　いかがですかな？",
-   "en": ""
+   "en": "$dNo? Hmm. I can't think of anybody else by that naaame.$k\nBy the way... how about our $i, fresh from the field?"
   },
   {
    "id": "h11taki01:15",
    "jp": "$d「お得意さん、てほどじゃないけど、\n　ときどき野菜を\n　買いに来てくれますね。$k\n「ウチの浄水装置の\n　修理なんかもしてくれて。\n　いいひとですよ。",
-   "en": ""
+   "en": "$dHe's not what you'd call a regular, but he comes by for vegetables now and then.$k\nHe even fixes our water purifier and whatnot. He's a good man."
   },
   {
    "id": "h11taki01:16",
    "jp": "その人はどこに？\nさよなら",
-   "en": ""
+   "en": "Where is he?\nGoodbye"
   },
   {
    "id": "h11taki01:17",
    "jp": "$d「・・・・。\n　なんだって　そんなことを\n　聞くんです？$k\n「見ず知らずのお客さんに、\n　知り合いのことを　しゃべるのは\n　気が引けますな～。$k\n「あなたが良い人だって\n　証明してくれるなら、\n　話してもいいんだけど。",
-   "en": ""
+   "en": "$d... And just why would you be asking a thing like that?$k\nTalking about a friend to a customer I've never laid eyes on... It doesn't sit right with me.$k\nIf you could prove you're a good person, I might be willing to talk."
   },
   {
    "id": "h11taki01:18",
    "jp": "証明したい\nさよなら",
-   "en": ""
+   "en": "I'll prove it\nGoodbye"
   },
   {
    "id": "h11taki01:19",
    "jp": "$d「そんなことを言われてもねえ。\n　ははは。$k\n「じゃあ\n　浄水装置を\n　修理してもらおうかな。$k",
-   "en": ""
+   "en": "$dWell, now, you can say that, but... Ha ha ha.$k\nTell you what. How about you fix our water purifier?$k"
   },
   {
    "id": "h11taki01:20",
    "jp": "「浄水装置を\n　修理してくれたんだってね。\n　ありがとう！$k\n「ついでに、畑で\n　$iを１０個ばかり\n　とってきてくれないかな？$k",
-   "en": ""
+   "en": "I hear you fixed our water purifier. Thank you!$k\nWhile you're at it, could you go pick me 10 of our $i from the field?$k"
   },
   {
    "id": "h11taki01:21",
    "jp": "「おお！\n　ごくろうさま！$k\n「$iを１０個、\n　たしかに受けとったよ！\n　じゃあ、つぎは・・・・$k\n「わたしがシリングさんの\n　居所を教える番だね！\n　あんたは良い人だとわかったから。$k\n",
-   "en": ""
+   "en": "Ohh! Good work!$k\n10 of our $i, all present and accounted for! Now, next up is...$k\nMy turn to tell you where to find Shilling-san! Now that I know you're a good person.$k\n"
   },
   {
    "id": "h11taki01:22",
    "jp": "「シリングさんは、たしか\n　この先のバロックブリッジに\n　住んでるはずだよ。$k\n「あの人は子ども好きだから、\n　バロック団とかいう\n　ワルガキたちと仲がいいんだ。$k\n「あの子たちが、たぶん\n　シリングさんの居場所を\n　知ってると思うよ。$k\n「ところで・・・・、\n　とれたての$iは\n　いかがですかな？",
-   "en": ""
+   "en": "If I'm not mistaken, Shilling-san lives up ahead, at Baroque Bridge.$k\nHe's fond of children, so he's friendly with some little rascals who call themselves the Baroque Gang.$k\nThose kids probably know just where to find him.$k\nBy the way... how about our $i, fresh from the field?"
   },
   {
    "id": "h11taki01:23",
    "jp": "「さあて！\n　かまどにくべる\n　まきを集めてこないと。$k",
-   "en": ""
+   "en": "All righty! Better go gather some firewood for the stove.$k"
   },
   {
    "id": "h11taki01:24",
    "jp": "「まいったな～、\n　浄水器が　どうにも\n　まともに動いてくれないよ！$k\n",
-   "en": ""
+   "en": "Man, oh, maaan, this purifier just won't run right for me!$k\n"
   },
   {
    "id": "h11taki01:25",
    "jp": "「こんなときに\n　シリングのじいさんがいてくれれば\n　チョイチョイっと直してくれるんだが。",
-   "en": ""
+   "en": "If old man Shilling were here, he'd have it fixed in two shakes."
   },
   {
    "id": "h11taki01:26",
    "jp": "ツリソゲ？\nシリング？",
-   "en": ""
+   "en": "Skilling?\nShilling?"
   },
   {
    "id": "h11taki01:27",
    "jp": "$d「え？\n　何？\n　誰それ？$k",
-   "en": ""
+   "en": "$dHuh? What? Who's that?$k"
   },
   {
    "id": "h11taki01:28",
    "jp": "$d「世捨て人みたいな\n　貧乏くさい　じいさんなんだけどさ。$k\n「あれで昔は、メカニックとして\n　なかなかの腕前だったらしいよ。\n　人は見かけによらないよね！",
-   "en": ""
+   "en": "$dHe's this shabby old guy, lives like a hermit.$k\nThey say he used to be a pretty darn good Mechanic, back in the day. You can't judge a book by its cover!"
   },
   {
    "id": "h11taki01:29",
    "jp": "その人はどこに？\nさよなら",
-   "en": ""
+   "en": "Where is he?\nGoodbye"
   },
   {
    "id": "h11taki01:30",
    "jp": "$d「さあねえ・・・・\n　オレはよく知らないんだ。\n　アニキなら知ってるかも。$k",
-   "en": ""
+   "en": "$dBeats meee... I don't really know. My big brother might.$k"
   },
   {
    "id": "h11taki01:31",
    "jp": "「まいったな～、\n　浄水器が　どうにも・・・・$k\n「え？\n　あんたが\n　修理してくれるって？$k\n「ありがたい！\n　たのむよ～！$k",
-   "en": ""
+   "en": "Man, oh, maaan, this purifier just won't...$k\nHuh? You'll fix it for me?$k\nYou're a lifesaver! Please dooo!$k"
   },
   {
    "id": "h11taki01:32",
    "jp": "メカニックを連れてくれば\n修理できそうだ！$k",
-   "en": ""
+   "en": "It looks like a Mechanic could fix this!$k"
   },
   {
    "id": "h11taki01:33",
    "jp": "メグ「どれどれ。\n　わたしが調べてあげる！$k\nメグ「ああ、なんだ、\n　電源のトラブルじゃない。\n　これならすぐに修理できるわよ。$k$d",
-   "en": ""
+   "en": "Meg: Let's see, let's see. Meg'll check it out for you!$k\nMeg: Oh, it's just the power supply. I can fix this in a jiffy.$k$d"
   },
   {
    "id": "h11taki01:34",
    "jp": "メグはあっという間に\n浄水装置を修理してしまった！$k",
-   "en": ""
+   "en": "Meg had the water purifier fixed in no time!$k"
   },
   {
    "id": "h11taki01:35",
    "jp": "「おっ！\n　修理できたのかい？",
-   "en": ""
+   "en": "Oh! Did ya get it fixed?"
   },
   {
    "id": "h11taki01:36",
    "jp": "バッチリ！\nまだで～す",
-   "en": ""
+   "en": "Good as new!\nNot yeeet"
   },
   {
    "id": "h11taki01:37",
    "jp": "「おお！\n　たしかにバッチリだ、こりゃ！$k\n",
-   "en": ""
+   "en": "Whoa! Good as new is right!$k\n"
   },
   {
    "id": "h11taki01:38",
    "jp": "「ありがとう！\n　恩にきるよ～！$k",
-   "en": ""
+   "en": "Thank you! I owe ya big tiiime!$k"
   },
   {
    "id": "h11taki01:39",
    "jp": "「ダメだこりゃ！\n　ぜんぜん\n　なおってないじゃ～ん！$k",
-   "en": ""
+   "en": "No good! It isn't fixed at aaall!$k"
   },
   {
    "id": "h11taki01:40",
    "jp": "$d「早いとこ、たのむよ！\n　なんだか　ノドが\n　かわいてきちゃったよ。$k",
-   "en": ""
+   "en": "$dHurry it up, would ya? I'm startin' to get thirsty here.$k"
   },
   {
    "id": "h11taki01:41",
    "jp": "「あんたも良い人らしいな！\n　浄水器が壊れたら\n　また修理をたのむよ！$k",
-   "en": ""
+   "en": "You're good people, too, I can tell! If the purifier breaks again, we're callin' you!$k"
   }
  ]
 }

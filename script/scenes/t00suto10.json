@@ -4,52 +4,52 @@
   {
    "id": "t00suto10:1",
    "jp": "「ハンターオフィスには\n　行ってみた？$k\n「指名手配モンスターを倒せば、\n　賞金ががっぽり、なんですってね！$k\n「あたしも\n　モンスターハンターに\n　なっちゃおっかな～♪$k",
-   "en": ""
+   "en": "Have you been to the Hunter's Office yet?$k\nI hear if you take down a wanted monster, you rake in a big fat bounty!$k\nMaybe I'll go and be a monster Hunter, toooo♪$k"
   },
   {
    "id": "t00suto10:2",
    "jp": "「ウチのバカ亭主ったら！\n　あー、もー、ホントに\n　腹がたつ～！　きぃ！$k",
-   "en": ""
+   "en": "That lunkhead husband of mine! Ooh, honestly, he makes me so maaad! Grrr!$k"
   },
   {
    "id": "t00suto10:3",
    "jp": "「あら？　何・・・・？\n　ウチのバカ亭主が？$k$d",
-   "en": ""
+   "en": "Oh? What's this...? From my lunkhead husband?$k$d"
   },
   {
    "id": "t00suto10:4",
    "jp": "おやじの気持ちを　わたしますか？",
-   "en": ""
+   "en": "Hand over Hubby's Feelings?"
   },
   {
    "id": "t00suto10:5",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t00suto10:6",
    "jp": "$d「・・・・。\n　は！\n　こんなもの　わたされたってねぇ！",
-   "en": ""
+   "en": "$d... Hah! And what am I supposed to do with a thing like this!"
   },
   {
    "id": "t00suto10:7",
    "jp": "愛してるって\nくたばりやがれって",
-   "en": ""
+   "en": "He says he loves you\nHe says drop dead"
   },
   {
    "id": "t00suto10:8",
    "jp": "$d「・・・・。\n　よしとくれよ・・・・。\n　恥ずかしいじゃないか。$k\n「んもう・・・・\n　あの　バカ・・・・$k",
-   "en": ""
+   "en": "$d... Oh, stop it, you... You're making me blush.$k\nHonestly... That lunkhead...$k"
   },
   {
    "id": "t00suto10:9",
    "jp": "$d「は！\n　上等だよ、バカたれが～！\n　てめえこそ　くたばりやがれ！$k\n「・・・・あ、ゴメンね、ぼうや。\n　心配しないでいいのよ。\n　ふふふ。$k\n「ウチはいつも　こんなだから。\n　気持ちは　たしかに\n　届けてもらったわ・・・・$k",
-   "en": ""
+   "en": "$dHah! Oh, it's on, you lunkhead! You drop dead!$k\n... Oh, sorry, kiddo. Don't you worry about a thing. Heehee.$k\nWe're always like this. I got his feelings, all right, loud and clear...$k"
   },
   {
    "id": "t00suto10:10",
    "jp": "「あれでけっこう\n　いいとこあるのよ、ウチのひと。\n　ふふふ。$k",
-   "en": ""
+   "en": "He's got his good points, you know, that man of mine. Heehee.$k"
   }
  ]
 }

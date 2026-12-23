@@ -4,27 +4,27 @@
   {
    "id": "item/70:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/70:1",
    "jp": "びんのフタを",
-   "en": ""
+   "en": "took hold of the vial's lid"
   },
   {
    "id": "item/70:2",
    "jp": "あけてみた。",
-   "en": ""
+   "en": "and opened it up."
   },
   {
    "id": "item/70:4",
    "jp": "かすかに",
-   "en": ""
+   "en": "There's a faint whiff"
   },
   {
    "id": "item/70:5",
    "jp": "あま～い香りがする。",
-   "en": ""
+   "en": "of something sweeeet."
   }
  ]
 }

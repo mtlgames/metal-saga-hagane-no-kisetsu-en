@@ -4,147 +4,147 @@
   {
    "id": "world00:1",
    "jp": "$dジェシィ「例のイングリッドってぇ\n　ソルジャーだが・・・・、\n　この近くに居ると　思うか？\n",
-   "en": ""
+   "en": "$dJesse: So, about this Soldier, Ingrid... You figure she's anywhere near here?\n"
   },
   {
    "id": "world00:2",
    "jp": "思う\n思わない",
-   "en": ""
+   "en": "I do\nI don't"
   },
   {
    "id": "world00:3",
    "jp": "$dジェシィ「・・・・・・。\n　わはははは！$k\nジェシィ「こんな時代に、\n　こんな楽観的な子を育てるとは、\n　大したもんだぜ、おまえの姉さんは。$k\n$dジェシィ「さて。\n　もう一度、訊くぞ。$k\n",
-   "en": ""
+   "en": "$dJesse: ... Wahahaha!$k\nJesse: Raisin' a kid this optimistic, in times like these... That sister o' yours is really somethin'.$k\n$dJesse: Okay. I'm gonna ask you one more time.$k\n"
   },
   {
    "id": "world00:4",
    "jp": "$dジェシィ「ふふん。\n　まあ、そうだよな、普通。$k\nジェシィ「もしも　すぐ近くにいるなら、\n　おたがい連絡くらいは　とるだろう。\n　戦友なんだから。$k\n",
-   "en": ""
+   "en": "$dJesse: Heheh. Yeah, that's what most folks'd say.$k\nJesse: If she was right nearby, her and Cliff would've at least kept in touch. They were war buddies, after all.$k\n"
   },
   {
    "id": "world00:5",
    "jp": "$dジェシィ「つまり、イングリッドは\n　どこか遠くにいると\n　思われるわけだ。$k\n$dジェシィ「とすると、\n　オレたちの旅は　どうなる？\n",
-   "en": ""
+   "en": "$dJesse: Meanin', we gotta figure Ingrid's somewhere far away.$k\n$dJesse: So what kinda journey does that make ours?\n"
   },
   {
    "id": "world00:6",
    "jp": "長い旅になる\nウチに帰りたい",
-   "en": ""
+   "en": "A long one\nI wanna go home"
   },
   {
    "id": "world00:7",
    "jp": "$dジェシィ「・・・・・・。\n　やれやれ。$k\nジェシィ「いーか、くそガキ！\n　今度そんな弱音吐きやがったら\n　張り倒すぞ、こるァ！$k\nジェシィ「・・・・・・。\n　さて。\n　もう一度、訊く。$k\n",
-   "en": ""
+   "en": "$dJesse: ... Oh, brother.$k\nJesse: Listen up, you little brat! Whine like that again and I'll knock you flat, ya hear me!?$k\nJesse: ... Okay. I'm gonna ask you one more time.$k\n"
   },
   {
    "id": "world00:8",
    "jp": "$dジェシィ「そうだな。\n　長い旅になるだろう。$k\n",
-   "en": ""
+   "en": "$dJesse: That's right. It's gonna be a long one.$k\n"
   },
   {
    "id": "world00:9",
    "jp": "$dジェシィ「長い旅に\n　必要なのは？\n",
-   "en": ""
+   "en": "$dJesse: And what do we need for a long journey?\n"
   },
   {
    "id": "world00:10",
    "jp": "乗りもの\nトイレ\n準備",
-   "en": ""
+   "en": "A ride\nA toilet\nPreparation"
   },
   {
    "id": "world00:11",
    "jp": "$dジェシィ「乗りものなら　あるだろ？\n　あのレバンナの乗ってた、\n　このジェシィ号がよ。$k\nジェシィ「もう一度訊くぞ！$k\n",
-   "en": ""
+   "en": "$dJesse: We got a ride, don't we? The one Rebanna used to drive. The Jesse, right here.$k\nJesse: I'm gonna ask you again!$k\n"
   },
   {
    "id": "world00:12",
    "jp": "$dジェシィ「・・・・・・。\n　クソがしたけりゃ\n　野グソしろ、ボケ～！$k\nジェシィ「もう一度訊くぞ！$k\n",
-   "en": ""
+   "en": "$dJesse: ... You gotta take a crap, take it in the bushes, moron!$k\nJesse: I'm gonna ask you again!$k\n"
   },
   {
    "id": "world00:13",
    "jp": "$dジェシィ「そうだ、準備だ。\n　じゅ、ん、び！\n　こいつが大切なのさ！$k\nジェシィ「良い装備に道具に弾薬！\n　それがなきゃぁ、命なんて\n　いくつあったって　足りねーぞ。$k\nジェシィ「でもって、\n　準備を整えるには\n　金がいる！$k\nジェシィ「こいつぁ\n　ハンターの基本だぜ、\n　覚えとけよ！　ぼうず！$k\nジェシィ「まずは　ヌマンバとかいう\n　指名手配モンスターを\n　片づけてだな、$k\nジェシィ「いただいた賞金で\n　長旅の　準備を\n　整えようじゃねーか！$k\n",
-   "en": ""
+   "en": "$dJesse: That's it, preparation. Prep! A! Ra! Tion! That's the thing that counts!$k\nJesse: Good gear, tools and ammo! Without 'em, you could have a hundred lives and still run out.$k\nJesse: And gettin' prepared takes money!$k\nJesse: That's Hunter 101. Don't you forget it, kid!$k\nJesse: So first off, we take care o' this wanted monster, Swamba or whatever it's called,$k\nJesse: and we use the bounty to get ourselves prepared for the long haul!$k\n"
   },
   {
    "id": "world00:14",
    "jp": "ジェシィ「行くぞ、$p！\n　汚染沼に出発だ！$k",
-   "en": ""
+   "en": "Jesse: Let's go, $p! Next stop, the Polluted Swamp!$k"
   },
   {
    "id": "world00:15",
    "jp": "ジェシィ「やれやれ、\n　あの　ごうつくババァのおかげで\n　とんだ時間を食っちまったぜ。$k\nジェシィ「まあ、そのぶん\n　おまえも少しは　ハンターらしく\n　なってきたようだが。フフフ。$k\nジェシィ「とにかく、\n　その、トロってェ町に急ごう！$k\nジェシィ「はやいとこ\n　イングリッドを見つけないとな！$k\n",
-   "en": ""
+   "en": "Jesse: Man oh man, that greedy old bat sure cost us a hell of a lotta time.$k\nJesse: Then again, you're startin' to look a little more like a Hunter for it. Heh heh heh.$k\nJesse: Anyhow, let's hurry on to this town, Toro!$k\nJesse: We gotta find Ingrid, and fast!$k\n"
   },
   {
    "id": "world00:16",
    "jp": "タニア「海岸ぞいの\n　素敵なルートがあるの！\n　教えてあげるわね！$k",
-   "en": ""
+   "en": "Tania: There's this gorgeous route that goes along the coast! C'mon, I'll show you!$k"
   },
   {
    "id": "world00:17",
    "jp": "タニア「楽しかったわ。\n　今度はあたしの部屋に\n　会いに来て。$k\nタニア「ウエストタワーの４階よ。\n　いつでもいいから\n　会いに来てね。",
-   "en": ""
+   "en": "Tania: That was fun. Next time, come see me in my room.$k\nTania: It's on the fourth floor of the West Tower. Anytime's fine, so come see me, okay?"
   },
   {
    "id": "world00:18",
    "jp": "いいとも！\n微妙",
-   "en": ""
+   "en": "You bet!\nUmmm..."
   },
   {
    "id": "world00:19",
    "jp": "$dタニア「・・・・。\n　ふふ。\n　やさしいのね。$k\nタニア「キスは\n",
-   "en": ""
+   "en": "$dTania: ... Heehee. You're sweet.$k\nTania: Your kissing\n"
   },
   {
    "id": "world00:20",
    "jp": "　あんまり\n",
-   "en": ""
+   "en": " isn't exactly\n"
   },
   {
    "id": "world00:21",
    "jp": "　上手じゃないけど。$k",
-   "en": ""
+   "en": " the best, though.$k"
   },
   {
    "id": "world00:22",
    "jp": "サージ「うわっ！\n　ヤバいよ！　今の戦闘で、\n　いかだがっ・・・・！$k",
-   "en": ""
+   "en": "Surge: Whoa! This is bad! That last battle...! The raft's...!$k"
   },
   {
    "id": "world00:23",
    "jp": "メグ「きゃあっ！\n　ダメだぁ～っ！\n　いかだが　壊れちゃう～っ！$k",
-   "en": ""
+   "en": "Meg: Eeeek! It's no uuuse! The raft's gonna break aparrrt!$k"
   },
   {
    "id": "world00:24",
    "jp": "マリオン「くっ・・・・！\n　丸太をゆわえたロープがっ・・・・！\n　いかだが壊れるっ！$k",
-   "en": ""
+   "en": "Marion: Ngh...! The ropes tying the logs...! Raft's breaking up!$k"
   },
   {
    "id": "world00:25",
    "jp": "レオーニ「のわっ！\n　いかだがっ・・・・！\n　いかだがオシャカだぁ～っ！$k",
-   "en": ""
+   "en": "Leoni: Gwah! The raft...! The raft's a gonerrr!$k"
   },
   {
    "id": "world00:26",
    "jp": "オーバーロードとの戦いで\n丸太をつないでいたロープが\nちぎれてしまったらしい。$k\nいかだはバラバラに壊れ、\n$pたちは\n海に投げ出されてしまった・・・・！$k",
-   "en": ""
+   "en": "It seems the battle with Overlord snapped the ropes that held the logs together.$k\nThe raft broke to pieces, and $p and the others were thrown into the sea...!$k"
   },
   {
    "id": "world00:27",
    "jp": "$d前方に、\nＷＡＮＴＥＤモンスター：\n　キューバ　を発見！$k\nどうやら、キューバは、\nオーバーロードと交信し、\n情報をやりとりしているようだ。\n",
-   "en": ""
+   "en": "$dWANTED monster sighted dead ahead: Cuba!$k\nIt seems that Cuba is in contact with Overlord, trading information back and forth.\n"
   },
   {
    "id": "world00:28",
    "jp": "戦う\n逃げる",
-   "en": ""
+   "en": "Fight\nRun"
   },
   {
    "id": "world00:30",
    "jp": "$nですよ。$k",
-   "en": ""
+   "en": "It's $n.$k"
   }
  ]
 }

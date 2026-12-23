@@ -4,1087 +4,1087 @@
   {
    "id": "t01deki00:1",
    "jp": "「ひょっとして　あんた、\n　ハンターのくせに\n　クルマ持ってねえのかい？$k\n「まあせいぜい、\n　長生きできるよーに\n　気をつけるこった。$k\n「ところで、もしクルマのことで\n　何かトラブったときは、\n　オレさまが　たよりになるぜ。",
-   "en": ""
+   "en": "Don't tell me you're a Hunter and ya ain't even got a ride?$k\nWell, you just watch your step, if ya wanna live to a ripe old age.$k\nAnyhow, if ya ever run into any car trouble, yours truly's the man to see."
   },
   {
    "id": "t01deki00:2",
    "jp": "「なかなかいいクルマに\n　乗ってるみてえだな、\n　ハンターさんよ。$k\n「あんたが死んだら、\n　オレにゆずってくれよな。\n　ひひひ。$k\n「ところで、もしクルマのことで\n　何かトラブったときは、\n　オレさまが　たよりになるぜ。",
-   "en": ""
+   "en": "That's a pretty sweet ride ya got there, Mr. Hunter.$k\nLeave it to me when ya die, will ya? Hee hee hee.$k\nAnyhow, if ya ever run into any car trouble, yours truly's the man to see."
   },
   {
    "id": "t01deki00:3",
    "jp": "満タンにしたい\n修理したい\nレンタルしたい\n用はない",
-   "en": ""
+   "en": "Fill-Up\nRepairs\nTank Rental\nNothing"
   },
   {
    "id": "t01deki00:4",
    "jp": "「そうかい。\n　まあ、道中安全を祈ってるよ。\n　またな！$k",
-   "en": ""
+   "en": "That so? Well, here's hopin' ya have a safe trip. See ya!$k"
   },
   {
    "id": "t01deki00:5",
    "jp": "「ようっし！\n　んじゃそこで\n　ちょっと待ってな！$k",
-   "en": ""
+   "en": "All righty! Just wait right there a minute!$k"
   },
   {
    "id": "t01deki00:6",
    "jp": "「なんだ？\n　まだ何か　オレを\n　たよってくれるのかい？",
-   "en": ""
+   "en": "What's this? Ya got somethin' else for yours truly to take care of?"
   },
   {
    "id": "t01deki00:7",
    "jp": "「溺死街へ、ようこそ！\n　ひひひ。$k\n「縁起の悪そうな名前ってのは、\n　魔よけ　みたいなもんでさ。\n　かえって幸運を呼ぶらしいぜ。$k",
-   "en": ""
+   "en": "Welcome to Drowntown! Hee hee hee.$k\nAn unlucky-soundin' name's kinda like a charm against evil, see. They say it brings ya good luck instead.$k"
   },
   {
    "id": "t01deki00:8",
    "jp": "「ザザの店なら、\n　そこのガラス張りの\n　ビルの中よ。$k",
-   "en": ""
+   "en": "If you want Zaza's place, it's in that building there, the one that's all glass.$k"
   },
   {
    "id": "t01deki00:9",
    "jp": "「町が　水の中に沈んでるってことは\n　昔は今よりずっと\n　水位が低かったってことよね？",
-   "en": ""
+   "en": "If the town's sunk under the water, then the water must've been way lower in the old days than it is now, right?"
   },
   {
    "id": "t01deki00:10",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki00:11",
    "jp": "「だとすると・・・・、\n　なんで　こんなに水位が\n　上がっちゃったのかしらね。$k",
-   "en": ""
+   "en": "In that case... I wonder what made the water rise so high.$k"
   },
   {
    "id": "t01deki00:12",
    "jp": "「え？\n　ちがうの？\n　じゃあ、地盤沈下かしら？$k",
-   "en": ""
+   "en": "Huh? That's not it? Then maybe the ground sank?$k"
   },
   {
    "id": "t01deki00:13",
    "jp": "「やっぱ危ない場所に\n　冒険しに行くときは、\n　いいパートナーが必要だよな。$k\n「ザザのばあさんに　たのんで、\n　パートナーを世話してもらうのが\n　いちばんかもしれねーな。$k",
-   "en": ""
+   "en": "When you go adventurin' someplace dangerous, you really need a good partner.$k\nYour best bet's probably to ask old lady Zaza to set you up with one.$k"
   },
   {
    "id": "t01deki00:14",
    "jp": "「海を　どんどん\n　泳いでいくと、\n　どこに　たどりつくの？",
-   "en": ""
+   "en": "If you swim and swim, way far out in the sea, where do you end up?"
   },
   {
    "id": "t01deki00:15",
    "jp": "怪物に食われる\n地獄",
-   "en": ""
+   "en": "In a monster's belly\nIn hell"
   },
   {
    "id": "t01deki00:16",
    "jp": "「ちっ・・・・、ちがうよォ！$k\n「そーじゃなくて！\n　もし怪物に食べられずに\n　泳げたらってことだよ～！$k",
-   "en": ""
+   "en": "N-Nooo! That's not what I mean!$k\nNot like that! I mean if you could swim there and not get eaten by a monster!$k"
   },
   {
    "id": "t01deki00:17",
    "jp": "「え・・・・？\n　ほっ・・・・、本当！？$k",
-   "en": ""
+   "en": "Huh...? R-Really!?$k"
   },
   {
    "id": "t01deki00:20",
    "jp": "ツナデ「ツナデで～す！\n　ハイテク海女\n　やってま～す。",
-   "en": ""
+   "en": "Tsunade: I'm Tsunaaade! And I'm a high-tech diiiver."
   },
   {
    "id": "t01deki00:21",
    "jp": "ハイテク海女？\nがんばれ",
-   "en": ""
+   "en": "High-tech diver?\nDo your best!"
   },
   {
    "id": "t01deki00:22",
    "jp": "ツナデ「このあたりは　昔の街が\n　そのまま海の中に\n　沈んでるでしょ？$k\nツナデ「大破壊の前に作られた\n　貴重な品物も　街といっしょに\n　沈んでるのです。$k\nツナデ「海に　もぐって\n　そういう昔の品物を　見つけるのが\n　ハイテク海女の仕事なので～す！$k\nツナデ「コンピュータとか\n　電化製品とか　みつけたら\n　超ハッピーですよ～♪$k",
-   "en": ""
+   "en": "Tsunade: You know how there's a whole old city sunk in the sea around here, just like it was?$k\nTsunade: And all the precious things they made before the Great Destruction sank right along with it.$k\nTsunade: Diving down and finding those old things is what a high-tech diver dooooes!$k\nTsunade: If I find a computer or some electric gadget, then I'm super-duper happyyy♪$k"
   },
   {
    "id": "t01deki00:23",
    "jp": "ツナデ「このあたりの　海はもう\n　おおぜいの　海女さんに\n　取りつくされちゃったのです。$k\nツナデ「あたしみたいに\n　人より　深くもぐれる海女だけが\n　なんとか　しのいでいけるみたい。$k\nツナデ「んじゃ、あたしはこれから\n　もうひともぐり　してきま～す♪\n　さようなら～！$k",
-   "en": ""
+   "en": "Tsunade: The sea around here's all picked clean already. There were just so many divers.$k\nTsunade: Only the ones who can go deeper than everybody else, like me, still manage to scrape by.$k\nTsunade: Okay, I'm off for one more diiive♪ Bye-byeee!$k"
   },
   {
    "id": "t01deki00:25",
    "jp": "ツナデ「お元気ですか？\n　ハイテク海女の\n　ツナデで～す！$k\nツナデ「こないだ　もぐったとき、\n　ヘンなものを見ちゃいました！",
-   "en": ""
+   "en": "Tsunade: How are you todaaay? It's Tsunade, the high-tech diiiver!$k\nTsunade: The other day when I was diving, I saw something weird!"
   },
   {
    "id": "t01deki00:26",
    "jp": "ヘンなもの？\nがんばれ",
-   "en": ""
+   "en": "Something weird?\nDo your best!"
   },
   {
    "id": "t01deki00:27",
    "jp": "ツナデ「なんかすっごく大きな\n　タコだかイカだか\n　クラゲだか・・・・$k\nツナデ「もンのすっごく\n　大きかった気がしました～！$k\nツナデ「でも　無理して深く\n　もぐってたときだったから、\n　ただの　見まちがいかも・・・・。$k",
-   "en": ""
+   "en": "Tsunade: It was this great big octopus, or squid, or jellyfish, or something...$k\nTsunade: I'm pretty sure it was reeeally, reeeally big!$k\nTsunade: But I was pushing myself to go extra deep, so maybe I was just seeing things...$k"
   },
   {
    "id": "t01deki00:29",
    "jp": "ツナデ「あ。\n　ありがとう～！\n　お世話になりました～！$k\nツナデ「ツナデは元気です！\n　いつもより深めに\n　もぐってま～す！$k",
-   "en": ""
+   "en": "Tsunade: Oh! Thank youuu! You were such a big heeelp!$k\nTsunade: Tsunade's doing great! I'm diving even deeper than usuaaal!$k"
   },
   {
    "id": "t01deki00:31",
    "jp": "「ハイテク海女が　怪物に\n　襲われたらしい。$k\n「・・・・。\n　ひょっとして、あんた\n　襲われた海女の　知り合いか？",
-   "en": ""
+   "en": "Word is a high-tech diver got attacked by a monster.$k\n... Say, you wouldn't happen to know her, would you?"
   },
   {
    "id": "t01deki00:32",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki00:33",
    "jp": "$d「宿屋のベッドで\n　寝こんでるそうだ。\n　見舞いに行ってやんなよ。$k",
-   "en": ""
+   "en": "$dI hear she's laid up in bed at the inn. Go pay her a visit, will ya?$k"
   },
   {
    "id": "t01deki00:34",
    "jp": "$d「そうか。\n　気をつけてな。$k",
-   "en": ""
+   "en": "$dI see. Well, you take care.$k"
   },
   {
    "id": "t01deki00:36",
    "jp": "「・・・・・・・・！？\n　でっ・・・・、\n　出たぁぁあああ！$k",
-   "en": ""
+   "en": "...!? I-It's... It's heeeeere!$k"
   },
   {
    "id": "t01deki00:37",
    "jp": "$d「オラの女房を　よくも！\n　怪物め！\n　ぶっ殺したる～！$k",
-   "en": ""
+   "en": "$dThis here's fer my wife, ya dirty monster! I'm gonna kill ya deeead!$k"
   },
   {
    "id": "t01deki00:38",
    "jp": "「出たのよ！　あれが！\n　お化けクラゲが！$k\n「ああ、ヤだもう！\n　こんな見張りの仕事！\n　やめたいやめたいやめたい・・・・$k",
-   "en": ""
+   "en": "It was here! That thing! That ghastly giant jellyfish!$k\nOh, I've had it with this stupid lookout job! I wanna quit, I wanna quit, I wanna quit...$k"
   },
   {
    "id": "t01deki00:39",
    "jp": "海は　何事もなかったかのように\n静かに波をよせては返している。\n怪物の気配はない・・・・。$k",
-   "en": ""
+   "en": "The waves roll quietly in and out, as if nothing had ever happened. There is no sign of the monster...$k"
   },
   {
    "id": "t01deki00:40",
    "jp": "「目の前に怪物がいたの！\n　信じられる！？\n　怖くて腰がぬけちゃった・・・・。$k",
-   "en": ""
+   "en": "There was a monster right in front of my eyes! Can you believe it!? I was so scared my legs gave out...$k"
   },
   {
    "id": "t01deki00:41",
    "jp": "「あんたたち・・・・\n　いったい何をする気なの？$k\n「知らないわよ、どーなっても！\n　しらないしらないしらない・・・・$k",
-   "en": ""
+   "en": "You people... What in the world are you going to do?$k\nDon't blame me for what happens! Don't blame me, don't blame me, don't blame me...$k"
   },
   {
    "id": "t01deki00:42",
    "jp": "ツナデ「じゃ、ツナデ、\n　行きま～す！",
-   "en": ""
+   "en": "Tsunade: Okay, Tsunade's going iiin!"
   },
   {
    "id": "t01deki00:43",
    "jp": "待って！\nがんばれ",
-   "en": ""
+   "en": "Wait!\nDo your best!"
   },
   {
    "id": "t01deki00:44",
    "jp": "ツナデ「え？\n　あ。そっか。\n　戦いの準備をするんですね！$k\nツナデ「じゃ、ツナデ、\n　待ってま～す！$k",
-   "en": ""
+   "en": "Tsunade: Huh? Oh. Riiight. You need to get ready to fight!$k\nTsunade: Okay, Tsunade'll be waiting right heeere!$k"
   },
   {
    "id": "t01deki00:45",
    "jp": "ツナデ「はいっ！\n　ツナデ、発進～っ！$k",
-   "en": ""
+   "en": "Tsunade: Okaaay! Tsunade, blast ooooff!$k"
   },
   {
    "id": "t01deki00:46",
    "jp": "ツナデ「ぷは～っ！\n　はっ、はっ・・・・。$k\nツナデ「ダメでした～。\n　クラゲもカタチも\n　なかったで～す。$k",
-   "en": ""
+   "en": "Tsunade: Bwaaah! Haah, haah...$k\nTsunade: No luuuck. I found neither hide nor tentacle of iiit.$k"
   },
   {
    "id": "t01deki00:47",
    "jp": "$dツナデ「あ。でも。\n　こんなもの、見つけました！$k\nツナデ「力をかしてもらうお礼に、\n　$hさんに\n　プレゼントしちゃので～す！$k",
-   "en": ""
+   "en": "$dTsunade: Oh. But look! I found this!$k\nTsunade: You're helping me out, $h-san, so I'm giving it to you as a preseeent!$k"
   },
   {
    "id": "t01deki00:48",
    "jp": "$d$hは、\n$iを手に入れた！$k",
-   "en": ""
+   "en": "$d$h got the $i!$k"
   },
   {
    "id": "t01deki00:49",
    "jp": "$dツナデ「もう一度、\n　もぐってみていいですか～？",
-   "en": ""
+   "en": "$dTsunade: Is it okay if I try one more diiive?"
   },
   {
    "id": "t01deki00:50",
    "jp": "あとで\nがんばれ",
-   "en": ""
+   "en": "Later\nDo your best!"
   },
   {
    "id": "t01deki00:51",
    "jp": "ツナデ「じゃ、ツナデ、\n　ここで待ってま～す！$k",
-   "en": ""
+   "en": "Tsunade: Okay, Tsunade'll be waiting right heeere!$k"
   },
   {
    "id": "t01deki00:52",
    "jp": "ツナデ「うごぐぶほっ・・・・！\n　ぶは～っ！$k\nツナデ「足に・・・・！\n　足が・・・・！$k\nツナデ「ゥごぼほわがっ！\n　つばり　ツだデの足に\n　怪物の　触手ぐわぼほわがふっ！",
-   "en": ""
+   "en": "Tsunade: Glugug-bwuh...! Bwaaah!$k\nTsunade: My foot...! My foot...!$k\nTsunade: Bwogobluh! I bead, the bodster's got Tsudade's foot id its tedtacle-glub-bwobblub!"
   },
   {
    "id": "t01deki00:54",
    "jp": "助ける\nようすをみる",
-   "en": ""
+   "en": "Help her\nWait and see"
   },
   {
    "id": "t01deki00:55",
    "jp": "$hは、ツナデの手をにぎり、\n彼女の体を　引っ張り上げた。$k\n彼女の足首に、不気味な\n触手の先っちょが\nからみついている！",
-   "en": ""
+   "en": "$h grabbed Tsunade's hand and pulled her up out of the water.$k\nThe tip of an eerie tentacle was coiled around her ankle!"
   },
   {
    "id": "t01deki00:56",
    "jp": "ぶったたく\nひきはがす",
-   "en": ""
+   "en": "Whack it\nPeel it off"
   },
   {
    "id": "t01deki00:57",
    "jp": "ダメだ！\nひきはがせそうにない！",
-   "en": ""
+   "en": "No good! It won't peel off!"
   },
   {
    "id": "t01deki00:58",
    "jp": "触手は驚いたように\nツナデの足から離れて、\n水中へひっこんでいく。$k\n・・・・と！$k\n水面が突然、ふくれあがり、\n巨大なクラゲの怪物が\n水面に姿を現した！$k",
-   "en": ""
+   "en": "The tentacle lets go of Tsunade's foot as if startled and slips back into the water.$k\n... And then!$k\nThe water suddenly swells up, and a gigantic jellyfish monster breaks the surface!$k"
   },
   {
    "id": "t01deki00:59",
    "jp": "$dツナデ「きゃ～♪\n　やっつけた～！\n　うれしいで～す！$k\nツナデ「$hさん、スゴ～い！\n　うわさで聞いてた以上に\n　強いで～す！$k",
-   "en": ""
+   "en": "$dTsunade: Yaaay♪ You beat iiit! I'm so happyyy!$k\nTsunade: $h-san, you're amaaazing! You're even stronger than they saaay!$k"
   },
   {
    "id": "t01deki00:60",
    "jp": "「・・・・！\n　すっ・・・・、\n　スゴいもの見ちゃった・・・・！$k",
-   "en": ""
+   "en": "...! Wh-What I just saw... was incredible...!$k"
   },
   {
    "id": "t01deki00:65",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki00:66",
    "jp": "「いらっしゃいませー\n　ここは　戦車を　貸し出す\n　レンタルタンクの　お店よ。$k\n",
-   "en": ""
+   "en": "Welcooome! This is the rental tank shop, where we lend out tanks.$k\n"
   },
   {
    "id": "t01deki00:67",
    "jp": "「どのような　ご用件ですか？\n",
-   "en": ""
+   "en": "What can I do for you?\n"
   },
   {
    "id": "t01deki00:68",
    "jp": "戦車を借りる\n戦車を返す\n戦車の性能\nレンタルの決まり\n使用上の注意\n用はない",
-   "en": ""
+   "en": "Rent a Tank\nReturn a Tank\nTank Specs\nRental Rules\nPrecautions\nNothing"
   },
   {
    "id": "t01deki00:69",
    "jp": "$d「あら、そう。\n　では　ご用のときは\n　いつでも　きてくださいね。$k",
-   "en": ""
+   "en": "$dOh, I see. Then come back anytime you need us.$k"
   },
   {
    "id": "t01deki00:70",
    "jp": "「あら　あなた\n　レンタルタンクの契約を　してないわね。$k\n「契約をしてないと\n　レンタルタンクは　貸せないのよ。$k\n「ちなみに　入会金、会費は\n　無料ですよ。\n　契約しますか？\n",
-   "en": ""
+   "en": "Oh, you don't have a rental tank contract with us.$k\nWithout a contract, we can't lend you a rental tank.$k\nBy the way, there's no sign-up fee and no membership fee. Would you like a contract?\n"
   },
   {
    "id": "t01deki00:71",
    "jp": "$d「契約するのね。\n　それじゃ　まず　これを\n　読んでね。$k\n",
-   "en": ""
+   "en": "$dYou'd like a contract! Then read this first, please.$k\n"
   },
   {
    "id": "t01deki00:72",
    "jp": "$d「はい、ご苦労様。\n　では、契約手続きをしますね。$k\n「ポン　ポン　ポン！\n　はい　ＯＫよ。$k\n「では　さっそくだけど\n　どんな　ご用ですか？\n",
-   "en": ""
+   "en": "$dThanks for your patience. Now I'll take care of your contract.$k\nStamp, stamp, stamp! There, you're all set.$k\nSo, what can I do for you today?\n"
   },
   {
    "id": "t01deki00:73",
    "jp": "$d「あら、そう。\n　契約しないと　レンタルタンクは\n　貸せないの。残念だわ。$k\n「その気になったら\n　また　きてね。$k",
-   "en": ""
+   "en": "$dOh, I see. We can't lend you a rental tank without a contract. That's too bad.$k\nIf you change your mind, come and see us again.$k"
   },
   {
    "id": "t01deki00:74",
    "jp": "$d「あら、お気に召しませんか？$k\n",
-   "en": ""
+   "en": "$dOh, isn't it to your liking?$k\n"
   },
   {
    "id": "t01deki00:75",
    "jp": "$d「申し訳ございません。$k\n「$Rは\n",
-   "en": ""
+   "en": "$dI'm terribly sorry.$k\n$R is\n"
   },
   {
    "id": "t01deki00:76",
    "jp": "　レンタル中",
-   "en": ""
+   "en": " rented out"
   },
   {
    "id": "t01deki00:77",
    "jp": "　修理中",
-   "en": ""
+   "en": " under repair"
   },
   {
    "id": "t01deki00:78",
    "jp": "　整備中",
-   "en": ""
+   "en": " being serviced"
   },
   {
    "id": "t01deki00:79",
    "jp": "でして\n　現在、お貸しできません。$k\n「他の戦車は\n　いかがでしょうか？$k\n",
-   "en": ""
+   "en": ", so we can't lend it to you right now.$k\nHow about another tank?$k\n"
   },
   {
    "id": "t01deki00:80",
    "jp": "$d「おや？お客様は\n　すでに　レンタルタンクを\n　レンタル中ですよ。$k\n「現在、レンタル中の戦車を\n　返却して　$Rを\n　お借りになりますか？\n",
-   "en": ""
+   "en": "$dOh? But sir, you already have one of our rental tanks.$k\nWould you like to return the one you have now and rent $R?\n"
   },
   {
    "id": "t01deki00:81",
    "jp": "$d「では　現在、レンタル中の\n　$Rを\n　回収いたします。$k\n",
-   "en": ""
+   "en": "$dThen we'll collect the tank you're renting now, $R.$k\n"
   },
   {
    "id": "t01deki00:82",
    "jp": "「積んでいた荷物は　今度\n　同じ戦車を　お借りいただくまで\n　そのまま　お預かりします。$k\n",
-   "en": ""
+   "en": "We'll hold on to the cargo you had on board until the next time you rent the same tank.$k\n"
   },
   {
    "id": "t01deki00:83",
    "jp": "$d「$Rですね。\n　かしこまりました。$k\n",
-   "en": ""
+   "en": "$d$R, then. Certainly.$k\n"
   },
   {
    "id": "t01deki00:84",
    "jp": "「今から　$Rを\n　お出ししますから　少し\n　お待ちください。$k\n",
-   "en": ""
+   "en": "I'll have $R brought out now, so please wait a moment.$k\n"
   },
   {
    "id": "t01deki00:85",
    "jp": "「はい、お待たせしました。\n　もう　自由に　乗り回して\n　大丈夫ですよ。$k\n",
-   "en": ""
+   "en": "Thank you for waiting. It's all yours now, so drive it anywhere you like.$k\n"
   },
   {
    "id": "t01deki00:86",
    "jp": "$d「それでは　ステキな戦車で\n　ステキな旅を　おつづけください。$k",
-   "en": ""
+   "en": "$dThen enjoy the rest of your fabulous trip in your fabulous tank!$k"
   },
   {
    "id": "t01deki00:87",
    "jp": "$d「戦車のご返却ですね。\n　かしこまりました。$k\n",
-   "en": ""
+   "en": "$dYou're returning a tank? Certainly.$k\n"
   },
   {
    "id": "t01deki00:88",
    "jp": "「え？！\n　お客様に　レンタルタンクは\n　お貸ししていないようです。$k\n",
-   "en": ""
+   "en": "Huh!? It doesn't look like we've lent you a rental tank.$k\n"
   },
   {
    "id": "t01deki00:89",
    "jp": "$d「あら？！\n　もう　ご返却ですか。$k\n「それでは　こちらで　かってに\n　回収いたします。$k\n",
-   "en": ""
+   "en": "$dOh!? Returning it already?$k\nThen we'll go ahead and collect it ourselves.$k\n"
   },
   {
    "id": "t01deki00:90",
    "jp": "$d「他に　何か　ご用は\n　ございますか？\n",
-   "en": ""
+   "en": "$dCan I help you with anything else?\n"
   },
   {
    "id": "t01deki00:91",
    "jp": "$d「$Rですね。$k\n",
-   "en": ""
+   "en": "$d$R, then.$k\n"
   },
   {
    "id": "t01deki00:92",
    "jp": "$d「この戦車を　お貸ししましょうか？\n",
-   "en": ""
+   "en": "$dShall we lend you this tank?\n"
   },
   {
    "id": "t01deki00:93",
    "jp": "$d「そうですか。\n　他のは　いかがでしょう？$k",
-   "en": ""
+   "en": "$dI see. How about another one?$k"
   },
   {
    "id": "t01deki00:94",
    "jp": "$d「レンタルタンクは\n　お金が　なくても\n　借りられます。$k\n「その代わり　レンタルタンクを\n　借りている間は・・・$k\n「お客様の　稼いだ　お金の中から\n　ちょっとだけ　わけまえを\n　いただくことに　なります。$k\n「つまり　お客様が　もうかると\n　私達も　もうかると　いう\n　しくみに　なっております。$k",
-   "en": ""
+   "en": "$dYou can rent a rental tank even if you have no money.$k\nBut in return, for as long as you're renting it...$k\nWe take a little share of the money you earn.$k\nIn other words, when you make a profit, we make a profit. That's how it works.$k"
   },
   {
    "id": "t01deki00:95",
    "jp": "$d「レンタルタンクの\n　武器や　装備は\n　変更できません！$k\n「レンタルタンクのシャシーや\n　各パーツの耐久力には\n　お気をつけください。$k\n「シャシーや各パーツの\n　どこかが中破した場合・・・$k\n「レンタルタンクは\n　お客様を　降ろして\n　自動的に　回収されます。$k",
-   "en": ""
+   "en": "$dA rental tank's weapons and equipment can't be changed!$k\nPlease keep an eye on the Durability of its Chassis and parts.$k\nIf the Chassis or any of the parts gets Badly Damaged...$k\nThe rental tank will let you off and be collected automatically.$k"
   },
   {
    "id": "t01deki00:96",
    "jp": "「バルカンハンビーに　４５ミリ砲と\n　９ミリ機銃を２門装備しています。\n　大変お手軽に仕上がってます。$k",
-   "en": ""
+   "en": "This is a Vulcan Humvee fitted with a 45mm Cannon and two 9mm Machine Guns. A very handy little package.$k"
   },
   {
    "id": "t01deki00:97",
    "jp": "「大砲２門、機銃、Ｓ－Ｅを各１門\n　装備した装甲車です。\n　とてもパワフルな仕上がりです。$k",
-   "en": ""
+   "en": "This Armored Car has two cannons, one machine gun and one S-E. It packs a serious punch.$k"
   },
   {
    "id": "t01deki00:98",
    "jp": "「大砲部分にドリル兵器の装備が\n　特徴となるクルマです。$k\n「変わったクルマが好きな方に\n　オススメです。$k",
-   "en": ""
+   "en": "What sets this vehicle apart is the drill weapon mounted where the cannon would be.$k\nWe recommend it to anyone who likes an unusual ride.$k"
   },
   {
    "id": "t01deki00:99",
    "jp": "「Ｓ－Ｅを３門装備した思い切った\n　仕上がりのクルマです。\n　短期間の旅には　これで十分！$k",
-   "en": ""
+   "en": "This vehicle is a daring design, fitted with three S-Es. For a short trip, it's all you need!$k"
   },
   {
    "id": "t01deki00:100",
    "jp": "「Ｓ－Ｅだけでは　心もとない方は\n　こちらの７５ミリ砲を装備した\n　クルマをオススメします。$k",
-   "en": ""
+   "en": "If S-Es alone make you nervous, we recommend this vehicle, fitted with a 75mm Cannon.$k"
   },
   {
    "id": "t01deki00:101",
    "jp": "「とてもバランスよく装備された\n　装甲車です。\n　今なら換気装置も付いています。$k",
-   "en": ""
+   "en": "This Armored Car has very well-balanced equipment. And right now, it even comes with a Ventilator.$k"
   },
   {
    "id": "t01deki00:102",
    "jp": "「Ｓ－Ｅを２門装備した少し重厚な\n　仕上がりの装甲車です。\n　今なら換気装置も付いています。$k",
-   "en": ""
+   "en": "This Armored Car is a slightly heftier design, fitted with two S-Es. And right now, it even comes with a Ventilator.$k"
   },
   {
    "id": "t01deki00:103",
    "jp": "「ハイグレードなクルマを\n　お求めの方は　これがオススメです。$k\n「１２０ミリスパルクに　強力なＳ－Ｅを\n　２門装備しております。$k",
-   "en": ""
+   "en": "If you're looking for a high-grade vehicle, this is the one we recommend.$k\nIt's fitted with a 120mm Spark and two powerful S-Es.$k"
   },
   {
    "id": "t01deki00:104",
    "jp": "「対空仕様にデザインされた\n　クルマです。\n　飛行型モンスターにはうってつけです。$k",
-   "en": ""
+   "en": "This vehicle is designed for anti-air combat. It's just the thing for flying monsters.$k"
   },
   {
    "id": "t01deki00:105",
    "jp": "「とてもスマートな装備の戦車です。\n　換気装置、クーラー、ヒーターが\n　快適な旅を約束してくれます。$k",
-   "en": ""
+   "en": "This tank has very smart equipment. Its Ventilator, Cooler and Heater promise you a comfortable trip.$k"
   },
   {
    "id": "t01deki00:106",
    "jp": "「当社が最強を自負する戦車です。$k\n「強力な兵器だでなく、オートエアコンと\n　迷彩シールドも搭載した\n　至れり尽せりの仕上がりです。$k",
-   "en": ""
+   "en": "This is the tank we proudly call our strongest.$k\nBesides its powerful weapons, it comes with an Auto Air Con and a Camo Shield. It has absolutely everything.$k"
   },
   {
    "id": "t01deki00:110",
    "jp": "「満タンサービスへ\n　ようこそ。$k\n「補給ですか？\n",
-   "en": ""
+   "en": "Welcome to the Fill-Up Service.$k\nAre you here for a refill?\n"
   },
   {
    "id": "t01deki00:111",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki00:112",
    "jp": "「はい　かしこまりました。$k\n",
-   "en": ""
+   "en": "Certainly.$k\n"
   },
   {
    "id": "t01deki00:113",
    "jp": "$d「耐久力がへったり\n　弾がなくなったら\n　うちへ　きてください。$k",
-   "en": ""
+   "en": "$dIf your Durability drops or you run out of ammo, please come and see us.$k"
   },
   {
    "id": "t01deki00:114",
    "jp": "$d「あれ？！おクルマは\n　どこでしょう？$k\n「おクルマに　乗ってきてください。\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dHuh!? Where might your vehicle be?$k\nPlease come back in your vehicle. We'll be waiting.$k"
   },
   {
    "id": "t01deki00:115",
    "jp": "$d「おや？！　お客様。\n　その　おクルマは\n　すでに　満タンですよ。$k\n「またの　おこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dOh!? But sir, that vehicle is already full.$k\nWe look forward to your next visit.$k"
   },
   {
    "id": "t01deki00:116",
    "jp": "$d「ん！？\n　壊れているパーツが　ありますね。$k\n「それらは　修理しないと\n　満タンにできませんよ。$k\n「なので、壊れていないものだけ\n　満タンにしますが\n　よろしいですか？",
-   "en": ""
+   "en": "$dHm!? Some of your parts are broken.$k\nWe can't fill those up until they've been repaired.$k\nSo we'll fill up only what isn't broken. Is that all right?"
   },
   {
    "id": "t01deki00:117",
    "jp": "$d「では　破損箇所を\n　修理しますか？",
-   "en": ""
+   "en": "$dThen would you like the damage repaired?"
   },
   {
    "id": "t01deki00:118",
    "jp": "$d「そうですか。\n　では　また　おこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dI see. We look forward to your next visit.$k"
   },
   {
    "id": "t01deki00:119",
    "jp": "$d「どれを　補給しましょう？\n",
-   "en": ""
+   "en": "$dWhich part shall we refill?\n"
   },
   {
    "id": "t01deki00:120",
    "jp": "$d「おや？\n　おやめに　なるんですね。$k\n「では　またのおこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dOh? Changed your mind?$k\nThen we look forward to your next visit.$k"
   },
   {
    "id": "t01deki00:121",
    "jp": "$d「$iですね。\n　なにを　補給しましょう？\n",
-   "en": ""
+   "en": "$dThe $i, then.\nWhat shall we refill?\n"
   },
   {
    "id": "t01deki00:122",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": ""
+   "en": "Both\nAmmo\nDurability\nNever Mind"
   },
   {
    "id": "t01deki00:123",
    "jp": "$d「おや？\n　おやめになるんですね。$k\n「では　ほかを補給しますか？\n",
-   "en": ""
+   "en": "$dOh? Changed your mind?$k\nThen shall we refill another part?\n"
   },
   {
    "id": "t01deki00:124",
    "jp": "$d「$iの\n　弾薬と　耐久力の\n　両方を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "$dBoth Ammo and Durability for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t01deki00:125",
    "jp": "　しめて　$nＧに　なりますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " a total of $n G.\nIs that all right?\n"
   },
   {
    "id": "t01deki00:126",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\n"
   },
   {
    "id": "t01deki00:127",
    "jp": "「弾薬と耐久力を\n　選んで　補給しますか？\n",
-   "en": ""
+   "en": "Would you like to choose between Ammo and Durability instead?\n"
   },
   {
    "id": "t01deki00:128",
    "jp": "$d「では　なにを　補給しましょう？\n",
-   "en": ""
+   "en": "$dThen what shall we refill?\n"
   },
   {
    "id": "t01deki00:129",
    "jp": "「$i　満タン！\n",
-   "en": ""
+   "en": "$i: full!\n"
   },
   {
    "id": "t01deki00:130",
    "jp": "「チェック　完了！$k\n「はい！\n　お待たせ　しました！$k\n",
-   "en": ""
+   "en": "Check complete!$k\nThere! Thank you for waiting!$k\n"
   },
   {
    "id": "t01deki00:131",
    "jp": "「次は　どこを　補給しましょう？\n",
-   "en": ""
+   "en": "Which part shall we refill next?\n"
   },
   {
    "id": "t01deki00:132",
    "jp": "「もう　補給できる\n　場所はないですね。$k\n「ご利用\n　ありがとう　ございましたー！$k",
-   "en": ""
+   "en": "There's nothing left to refill.$k\nThank you for your business!$k"
   },
   {
    "id": "t01deki00:133",
    "jp": "「$iの\n　弾薬を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "Ammo for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t01deki00:134",
    "jp": "「$i　弾薬満タン！\n",
-   "en": ""
+   "en": "$i: Ammo full!\n"
   },
   {
    "id": "t01deki00:135",
    "jp": "「バラ売りなら\n　１発　$nＧですが\n　補給しますか？\n",
-   "en": ""
+   "en": "If you'd rather buy it loose, it's $n G per round. Would you like some?\n"
   },
   {
    "id": "t01deki00:136",
    "jp": "$d「では　何発　補給しますか？\n",
-   "en": ""
+   "en": "$dThen how many rounds shall we load?\n"
   },
   {
    "id": "t01deki00:137",
    "jp": "$d「$iの　弾薬を\n",
-   "en": ""
+   "en": "$dAmmo for the $i:\n"
   },
   {
    "id": "t01deki00:138",
    "jp": "　$n発　補給ですね。\n　かしこまりました。$k\n「そうしますと　しめて\n",
-   "en": ""
+   "en": " $n-round refill. Certainly.$k\nThat comes to\n"
   },
   {
    "id": "t01deki00:139",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t01deki00:140",
    "jp": "　$n発　補給！\n",
-   "en": ""
+   "en": " -- $n-round refill!\n"
   },
   {
    "id": "t01deki00:141",
    "jp": "$d「$iの\n　耐久力を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "$dDurability for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t01deki00:142",
    "jp": "「$i　耐久力満タン！\n",
-   "en": ""
+   "en": "$i: Durability full!\n"
   },
   {
    "id": "t01deki00:143",
    "jp": "$d「こちらを　すべて　満タンですね。\n",
-   "en": ""
+   "en": "$dA full refill for everything here, then:\n"
   },
   {
    "id": "t01deki00:144",
    "jp": "$d「そうですか。$k\n",
-   "en": ""
+   "en": "$dI see.$k\n"
   },
   {
    "id": "t01deki00:145",
    "jp": "$d「では　どこかを　えらんで\n　補給しますか？\n",
-   "en": ""
+   "en": "$dThen would you like to choose a part to refill?\n"
   },
   {
    "id": "t01deki00:146",
    "jp": "「全補給　完了！$k\n「はい！\n　お待たせ　しました！$k\n「ご利用\n　ありがとう　ございましたー！$k",
-   "en": ""
+   "en": "Full refill complete!$k\nThere! Thank you for waiting!$k\nThank you for your business!$k"
   },
   {
    "id": "t01deki00:147",
    "jp": "「では　ほかを補給しますか？\n",
-   "en": ""
+   "en": "Then shall we refill another part?\n"
   },
   {
    "id": "t01deki00:148",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": ""
+   "en": "Fill Up\nRepair\nNever Mind"
   },
   {
    "id": "t01deki00:149",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki00:150",
    "jp": "「ここは　クルマの\n　修理屋だ。$k\n「どこか　イカれたのか？",
-   "en": ""
+   "en": "This here's a car repair shop.$k\nSomethin' busted on ya?"
   },
   {
    "id": "t01deki00:151",
    "jp": "$d「直したい　クルマが　あったら\n　いつでも　声を　かけてくれ！\n　格安で　直して　やるからよ！$k",
-   "en": ""
+   "en": "$dYou ever got a ride needs fixin', just holler! I'll patch it up for ya dirt cheap!$k"
   },
   {
    "id": "t01deki00:152",
    "jp": "$d「どれ　みせてみな。$k\n",
-   "en": ""
+   "en": "$dAll right, lemme have a look.$k\n"
   },
   {
    "id": "t01deki00:153",
    "jp": "「どうした？！\n　クルマは？$k\n「修理したいクルマがあったら\n　乗ってくるか　牽引してくるか\n　してくるんだな。",
-   "en": ""
+   "en": "What gives!? Where's your car?$k\nYou got a ride needs fixin', ya gotta drive it here or tow it here."
   },
   {
    "id": "t01deki00:154",
    "jp": "わかった\n牽引？",
-   "en": ""
+   "en": "Got it\nTow it?"
   },
   {
    "id": "t01deki00:155",
    "jp": "$d「じゃあ　まってるぜ！$k",
-   "en": ""
+   "en": "$dRight, I'll be waitin'!$k"
   },
   {
    "id": "t01deki00:156",
    "jp": "$d「おめぇ　ハンターなのに\n　そんなことも　知らねぇのか！$k\n「牽引ってのはな。\n　クルマに乗って　他のクルマを\n　引っ張ることだ。$k\n「そうすれば、動かないクルマも\n　修理屋まで　もっていけるのさ。$k\n「自分のクルマが１台しかないときは\n　レンタルタンク屋で　クルマを\n　借りるといいぜ！$k",
-   "en": ""
+   "en": "$dYou're a Hunter, and ya don't even know that!?$k\nTowin' is when ya get in one ride and haul another one behind ya.$k\nThat way, ya can get even a dead ride over to the repair shop.$k\nIf ya only got one ride to your name, go borrow one from a rental tank shop!$k"
   },
   {
    "id": "t01deki00:157",
    "jp": "$d「大丈夫ですね。\n　どこも　こわれてはいませんよ。\n　それではまたお越しください。$k",
-   "en": ""
+   "en": "$dYou're all right. Nothing's broken.\nPlease come again.$k"
   },
   {
    "id": "t01deki00:158",
    "jp": "$d「えーーっ！\n　このクルマには\n　エンジンがありませんよ！$k\n",
-   "en": ""
+   "en": "$dWhaaat!? This vehicle doesn't have an Engine!$k\n"
   },
   {
    "id": "t01deki00:159",
    "jp": "$d「えーーっ！\n　このクルマには\n　Ｃ－ユニットがありませんよ！$k\n",
-   "en": ""
+   "en": "$dWhaaat!? This vehicle doesn't have a C-Unit!$k\n"
   },
   {
    "id": "t01deki00:160",
    "jp": "「さては、捨てちゃいましたね。$k\n「クルマは\n　エンジンと　Ｃ－ユニットがないと\n　壊れてなくても　走れませんよ！$k\n",
-   "en": ""
+   "en": "Aha. You threw it away, didn't you?$k\nWithout an Engine and a C-Unit, a vehicle won't run even if nothing's broken!$k\n"
   },
   {
    "id": "t01deki00:161",
    "jp": "「今のままじゃ\n　修理しても　はしれませんが\n　それでもよろしいですか？\n",
-   "en": ""
+   "en": "As it is now, it won't run even if we repair it. Shall we go ahead anyway?\n"
   },
   {
    "id": "t01deki00:162",
    "jp": "「どこかのクルマ用品店で\n　エンジンと　Ｃ－ユニットを\n　そろえるとよいですよ。$k",
-   "en": ""
+   "en": "You'll want to pick up an Engine and a C-Unit at a vehicle shop somewhere.$k"
   },
   {
    "id": "t01deki00:163",
    "jp": "小破",
-   "en": ""
+   "en": "Damaged"
   },
   {
    "id": "t01deki00:164",
    "jp": "中破",
-   "en": ""
+   "en": "Badly Damaged"
   },
   {
    "id": "t01deki00:165",
    "jp": "大破",
-   "en": ""
+   "en": "Wrecked"
   },
   {
    "id": "t01deki00:166",
    "jp": "鉄くず同然",
-   "en": ""
+   "en": "Scrap"
   },
   {
    "id": "t01deki00:167",
    "jp": "$d「$iが\n　$S！$k\n",
-   "en": ""
+   "en": "$dThe $i is $S!$k\n"
   },
   {
    "id": "t01deki00:168",
    "jp": "「これを　修理しますと\n　$nＧ　かかりますが\n　よろしいですか？\n",
-   "en": ""
+   "en": "Repairing this will cost $n G.\nIs that all right?\n"
   },
   {
    "id": "t01deki00:169",
    "jp": "$d「かしこまりました。\n",
-   "en": ""
+   "en": "$dCertainly.\n"
   },
   {
    "id": "t01deki00:170",
    "jp": "「はい！　修理いたしました！$k\n「パーツは破損するまえに\n　補給するのが基本ですよ。$k\n「補給のさいには\n　また　うちに　来て下さいませ。$k",
-   "en": ""
+   "en": "There! All repaired!$k\nThe golden rule is to refill your parts before they break.$k\nAnd when you need that refill, please come and see us again.$k"
   },
   {
    "id": "t01deki00:171",
    "jp": "$d「え？！\n　修理しないのですか！$k\n「あんまり　むちゃしますと\n　とりかえしの\n　つかない事に　なりますよ。$k\n「修理も補給も大切ですよー。$k　",
-   "en": ""
+   "en": "$dWhat!? You're not going to repair it!?$k\nIf you push it too hard, there'll be no undoing the damage.$k\nRepairs and refills both matter, you know!$k "
   },
   {
    "id": "t01deki00:172",
    "jp": "$d「なんと！\n　お金がたりませんね！\n　ざんねんです。$k",
-   "en": ""
+   "en": "$dOh, my! You don't have enough money! What a shame.$k"
   },
   {
    "id": "t01deki00:173",
    "jp": "$d「うわぁ～！\n　これは　ひどいですねー！$k",
-   "en": ""
+   "en": "$dWhoooa! This is in terrible shape!$k"
   },
   {
    "id": "t01deki00:174",
    "jp": "$d「どこを直しましょう？",
-   "en": ""
+   "en": "$dWhich part shall we fix?"
   },
   {
    "id": "t01deki00:175",
    "jp": "$d「これを　全部　直しますと\n　$nＧ　かかりますが\n　よろしいですか？",
-   "en": ""
+   "en": "$dFixing all of this will cost $n G.\nIs that all right?"
   },
   {
    "id": "t01deki00:176",
    "jp": "$d「はい、かしこまりました！\n　すぐ　修理いたしますので\n　少々お待ちくださいませ。\n",
-   "en": ""
+   "en": "$dYes, certainly! We'll repair it right away, so please wait just a moment.\n"
   },
   {
    "id": "t01deki00:177",
    "jp": "「はい！ 直りました。$k\n「あと　これは　サービスです。$k\n$hは\n$iを　もらった。$k\n",
-   "en": ""
+   "en": "There! All fixed.$k\nOh, and this is on the house.$k\n$h received the $i.$k\n"
   },
   {
    "id": "t01deki00:178",
    "jp": "$d「クルマは　こまめに\n　補給するのことが\n　大事ですよ。$k\n「ま　これからも\n　当店をよろしくお願い致します！$k",
-   "en": ""
+   "en": "$dIt's important to refill your vehicle regularly.$k\nWell, we hope you'll keep on coming to us!$k"
   },
   {
    "id": "t01deki00:179",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n「どこか　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\nWould you like to choose one part to fix?"
   },
   {
    "id": "t01deki00:180",
    "jp": "$d「$iを直すんですね。\n",
-   "en": ""
+   "en": "$dYou want the $i fixed, then.\n"
   },
   {
    "id": "t01deki00:181",
    "jp": "　$nＧ　かかりますが　よろしいですか？\n",
-   "en": ""
+   "en": " That will cost $n G. Is that all right?\n"
   },
   {
    "id": "t01deki00:182",
    "jp": "「はい！ 直りました。$k\n",
-   "en": ""
+   "en": "There! All fixed.$k\n"
   },
   {
    "id": "t01deki00:183",
    "jp": "$d「ほかにも　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dWould you like to choose another part to fix?"
   },
   {
    "id": "t01deki00:184",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n「ほかを　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\nWould you like to choose a different part to fix?"
   },
   {
    "id": "t01deki00:190",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki00:191",
    "jp": "「ここは　クルマの\n　修理屋だ。$k\n「どこか　イカれたのか？",
-   "en": ""
+   "en": "This here's a car repair shop.$k\nSomethin' busted on ya?"
   },
   {
    "id": "t01deki00:192",
    "jp": "$d「直したい　クルマが　あったら\n　いつでも　声を　かけてくれ！\n　格安で　直して　やるからよ！$k",
-   "en": ""
+   "en": "$dYou ever got a ride needs fixin', just holler! I'll patch it up for ya dirt cheap!$k"
   },
   {
    "id": "t01deki00:193",
    "jp": "$d「どれ　みせてみな。$k\n",
-   "en": ""
+   "en": "$dAll right, lemme have a look.$k\n"
   },
   {
    "id": "t01deki00:194",
    "jp": "「どうした？！\n　クルマは？$k\n「修理したいクルマがあったら\n　乗ってくるか　牽引してくるか\n　してくるんだな。",
-   "en": ""
+   "en": "What gives!? Where's your car?$k\nYou got a ride needs fixin', ya gotta drive it here or tow it here."
   },
   {
    "id": "t01deki00:195",
    "jp": "わかった\n牽引？",
-   "en": ""
+   "en": "Got it\nTow it?"
   },
   {
    "id": "t01deki00:196",
    "jp": "$d「じゃあ　まってるぜ！$k",
-   "en": ""
+   "en": "$dRight, I'll be waitin'!$k"
   },
   {
    "id": "t01deki00:197",
    "jp": "$d「おめぇ　ハンターなのに\n　そんなことも　知らねぇのか！$k\n「牽引ってのはな。\n　クルマに乗って　他のクルマを\n　引っ張ることだ。$k\n「そうすれば、動かないクルマも\n　修理屋まで　もっていけるのさ。$k\n「自分のクルマが１台しかないときは\n　レンタルタンク屋で　クルマを\n　借りるといいぜ！$k",
-   "en": ""
+   "en": "$dYou're a Hunter, and ya don't even know that!?$k\nTowin' is when ya get in one ride and haul another one behind ya.$k\nThat way, ya can get even a dead ride over to the repair shop.$k\nIf ya only got one ride to your name, go borrow one from a rental tank shop!$k"
   },
   {
    "id": "t01deki00:198",
    "jp": "$d「うわぁ～！\n　こいつぁ～　ひでぇ～！$k\n「・・・・・・・・・。$k\n「な～んてな。\n　じょうだんだよ！$k\n「大丈夫！\n　どこも　こわれちゃいねぇ。\n　安心して　稼いできな！$k",
-   "en": ""
+   "en": "$dWhoooa! Man, this is uuugly!$k\n...$k\nNaaah. Just pullin' your leg!$k\nYou're fine! Ain't a thing broken. Go on out there and make some money!$k"
   },
   {
    "id": "t01deki00:199",
    "jp": "$d「お！おい！\n　このクルマにゃ～\n　エンジンがないじゃねぇか！$k\n",
-   "en": ""
+   "en": "$dH-hey! This car ain't got no Engine in it!$k\n"
   },
   {
    "id": "t01deki00:200",
    "jp": "$d「お！おい！\n　このクルマにゃ～\n　Ｃ－ユニットがないじゃねぇか！$k\n",
-   "en": ""
+   "en": "$dH-hey! This car ain't got no C-Unit in it!$k\n"
   },
   {
    "id": "t01deki00:201",
    "jp": "「さては、捨てちまったな！$k\n「クルマは\n　エンジンと　Ｃ－ユニットがないと\n　壊れてなくても　はしれねぇぜ！$k\n",
-   "en": ""
+   "en": "Ya went and threw it out, didn't ya!$k\nA car needs an Engine and a C-Unit. Without 'em it ain't goin' nowhere, broken or not!$k\n"
   },
   {
    "id": "t01deki00:202",
    "jp": "「今のままじゃ\n　修理しても　はしれねぇが\n　それでも修理するのか？\n",
-   "en": ""
+   "en": "The way it is now, it won't run even if I fix it. Ya still want it fixed?\n"
   },
   {
    "id": "t01deki00:203",
    "jp": "「どこかのクルマ用品店で\n　エンジンと　Ｃ－ユニットを\n　そろえるんだぞ！$k",
-   "en": ""
+   "en": "Find a car parts shop somewhere and get yourself an Engine and a C-Unit, ya hear!$k"
   },
   {
    "id": "t01deki00:204",
    "jp": "小破",
-   "en": ""
+   "en": "Damaged"
   },
   {
    "id": "t01deki00:205",
    "jp": "中破",
-   "en": ""
+   "en": "Badly Damaged"
   },
   {
    "id": "t01deki00:206",
    "jp": "大破",
-   "en": ""
+   "en": "Wrecked"
   },
   {
    "id": "t01deki00:207",
    "jp": "鉄くず同然",
-   "en": ""
+   "en": "Scrap"
   },
   {
    "id": "t01deki00:208",
    "jp": "$d「お！$iが\n　$S！$k\n",
-   "en": ""
+   "en": "$dWhoa! Your $i: $S!$k\n"
   },
   {
    "id": "t01deki00:209",
    "jp": "「これを　修理すると\n　$nＧ　かかるが\n　修理するか？\n",
-   "en": ""
+   "en": "Fixin' this'll run ya $n G. Want it done?\n"
   },
   {
    "id": "t01deki00:210",
    "jp": "$d「あらよっと！\n",
-   "en": ""
+   "en": "$dAnd... heave-ho!\n"
   },
   {
    "id": "t01deki00:211",
    "jp": "「よし！　なおったぜ！$k\n「ま　これからは\n　気をつけて　いきなよ！$k\n「自分ばかり大事にしてると\n　本当に大事なモノを\n　失う事になるぜ！$k",
-   "en": ""
+   "en": "There! Good as new!$k\nWell, you be more careful from now on!$k\nKeep lookin' out for nobody but yourself, and you'll lose what really matters!$k"
   },
   {
    "id": "t01deki00:212",
    "jp": "$d「なんだ？！\n　修理しないのか！$k\n「あんまり　むちゃすると\n　とりかえしの\n　つかない事に　なるぜ！$k\n「ま　せいぜい\n　気をつけるこった！$k",
-   "en": ""
+   "en": "$dWhat!? Ya don't want it fixed!?$k\nPush your luck too far, and one day there won't be no fixin' it!$k\nWell, you just watch yourself out there!$k"
   },
   {
    "id": "t01deki00:213",
    "jp": "$d「ん？！　カネがたりねぇな！\n　どこかで　稼いで\n　出直して　きな！$k",
-   "en": ""
+   "en": "$dHm!? Ya ain't got enough money! Go earn some someplace and come back!$k"
   },
   {
    "id": "t01deki00:214",
    "jp": "$d「うわぁ～！\n　こいつぁ～　ひでぇ～！$k",
-   "en": ""
+   "en": "$dWhoooa! Man, this is uuugly!$k"
   },
   {
    "id": "t01deki00:215",
    "jp": "$d「どこを直すんだ？",
-   "en": ""
+   "en": "$dWhat am I fixin'?"
   },
   {
    "id": "t01deki00:216",
    "jp": "$d「これを　全部　直すとなると\n　$nＧ　かかるけど\n　いいか？",
-   "en": ""
+   "en": "$dFixin' the whole lot'll run ya $n G. That okay?"
   },
   {
    "id": "t01deki00:217",
    "jp": "$d「ようし！\n　すぐ　直してやるからな！\n　ちょっと　待ってな！\n",
-   "en": ""
+   "en": "$dAll righty! I'll have it fixed in a jiffy! Hang on just a sec!\n"
   },
   {
    "id": "t01deki00:218",
    "jp": "「よし！ 直ったぜ！$k\n「え～と　これは　サービスだ！$k\n$hは\n$iを　もらった。$k\n",
-   "en": ""
+   "en": "There! All fixed!$k\nUhh, and this here's on the house!$k\n$h got the $i.$k\n"
   },
   {
    "id": "t01deki00:219",
    "jp": "$d「クルマは　こまめに\n　修理するのが\n　生き延びる　秘訣さ！$k\n「ま　これからも\n　よろしくな！$k",
-   "en": ""
+   "en": "$dGet your car fixed early and often. That's the secret to stayin' alive!$k\nWell, come see me again!$k"
   },
   {
    "id": "t01deki00:220",
    "jp": "$d「ん？！　おい！\n　カネが　たりねぇぜ！$k\n「どこか　えらんで\n　なおすか？",
-   "en": ""
+   "en": "$dHm!? Hey! Ya ain't got enough money!$k\nWanna pick out just some of it to fix?"
   },
   {
    "id": "t01deki00:221",
    "jp": "$d「$iを直すんだな。\n",
-   "en": ""
+   "en": "$dSo it's the $i ya want fixed.\n"
   },
   {
    "id": "t01deki00:222",
    "jp": "　$nＧ　かかるが　いいかい？",
-   "en": ""
+   "en": " That'll run ya $n G. Okay?"
   },
   {
    "id": "t01deki00:223",
    "jp": "「よし！ 直ったぜ！$k\n",
-   "en": ""
+   "en": "There! All fixed!$k\n"
   },
   {
    "id": "t01deki00:224",
    "jp": "$d「ほかにも　えらんで\n　なおすか？",
-   "en": ""
+   "en": "$dWanna pick somethin' else to fix?"
   },
   {
    "id": "t01deki00:225",
    "jp": "$d「ん？！　カネがたりねぇな！$k\n「ほかを　えらんで\n　なおすか？",
-   "en": ""
+   "en": "$dHm!? Ya ain't got enough money!$k\nWanna pick somethin' else to fix?"
   },
   {
    "id": "t01deki00:230",
    "jp": "「あっしは\n　しがない旅の商人でござんす。$k\n「売りものを\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Beggin' your pardon, guv'nor. I'm but a humble travelin' peddler.$k\nWould ya care to cast an eye over me wares?"
   },
   {
    "id": "t01deki00:231",
    "jp": "なる\nならない",
-   "en": ""
+   "en": "Sure\nNo thanks"
   },
   {
    "id": "t01deki00:232",
    "jp": "$d「さようでござんすか。\n　先を急ぎやすんで。\n　あっしは　これで。$k",
-   "en": ""
+   "en": "$dIs that so, guv'nor? Well, I've a long road ahead o' me, so I'll be takin' my leave.$k"
   },
   {
    "id": "t01deki00:233",
    "jp": "$d「ダンナの\n　お気に召すものが\n　ありやすかねえ・・・・。\n",
-   "en": ""
+   "en": "$dNow then, I wonder if I've got anythin' to tickle your fancy, guv'nor...\n"
   },
   {
    "id": "t01deki00:234",
    "jp": "「$iで\n　ござんすね！$k\n",
-   "en": ""
+   "en": "The $i, is it, guv'nor!$k\n"
   },
   {
    "id": "t01deki00:235",
    "jp": "「$nＧ\n　いただきますが\n　よろしゅうござんすか？",
-   "en": ""
+   "en": "That'll be $n G, beggin' your pardon. Will that suit ya?"
   },
   {
    "id": "t01deki00:236",
    "jp": "いいとも\nやめとく",
-   "en": ""
+   "en": "Sure thing\nNever mind"
   },
   {
    "id": "t01deki00:237",
    "jp": "$d「お気持ちはありがたいんですが、\n　いささか\n　お金がたりないようで。$k\n",
-   "en": ""
+   "en": "$dMuch as I appreciate the thought, guv'nor, ya seem to be a wee bit short o' money.$k\n"
   },
   {
    "id": "t01deki00:238",
    "jp": "$d「おっと、ダンナ、\n　どうやらそれ以上ものを\n　持てないようでござんすね。$k\n「持ちものをへらしてから\n　また声をかけてやって\n　おくんなさい。$k\n「んじゃ、\n　先を急ぎやすんで。\n　あっしは　これで。$k",
-   "en": ""
+   "en": "$dWhoa there, guv'nor. Looks to me like you can't carry any more'n that.$k\nLighten your load a bit, then give us another holler, if you'd be so kind.$k\nWell, I've a long road ahead o' me, so I'll be takin' my leave.$k"
   },
   {
    "id": "t01deki00:239",
    "jp": "$d「おありがとうござ～い！$k\n",
-   "en": ""
+   "en": "$dThank ya kindlyyy, guv'nor!$k\n"
   },
   {
    "id": "t01deki00:240",
    "jp": "「ほかの品物も\n　ごらんになりやすかい？",
-   "en": ""
+   "en": "Care to see me other wares, guv'nor?"
   }
  ]
 }

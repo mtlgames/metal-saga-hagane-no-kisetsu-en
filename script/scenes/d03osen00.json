@@ -4,147 +4,147 @@
   {
    "id": "d03osen00:1",
    "jp": "「ヌマヌマヌマ…。",
-   "en": ""
+   "en": "Swam, swam, swam..."
   },
   {
    "id": "d03osen00:2",
    "jp": "ヌマ？\nどうした？",
-   "en": ""
+   "en": "You swam?\nWhat's wrong?"
   },
   {
    "id": "d03osen00:3",
    "jp": "$d「ヌマには\n　ヌマ、ヌマンバがいるー！$k",
-   "en": ""
+   "en": "$dIn the swamp! There's a Swam... a Swam... a Swamba in the swaaamp!$k"
   },
   {
    "id": "d03osen00:4",
    "jp": "$d「はっ！$k\n「あ、あんたハンターだな。\n　た、助けてくれー。$k\n「き、客人が、ワ、ワニに\n　襲われたんだ！$k\n「あーー、今にも\n　喰われそうだー！$k",
-   "en": ""
+   "en": "$dHuh!?$k\nY-you're a Hunter, right? H-heeelp!$k\nM-my passenger got attacked by a c-c-crocodile!$k\nAaaah, it's gonna eat him any second nooow!$k"
   },
   {
    "id": "d03osen00:5",
    "jp": "「クルマでは　沼地を\n　進むことができそうにないから\n　歩いて進むしかないよ。$k",
-   "en": ""
+   "en": "Doesn't look like a car can get through the swamp, so you'll just have to go on foot.$k"
   },
   {
    "id": "d03osen00:6",
    "jp": "くまかかか$k",
-   "en": ""
+   "en": "Grakakaka$k"
   },
   {
    "id": "d03osen00:7",
    "jp": "ジェシィ「何、グズグズしている。\n　はやく、ヌマンバを\n　誘き寄せてこい！$k",
-   "en": ""
+   "en": "Jesse: What're ya dawdlin' for? Get out there and lure that Swamba over here!$k"
   },
   {
    "id": "d03osen00:8",
    "jp": "ジェシィ「ふぅ。$k\n",
-   "en": ""
+   "en": "Jesse: Phew.$k\n"
   },
   {
    "id": "d03osen00:9",
    "jp": "ジェシイ「おいおいおい。\n　クルマはどうした？！$k\nジェシィ「せっかくのオヤジのクルマだ。\n　こういうときこそ、\n　乗ってこねぇとな！$k",
-   "en": ""
+   "en": "Jesse: Hey, hey, hey. Where's your car!?$k\nJesse: Your old man left ya that nice set of wheels. If there was ever a time to drive it, this is it!$k"
   },
   {
    "id": "d03osen00:10",
    "jp": "ミンチ「ひぃいぃぃーー！\n　く、喰われるぅ！$k$d",
-   "en": ""
+   "en": "Minchi: Eeeeeeek! I-I'm going to be eaten aliiive!$k$d"
   },
   {
    "id": "d03osen00:11",
    "jp": "イゴール「ンガーー！！$k$d",
-   "en": ""
+   "en": "Igor: Hngaaah!!$k$d"
   },
   {
    "id": "d03osen00:12",
    "jp": "ヌマンバ「ぎゃぎゃぎゃーー！$k$d",
-   "en": ""
+   "en": "Swamba: Grak-grak-graaak!$k$d"
   },
   {
    "id": "d03osen00:13",
    "jp": "「バーーーン！！$k$d",
-   "en": ""
+   "en": "Ka-blaaam!!$k$d"
   },
   {
    "id": "d03osen00:14",
    "jp": "ヌマンバ「ぐぎゃぎゃぎゃーー！$k$d",
-   "en": ""
+   "en": "Swamba: Gwraaak-grak-graaak!$k$d"
   },
   {
    "id": "d03osen00:15",
    "jp": "ヌマンバ「ぎゃぎゃぎゃーー！$k$d",
-   "en": ""
+   "en": "Swamba: Grak-grak-graaak!$k$d"
   },
   {
    "id": "d03osen00:16",
    "jp": "「お客人！\n　は、はやくこちらに！$k$d",
-   "en": ""
+   "en": "Sir! Qu-quick, over here!$k$d"
   },
   {
    "id": "d03osen00:17",
    "jp": "ミンチ「ひぃーー！\n　もう少しで\n　喰われるところじゃったわい。$k$d",
-   "en": ""
+   "en": "Minchi: Eeeeek! That beast very nearly had me for lunch, I tell you.$k$d"
   },
   {
    "id": "d03osen00:18",
    "jp": "イゴール「ンガーー！$k$d",
-   "en": ""
+   "en": "Igor: Hngaaah!$k$d"
   },
   {
    "id": "d03osen00:19",
    "jp": "ジェシィ「あんたら、はやく沼をでてくれ！\n　狩りのジャマなんだよ！$k$d",
-   "en": ""
+   "en": "Jesse: You folks get outta this swamp, and make it quick! You're messin' up our hunt!$k$d"
   },
   {
    "id": "d03osen00:20",
    "jp": "「では、私たちは\n　ストームストーンの町へ\n　向かいましょう。$k$d",
-   "en": ""
+   "en": "Let's be on our way to the town of Storm Stone, then.$k$d"
   },
   {
    "id": "d03osen00:21",
    "jp": "ミンチ「うむ、わかった。$k$d",
-   "en": ""
+   "en": "Minchi: Hm. Very well.$k$d"
   },
   {
    "id": "d03osen00:22",
    "jp": "イゴール「ンガーーー！$k$d",
-   "en": ""
+   "en": "Igor: Hngaaaah!$k$d"
   },
   {
    "id": "d03osen00:23",
    "jp": "ジェシィ「やれやれだぜ！$k\nジェシィ「坊主！\n　ここはいったん引くぞ！\n　奴はクルマがねぇと倒せねぇ！$k",
-   "en": ""
+   "en": "Jesse: Sheesh, what a mess!$k\nJesse: Kid! We're pullin' back for now! Ain't no beatin' that thing without a car!$k"
   },
   {
    "id": "d03osen00:24",
    "jp": "$dジェシィ「いいか、坊主。\n　俺が今からお前に\n　ハンターの心得を教えてやる。$k\nジェシィ「ハンターってのは　常に状況を\n　把握して戦うんだ。$k\nジェシィ「俺の見たところ、奴は\n　クルマでないと戦えねぇ。$k\nジェシィ「しかし、奴はクルマで\n　行けない場所に\n　逃げ込みやがった。$k\nジェシィ「そこで　お前の出番だ！$k\nジェシィ「奴をクルマがあるここまで\n　誘き寄せてくるんだ。$k\nジェシィ「近づき過ぎず、離れ過ぎず\n　奴を誘うんだ。$k\nジェシィ「もし、戦いになったら\n　すぐに逃げるんだぞ！\n　いいな、わかったか？",
-   "en": ""
+   "en": "$dJesse: Listen up, kid. I'm gonna teach ya the rules of bein' a Hunter, right here and now.$k\nJesse: A Hunter's always gotta know the lay of the land when he fights.$k\nJesse: Now, way I see it, ya can't fight that thing without a car.$k\nJesse: But the sneaky bastard's gone and holed up someplace a car can't go.$k\nJesse: And that's where you come in!$k\nJesse: You're gonna lure it all the way back here, to the car.$k\nJesse: Not too close, not too far. Just keep it comin' after ya.$k\nJesse: And if it turns into a fight, ya run for it, pronto! Got all that?"
   },
   {
    "id": "d03osen00:25",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d03osen00:26",
    "jp": "$dジェシィ「じゃあ、行って来い！\n　死ぬなよ！$k",
-   "en": ""
+   "en": "$dJesse: All right, off ya go! And don't get killed!$k"
   },
   {
    "id": "d03osen00:27",
    "jp": "ジェシィ「さ、坊主。\n　また、ヌマンバを連れて来い！$k",
-   "en": ""
+   "en": "Jesse: C'mon, kid. Bring that Swamba back here again!$k"
   },
   {
    "id": "d03osen00:28",
    "jp": "ジェシィ「ごほっごほっ！$k\nジェシィ「ふぅ。\n　死ぬかと思ったぜ！$k\n",
-   "en": ""
+   "en": "Jesse: *cough, cough*$k\nJesse: Phew. Thought I was a goner there!$k\n"
   },
   {
    "id": "d03osen00:29",
    "jp": "ジェシィ「これで　ハンターオフィスに\n　いけば　賞金がもらえるぜ！$k\nジェシィ「こんなところに　もう用はねぇ。\n　さ、帰るぞ、坊主。$k",
-   "en": ""
+   "en": "Jesse: Now we just stroll on into the Hunter's Office and pick up the bounty!$k\nJesse: Nothin' left for us in this dump. C'mon, kid, let's go home.$k"
   }
  ]
 }

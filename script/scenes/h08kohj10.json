@@ -4,97 +4,97 @@
   {
    "id": "h08kohj10:2",
    "jp": "$d「レッドバレーで　鉄くずを集めてよ。\n　それを　鉄の穴のDr.Ｌっていう\n　博士にレールにしてもらうのよ。$k",
-   "en": ""
+   "en": "$dYa gather up scrap in Red Valley, see? Then ya have this professor in Quattro Hole, name of Dr. L, turn it into rails for ya.$k"
   },
   {
    "id": "h08kohj10:3",
    "jp": "$d「おぉ、それはレールじゃねーか！\n　持ってきてくれたんだな。$k\n「$n本だな。$k",
-   "en": ""
+   "en": "$dWell, hey, if those ain't rails! Ya brought 'em for us!$k\nThat makes $n.$k"
   },
   {
    "id": "h08kohj10:4",
    "jp": "　よし、$nＧで\n　引き取ろう。$k",
-   "en": ""
+   "en": " All right, I'll take the lot for $n G.$k"
   },
   {
    "id": "h08kohj10:5",
    "jp": "$d「ほれ、レール代だ。\n　レールはもらっておくぜ。$k",
-   "en": ""
+   "en": "$dHere, your rail money. And I'll take the rails.$k"
   },
   {
    "id": "h08kohj10:6",
    "jp": "「安心したら\n　暴れたくなってきたぜ！$k",
-   "en": ""
+   "en": "That's a load off my mind. Now I'm itchin' to raise some hell!$k"
   },
   {
    "id": "h08kohj10:7",
    "jp": "$d「ん？！　お前強そうだな。\n　どうだ、俺と勝負しねぇか？",
-   "en": ""
+   "en": "$dHm!? You look tough. How 'bout you and me go a round?"
   },
   {
    "id": "h08kohj10:8",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h08kohj10:9",
    "jp": "$d「へへへ。そうこうねぇとな！$k\n　いいか、武器や道具は\n　使いっこなしだぜ。$k",
-   "en": ""
+   "en": "$dHeh heh heh. That's the spirit!$k\nNow listen up: no weapons and no items.$k"
   },
   {
    "id": "h08kohj10:10",
    "jp": "$d「なんだ、見かけだおしか。\n　ふんっ！$k",
-   "en": ""
+   "en": "$dWhat, you're all show? Hmph!$k"
   },
   {
    "id": "h08kohj10:11",
    "jp": "$d「ま、参った。　勘弁してくれ。$k\n　俺もまだまだだな。\n　もっと、鍛えねーとな！$k",
-   "en": ""
+   "en": "$dI-I give. Have mercy!$k\nGuess I still got a ways to go. Gotta train harder!$k"
   },
   {
    "id": "h08kohj10:12",
    "jp": "$d「なんだ、見かけだしか。$k\n　俺ならいつでも相手をするぜ！\n　鍛えなおしてきな！$k",
-   "en": ""
+   "en": "$dWhat, you're all show?$k\nI'll take ya on any time! Go toughen up and come back!$k"
   },
   {
    "id": "h08kohj10:13",
    "jp": "「やれほれ、やれほれ♪\n　レールをつなげ♪\n　つないだ先には夢がある♪$k",
-   "en": ""
+   "en": "Yo-ho, heave-ho♪\nLay them rails end to end♪\nThere's a dream a-waitin' round the bend♪$k"
   },
   {
    "id": "h08kohj10:14",
    "jp": "「これでやっと　仕事ができるよ。$k",
-   "en": ""
+   "en": "Now we can finally get some work done.$k"
   },
   {
    "id": "h08kohj10:15",
    "jp": "「コックが　レッドバレーに\n　素材を探しにいったきり\n　戻ってこないんだ。$k",
-   "en": ""
+   "en": "The cook went to look for ingredients in Red Valley, and he never came back.$k"
   },
   {
    "id": "h08kohj10:16",
    "jp": "「コックの野郎　また\n　心配かけやがって\n　仕事に　なりゃしねーぜ！$k",
-   "en": ""
+   "en": "That damn cook's got us worried sick again. How're we supposed to get any work done!$k"
   },
   {
    "id": "h08kohj10:17",
    "jp": "「・・・・・・。$k\n$dどうやら　腹がへって\n声もでないようだ。$k",
-   "en": ""
+   "en": "...$k\n$dHe seems to be too hungry to make a sound.$k"
   },
   {
    "id": "h08kohj10:18",
    "jp": "「今　コックを　ファングが\n　探しに　行ってるよ。$k",
-   "en": ""
+   "en": "Fang's out lookin' for the cook right now.$k"
   },
   {
    "id": "h08kohj10:19",
    "jp": "ファング「やれやれだぜ。$k",
-   "en": ""
+   "en": "Fang: Man, oh, man.$k"
   },
   {
    "id": "h08kohj10:20",
    "jp": "「みんなは　もう先の現場へ\n　向かったよ。$k",
-   "en": ""
+   "en": "Everybody already went on to the next site.$k"
   }
  ]
 }

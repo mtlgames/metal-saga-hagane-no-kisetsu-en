@@ -4,47 +4,47 @@
   {
    "id": "item/76_1:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/76_1:1",
    "jp": "伝説のプレゼントを",
-   "en": ""
+   "en": "took the Legendary Present"
   },
   {
    "id": "item/76_1:2",
    "jp": "あけてみた。",
-   "en": ""
+   "en": "and opened it up."
   },
   {
    "id": "item/76_1:4",
    "jp": "なかには",
-   "en": ""
+   "en": "Inside,"
   },
   {
    "id": "item/76_1:5",
    "jp": "くまのぬいぐるみが",
-   "en": ""
+   "en": "a Teddy Bear"
   },
   {
    "id": "item/76_1:6",
    "jp": "はいっていた。",
-   "en": ""
+   "en": "was waiting."
   },
   {
    "id": "item/76_1:8",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/76_1:9",
    "jp": "くまのぬいぐるみを",
-   "en": ""
+   "en": "took the Teddy Bear"
   },
   {
    "id": "item/76_1:10",
    "jp": "手に入れた。",
-   "en": ""
+   "en": "and kept it."
   }
  ]
 }

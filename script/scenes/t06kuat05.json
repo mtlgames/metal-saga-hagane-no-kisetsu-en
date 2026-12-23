@@ -4,257 +4,257 @@
   {
    "id": "t06kuat05:1",
    "jp": "「ねぇねぇ。\n　エターナル・ファングっていう\n　最強のソルジャー　しってる？",
-   "en": ""
+   "en": "Hey, hey, mister. Do you know Eternal Fang, the strongest Soldier ever?"
   },
   {
    "id": "t06kuat05:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat05:3",
    "jp": "「え？！　ファング兄ちゃんと\n　しりあいなの！\n　ファング兄ちゃん今どこ？",
-   "en": ""
+   "en": "Huh!? You know my big brother Fang!? Where is he? Where's Fang right now?"
   },
   {
    "id": "t06kuat05:4",
    "jp": "もうすぐ帰ってくるよ\n知らない",
-   "en": ""
+   "en": "He'll be home soon.\nDon't know him."
   },
   {
    "id": "t06kuat05:5",
    "jp": "「そうだよね。\n　早く帰って来ないかなぁ。\n　楽しみだなぁ。$k",
-   "en": ""
+   "en": "Yeah, he will, huh? I wish he'd hurry up and come home. I can't wait!$k"
   },
   {
    "id": "t06kuat05:6",
    "jp": "「そっか…。\n　でも、もうすぐ帰ってくると\n　思うんだ、僕。$k",
-   "en": ""
+   "en": "Oh... But I think he'll be home real soon. I just do.$k"
   },
   {
    "id": "t06kuat05:7",
    "jp": "「ファング兄さんはね。\n　僕たち兄弟のために\n　賞金稼ぎをしてるんだよ。$k\n「へへー。\n　すごいでしょ。$k",
-   "en": ""
+   "en": "You know what? My big brother Fang's a bounty hunter. He does it for us, his little brothers.$k\nHeh heh! Isn't he great?$k"
   },
   {
    "id": "t06kuat05:8",
    "jp": "「むにゃむにゃ…。$k",
-   "en": ""
+   "en": "Mmm... mumble mumble...$k"
   },
   {
    "id": "t06kuat05:9",
    "jp": "「ねぇねぇ、聞いて！\n　ファング兄ちゃんが\n　帰ってきたんだ。$k\n「帰ってきたんだ！\n　帰ってきたんだ！！\n　帰ってきたんだ！！！$k",
-   "en": ""
+   "en": "Hey, hey, guess what! My big brother Fang came home!$k\nHe came home! He came home!! He came home!!!$k"
   },
   {
    "id": "t06kuat05:10",
    "jp": "「ファング兄さんはね。\n　僕たち兄弟のために\n　ボデガドをしてるんだよ。$k\n「へへー。\n　すごいでしょ。$k",
-   "en": ""
+   "en": "You know what? My big brother Fang's a boddy-gard. He does it for us, his little brothers.$k\nHeh heh! Isn't he great?$k"
   },
   {
    "id": "t06kuat05:11",
    "jp": "「ファング兄さんはね。\n　もうねもうね、お仕事で\n　出ていかないんだよ。$k\n「へへー。\n　いーでしょ。$k",
-   "en": ""
+   "en": "You know what? My big brother Fang doesn't, um, he doesn't have to go away to work ever, ever again!$k\nHeh heh! Jealous?$k"
   },
   {
    "id": "t06kuat05:12",
    "jp": "ファング「よ！　$p。\n　線路がフラミンゴ・ヴィルまで\n　開通したぜ。$k\n「現場監督にたっぷり\n　礼金をもらったからな。\n　とうぶん、弟たちと暮せるよ。$k",
-   "en": ""
+   "en": "Fang: Yo, $p. The tracks are open all the way to Flamingo Ville.$k\nThe foreman paid me a nice fat reward, too. I can live here with my little brothers for a good long while.$k"
   },
   {
    "id": "t06kuat05:13",
    "jp": "「えーーっ！　ファング兄ちゃんを\n　しらないなんて、\n　あんた、モグリだね。$k",
-   "en": ""
+   "en": "Whaaat!? You don't know my big brother Fang? Boy, mister, you don't know anything!$k"
   },
   {
    "id": "t06kuat05:15",
    "jp": "「いらっしゃい！\n　うちは　人間用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat05:16",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t06kuat05:17",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t06kuat05:18",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t06kuat05:19",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t06kuat05:20",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t06kuat05:21",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t06kuat05:22",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t06kuat05:23",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t06kuat05:24",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t06kuat05:25",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat05:26",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat05:27",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t06kuat05:28",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t06kuat05:29",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t06kuat05:30",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t06kuat05:31",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t06kuat05:32",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t06kuat05:33",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t06kuat05:34",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t06kuat05:35",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t06kuat05:36",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t06kuat05:37",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t06kuat05:38",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t06kuat05:39",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t06kuat05:40",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t06kuat05:41",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t06kuat05:42",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t06kuat05:43",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat05:44",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t06kuat05:45",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t06kuat05:46",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t06kuat05:50",
    "jp": "「もう商売してくて\n　いいんだってさ。$k\n「今までよく頑張ったって\n　ファング兄さんが\n　誉めてくれたよ。$k\n「てへへ。$k",
-   "en": ""
+   "en": "Guess what? We don't have to run the shop anymore.$k\nFang told us we did a real good job, working so hard all this time.$k\nHee hee hee.$k"
   },
   {
    "id": "t06kuat05:51",
    "jp": "ファング「ん？！\n　それは$iでは\n　ないか！$k\nファング「それは　男のソルジャー用だから\n　装備できないだろ。$k\nファング「俺が　装備できるように\n　改造してやろうか？",
-   "en": ""
+   "en": "Fang: Huh!? Hey, isn't that the $i!$k\nFang: That's made for male Soldiers. Can't be much use to ya, right?$k\nFang: Want me to rework it so you can wear it?"
   },
   {
    "id": "t06kuat05:52",
    "jp": "ファング「そ、そうか。\n　おまえが　そういうんなら\n　かまわないが…。$k",
-   "en": ""
+   "en": "Fang: Y-yeah? Well, if you say so, fine by me...$k"
   },
   {
    "id": "t06kuat05:53",
    "jp": "ファング「じゃあ、$iを\n　貸してみろ。$k\nファング「ちょっと、待ってな。\n　すぐすむから。$k\n$dカンカン！\nトンテン！\nカンコン！$k\n$dファング「ほれ、これで\n　だれでも装備できるぞ！$k",
-   "en": ""
+   "en": "Fang: Okay, hand over the $i.$k\nFang: Hang on a sec. Won't take long.$k\n$dClang, clang!\nBang, bonk!\nClang, bong!$k\n$dFang: Here ya go. Now anybody can wear it!$k"
   },
   {
    "id": "t06kuat05:54",
    "jp": "$d$iを",
-   "en": ""
+   "en": "$dHad the $i"
   },
   {
    "id": "t06kuat05:55",
    "jp": "$iに\n改造してもらった。$k",
-   "en": ""
+   "en": " reworked into the $i.$k"
   }
  ]
 }

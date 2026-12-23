@@ -4,187 +4,187 @@
   {
    "id": "h02raku01:1",
    "jp": "「すっかり元気に\n　なったみたいだね！$k\n「あれだけ寝れば\n　元気にもなるか！\n　あはは！$k",
-   "en": ""
+   "en": "Looks like you're all better!$k\nGuess anybody'd be, after sleeping that long! Ahaha!$k"
   },
   {
    "id": "h02raku01:2",
    "jp": "ユウヤケ「おいらは\n　ユウヤケっていう名前なんだ。\n　カッコいいんじゃん？",
-   "en": ""
+   "en": "Sunset: My name's Sunset. Pretty cool, huh?"
   },
   {
    "id": "h02raku01:3",
    "jp": "カッコいい\nカッコわるい",
-   "en": ""
+   "en": "It's cool\nIt's lame"
   },
   {
    "id": "h02raku01:4",
    "jp": "$dユウヤケ「ふーんだ！\n　そんなこと言うんだったら\n　島を案内してやんないよ！$k",
-   "en": ""
+   "en": "$dSunset: Hmph! If you're gonna be like that, I won't show you around the island!$k"
   },
   {
    "id": "h02raku01:5",
    "jp": "$dユウヤケ「へへっ。\n　だろっ！$k\nユウヤケ「んじゃ、おいらが\n　島を案内してやるよっ！\n　さ、行こっ！$k",
-   "en": ""
+   "en": "$dSunset: Heh heh. I know, right?$k\nSunset: Okay, I'll show you around the island! C'mon, let's go!$k"
   },
   {
    "id": "h02raku01:6",
    "jp": "「おお！\n　気がついたか！\n　よかったよかった！",
-   "en": ""
+   "en": "Ohh! You're awake! Thank goodness!"
   },
   {
    "id": "h02raku01:7",
    "jp": "ここは？\nあなたは？",
-   "en": ""
+   "en": "Where am I?\nWho are you?"
   },
   {
    "id": "h02raku01:8",
    "jp": "$d「さあて・・・・。\n　何という場所なのやら。\n　じつはわしも知らんのだよ。$k\n「わしらは　なんとなく\n　楽園の小島と呼んでるが。$k\n「まあ、\n　ゆっくりのんびりするといい。\n　気を楽にな。はっはっは。$k",
-   "en": ""
+   "en": "$dWell, now... I wonder what this place is called. To tell the truth, I don't know either.$k\nWe've just sort of taken to calling it Paradise Isle.$k\nAnyhow, take it slow and easy. Relax. Ha ha ha.$k"
   },
   {
    "id": "h02raku01:9",
    "jp": "$d「わしか？\n　わしはヤシノキだ。\n　楽園にふさわしい名前だろ？$k\nヤシノキ「で、そういうあんたは\n　いったい何者なんだ？",
-   "en": ""
+   "en": "$dMe? I'm Palmtree. A fitting name for paradise, don't you think?$k\nPalmtree: And you? Who in the world might you be?"
   },
   {
    "id": "h02raku01:10",
    "jp": "名のる\n名のらない",
-   "en": ""
+   "en": "Give your name\nKeep it to yourself"
   },
   {
    "id": "h02raku01:11",
    "jp": "$dヤシノキ「・・・・なるほど、\n　$pさんか。$k\nヤシノキ「この島では、\n　べつに\n　本当の名を名のる必要もない。$k\n",
-   "en": ""
+   "en": "$dPalmtree: ...I see. $p-san, is it?$k\nPalmtree: You know, on this island, you don't really have to go by your real name.$k\n"
   },
   {
    "id": "h02raku01:12",
    "jp": "$dヤシノキ「この島では、\n　べつに\n　本当の名を名のる必要もない。$k\n",
-   "en": ""
+   "en": "$dPalmtree: On this island, you don't really have to go by your real name.$k\n"
   },
   {
    "id": "h02raku01:13",
    "jp": "ヤシノキ「わしにも昔は\n　本当の名前があった。\n　もう忘れてしまったけどな。ははは。$k\nヤシノキ「歩く元気が出たなら、\n　ユウヤケといっしょに\n　島を見物してみるといい。$k",
-   "en": ""
+   "en": "Palmtree: I had a real name too, once upon a time. I've gone and forgotten it by now, though. Ha ha ha.$k\nPalmtree: If you feel up to walking, go with Sunset and have a look around the island.$k"
   },
   {
    "id": "h02raku01:14",
    "jp": "ポチ「くぅ～ん・・・・。$k$d",
-   "en": ""
+   "en": "Pochi: Whiiine...$k$d"
   },
   {
    "id": "h02raku01:15",
    "jp": "歩き回るほど元気になるには\nもう少し時間がかかりそうだ・・・・。$k",
-   "en": ""
+   "en": "It looks like it'll be a little while yet before any walking around...$k"
   },
   {
    "id": "h02raku01:16",
    "jp": "ポチ「わんわんっ！$k$d",
-   "en": ""
+   "en": "Pochi: Woof woof!$k$d"
   },
   {
    "id": "h02raku01:17",
    "jp": "どうやら、すっかり元気に\nなったようだ！$k",
-   "en": ""
+   "en": "Looks like a full recovery!$k"
   },
   {
    "id": "h02raku01:18",
    "jp": "顔色は悪くないが、\n気を失ったままだ。$k\n歩き回るほど元気になるには\nもう少し時間がかかりそうだ・・・・。$k",
-   "en": ""
+   "en": "Good color in the face, but still out cold.$k\nIt looks like it'll be a little while yet before any walking around...$k"
   },
   {
    "id": "h02raku01:19",
    "jp": "サージ「$p！\n　生きてたんだね！\n　心配して損したなぁ～。$k$d",
-   "en": ""
+   "en": "Surge: $p! You're alive! Jeez, I got all worried for nothing.$k$d"
   },
   {
    "id": "h02raku01:20",
    "jp": "メグ「あ！　$p！\n　心配かけちゃった？\n　でももう大丈夫なので～す！$k$d",
-   "en": ""
+   "en": "Meg: Oh! $p! Did I worry you? Well, Meg's all better nooow!$k$d"
   },
   {
    "id": "h02raku01:21",
    "jp": "マリオン「$p！\n　無事だったか！\n　心配したのよ！$k$d",
-   "en": ""
+   "en": "Marion: $p! You made it! I was worried about you!$k$d"
   },
   {
    "id": "h02raku01:22",
    "jp": "レオーニ「おお！\n　$pも　無事だったか！\n　悪運強いな、オレたちも！$k$d",
-   "en": ""
+   "en": "Leoni: Ohh! $p, you made it too! We've got the devil's own luck, you an' me!$k$d"
   },
   {
    "id": "h02raku01:23",
    "jp": "どうやら、すっかり元気に\nなったようだ！$k",
-   "en": ""
+   "en": "Looks like a full recovery!$k"
   },
   {
    "id": "h02raku01:24",
    "jp": "ヤシノキ「どうだい？\n　この島は？$k\nヤシノキ「平和で　あったかくて\n　静かで　美しくて\n　生きていくのも楽・・・・$k\nヤシノキ「まさに楽園だろ？",
-   "en": ""
+   "en": "Palmtree: So? What do you think of the island?$k\nPalmtree: It's peaceful, and warm, and quiet, and beautiful, and the living is easy...$k\nPalmtree: A real paradise, wouldn't you say?"
   },
   {
    "id": "h02raku01:25",
    "jp": "もう寝る\n仲間のことをきく\n船のことをきく\nコーリーのことをきく\nまたね",
-   "en": ""
+   "en": "Go to bed\nAsk about your friends\nAsk about the ship\nAsk about Cowrie\nSee you"
   },
   {
    "id": "h02raku01:26",
    "jp": "$dヤシノキ「そうか。もう寝るか。\n　どこでも、好きなところで\n　寝るといい。おやすみ！$k",
-   "en": ""
+   "en": "$dPalmtree: I see. Off to bed, eh? Sleep anywhere you like. Good night!$k"
   },
   {
    "id": "h02raku01:27",
    "jp": "$dヤシノキ「そうか。\n　ゆっくりのんびり、\n　気楽にな！$k",
-   "en": ""
+   "en": "$dPalmtree: I see. Well, take it slow and easy, and don't fret about a thing!$k"
   },
   {
    "id": "h02raku01:28",
    "jp": "$dヤシノキ「元気になるには\n　もう少し　時間がかかりそうだな。$k\nヤシノキ「それにしても、\n　近くの海で\n　いっしょに遭難か・・・・。$k\nヤシノキ「何はともあれ\n　生きてて良かったなあ！\n　はっはっは！$k",
-   "en": ""
+   "en": "$dPalmtree: Looks like they'll need a little more time to get back on their feet.$k\nPalmtree: Still, to think you were shipwrecked together, in the waters right around here...$k\nPalmtree: Anyhow, I'm just glad you're all alive! Ha ha ha!$k"
   },
   {
    "id": "h02raku01:29",
    "jp": "$dヤシノキ「船・・・・？\n　ああ、あの座礁した船か。$k\nヤシノキ「かつてはわしも\n　あれでここを出ようと\n　したことがある。$k\nヤシノキ「わしの場合、\n　ふと、帰る理由などないことに\n　気がついちまってな。$k\nヤシノキ「血なまぐさい世界に\n　もどるくらいなら、ここでのんびり\n　気楽に生きていくほうがいい。$k\nヤシノキ「しかし\n　あんたは帰りたいわけだ？\n　もといた世界へ。",
-   "en": ""
+   "en": "$dPalmtree: The ship...? Ah, the one that ran aground.$k\nPalmtree: There was a time I meant to leave here on that ship myself.$k\nPalmtree: But then it dawned on me that I had no reason to go home.$k\nPalmtree: Rather than return to that blood-soaked world, I'd sooner take it easy and live out my days right here.$k\nPalmtree: But you want to go home, do you? Back to the world you came from."
   },
   {
    "id": "h02raku01:30",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h02raku01:31",
    "jp": "$dヤシノキ「たしか、エンジンは\n　ちゃんと動くように\n　わしが修理したはず。$k\nヤシノキ「でも　座礁したせいで\n　$iがはずれちまってた\n　んだっけな・・・・。$k\nヤシノキ「たしか　どこかで\n　砂に埋もれかかってるのを\n　見たような気がするんだが・・・・$k\nヤシノキ「はて。\n　どこだったか・・・・、\n　思いだせん・・・・。$k\nヤシノキ「すまんが、あとでまた\n　わしに尋ねてみてくれ！$k\nヤシノキ「何かのひょうしに\n　フッと、こう、\n　思い出せそうな気がするんだ。$k",
-   "en": ""
+   "en": "$dPalmtree: As I recall, I fixed the engine, so that ought to run just fine.$k\nPalmtree: But when she ran aground, the $i came off, I believe it was...$k\nPalmtree: I have a feeling I saw it somewhere, half buried in the sand...$k\nPalmtree: Now then. Where was it... I just can't remember...$k\nPalmtree: Sorry, but come and ask me again later!$k\nPalmtree: I've got a feeling something'll jog it loose, and it'll just, you know, pop right back to me.$k"
   },
   {
    "id": "h02raku01:32",
    "jp": "$dヤシノキ「そうかい？\n　帰りたいとあんたの顔に\n　書いてあるように見えるがな・・・・。$k",
-   "en": ""
+   "en": "$dPalmtree: Is that so? Looks to me like it's written all over your face that you want to go home...$k"
   },
   {
    "id": "h02raku01:33",
    "jp": "$dヤシノキ「わしには\n　どうにも理解できんのだが・・・・$k\nヤシノキ「どうしても\n　この島から\n　出て行きたいのかい？",
-   "en": ""
+   "en": "$dPalmtree: Try as I might, I just can't understand it...$k\nPalmtree: Are you really that set on leaving this island?"
   },
   {
    "id": "h02raku01:34",
    "jp": "$dヤシノキ「そうか・・・・。\n　ふ～む・・・・。$k\nヤシノキ「しょうがない・・・・。\n　人は思うように生きるのが\n　いちばんだからなぁ。$k\nヤシノキ「別れたくないからって\n　人をこの島に閉じこめたら・・・・$k\nヤシノキ「ここはもう\n　楽園ではなくなって、\n　監獄になってしまうんだな。$k\nヤシノキ「$iのある場所へ\n　案内しよう。\n　さ、ついておいで。$k",
-   "en": ""
+   "en": "$dPalmtree: I see... Hmmm...$k\nPalmtree: Well, so be it... Folks are best off living the way they want to.$k\nPalmtree: If I locked people up on this island just because I hated to say goodbye...$k\nPalmtree: Then it wouldn't be paradise anymore. It'd be a prison.$k\nPalmtree: I'll take you to where the $i is. Come on, follow me.$k"
   },
   {
    "id": "h02raku01:35",
    "jp": "$dヤシノキ「おお！\n　コーリーに\n　会ったのかい？$k\nヤシノキ「あのひとも、あんたと\n　同じように、この島に\n　流れ着いたひとなんだ。$k\nヤシノキ「深傷を負っていたせいで\n　回復するのに\n　ずいぶん時間がかかってな・・・・$k\n",
-   "en": ""
+   "en": "$dPalmtree: Ohh! You've met Cowrie, have you?$k\nPalmtree: She washed up on this island too, the same as you.$k\nPalmtree: She was badly wounded, so it took her quite a while to recover...$k\n"
   },
   {
    "id": "h02raku01:36",
    "jp": "ヤシノキ「しかもここに流れ着く前の\n　記憶を　すっかり\n　なくしてしまったらしい。$k\nヤシノキ「自分の名前もわからない\n　っていうから、\n　わしが名前をつけたんだ。$k\nヤシノキ「タカラ貝を意味する\n　コーリーって名前をな。$k\nヤシノキ「なんせ、あのとおりの\n　美人だからな！\n　ちょっと年はイッてるけども。$k",
-   "en": ""
+   "en": "Palmtree: And on top of that, it seems she lost every last memory from before she washed up here.$k\nPalmtree: She said she didn't even know her own name, so I gave her one.$k\nPalmtree: Cowrie. It's a seashell, the kind folks treasure.$k\nPalmtree: She's quite the beauty, after all! Even if she is getting on a bit.$k"
   },
   {
    "id": "h02raku01:37",
    "jp": "$dヤシノキ「あんたはいつぞやの、\n　あの若者だろ？$k\nヤシノキ「元気そうで　何よりだ！\n　こっちも　みな元気で\n　楽しくやってるよ。$k\nヤシノキ「ここは楽園の小島だ。\n　どこでも、好きなところで\n　寝るといい。おやすみ！$k",
-   "en": ""
+   "en": "$dPalmtree: Say, aren't you that young fellow from a while back?$k\nPalmtree: Good to see you looking well! We're all healthy and happy here, too.$k\nPalmtree: This is Paradise Isle. Sleep anywhere you like. Good night!$k"
   }
  ]
 }

@@ -4,22 +4,22 @@
   {
    "id": "d05biru01:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d05biru01:2",
    "jp": "何階に行きますか？",
-   "en": ""
+   "en": "Which floor?"
   },
   {
    "id": "d05biru01:3",
    "jp": "Ｂ１\n１Ｆ\n２Ｆ\n３Ｆ\n４Ｆ\nやめる",
-   "en": ""
+   "en": "B1\n1F\n2F\n3F\n4F\nCancel"
   },
   {
    "id": "d05biru01:4",
    "jp": "ベルトコンベアーに乗りますか？",
-   "en": ""
+   "en": "Get on the conveyor belt?"
   }
  ]
 }

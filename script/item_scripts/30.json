@@ -4,12 +4,12 @@
   {
    "id": "item/30:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/30:1",
    "jp": "照明弾を使った！",
-   "en": ""
+   "en": "used the Flare!"
   }
  ]
 }

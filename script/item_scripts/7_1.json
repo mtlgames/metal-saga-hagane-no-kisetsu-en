@@ -4,17 +4,17 @@
   {
    "id": "item/7_1:1",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/7_1:2",
    "jp": "#SEL_ITEMに",
-   "en": ""
+   "en": "set the #SEL_ITEM"
   },
   {
    "id": "item/7_1:3",
    "jp": "#TRG_NAMEを設定した。",
-   "en": ""
+   "en": "to #TRG_NAME."
   }
  ]
 }

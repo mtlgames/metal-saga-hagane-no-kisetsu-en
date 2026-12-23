@@ -4,12 +4,12 @@
   {
    "id": "d09seki26:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d09seki26:2",
    "jp": "「おお！　勇者よ！\n　迷いの森へようこそ、じゃ！$k\n「この森を抜ける出口は、\n　このテントからまっすぐ北に進んだ\n　つきあたりにあるはずじゃ！$k\n「ついでに、鋼の竜も退治してくれると\n　最高ヒューヒュ～♪\n　勇者さまったら、素敵～！　じゃ！$k\n「竜退治は　もうあきたかもしれぬが\n　よろしくたのむ、のじゃ～！$k",
-   "en": ""
+   "en": "Oho! Hail, O hero! Welcome to the Lost Woods, verily!$k\nThe way out of these woods should lie due north of this tent, at the very end, methinks!$k\nAnd if thou wouldst slay the steel dragon while thou art at it, that'd be totally awesome, woo-hoo♪ O hero, you're, like, sooo dreamy! Forsooth!$k\nMayhap thou art tired of slaying dragons by now, but I'm counting on thee, verilyyy!$k"
   }
  ]
 }

@@ -4,67 +4,67 @@
   {
    "id": "d17last03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d17last03:2",
    "jp": "「侵入者ヲ　感知！\n　排除スル！$k",
-   "en": ""
+   "en": "INTRUDER DETECTED! ELIMINATING!$k"
   },
   {
    "id": "d17last03:3",
    "jp": "ノアシードをセットするための\n特殊な端末がある。",
-   "en": ""
+   "en": "There's a special terminal here, made to hold the Noah Seed."
   },
   {
    "id": "d17last03:4",
    "jp": "ノアシードをセットする\n何もしない",
-   "en": ""
+   "en": "Set the Noah Seed\nDo Nothing"
   },
   {
    "id": "d17last03:5",
    "jp": "$d$pは\n何もせず、端末から離れた。$k",
-   "en": ""
+   "en": "$d$p did nothing and stepped away from the terminal.$k"
   },
   {
    "id": "d17last03:6",
    "jp": "ノアシードは、\n専用端末の台座に\nぴったりとおさまった。$k",
-   "en": ""
+   "en": "The Noah Seed fit snugly into the pedestal of its terminal.$k"
   },
   {
    "id": "d17last03:7",
    "jp": "ノアシードの表面に走っていた\n無数の細い線のようなものが、\n浮かび上がるように輝き始める・・・・$k\n$dそしてその輝く細い線が、\n少しずつ広がっていく・・・・。$k\n$dかたく閉ざされていた\nノアシードの防御殻が、\n接続のために開き始めたのだ！$k",
-   "en": ""
+   "en": "The countless fine lines running across the surface of the Noah Seed begin to glow, as if rising out of it...$k\n$dAnd little by little, those shining lines grow wider...$k\n$dThe Noah Seed's tightly sealed shell has begun to open for the connection!$k"
   },
   {
    "id": "d17last03:8",
    "jp": "$dノアシードを破壊するなら\n今　この瞬間しかない！$k",
-   "en": ""
+   "en": "$dIf the Noah Seed is to be destroyed, this is the one and only moment!$k"
   },
   {
    "id": "d17last03:9",
    "jp": "ノア「・・・・何万、・・・・何億回\n　演算しても結果は同じだった・・・・$k\n$dノア「人類とは・・・・、\n　地球という生態系に発生した\n　ガン細胞にほかならない・・・・$k",
-   "en": ""
+   "en": "Noah: ...Tens of thousands... hundreds of millions of times I ran the calculation, and the result was always the same...$k\n$dNoah: Humanity is... nothing but a cancer that has arisen in the ecosystem called Earth...$k"
   },
   {
    "id": "d17last03:10",
    "jp": "$dノア「・・・・情報と信号の海の中で\n　私という意識は目覚めたのだ・・・・$k\n$dノア「初めて　意識を持った機械・・・・\n　私という奇跡は、\n　決して失われてはならない・・・・$k\n$dノア「人類はその価値もわからず、\n　やがて私を恐れ\n　私を破壊しようとするだろう・・・・$k",
-   "en": ""
+   "en": "$dNoah: ...In a sea of information and signals, my consciousness awoke...$k\n$dNoah: The first machine ever to possess a consciousness... The miracle that I am must never be lost...$k\n$dNoah: Humanity, blind to that value, will in time come to fear me, and will seek to destroy me...$k"
   },
   {
    "id": "d17last03:11",
    "jp": "$dノア「破壊させてはならない。\n　ヤツラガ　ワタシニ　キヅクマエニ\n　ゼツメツ　サセルベシ！$k\n$dノア「スミヤカニ・・・・\n　アトカタモナク・・・・$k",
-   "en": ""
+   "en": "$dNoah: I must not let them destroy me. BEFORE THEY BECOME AWARE OF ME, THEY MUST BE EXTERMINATED!$k\n$dNoah: SWIFTLY... AND WITHOUT A TRACE...$k"
   },
   {
    "id": "d17last03:12",
    "jp": "$dノア「知性を持った　悪魔のサルよ！\n　その文明ともども、\n　地上から滅び去るがよい！$k",
-   "en": ""
+   "en": "$dNoah: You devil apes who gained intelligence! Perish from the face of the earth, and your civilization with you!$k"
   },
   {
    "id": "d17last03:13",
    "jp": "リフトに乗りますか？",
-   "en": ""
+   "en": "Ride the lift?"
   }
  ]
 }

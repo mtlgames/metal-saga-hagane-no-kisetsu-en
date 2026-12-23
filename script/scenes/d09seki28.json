@@ -4,37 +4,37 @@
   {
    "id": "d09seki28:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d09seki28:2",
    "jp": "サトル「はぁ、はぁ。\n　この薬を　お姉さんに…。\n　サブワイに住む・・・　ガク…。$k",
-   "en": ""
+   "en": "Satoru: Haah, haah... This medicine... to my sister... She lives in Subwai... Urk...$k"
   },
   {
    "id": "d09seki28:3",
    "jp": "ファング「ガキのくせに\n　無理しやがって。\n　事情を聞いていた。$k\nファング「そいつは　俺が\n　フラミンゴ・ヴィルで治療する。\n　お前は薬を届けてやりな。",
-   "en": ""
+   "en": "Fang: Dumb kid, pushing himself like that. I got the story out of him.$k\nFang: I'll get him patched up in Flamingo Ville. You go deliver that medicine."
   },
   {
    "id": "d09seki28:4",
    "jp": "わかった\nいやだ",
-   "en": ""
+   "en": "Okay\nNo way"
   },
   {
    "id": "d09seki28:5",
    "jp": "$d$pは\n$iを\n受け取った。$k\n",
-   "en": ""
+   "en": "$d$p was handed the $i.$k\n"
   },
   {
    "id": "d09seki28:6",
    "jp": "ファング「ケガ人を見捨てるわけには\n　いかんからな。\n　じゃーな。$k",
-   "en": ""
+   "en": "Fang: Can't just walk away from somebody who's hurt. See ya.$k"
   },
   {
    "id": "d09seki28:7",
    "jp": "ファング「少年を心配するのは\n　わかるが、大丈夫だ。\n　俺にまかせろ。$k",
-   "en": ""
+   "en": "Fang: I get it, you're worried about the boy. He'll be fine. Leave it to me.$k"
   }
  ]
 }

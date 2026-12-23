@@ -4,22 +4,22 @@
   {
    "id": "h12kira03:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h12kira03:2",
    "jp": "日本刀が飾ってある。\nどうしますか？",
-   "en": ""
+   "en": "A Japanese sword is on display. What will you do?"
   },
   {
    "id": "h12kira03:3",
    "jp": "とる\nそのままにしておく",
-   "en": ""
+   "en": "Take it\nLeave it alone"
   },
   {
    "id": "h12kira03:4",
    "jp": "$pは\n$iを　手に入れた。$k",
-   "en": ""
+   "en": "$p got the $i.$k"
   }
  ]
 }

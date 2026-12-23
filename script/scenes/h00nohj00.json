@@ -4,537 +4,537 @@
   {
    "id": "h00nohj00:1",
    "jp": "カレン「・・・・戦いのことは\n　きれいさっぱり忘れて\n　引退したはずなのに。$k\nカレン「アレを見て、\n　目を輝かせてたわ、\n　クリフおじさん。$k$d",
-   "en": ""
+   "en": "Karen: ... He was supposed to have put all that fighting behind him and retired.$k\nKaren: But the way his eyes lit up when he saw that thing... Oh, Uncle Cliff.$k$d"
   },
   {
    "id": "h00nohj00:2",
    "jp": "ジェシィ「なんせ、昔はスゴ腕の\n　メカニックだったんだからな！\n　興味津々なのも無理ないさ。$k\nジェシィ「年はとっても、\n　こんなところで朽ち果てさせるのは\n　惜しい・・・・$k$d",
-   "en": ""
+   "en": "Jesse: Well, he used to be one hell of a Mechanic! No wonder he's itchin' to get at it.$k\nJesse: He's gettin' on, sure, but it's a damn shame to let him rot away out here...$k$d"
   },
   {
    "id": "h00nohj00:3",
    "jp": "カレン「病気なのよ。　クリフおじさん。\n　かなり重いみたい。\n　だから無理して欲しくないの。$k$d",
-   "en": ""
+   "en": "Karen: He's sick. Uncle Cliff, I mean. It seems pretty serious. That's why I don't want him pushing himself.$k$d"
   },
   {
    "id": "h00nohj00:4",
    "jp": "ジェシィ「病気・・・・？$k$d",
-   "en": ""
+   "en": "Jesse: Sick...?$k$d"
   },
   {
    "id": "h00nohj00:5",
    "jp": "カレン「ああいうひとだから、\n　必死で　隠してるんだけどね。$k\nカレン「ときどき夜中に\n　ひどく咳きこんで\n　血を吐いたりして・・・・$k\nカレン「死ぬ直前の　父さんと\n　そっくりなの。$k",
-   "en": ""
+   "en": "Karen: You know how he is. He's trying desperately to hide it.$k\nKaren: But some nights he has these awful coughing fits, and he brings up blood...$k\nKaren: It's exactly how Dad was, right before he died.$k"
   },
   {
    "id": "h00nohj00:6",
    "jp": "カレン「あら？\n　$p。",
-   "en": ""
+   "en": "Karen: Oh? $p."
   },
   {
    "id": "h00nohj00:7",
    "jp": "セーブする\n話す",
-   "en": ""
+   "en": "Save\nTalk"
   },
   {
    "id": "h00nohj00:8",
    "jp": "$dカレン「ふふふ！\n　聞いたわよ～！\n　$p！$k\nカレン「キキと\n　結婚するんですって～？\n　ん～？$k",
-   "en": ""
+   "en": "$dKaren: Heehee! I heard all about it, $p!$k\nKaren: So you're going to marry Kiki, are you? Hmmmm?$k"
   },
   {
    "id": "h00nohj00:9",
    "jp": "$dカレン「あの指輪、昔　わたしが\n　お裁縫につかってた\n　指ぬきなのよ・・・・$k\nカレン「あの子が大きくなって\n　それに　気がついたら・・・・\n　きっと怒るわよ。ふふふ。$k\nカレン「あら？　そういえば\n　キキはどこにいるのかしら？$k",
-   "en": ""
+   "en": "$dKaren: You know, that ring is just an old thimble I used for sewing...$k\nKaren: When she's bigger and figures that out... Ooh, she'll be mad. Heehee.$k\nKaren: Oh? Come to think of it, where is Kiki, anyway?$k"
   },
   {
    "id": "h00nohj00:10",
    "jp": "ジェシィ「ち。\n　これから　美人のお姉さんを\n　口説くところだったんだが・・・・。$k\nジェシィ「ミョーに鼻のきく\n　ませガキだぜ。$k\nジェシィ「んじゃオレさまは、\n　父っつぁんのようすでも\n　見てくるか・・・・。$k",
-   "en": ""
+   "en": "Jesse: Tch. And I was just about to put the moves on your gorgeous big sister...$k\nJesse: You're too grown-up for your age, squirt. Got a real nose for these things.$k\nJesse: Well, guess yours truly'll go see how Pops is gettin' on...$k"
   },
   {
    "id": "h00nohj00:11",
    "jp": "ジェシィ「ようすを見に行ったら、\n　ジャマするなと\n　締め出されちまったよ。$k\nジェシィ「ひとがせっかく\n　心配してやってんのに・・・・。\n　おっと。$k\nジェシィ「しかしまぁ、\n　愛想のない\n　オヤジだな、ありゃ。$k",
-   "en": ""
+   "en": "Jesse: I went to check on him, and he told me to quit botherin' him and locked me out.$k\nJesse: And here I was, nice enough to worry about the guy... Whoops.$k\nJesse: Still, man, that is one unfriendly old coot.$k"
   },
   {
    "id": "h00nohj00:12",
    "jp": "内側から、\nカギがかかっている。$k$d",
-   "en": ""
+   "en": "It's locked from the inside.$k$d"
   },
   {
    "id": "h00nohj00:13",
    "jp": "クリフ「しつこい男だな！\n　仕事のジャマをしないでくれ！$k$d",
-   "en": ""
+   "en": "Cliff: You don't give up, do you! Quit bothering me and let me work!$k$d"
   },
   {
    "id": "h00nohj00:14",
    "jp": "どうやら、$pのことを\nジェシィだと\nカンちがいしているようだ。$k",
-   "en": ""
+   "en": "It seems he's mistaken $p for Jesse.$k"
   },
   {
    "id": "h00nohj00:15",
    "jp": "ジェシィ「だいじょうぶかよ、\n　父っつぁんは・・・・。$k",
-   "en": ""
+   "en": "Jesse: Is Pops gonna be okay in there...?$k"
   },
   {
    "id": "h00nohj00:16",
    "jp": "キキ「どちたの！？\n　ねー、どちたの！？$k",
-   "en": ""
+   "en": "Kiki: What'th wrong!? Hey, what'th wrong!?$k"
   },
   {
    "id": "h00nohj00:17",
    "jp": "カレン「クリフおじさん！\n　何があったの！？$k",
-   "en": ""
+   "en": "Karen: Uncle Cliff! What happened!?$k"
   },
   {
    "id": "h00nohj00:18",
    "jp": "「コケっ？？？$k",
-   "en": ""
+   "en": "Bawk???$k"
   },
   {
    "id": "h00nohj00:19",
    "jp": "クリフ「驚いたな・・・・$k$d",
-   "en": ""
+   "en": "Cliff: Well, I'll be...$k$d"
   },
   {
    "id": "h00nohj00:20",
    "jp": "クリフ「見ろよ・・・・$k$d",
-   "en": ""
+   "en": "Cliff: Look at this...$k$d"
   },
   {
    "id": "h00nohj00:21",
    "jp": "クリフ「傷ひとつ\n　ついちゃいない・・・・$k$d",
-   "en": ""
+   "en": "Cliff: Not a scratch on it...$k$d"
   },
   {
    "id": "h00nohj00:22",
    "jp": "ジェシィ「撃ったのか！？$k$dクリフ「ハンマーで叩いたり、\n　電気を流したり　酸をかけたり\n　火の中にほうりこんだり・・・・$k\nクリフ「なにをやっても\n　傷ひとつつかない。$k\nクリフ「頭に来て\n　大砲で撃ってみたんだが・・・・\n　このとおりだ。$k",
-   "en": ""
+   "en": "Jesse: You shot it!?$k$dCliff: Hit it with a hammer. Ran current through it. Poured on acid. Threw it in the fire...$k\nCliff: Nothing leaves a scratch.$k\nCliff: Got mad. Shot it with a cannon... And there you have it.$k"
   },
   {
    "id": "h00nohj00:23",
    "jp": "クリフ「驚かせて　悪かった。\n　大砲を撃つのは\n　久しぶりだったんでな。$k\nクリフ「こいつを　どうするか・・・・\n　今夜じっくり　考えて、\n　明日、話し合おう。$k",
-   "en": ""
+   "en": "Cliff: Sorry for the scare. Been a while since I fired a cannon.$k\nCliff: What to do with this thing... I'll think it over tonight. We'll talk tomorrow.$k"
   },
   {
    "id": "h00nohj00:24",
    "jp": "ジェシィ「できることなら、\n　生きてるうちに　あんたに\n　会ってみたかったぜ・・・・。$k\nジェシィ「史上最強・・・・。\n　ハンターなら　誰でも一度は\n　そんな夢を見るもんさ。$k",
-   "en": ""
+   "en": "Jesse: Sure wish I could've met you while you were still alive...$k\nJesse: The strongest of all time... Every Hunter dreams that dream at least once.$k"
   },
   {
    "id": "h00nohj00:25",
    "jp": "キキ「きゃは！\n　こっち　こっち！$k",
-   "en": ""
+   "en": "Kiki: Kyaha! Thith way, thith way!$k"
   },
   {
    "id": "h00nohj00:26",
    "jp": "「コケ、コケ、コケッ！$k",
-   "en": ""
+   "en": "Bawk, bawk, b'gawk!$k"
   },
   {
    "id": "h00nohj00:27",
    "jp": "$p「・・・・！？$k$d",
-   "en": ""
+   "en": "$p: ...!?$k$d"
   },
   {
    "id": "h00nohj00:28",
    "jp": "「ウィ～～～ン・・・・\n　カシャ・・・・$k\n「カシャカシャカシャ・・・・\n　ピピピ！$k",
-   "en": ""
+   "en": "Whirrrrr... Clack...$k\nClack-clack-clack... Beep beep beep!$k"
   },
   {
    "id": "h00nohj00:29",
    "jp": "$p「！！！",
-   "en": ""
+   "en": "$p: !!!"
   },
   {
    "id": "h00nohj00:30",
    "jp": "知らせる\n死んだふり",
-   "en": ""
+   "en": "Sound the alarm\nPlay dead"
   },
   {
    "id": "h00nohj00:31",
    "jp": "$dそんな場合では\nなさそうだ！",
-   "en": ""
+   "en": "$dThis doesn't look like the time for that!"
   },
   {
    "id": "h00nohj00:32",
    "jp": "$p「大変だ～！\n　何か　ヘンなのが来たよ！\n　クリフおじさ～ん！$k",
-   "en": ""
+   "en": "$p: We've got trouble! Something weird's coming! Heeey, Uncle Cliff!$k"
   },
   {
    "id": "h00nohj00:33",
    "jp": "ジェシィ「むっ・・・・！？\n　なんだ　こいつらは！？$k",
-   "en": ""
+   "en": "Jesse: Hm...!? What the hell are these things!?$k"
   },
   {
    "id": "h00nohj00:34",
    "jp": "ジェシィ「てめーら！\n　止まりやがれ！\n　撃つぞ～！$k",
-   "en": ""
+   "en": "Jesse: Hey, you bastards! Hold it right there, or I'll shoot!$k"
   },
   {
    "id": "h00nohj00:35",
    "jp": "クリフ「ジェシィ！\n　橋を落とせ！$k$d",
-   "en": ""
+   "en": "Cliff: Jesse! Take out the bridge!$k$d"
   },
   {
    "id": "h00nohj00:36",
    "jp": "ジェシィ「了解！\n　そこをどけ、ぼうず！$k",
-   "en": ""
+   "en": "Jesse: You got it! Outta the way, kid!$k"
   },
   {
    "id": "h00nohj00:37",
    "jp": "カレン「ああっ！\n　クリフおじさんっ！$k$d",
-   "en": ""
+   "en": "Karen: Aah! Uncle Cliff!$k$d"
   },
   {
    "id": "h00nohj00:38",
    "jp": "クリフ「オレはだいじょうぶだァ！\n　隠れてろォ！\n　撃たれるぞォ！$k\nクリフ「ジェシィ！\n　ついて来いっ！$k",
-   "en": ""
+   "en": "Cliff: I'm all riiight! Stay dooown! They'll shoot youuu!$k\nCliff: Jesse! Follow me!$k"
   },
   {
    "id": "h00nohj00:39",
    "jp": "ジェシィ「うっひょ～！\n　この農場に\n　こんなしかけがあったとはな！$k\nジェシィ「さすがだぜ～！$k",
-   "en": ""
+   "en": "Jesse: Hoo-wee! Who'd've thought this farm had a trick like that up its sleeve!$k\nJesse: The old man's still got it!$k"
   },
   {
    "id": "h00nohj00:40",
    "jp": "「神の手のクリフ、ここに眠る」$k",
-   "en": ""
+   "en": "\"Here lies Cliff of the Godly Hands.\"$k"
   },
   {
    "id": "h00nohj00:41",
    "jp": "$pの父親の墓だ。$k\n「レバンナ　ここに眠る」\nと、文字が刻まれている。$k",
-   "en": ""
+   "en": "It's the grave of $p's father.$k\nThe words carved on it read, \"Here lies Rebanna.\"$k"
   },
   {
    "id": "h00nohj00:42",
    "jp": "キキ「クリフおじさん\n　ホントに　死んじゃったの？",
-   "en": ""
+   "en": "Kiki: Ith Uncle Cliff really dead?"
   },
   {
    "id": "h00nohj00:43",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h00nohj00:44",
    "jp": "キキ「死んじゃったひとの　たまちいは\n　天国に行くんだよね？$k\nキキ「クリフおじさんの　たまちいは\n　ちゃんと天国に　行った？",
-   "en": ""
+   "en": "Kiki: When people die, their thoulth go to heaven, right?$k\nKiki: Did Uncle Cliff'th thoul get to heaven okay?"
   },
   {
    "id": "h00nohj00:45",
    "jp": "$dキキ「くすん。\n　会えないのは悲ちいけど、\n　よかった。$k",
-   "en": ""
+   "en": "$dKiki: *sniff* It'th thad that I can't see him, but I'm glad.$k"
   },
   {
    "id": "h00nohj00:46",
    "jp": "$dキキ「じゃぁまだ　このへんに\n　いるのかな？\n　会いたいでちゅ～！$k",
-   "en": ""
+   "en": "$dKiki: Then ith he still around here thomewhere? Kiki wants to see him!$k"
   },
   {
    "id": "h00nohj00:47",
    "jp": "$dキキ「・・・・！？\n　じゃぁ　なんで\n　お墓があるの～？$k",
-   "en": ""
+   "en": "$dKiki: ...!? Then how come there'th a graaave?$k"
   },
   {
    "id": "h00nohj00:48",
    "jp": "$S「コケッ？$k",
-   "en": ""
+   "en": "$S: Bawk?$k"
   },
   {
    "id": "h00nohj00:50",
    "jp": "モーツァルト",
-   "en": ""
+   "en": "Mozart"
   },
   {
    "id": "h00nohj00:51",
    "jp": "ヘロドトス",
-   "en": ""
+   "en": "Herodotus"
   },
   {
    "id": "h00nohj00:52",
    "jp": "ペキンパア",
-   "en": ""
+   "en": "Peckinpah"
   },
   {
    "id": "h00nohj00:53",
    "jp": "イングリッド「ちゃんと地獄に\n　落ちたんなら　いいんだけどさ。\n　ふふふ。$k\nイングリッド「天国じゃ　あんたたち\n　退屈で　もう一回\n　死んじまうんじゃないのかい？$k",
-   "en": ""
+   "en": "Ingrid: So long as you two made it down to hell like you ought to, I'm satisfied. Heh heh heh.$k\nIngrid: Up in heaven, you'd be so bored you'd drop dead all over again, wouldn't you?$k"
   },
   {
    "id": "h00nohj00:54",
    "jp": "$p「う・・・・。\n　ううう・・・・。\n　はっ・・・・！$k\n$p「こっ・・・・、\n　ここは・・・・！？$k",
-   "en": ""
+   "en": "$p: Ugh... Uuugh... Gah...!$k\n$p: Wh-where... Where am I...!?$k"
   },
   {
    "id": "h00nohj00:55",
    "jp": "イングリッド「あんたが生きてたら\n　どうしてたかしらね？\n　レバンナ・・・・。$k\nイングリッド「あんたはどうなの、\n　クリフ・・・・。\n　あたしにどうして欲しい？$k",
-   "en": ""
+   "en": "Ingrid: If you were still alive, what would you have done, I wonder? Rebanna...$k\nIngrid: And how about you, Cliff... What do you want me to do?$k"
   },
   {
    "id": "h00nohj00:56",
    "jp": "イングリッド「む・・・・！？$k",
-   "en": ""
+   "en": "Ingrid: Hm...!?$k"
   },
   {
    "id": "h00nohj00:57",
    "jp": "イングリッド「あんたたちの\n　大事なジュニアの\n　ご帰還らしいよ、レバンナ。$k\nイングリッド「親はなくとも子は育つ\n　って言うけど、本当だねえ。\n　大きくなって・・・・。$k\nイングリッド「あんたたちも、\n　きっとあたしとは違う戦いを\n　つづけてきたんだろう。$k\nイングリッド「子を育てることほど\n　偉大な戦いはないのかも\n　しれないね・・・・。$k",
-   "en": ""
+   "en": "Ingrid: Sounds like your precious Junior has come home, Rebanna.$k\nIngrid: They say children grow up with or without their parents. How true. Just look at the size of him...$k\nIngrid: I suppose you two kept on fighting as well. Just not the same fight as mine.$k\nIngrid: And maybe there's no greater fight than raising a child...$k"
   },
   {
    "id": "h00nohj00:58",
    "jp": "イングリッド「レバンナもクリフも\n　わたしに惚れてた・・・・$k\nイングリッド「ふたりとも\n　わたしには　忘れられない男が\n　いると思いこんでた・・・・$k\nイングリッド「ひょっとしたら\n　ふたりとも、女の愛より\n　男の友情を選びたかったのかもね。$k$d",
-   "en": ""
+   "en": "Ingrid: Rebanna and Cliff were both in love with me...$k\nIngrid: And both of them were convinced there was some other man I couldn't forget...$k\nIngrid: Who knows? Maybe they both just wanted to pick a man's friendship over a woman's love.$k$d"
   },
   {
    "id": "h00nohj00:59",
    "jp": "ジェシィ「へっ・・・・。\n　女もツラいな。$k$d",
-   "en": ""
+   "en": "Jesse: Heh... Women got it rough, too.$k$d"
   },
   {
    "id": "h00nohj00:60",
    "jp": "イングリッド「それでよかったのよ。\n　カレンて娘を見てると\n　つくづくそう思うわ。$k$d",
-   "en": ""
+   "en": "Ingrid: It was better that way. I look at that girl Karen, and I'm sure of it.$k$d"
   },
   {
    "id": "h00nohj00:61",
    "jp": "イングリッド「わたしは\n　戦うことしかしらない女。フフフ。\n　安らぎってのは、死ぬことよ。$k",
-   "en": ""
+   "en": "Ingrid: Me, I'm a woman who knows nothing but fighting. Heh heh. Peace? Peace is when you die.$k"
   },
   {
    "id": "h00nohj00:62",
    "jp": "ジェシィ「人間てヤツは、\n　あんがい望んだとおりの人生を\n　手に入れるものさ。$k\nジェシィ「ひょっとしたらオレは\n　心の底では、責任が重大すぎて\n　逃げたいと思ってたのかもな。$k$d",
-   "en": ""
+   "en": "Jesse: Funny thing about people. They mostly end up with the life they wished for.$k\nJesse: Could be that deep down, the job was just too big for me, and I wanted to run.$k$d"
   },
   {
    "id": "h00nohj00:63",
    "jp": "イングリッド「ふぬけたことを\n　言うんじゃないよ。$k\nイングリッド「あんたには、ここで\n　残った連中を守るって仕事が\n　あるんだからね。$k$d",
-   "en": ""
+   "en": "Ingrid: Don't you go soft on me.$k\nIngrid: You have a job to do here: protecting the ones who stay behind.$k$d"
   },
   {
    "id": "h00nohj00:64",
    "jp": "ジェシィ「そうか・・・・。\n",
-   "en": ""
+   "en": "Jesse: That so...\n"
   },
   {
    "id": "h00nohj00:65",
    "jp": "　そうだな。\n",
-   "en": ""
+   "en": " Yeah. Guess you're right.\n"
   },
   {
    "id": "h00nohj00:66",
    "jp": "　そりゃ大仕事だ。あっはっは。$k\nジェシィ「・・・・。\n　ん・・・・？\n　何の音だ・・・・、あれは？$k",
-   "en": ""
+   "en": " Now that's a big job. Ahaha!$k\nJesse: ... Hm...? What's that sound...?$k"
   },
   {
    "id": "h00nohj00:67",
    "jp": "イングリッド「・・・・！？$k",
-   "en": ""
+   "en": "Ingrid: ...!?$k"
   },
   {
    "id": "h00nohj00:68",
    "jp": "イングリッド「あの動きは・・・・！？\n　１０００－イヴのアリと同じ\n　群知能・・・・$k\nイングリッド「まさか・・・・\n　ノアシードを追って・・・・！？$k",
-   "en": ""
+   "en": "Ingrid: The way they move...!? That's swarm intelligence, same as 1000-Eve's ants...$k\nIngrid: Don't tell me... They're after the Noah Seed...!?$k"
   },
   {
    "id": "h00nohj00:69",
    "jp": "イングリッド「ジェシィ！\n　$p！$k\nイングリッド「モンスターだ！\n　たぶん・・・・\n　ノアシードを狙ってる！$k",
-   "en": ""
+   "en": "Ingrid: Jesse! $p!$k\nIngrid: Monsters! And I'd bet... they want the Noah Seed!$k"
   },
   {
    "id": "h00nohj00:70",
    "jp": "イングリッド「くっ・・・・。\n　こいつら・・・・！$k\nイングリッド「あそこにクルマが\n　あることまで知ってるのか！？$k",
-   "en": ""
+   "en": "Ingrid: Ngh... Why, these little...!$k\nIngrid: They even know that's where the cars are!?$k"
   },
   {
    "id": "h00nohj00:71",
    "jp": "$dイングリッド「$pっ！\n　ガレージへ急げ！\n　クルマを出すんだ！$k\nイングリッド「わたしは\n　こいつらの注意を\n　引きつける！",
-   "en": ""
+   "en": "$dIngrid: $p! Run to the garage! Get the car out!$k\nIngrid: I'll draw them off!"
   },
   {
    "id": "h00nohj00:72",
    "jp": "了解っ！\nえっ？何？",
-   "en": ""
+   "en": "Roger!\nHuh? What?"
   },
   {
    "id": "h00nohj00:73",
    "jp": "$dイングリッド「ほうら！\n　ロボットども！$k\n",
-   "en": ""
+   "en": "$dIngrid: Yoo-hoo! Robots!$k\n"
   },
   {
    "id": "h00nohj00:74",
    "jp": "イングリッド「これが欲しいんだろ？$k",
-   "en": ""
+   "en": "Ingrid: This is what you want, isn't it?$k"
   },
   {
    "id": "h00nohj00:75",
    "jp": "イングリッド「こっちだこっち！\n　奪えるものなら\n　奪ってごらん！$k",
-   "en": ""
+   "en": "Ingrid: Over here, this way! Come and take it, if you think you can!$k"
   },
   {
    "id": "h00nohj00:76",
    "jp": "サージ「へえ～っ！　群知能！\n　たしかに、こいつら\n　通信のやりとりが　スゴいや！$k\nサージ「これで　たがいに情報を\n　交換しあって、より的確な\n　行動を選択するってわけか！$k\nサージ「でも、ひょっとしたら・・・・\n　通信に侵入できれば、\n　それを逆手にとれるかも！$k",
-   "en": ""
+   "en": "Surge: Whoa! Swarm intelligence! No kidding, the signals flying between these guys are insane!$k\nSurge: So that's it! They swap information, then pick the best move!$k\nSurge: But hey, maybe... if I could break into their signal, I could turn it against them!$k"
   },
   {
    "id": "h00nohj00:77",
    "jp": "ジェシィ「くそっ・・・・！\n　何も見えやがらねえ！$k\nジェシィ「どこだ、橋は？\n　たしかこっちだったはずだが・・・・$k",
-   "en": ""
+   "en": "Jesse: Damn it...! Can't see a damn thing!$k\nJesse: Where's that bridge? I coulda sworn it was this way...$k"
   },
   {
    "id": "h00nohj00:78",
    "jp": "カレン「そのまま進むと\n　谷に落ちるわよ。$k",
-   "en": ""
+   "en": "Karen: Keep going that way and you'll fall into the ravine.$k"
   },
   {
    "id": "h00nohj00:79",
    "jp": "ジェシィ「ああ、すまねえ。\n　起こしちまったかな。$k$d",
-   "en": ""
+   "en": "Jesse: Ah, sorry. Did I wake you up?$k$d"
   },
   {
    "id": "h00nohj00:80",
    "jp": "カレン「そりゃ起きるわよ！\n　あんなにあちこち　ぶつかったり\n　ひっくり返したり！$k",
-   "en": ""
+   "en": "Karen: Of course you woke me up! Bumping into everything, falling all over the place!$k"
   },
   {
    "id": "h00nohj00:81",
    "jp": "カレン「あいさつもしないで、\n　黙って出て行くなんて$k",
-   "en": ""
+   "en": "Karen: And sneaking off without a word, not even a goodbye...$k"
   },
   {
    "id": "h00nohj00:82",
    "jp": "$dジェシィ「あのときイングリッドに\n　オレにはここを守る役目がある\n　なんてうまいこと言われてヨ$k\nジェシィ「一度はその気になったんだが\n　この目じゃ、無理な話だ。\n　わかってるだろ？$k\nジェシィ「ここにいても、\n　オレはあんたの足手まといに\n　なるだけだ$k$d",
-   "en": ""
+   "en": "$dJesse: Ingrid sure sweet-talked me back then. Told me I had a job, protectin' this place.$k\nJesse: Had me goin' for a while, too. But with these eyes, it's no use. You know that, right?$k\nJesse: If I stay here, I'll only drag you down.$k$d"
   },
   {
    "id": "h00nohj00:83",
    "jp": "カレン「逃げ足だけは速いって\n　噂だったのにね。$k\nカレン「かわいそうに。\n　目をやられたせいで\n　逃げることさえできなくなって$k\nカレン「何を言い出すかと思えば\n　泣き言。$k$d",
-   "en": ""
+   "en": "Karen: And here I'd heard that running away was the one thing you were fast at.$k\nKaren: You poor thing. Your eyes are ruined, and now you can't even run away.$k\nKaren: I wondered what you'd have to say for yourself, and it's whining.$k$d"
   },
   {
    "id": "h00nohj00:84",
    "jp": "ジェシィ「へっ。\n　返す言葉もねえや。\n　そのとおりだよ。$k$d",
-   "en": ""
+   "en": "Jesse: Heh. Got no comeback for that one. You're dead right.$k$d"
   },
   {
    "id": "h00nohj00:85",
    "jp": "カレン「ああもう！\n　大の男がぐずぐず\n　イジイジ！$k\nカレン「そんなに死にたいのなら\n　あたしがここで　今すぐ\n　谷に突き落としてあげるわよ！$k$d",
-   "en": ""
+   "en": "Karen: Oh, enough! A grown man, moping and sniveling!$k\nKaren: If you want to die that badly, I'll shove you into that ravine myself, right here and now!$k$d"
   },
   {
    "id": "h00nohj00:86",
    "jp": "ジェシィ「・・・・。$k$d",
-   "en": ""
+   "en": "Jesse: ...$k$d"
   },
   {
    "id": "h00nohj00:87",
    "jp": "カレン「勝手にいなくなればいいのよ！\n　どいつもこいつも！\n　あたしを置いてけぼりにして。$k$d",
-   "en": ""
+   "en": "Karen: Fine, go on and disappear! The whole lot of you! Always leaving me behind.$k$d"
   },
   {
    "id": "h00nohj00:88",
    "jp": "ジェシィ「カレン・・・・。$k",
-   "en": ""
+   "en": "Jesse: Karen...$k"
   },
   {
    "id": "h00nohj00:89",
    "jp": "カレン「・・・・！？$k$d",
-   "en": ""
+   "en": "Karen: ...!?$k$d"
   },
   {
    "id": "h00nohj00:90",
    "jp": "ジェシィ「どーした？　カレン！？\n　誰だ？\n　誰なんだ！？$k$d",
-   "en": ""
+   "en": "Jesse: What is it, Karen!? Somebody there? Who is it!?$k$d"
   },
   {
    "id": "h00nohj00:91",
    "jp": "カレン「イングリッド・・・・！\n　あなた、生きてたの！$k$d",
-   "en": ""
+   "en": "Karen: Ingrid...! You're alive!$k$d"
   },
   {
    "id": "h00nohj00:92",
    "jp": "ジェシィ「なっ、何ィ！？\n　イングリッドぉ！？$k",
-   "en": ""
+   "en": "Jesse: Wh-whaaat!? Ingrid!?$k"
   },
   {
    "id": "h00nohj00:93",
    "jp": "イングリッド「・・・・・・・・。$k",
-   "en": ""
+   "en": "Ingrid: ...$k"
   },
   {
    "id": "h00nohj00:94",
    "jp": "イングリッド「・・・・・・・・。$k\nイングリッド「・・・・！？$k",
-   "en": ""
+   "en": "Ingrid: ...$k\nIngrid: ...!?$k"
   },
   {
    "id": "h00nohj00:95",
    "jp": "イングリッド「ノアシード　ヲ\n　ハッケン・・・・\n　カ　ク　ホ　ス　ル$k",
-   "en": ""
+   "en": "Ingrid: NOAH SEED DETECTED... S E C U R I N G$k"
   },
   {
    "id": "h00nohj00:96",
    "jp": "ナノ・アダム「ノアシード　ヲ\n　カクホ！\n　ノアシード　ヲ　カクホ！$k$d",
-   "en": ""
+   "en": "Nano Adam: NOAH SEED SECURED! NOAH SEED SECURED!$k$d"
   },
   {
    "id": "h00nohj00:97",
    "jp": "ナノ・アダムに\n$iを奪われてしまった！$k",
-   "en": ""
+   "en": "Nano Adam stole the $i!$k"
   },
   {
    "id": "h00nohj00:98",
    "jp": "$hは\n$iをとりもどした！$k",
-   "en": ""
+   "en": "$h got the $i back!$k"
   },
   {
    "id": "h00nohj00:100",
    "jp": "$dどのセーブファイルに\nセーブしますか？$k$d",
-   "en": ""
+   "en": "$dWhich save file do you want to save to?$k$d"
   },
   {
    "id": "h00nohj00:101",
    "jp": "$dこのセーブファイルで\nよろしいですか？\n",
-   "en": ""
+   "en": "$dIs this save file all right?\n"
   },
   {
    "id": "h00nohj00:102",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h00nohj00:103",
    "jp": "$dセーブしました$k",
-   "en": ""
+   "en": "$dSaved.$k"
   },
   {
    "id": "h00nohj00:104",
    "jp": "セーブを中断します。$k\n",
-   "en": ""
+   "en": "Save canceled.$k\n"
   },
   {
    "id": "h00nohj00:105",
    "jp": "$hは\n$iを　手に入れた。$k",
-   "en": ""
+   "en": "$h got the $i!$k"
   },
   {
    "id": "h00nohj00:200",
    "jp": "カレン「ああ、いいお天気！$k",
-   "en": ""
+   "en": "Karen: Aah, what a beautiful day!$k"
   },
   {
    "id": "h00nohj00:201",
    "jp": "ジェシィ「そうか・・・・、\n　いい天気か！\n　たしかに空気がうまい気がするな。$k",
-   "en": ""
+   "en": "Jesse: That so... Beautiful day, huh! Yeah, the air does seem to taste good.$k"
   },
   {
    "id": "h00nohj00:202",
    "jp": "カレン「あ。待って。\n　わたしにつかまって、ほら。$k",
-   "en": ""
+   "en": "Karen: Oh, wait. Here, hold on to me.$k"
   },
   {
    "id": "h00nohj00:203",
    "jp": "ジェシィ「ん・・・・？$k\nジェシィ「あれは・・・・？\n　あの音は・・・・？$k",
-   "en": ""
+   "en": "Jesse: Hm...?$k\nJesse: Is that...? That sound, is that...?$k"
   }
  ]
 }

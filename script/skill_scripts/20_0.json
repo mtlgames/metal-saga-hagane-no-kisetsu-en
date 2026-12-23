@@ -4,27 +4,27 @@
   {
    "id": "skill/20_0:1",
    "jp": "なんと！",
-   "en": ""
+   "en": "Oh no!"
   },
   {
    "id": "skill/20_0:3",
    "jp": "修理を失敗してしまった。",
-   "en": ""
+   "en": "The repair failed."
   },
   {
    "id": "skill/20_0:5",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "skill/20_0:6",
    "jp": "#TRG_NUMダメージを受けた！",
-   "en": ""
+   "en": "took #TRG_NUM damage!"
   },
   {
    "id": "skill/20_0:7",
    "jp": "状態が#TEMPになった。",
-   "en": ""
+   "en": "Condition is now #TEMP."
   }
  ]
 }

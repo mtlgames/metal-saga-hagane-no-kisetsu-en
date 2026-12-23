@@ -4,212 +4,212 @@
   {
    "id": "h01oasi01:1",
    "jp": "「あんたも　砂漠で迷って\n　ここに　たどりついたクチかい？$k",
-   "en": ""
+   "en": "You another one who got lost in the desert and wound up here?$k"
   },
   {
    "id": "h01oasi01:2",
    "jp": "「マデラ砂漠には\n　砂ザメが出るっていうじゃ\n　ありませんか！$k\n「トレーダーたちが\n　何人も食べられてるとか・・・・。\n　こわいわ～！$k",
-   "en": ""
+   "en": "They say there are sand sharks in the Madera Desert!$k\nAnd that they've eaten a whole bunch of Traders... Oh, it's just terrifying!$k"
   },
   {
    "id": "h01oasi01:3",
    "jp": "「この世のどこかに、\n　犬が支配している土地が\n　あるそうな。$k\n「大昔に、知能強化された犬たちの\n　子孫が　野生化したって話でね。\n　犬のくせに、人間よりも賢いらしい。$k",
-   "en": ""
+   "en": "They say that somewhere in this world, there's a land ruled by dogs.$k\nStory goes, some dogs had their brains boosted way back when, and their descendants went wild. Just dogs, but smarter than people, so I hear.$k"
   },
   {
    "id": "h01oasi01:5",
    "jp": "「いらっしゃい！\n　うちは　人間用品を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in goods for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "h01oasi01:6",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "h01oasi01:7",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "h01oasi01:8",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "h01oasi01:9",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "h01oasi01:10",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "h01oasi01:11",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "h01oasi01:12",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "h01oasi01:13",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "h01oasi01:14",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "h01oasi01:15",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "h01oasi01:16",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h01oasi01:17",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "h01oasi01:18",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "h01oasi01:19",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "h01oasi01:20",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "h01oasi01:21",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "h01oasi01:22",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "h01oasi01:23",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "h01oasi01:24",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "h01oasi01:25",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "h01oasi01:26",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "h01oasi01:27",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "h01oasi01:28",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "h01oasi01:29",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "h01oasi01:30",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "h01oasi01:31",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "h01oasi01:32",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "h01oasi01:33",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "h01oasi01:34",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "h01oasi01:35",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "h01oasi01:36",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "h01oasi01:50",
    "jp": "「いらっしゃいませ！\n　ここは宿屋です。\n　お泊りですか？",
-   "en": ""
+   "en": "Welcome! This is an inn. Would you like to stay the night?"
   },
   {
    "id": "h01oasi01:51",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h01oasi01:52",
    "jp": "$d「さようで　ございますか？\n　では　また　おこしください。$k",
-   "en": ""
+   "en": "$dIs that so? Then please come again.$k"
   },
   {
    "id": "h01oasi01:53",
    "jp": "$d「お$n人様で\n",
-   "en": ""
+   "en": "$dFor a party of $n, that comes to\n"
   },
   {
    "id": "h01oasi01:54",
    "jp": "　$nＧに　なりますが\n　よろしいでしょうか？",
-   "en": ""
+   "en": " $n G. Is that all right?"
   },
   {
    "id": "h01oasi01:55",
    "jp": "$d「では　どうぞ　ごゆっくり\n　おやすみください。$k",
-   "en": ""
+   "en": "$dThen please make yourselves at home, and sleep well.$k"
   },
   {
    "id": "h01oasi01:56",
    "jp": "$d「お客様！　残念ながら　お金が\n　足らないようで　ございます。$k",
-   "en": ""
+   "en": "$dI'm terribly sorry, sir, but it seems you don't have enough money.$k"
   }
  ]
 }

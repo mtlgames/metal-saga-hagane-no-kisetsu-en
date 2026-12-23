@@ -4,92 +4,92 @@
   {
    "id": "t04sabu06:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t04sabu06:2",
    "jp": "「ひぃぃーー！\n　おたすけを…。",
-   "en": ""
+   "en": "Eeeeek! Lord have mercy..."
   },
   {
    "id": "t04sabu06:3",
    "jp": "事情を聞く\n落ち着いて",
-   "en": ""
+   "en": "Ask what happened\nCalm down"
   },
   {
    "id": "t04sabu06:4",
    "jp": "$d「ありが！\n　ありがーー！\n　ひぃーーー！$k",
-   "en": ""
+   "en": "$dAaants! The aaaaants! Eeeeek!$k"
   },
   {
    "id": "t04sabu06:5",
    "jp": "$pは　落ち着かせて\n状況を　話した。$k\n$d「あんた　ふらみんごべるから\n　きたんだべか。$k",
-   "en": ""
+   "en": "$p calmed her down and explained the situation.$k\n$dY'all came all the way from that there Flamingy Ville?$k"
   },
   {
    "id": "t04sabu06:6",
    "jp": "$d「うちのダンナ、\n　ベコっていうハンターに\n　あったらな。$k\n「うちらは　ここにおるって\n　知らせてやって\n　くれないかい。$k",
-   "en": ""
+   "en": "$dIf ya run into my husband, a Hunter by the name o' Beko...$k\nCould ya let him know we're here?$k"
   },
   {
    "id": "t04sabu06:7",
    "jp": "「おっかぁ、こわいよー！$k",
-   "en": ""
+   "en": "Maaa, I'm scaaared!$k"
   },
   {
    "id": "t04sabu06:8",
    "jp": "「わーん、わーん！$k",
-   "en": ""
+   "en": "Waaah! Waaah!$k"
   },
   {
    "id": "t04sabu06:9",
    "jp": "「あんたぁ、無事でよかったよ。\n　あんたや家族が無事なら\n　何も言わないよ。$k",
-   "en": ""
+   "en": "Aw, hon, I'm so glad you're safe. Long as you an' the young'uns are all right, I ain't complainin' 'bout nothin'.$k"
   },
   {
    "id": "t04sabu06:10",
    "jp": "「おっとお、こわかったよー。$k",
-   "en": ""
+   "en": "Paaa, I was so scaaared.$k"
   },
   {
    "id": "t04sabu06:11",
    "jp": "「わーん、わーん！$k",
-   "en": ""
+   "en": "Waaah! Waaah!$k"
   },
   {
    "id": "t04sabu06:12",
    "jp": "「おまえたちが無事で\n　よかったべ。$k\n「もうおっとぉは\n　ずーっと、そばにいるべ。\n",
-   "en": ""
+   "en": "I'm just glad y'all are safe.$k\nYer pa's gonna stay right by yer side from now on. Always an' forever.\n"
   },
   {
    "id": "t04sabu06:13",
    "jp": "あのー、お礼は？\nそっとしておく",
-   "en": ""
+   "en": "Um, about my reward?\nLeave them be"
   },
   {
    "id": "t04sabu06:14",
    "jp": "「あ、おまえさんは！$k\n「おまえさんのおかげで\n　こうやって　無事、家族と\n　会えたべ。$k\n「そうじゃ、お礼だったべ。$k\n「えーーっと。\n　んーーーっと。\n　そうじゃ！$k",
-   "en": ""
+   "en": "Well, if it ain't you!$k\nThanks to you, I got to see my family again, safe an' sound.$k\nThat's right, I owe ya a reward.$k\nLet's seee... Hmmm... I got it!$k"
   },
   {
    "id": "t04sabu06:15",
    "jp": "$d「トロの町の北西に\n　工場があってな。$k\n「そこに　超タカナつう\n　お尋ねものがいるって\n　話だ。$k\n「おまえさん、賞金稼ぎだから\n　こういう情報がほしいべ。$k",
-   "en": ""
+   "en": "$dThere's a factory northwest o' Toro.$k\nWord is, a wanted man by the name o' Super Tanaka's holed up in there.$k\nYer a bounty hunter, so I reckon that's the kinda news ya want.$k"
   },
   {
    "id": "t04sabu06:16",
    "jp": "$pは　そっとして\nおくことにした。$k",
-   "en": ""
+   "en": "$p decided to leave them be.$k"
   },
   {
    "id": "t04sabu06:17",
    "jp": "行き先を選んでください",
-   "en": ""
+   "en": "Please choose a destination"
   },
   {
    "id": "t04sabu06:18",
    "jp": "$dキケン！　キケン！\nテンソウジコ　ガ　ハッセイ！\nハッセイ！！$k",
-   "en": ""
+   "en": "$dDANGER! DANGER!\nTELEPORT ACCIDENT DETECTED! DETECTED!!$k"
   }
  ]
 }

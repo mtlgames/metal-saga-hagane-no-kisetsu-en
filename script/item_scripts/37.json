@@ -4,22 +4,22 @@
   {
    "id": "item/37:1",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/37:2",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/37:5",
    "jp": "髪がきれいになった。",
-   "en": ""
+   "en": "That hair looks lovely now."
   },
   {
    "id": "item/37:7",
    "jp": "毛づやが #TEMP アップした。",
-   "en": ""
+   "en": "Coat Shine went up by #TEMP."
   }
  ]
 }

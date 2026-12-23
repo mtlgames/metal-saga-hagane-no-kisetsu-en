@@ -4,52 +4,52 @@
   {
    "id": "d13heru05:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d13heru05:2",
    "jp": "どうやら、何かのキーの\n差込口のようだ。$k\n何か差し込みますか？",
-   "en": ""
+   "en": "It looks like a slot for some kind of key.$k\nInsert something?"
   },
   {
    "id": "d13heru05:3",
    "jp": "差し込むモノを\n選んでください。$k",
-   "en": ""
+   "en": "Choose what to insert.$k"
   },
   {
    "id": "d13heru05:4",
    "jp": "$pは\n$iを　差し込んだ。$k",
-   "en": ""
+   "en": "$p inserted the $i.$k"
   },
   {
    "id": "d13heru05:5",
    "jp": "$dチェック　ＯＫ！\nチェック ＯＫ！\n",
-   "en": ""
+   "en": "$dCHECK OK!\nCHECK OK!\n"
   },
   {
    "id": "d13heru05:6",
    "jp": "$dチェック　エラー！\nチェック　エラー！\nシンニュウシャ　ハイジョ！$k",
-   "en": ""
+   "en": "$dCHECK ERROR!\nCHECK ERROR!\nELIMINATING INTRUDER!$k"
   },
   {
    "id": "d13heru05:7",
    "jp": "ロック１　カイジョ！$k",
-   "en": ""
+   "en": "LOCK 1 RELEASED!$k"
   },
   {
    "id": "d13heru05:8",
    "jp": "ロック２　カイジョ！$k",
-   "en": ""
+   "en": "LOCK 2 RELEASED!$k"
   },
   {
    "id": "d13heru05:9",
    "jp": "ロック３　カイジョ！$k",
-   "en": ""
+   "en": "LOCK 3 RELEASED!$k"
   },
   {
    "id": "d13heru05:10",
    "jp": "ロック４　カイジョ！$k",
-   "en": ""
+   "en": "LOCK 4 RELEASED!$k"
   }
  ]
 }

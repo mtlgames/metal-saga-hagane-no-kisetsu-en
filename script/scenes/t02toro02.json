@@ -4,252 +4,252 @@
   {
    "id": "t02toro02:1",
    "jp": "イオン船長「わしは　もう…　ダメじゃ…。\n　もうなにもする気がせん…。$k",
-   "en": ""
+   "en": "Captain Ion: I'm... done for, I tell ya... Don't feel like doin' a thing anymore...$k"
   },
   {
    "id": "t02toro02:2",
    "jp": "「イオン船長は　アリッサ奥さまが\n　なくなってから　ずーっと、\n　あの調子なんです。$k",
-   "en": ""
+   "en": "Captain Ion's been like that ever since his wife, Lady Alyssa, passed away.$k"
   },
   {
    "id": "t02toro02:3",
    "jp": "「あら、そのメモ。\n　アリッサ奥さまのレシピだわ。$k\n「海鳴みそスープね。\n　最近では、海鳴コンブが\n　なかなか手に入らないのよ。",
-   "en": ""
+   "en": "Oh, that note. It's Lady Alyssa's recipe.$k\nSeasong Miso Soup, I see. These days, Seasong kelp is awfully hard to come by."
   },
   {
    "id": "t02toro02:4",
    "jp": "どこで手に入る？\n海鳴コンブ？",
-   "en": ""
+   "en": "Where can I get it?\nSeasong kelp?"
   },
   {
    "id": "t02toro02:5",
    "jp": "$d「魔性昆布のことよ。\n　海鳴洞で採れるから\n　みんな、海鳴コンブって言ってるわ。$k",
-   "en": ""
+   "en": "$dI mean Bewitching Kelp. It's gathered in Seasong Cave, so everybody calls it Seasong kelp.$k"
   },
   {
    "id": "t02toro02:6",
    "jp": "$d「市場にときどき\n　売っている事があるわね。",
-   "en": ""
+   "en": "$dThey do have it at the market now and then."
   },
   {
    "id": "t02toro02:7",
    "jp": "「イオン船長は　アリッサ奥さまの\n　手料理が大好きだったんですよ。$k",
-   "en": ""
+   "en": "Captain Ion just loved Lady Alyssa's home cooking.$k"
   },
   {
    "id": "t02toro02:8",
    "jp": "「アリッサ奥様の料理を食べると\n　元気になったりしないかしら。$k",
-   "en": ""
+   "en": "I wonder if eating Lady Alyssa's cooking would perk him up.$k"
   },
   {
    "id": "t02toro02:9",
    "jp": "イオン船長「こ、この香りは！\n　お！それは　アリッサの\n　みそスープではないか！$k\nイオン船長「わしにそれを\n　食べさせてくれ！$k$d",
-   "en": ""
+   "en": "Captain Ion: Th-That smell! Oh! Isn't that Alyssa's miso soup!?$k\nCaptain Ion: Let me have some of that!$k$d"
   },
   {
    "id": "t02toro02:10",
    "jp": "レオーニ「はい！　イオン船長！\n　船長のためにつくりました！$k\nレオーニ「これを食べて\n　元気になってください！$k$d",
-   "en": ""
+   "en": "Leoni: Yes, sir, Captain Ion! I made it just for you!$k\nLeoni: Eat up, and get your strength back!$k$d"
   },
   {
    "id": "t02toro02:11",
    "jp": "イオン船長「そうか…。\n　わしのために。\n　す、すまんのう。$k$d",
-   "en": ""
+   "en": "Captain Ion: I see... For an old man like me. M-Much obliged, sonny.$k$d"
   },
   {
    "id": "t02toro02:12",
    "jp": "レオーニ「さ、さ。\n　できたてのうちに\n　食べてください。$k$d",
-   "en": ""
+   "en": "Leoni: Go on, go on. Eat it while it's hot.$k$d"
   },
   {
    "id": "t02toro02:13",
    "jp": "イオン船長「うむ。いただくとしよう。$k\nイオン船長「うむ。う、うまい！\n　うまいぞ！\n　アリッサの味じゃ！$k\nイオン船長「もぐもぐ。\n　がつがつ。\n　最高じゃ！$k\nイオン船長「うむ。\n　わしもいつまでも\n　落ち込んでおるわけにはいかん！$k\nイオン船長「元気！　やる気！　根気じゃ！\n　早速、定期船も運航しよう！$k$d",
-   "en": ""
+   "en": "Captain Ion: Mm. Don't mind if I do.$k\nCaptain Ion: Mm. G-Good! That's good! That's Alyssa's flavor, all right!$k\nCaptain Ion: Munch, munch. Gobble, gobble. That's the best there is!$k\nCaptain Ion: Right. I can't go on mopin' forever, eh?$k\nCaptain Ion: Vigor! Vim! And vinegar! Let's get that ferry runnin' right away!$k$d"
   },
   {
    "id": "t02toro02:14",
    "jp": "レオーニ「はい。船長！\n　その元気です！$k$d",
-   "en": ""
+   "en": "Leoni: Yes, sir, Captain! That's the spirit!$k$d"
   },
   {
    "id": "t02toro02:15",
    "jp": "イオン船長「では、わしは\n　定期船の運航の\n　準備に行ってくる。$k\nイオン船長「レオーニ。\n　$pくん。\n　ありがとな。$k\nイオン船長「そうだ、今日は\n　うちで泊まっていきなさい。$k\nイオン船長「わしは　定期船の出港の\n　準備にいってくるよ。$k",
-   "en": ""
+   "en": "Captain Ion: Well, then, I'm off to get the ferry shipshape.$k\nCaptain Ion: Leoni. $p-kun. I thank ya.$k\nCaptain Ion: Oh, I know! Stay the night at our place, eh?$k\nCaptain Ion: I'll go and get the ferry ready to leave port.$k"
   },
   {
    "id": "t02toro02:16",
    "jp": "$hたちは　\nイオン船長の家で\n泊まることにした。$k",
-   "en": ""
+   "en": "$h and company decided to spend the night at Captain Ion's house.$k"
   },
   {
    "id": "t02toro02:17",
    "jp": "「ありがとうございます。\n　イオン船長が　元気になったのも\n　あなた方のおかげです。$k\n「お礼と言ってはなんですが\n　このキッチンはいつでも\n　使ってください。$k",
-   "en": ""
+   "en": "Thank you so much. It's all thanks to you that Captain Ion is well again.$k\nIt's not much of a thank-you, but please use this kitchen whenever you like.$k"
   },
   {
    "id": "t02toro02:18",
    "jp": "「やっぱり、イオン船長は\n　アリッサ奥さまのお料理が\n　大好きだったのね。$k\n「ホント、元気になって\n　よかったわ。$k",
-   "en": ""
+   "en": "So Captain Ion really did love Lady Alyssa's cooking.$k\nI'm so glad he's feeling better.$k"
   },
   {
    "id": "t02toro02:100",
    "jp": "「いらっしゃい！\n　うちは　人間用品を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in goods for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t02toro02:101",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t02toro02:102",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t02toro02:103",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t02toro02:104",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t02toro02:105",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t02toro02:106",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t02toro02:107",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t02toro02:108",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t02toro02:109",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t02toro02:110",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t02toro02:111",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t02toro02:112",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t02toro02:113",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t02toro02:114",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t02toro02:115",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t02toro02:116",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t02toro02:117",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t02toro02:118",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t02toro02:119",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t02toro02:120",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t02toro02:121",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t02toro02:122",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t02toro02:123",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t02toro02:124",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t02toro02:125",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t02toro02:126",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t02toro02:127",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t02toro02:128",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t02toro02:129",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t02toro02:130",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t02toro02:131",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   }
  ]
 }

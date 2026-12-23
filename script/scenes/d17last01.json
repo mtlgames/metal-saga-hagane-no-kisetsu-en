@@ -4,22 +4,22 @@
   {
    "id": "d17last01:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d17last01:2",
    "jp": "リフトに乗りますか？",
-   "en": ""
+   "en": "Ride the lift?"
   },
   {
    "id": "d17last01:3",
    "jp": "何かの操作パネルがある。$k\n操作しますか？\n",
-   "en": ""
+   "en": "There's some kind of control panel here.$k\nOperate it?\n"
   },
   {
    "id": "d17last01:4",
    "jp": "$pは、\n操作パネルのスイッチを入れた。$k\n$dどこかで、機械の作動する\nかすかな音が聞こえた。$k",
-   "en": ""
+   "en": "$p flipped the switch on the control panel.$k\n$dSomewhere, there was the faint sound of machinery starting up.$k"
   }
  ]
 }

@@ -4,12 +4,12 @@
   {
    "id": "d02redb08:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d02redb08:2",
    "jp": "このカベは壊せそうだ。\n壊しますか？",
-   "en": ""
+   "en": "This wall looks breakable. Break it?"
   }
  ]
 }

@@ -4,17 +4,17 @@
   {
    "id": "item/36:0",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/36:1",
    "jp": "#SEL_ITEMをふった。",
-   "en": ""
+   "en": "rolled the #SEL_ITEM."
   },
   {
    "id": "item/36:4",
    "jp": "「#TEMP」の目が出た。",
-   "en": ""
+   "en": "It came up \"#TEMP\"."
   }
  ]
 }

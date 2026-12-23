@@ -4,17 +4,17 @@
   {
    "id": "d09seki20:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d09seki20:2",
    "jp": "イー「アル、なにしてる。\n　はやくこっちに来い！$k",
-   "en": ""
+   "en": "Yi: What are you doing, Er? Get over here already!$k"
   },
   {
    "id": "d09seki20:3",
    "jp": "アル「兄貴が来てくれよー。\n　俺には無理だー。$k",
-   "en": ""
+   "en": "Er: You come over here, Bro! I can't do iiit!$k"
   }
  ]
 }

@@ -4,457 +4,457 @@
   {
    "id": "h06mabo02:1",
    "jp": "サタデー「ぐれいハカセ\n　ビジン　ダッタカ？$k",
-   "en": ""
+   "en": "Saturday: DR. GRAY, SHE WAS PRETTY?$k"
   },
   {
    "id": "h06mabo02:2",
    "jp": "サタデー「ワレワレハ　ハカセニ\n　マリリンホド\n　アイサレテ　ナイ？$k",
-   "en": ""
+   "en": "Saturday: DOCTOR DOES NOT LOVE US AS MUCH AS MARILYN?$k"
   },
   {
    "id": "h06mabo02:3",
    "jp": "サタデー「ぐれいハカセ\n　ハタラキスギ。\n　シンパイ・・・・$k",
-   "en": ""
+   "en": "Saturday: DR. GRAY WORKS TOO MUCH. WORRY...$k"
   },
   {
    "id": "h06mabo02:4",
    "jp": "サタデー「ニンゲンガ　ハタラクノハ\n　カナシミヲ　ワスレルタメ？$k",
-   "en": ""
+   "en": "Saturday: HUMANS WORK TO FORGET SADNESS?$k"
   },
   {
    "id": "h06mabo02:11",
    "jp": "マンデー「イラハイ。\n　ゲンキ？$k",
-   "en": ""
+   "en": "Monday: WELCOMINGS. YOU WELL?$k"
   },
   {
    "id": "h06mabo02:12",
    "jp": "「どなた？$k\n「わたしは　エバ・グレイ。$k\n",
-   "en": ""
+   "en": "Who's there?$k\nI'm Eva Gray.$k\n"
   },
   {
    "id": "h06mabo02:13",
    "jp": "エバ「どんなに　たのみこまれても、\n　もう２度と人体改造手術は\n　やらないわよ♪$k\nエバ「それでよかったら\n　話し相手になって\n　さしあげるけど？",
-   "en": ""
+   "en": "Eva: You can beg all you like, but I'm never doing human modification surgery again♪$k\nEva: If you can live with that, I suppose I could keep you company for a chat."
   },
   {
    "id": "h06mabo02:14",
    "jp": "話相手希望\n人体改造希望",
-   "en": ""
+   "en": "Let's chat\nModify my body"
   },
   {
    "id": "h06mabo02:15",
    "jp": "$dエバ「残念ね。\n　おひきとりになってくださいな。$k",
-   "en": ""
+   "en": "$dEva: What a shame. I'll have to ask you to leave, then.$k"
   },
   {
    "id": "h06mabo02:16",
    "jp": "$dエバ「これでも昔、\n　母親だったこともあるの・・・・$k\n",
-   "en": ""
+   "en": "$dEva: You'd never guess it, but once upon a time I was a mother...$k\n"
   },
   {
    "id": "h06mabo02:17",
    "jp": "エバ「私に似て\n　美人の娘だった・・・・。$k\nエバ「病気で死んじゃったわ。$k\nエバ「私は自分の研究に夢中で、\n　娘の体に　異変が起きてることに\n　気がつかなかった・・・・$k\nエバ「生き返らせられるものなら\n　生き返らせたいって、\n　誰でも　そう思うでしょう？",
-   "en": ""
+   "en": "Eva: She was a beautiful girl. Took after me...$k\nEva: She got sick and died.$k\nEva: I was so wrapped up in my research, I never noticed something was wrong with her...$k\nEva: If you could bring someone back to life, you'd want to. Anybody would. Don't you think?"
   },
   {
    "id": "h06mabo02:18",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "h06mabo02:19",
    "jp": "$dエバ「そうよね。\n　きっとそう。\n　それが自然な感情よね。$k\n",
-   "en": ""
+   "en": "$dEva: Right. Of course you do. It's only natural to feel that way.$k\n"
   },
   {
    "id": "h06mabo02:20",
    "jp": "エバ「お話できて　よかった。\n　ぜひまた　遊びにいらしてね。$k",
-   "en": ""
+   "en": "Eva: It was nice talking with you. Do come and visit again.$k"
   },
   {
    "id": "h06mabo02:21",
    "jp": "$dエバ「人間て、勝手な生きものよね。\n　娘を　見捨てたのも同然なのに。$k\nエバ「生き返らせたいと\n　願うなんて・・・・。$k\n",
-   "en": ""
+   "en": "$dEva: People are selfish creatures, aren't they? I as good as abandoned my daughter.$k\nEva: And then I go wishing I could bring her back to life...$k\n"
   },
   {
    "id": "h06mabo02:22",
    "jp": "エバ「ふふふ。\n　お話できて　よかった。\n　ぜひまた　遊びにいらしてね。$k",
-   "en": ""
+   "en": "Eva: Heh... It was nice talking with you. Do come and visit again.$k"
   },
   {
    "id": "h06mabo02:23",
    "jp": "$dエバ「あら？\n　これは・・・・？$k\nエバ「これは　ちょっと\n　スゴいわね！$k\nエバ「こんな設計図・・・・\n　あなたいったい\n　どこで見つけてきたの？$k$d",
-   "en": ""
+   "en": "$dEva: Hm? What's this...?$k\nEva: Now this is really something!$k\nEva: A blueprint like this... Where in the world did you find it?$k$d"
   },
   {
    "id": "h06mabo02:24",
    "jp": "$hは、エバに\nかいつまんで事情を説明した。$k$d",
-   "en": ""
+   "en": "$h gave Eva the short version of the story.$k$d"
   },
   {
    "id": "h06mabo02:25",
    "jp": "エバ「マンデー！\n　ちょっと来て！\n　これをメモリーに記憶して。$k",
-   "en": ""
+   "en": "Eva: Monday! Come here a minute! Store this in your memory.$k"
   },
   {
    "id": "h06mabo02:26",
    "jp": "マンデー「キオク\n　カンリョウデス。$k$d",
-   "en": ""
+   "en": "Monday: STORING COMPLETE.$k$d"
   },
   {
    "id": "h06mabo02:27",
    "jp": "エバ「さっそく\n　調べてみるわ！$k\nエバ「でも少し　時間をちょうだい。\n　非ユークリッド数学系は、\n　ちょっと苦手なのよ。$k",
-   "en": ""
+   "en": "Eva: I'll get to work on it right away!$k\nEva: But give me a little time. Non-Euclidean math was never my strong suit.$k"
   },
   {
    "id": "h06mabo02:28",
    "jp": "エバ「たぶん・・・・\n　特殊な力場を生み出すための\n　エネルギーが必要そうね・・・・$k\nエバ「もっと調べてみないと。\n　もう少し、時間をちょうだい。$k",
-   "en": ""
+   "en": "Eva: I think... it needs energy to generate some special kind of force field...$k\nEva: I'll have to look into it more. Give me a little longer.$k"
   },
   {
    "id": "h06mabo02:29",
    "jp": "エバ「ごめんね。\n　まだちょっと時間がかかりそう。$k\nエバ「でもスゴいわよ、\n　このテクノロジーは！$k\nエバ「久しぶりに私、\n　興奮しちゃってるみたい。$k",
-   "en": ""
+   "en": "Eva: Sorry. It looks like this is going to take a while yet.$k\nEva: But it's amazing stuff, this technology!$k\nEva: I think I'm actually excited. It's been ages.$k"
   },
   {
    "id": "h06mabo02:30",
    "jp": "エバ「お待たせしました！\n　わかったわよ！$k\nエバ「ただ・・・・\n　ちょっと問題が・・・・$k\nエバ「それは　後で言うわね。$k\nエバ「さて・・・・、\n　あなたたちの言っていた\n　$iなんだけど・・・・$k\n",
-   "en": ""
+   "en": "Eva: Thanks for waiting! I've figured it out!$k\nEva: Only... there's one little problem...$k\nEva: I'll get to that later.$k\nEva: Now, then... About the $i you all told me about...$k\n"
   },
   {
    "id": "h06mabo02:31",
    "jp": "エバ「それはたぶん、\n　周囲の空間を歪めるシールドを\n　張っているものと推測される。$k\nエバ「だからその空間にある\n　エネルギーは、そのシールドに\n　包まれた物体に影響できない。$k\nエバ「つまりどんな強力な攻撃も\n　当たらないってことね。$k\nエバ「でも、この武器は、\n　空間を歪めている力場そのものを\n　べつの力場で乱そうとしてるの。$k\n",
-   "en": ""
+   "en": "Eva: My inference is that it generates a shield which warps the space around it.$k\nEva: The energy present in that space therefore cannot affect the object inside the shield.$k\nEva: In other words, no attack is going to hit it, no matter how powerful.$k\nEva: But this weapon uses a second force field to disrupt the very field that's warping the space.$k\n"
   },
   {
    "id": "h06mabo02:32",
    "jp": "エバ「力場を乱して\n　シールドに穴をあけ、\n　そこに弾を通すしかけなのよ。$k\nエバ「そのためには、\n　強い重力波を発生させる\n　特殊なエネルギーが必要で、$k\n",
-   "en": ""
+   "en": "Eva: It disrupts the field, opens a hole in the shield, and sends a shell through the hole. That's the trick.$k\nEva: To do that, it needs a special kind of energy that generates powerful gravity waves...$k\n"
   },
   {
    "id": "h06mabo02:33",
    "jp": "エバ「そのエネルギーは、\n　グラビタイトと呼ばれる\n　物質でしか生み出せない。$k\nエバ「だいたいのことは\n　わかったかしら？",
-   "en": ""
+   "en": "Eva: And the only thing that can produce that energy is a substance called Gravitite.$k\nEva: Did you get the general idea?"
   },
   {
    "id": "h06mabo02:34",
    "jp": "だいたい\nちっとも",
-   "en": ""
+   "en": "Mostly\nNot one bit"
   },
   {
    "id": "h06mabo02:35",
    "jp": "$dエバ「んじゃ、わかりやすくて\n　大事なことだけ言うわね！$k\nエバ「この設計図があれば、\n　武器そのものは\n　私が作ってあげられるわ。$k\n",
-   "en": ""
+   "en": "$dEva: Okay, then. Just the important stuff, in plain words!$k\nEva: With this blueprint, I can build you the weapon itself.$k\n"
   },
   {
    "id": "h06mabo02:36",
    "jp": "$dエバ「この設計図があれば、\n　武器そのものは\n　私が作ってあげられるわ。$k\n",
-   "en": ""
+   "en": "$dEva: With this blueprint, I can build you the weapon itself.$k\n"
   },
   {
    "id": "h06mabo02:37",
    "jp": "エバ「でもこの武器を使うには、\n　グラビタイトと呼ばれる物質を\n　一定量以上、集める必要があるの。$k\nエバ「グラビタイトは常に、強い\n　重力波を放出しているから、$k\nエバ「それを検出する\n　探知機があれば、\n　集められるはず。$k\nエバ「というわけで\n　まずその探知機を\n　試作してみたわ。$k\nエバ「これよ。$k$d",
-   "en": ""
+   "en": "Eva: But to use it, you'll have to collect a certain amount of a substance called Gravitite.$k\nEva: Gravitite gives off strong gravity waves all the time...$k\nEva: So with a detector that picks them up, you ought to be able to collect it.$k\nEva: And so, to start with, I put together a prototype of that detector.$k\nEva: Here it is.$k$d"
   },
   {
    "id": "h06mabo02:38",
    "jp": "$hは、\n$iを手に入れた！$k$d",
-   "en": ""
+   "en": "$h got the $i!$k$d"
   },
   {
    "id": "h06mabo02:39",
    "jp": "エバ「それを使うと、\n　周波数を同調させた\n　グラビトンの位置がわかる。$k\nエバ「じつはそれが、\n　さっき言った、問題なんだけどね。\n　ふぅっ・・・・。$k",
-   "en": ""
+   "en": "Eva: Use that, and it'll show you the position of any Graviton source tuned to its frequency.$k\nEva: And that, as it happens, is the problem I mentioned. Haaah...$k"
   },
   {
    "id": "h06mabo02:40",
    "jp": "エバ「マリリンという名の\n　アンドロイド・・・・$k\nエバ「モンスターとして\n　指名手配されているんだけど・・・・$k\nエバ「あなたに、そのマリリンを\n　倒して欲しいの・・・・。",
-   "en": ""
+   "en": "Eva: There's an android by the name of Marilyn...$k\nEva: She's on the wanted list, as a monster...$k\nEva: I want you to take Marilyn down for me..."
   },
   {
    "id": "h06mabo02:41",
    "jp": "お安い御用\nなぜ？",
-   "en": ""
+   "en": "Piece of cake\nWhy?"
   },
   {
    "id": "h06mabo02:42",
    "jp": "$dエバ「あれを作ったのは\n　私なの。\n　もうずいぶん前のことだけど。$k\nエバ「ところが暴走してしまって・・・・\n　おそらくもう、修理不可能・・・・$k\nエバ「でも　まだどこかで\n　あきらめきれない。\n　お願いできるかしら？",
-   "en": ""
+   "en": "$dEva: I'm the one who built her. It was a long time ago now.$k\nEva: But then she ran amok... I doubt she can ever be repaired...$k\nEva: Still, some part of me can't quite give up on her. Would you do it?"
   },
   {
    "id": "h06mabo02:43",
    "jp": "$dエバ「できるだけ壊さないように\n　してやって・・・・$k\nエバ「倒せたなら、残骸を\n　ここに持ち帰って欲しいのよ$k\nエバ「だからあなたにたのんでるの！\n　これが、ノアシード破壊砲を\n　作ってあげる、交換条件よ。",
-   "en": ""
+   "en": "$dEva: Try not to break her any more than you have to...$k\nEva: And if you do beat her, I want you to bring what's left of her back here.$k\nEva: That's why I'm asking you! It's my price for building you the Noah Seed Buster."
   },
   {
    "id": "h06mabo02:44",
    "jp": "わかった！\nう～ん・・・・",
-   "en": ""
+   "en": "Got it!\nHmmm..."
   },
   {
    "id": "h06mabo02:45",
    "jp": "$dエバ「条件をのんでくれないかぎり、\n　ノアシード破壊砲は完成しないわよ。\n　ね、お願い！",
-   "en": ""
+   "en": "$dEva: Unless you agree to my terms, the Noah Seed Buster doesn't get finished. Come on, please!"
   },
   {
    "id": "h06mabo02:46",
    "jp": "$dエバ「よかった・・・・。$k\n",
-   "en": ""
+   "en": "$dEva: That's a relief...$k\n"
   },
   {
    "id": "h06mabo02:47",
    "jp": "エバ「じつはマリリンの体内にも\n　グラビタイトを使った部分があるの。$k\nエバ「その試作品で、マリリンの\n　位置を追跡できるはずよ。$k\nエバ「あなたがマリリンをしとめて\n　帰ってくる頃には、試作品を\n　完成させておくわ。$k",
-   "en": ""
+   "en": "Eva: You see, there are parts inside Marilyn that use Gravitite, too.$k\nEva: That prototype should let you track her position.$k\nEva: By the time you've dealt with Marilyn and come back, I'll have the finished version ready.$k"
   },
   {
    "id": "h06mabo02:48",
    "jp": "エバ「・・・・！？$k\nエバ「おおお・・・・！\n　マリリン・・・・！\n　なんて変わり果てた姿に・・・・。$k\nエバ「母さんを許して！\n　許してちょうだい、\n　ううう・・・・！$k",
-   "en": ""
+   "en": "Eva: ...!?$k\nEva: Ohhh...! Marilyn...! Oh, what's become of you...?$k\nEva: Forgive your mother! Please, forgive me! Ohhh...!$k"
   },
   {
    "id": "h06mabo02:49",
    "jp": "エバ「ふぅぅ・・・・。$k",
-   "en": ""
+   "en": "Eva: Haaah...$k"
   },
   {
    "id": "h06mabo02:50",
    "jp": "エバ「グラビトンレーダーを\n　わたしてちょうだい。$k",
-   "en": ""
+   "en": "Eva: Hand me the Graviton Radar.$k"
   },
   {
    "id": "h06mabo02:51",
    "jp": "\nエバ「あの試作品に、この部品を\n　組み込めば、完成するわ。\n　あれを、持って来て。$k",
-   "en": ""
+   "en": "\nEva: Once I put this part into that prototype, it'll be finished. Bring it here.$k"
   },
   {
    "id": "h06mabo02:52",
    "jp": "$dエバ・グレイは、\n$iを\n完成させた。$k$d",
-   "en": ""
+   "en": "$dEva Gray finished the $i.$k$d"
   },
   {
    "id": "h06mabo02:53",
    "jp": "エバ「レーダーがキャッチした\n　重力波を、周波数チャンネルごとに\n　追跡できる仕組みになってるわ。$k\nエバ「ノアシード破壊砲を\n　作動させるためには・・・・$k\nエバ「たぶん、そのすべての\n　グラビタイトを\n　集める必要があると思う。$k\nエバ「見つけたら\n　ここへ持ってきて。$k\nエバ「集め終わる頃には、\n　ノアシード破壊砲も\n　できあがっているでしょう。$k",
-   "en": ""
+   "en": "Eva: It's set up to track the gravity waves the radar catches, one frequency channel at a time.$k\nEva: To get the Noah Seed Buster working...$k\nEva: I think you'll probably need to collect every last bit of that Gravitite.$k\nEva: When you find some, bring it here.$k\nEva: By the time you've got it all, the Noah Seed Buster ought to be finished, too.$k"
   },
   {
    "id": "h06mabo02:54",
    "jp": "エバ「うつら、うつら・・・・\n　はっ・・・・！$k\nエバ「あら、私、\n　居眠りしてたみたい。\n　ごめんなさいね。$k\n",
-   "en": ""
+   "en": "Eva: Nodding... nodding off... Huh...!$k\nEva: Oh, dear. I must've dozed off. Sorry about that.$k\n"
   },
   {
    "id": "h06mabo02:55",
    "jp": "エバ「グラビタイトを\n　見つけてきたの？$k\n",
-   "en": ""
+   "en": "Eva: Did you find some Gravitite?$k\n"
   },
   {
    "id": "h06mabo02:56",
    "jp": "エバ「まあ！\n　$n個も！$k\n",
-   "en": ""
+   "en": "Eva: My goodness! $n of them, no less!$k\n"
   },
   {
    "id": "h06mabo02:57",
    "jp": "エバ「さすがだわね！$k\nエバ「たしかに受けとりました。$k",
-   "en": ""
+   "en": "Eva: I knew you had it in you!$k\nEva: Received, with thanks.$k"
   },
   {
    "id": "h06mabo02:58",
    "jp": "\nエバ「あ・・・・\n　そうだ・・・・$k\nエバ「完成したわよ。\n　ノアシード破壊砲。",
-   "en": ""
+   "en": "\nEva: Oh... that's right...$k\nEva: It's finished. The Noah Seed Buster."
   },
   {
    "id": "h06mabo02:59",
    "jp": "なに～！\nまたまた～",
-   "en": ""
+   "en": "WHAT!?\nYeah, right"
   },
   {
    "id": "h06mabo02:60",
    "jp": "$dエバ「ここしばらく徹夜つづきで\n　ど～～しよ～～もなく\n　眠くって・・・・。$k\nエバ「はい、これ。$k$d",
-   "en": ""
+   "en": "$dEva: I've been up every night lately, and I'm just sooo... unbelievably... sleepy...$k\nEva: Here you go.$k$d"
   },
   {
    "id": "h06mabo02:61",
    "jp": "$hは、\nノアシード破壊砲を手に入れた！$k$d",
-   "en": ""
+   "en": "$h got the Noah Seed Buster!$k$d"
   },
   {
    "id": "h06mabo02:62",
    "jp": "エバ「まだエネルギーが\n　足りないから・・・・・$k\nエバ「$iを破壊することは\n　できないと思うけど。$k\nエバ「練習もかねて、\n　ためしに\n　使ってみるといいんじゃない？$k\n",
-   "en": ""
+   "en": "Eva: It's still short on energy...$k\nEva: So I don't think it can destroy the $i yet.$k\nEva: But why not take it out and try it? You could use the practice.$k\n"
   },
   {
    "id": "h06mabo02:63",
    "jp": "エバ「・・・・。\n　す～っ・・・・\n　す～っ・・・・。$k$d",
-   "en": ""
+   "en": "Eva: ... Zzz... Zzz...$k$d"
   },
   {
    "id": "h06mabo02:64",
    "jp": "どうやらエバは\n眠りこんでしまったらしい。$k",
-   "en": ""
+   "en": "Eva seems to have fallen asleep.$k"
   },
   {
    "id": "h06mabo02:65",
    "jp": "エバ「ノアシード破壊砲を\n　１００％\n　作動させるためには・・・・$k\nエバ「たぶん、そのすべての\n　グラビタイトを\n　集める必要があると思う。$k\nエバ「見つけたら\n　ここへ持ってきて。$k",
-   "en": ""
+   "en": "Eva: To get the Noah Seed Buster working at 100%...$k\nEva: I think you'll probably need to collect every last bit of that Gravitite.$k\nEva: When you find some, bring it here.$k"
   },
   {
    "id": "h06mabo02:66",
    "jp": "$dエバは、手わたされた部品から\nグラビタイトを抽出し、\nノアシード破壊砲に充填した。$k\nノアシード破壊砲の\n威力が上がった！$k",
-   "en": ""
+   "en": "$dEva extracted the Gravitite from the parts she was handed and charged the Noah Seed Buster with it.$k\nThe Noah Seed Buster's power went up!$k"
   },
   {
    "id": "h06mabo02:67",
    "jp": "\nエバ「あらっ・・・・？\n　ちょっと待って・・・・！\n　これはっ・・・・！$k\nエバ「どうやらこれで\n　ノアシード破壊砲の出力は\n　１００％になったみたい！$k\n",
-   "en": ""
+   "en": "\nEva: Huh...? Wait a second...! This is...!$k\nEva: It looks like that puts the Noah Seed Buster's output at 100%!$k\n"
   },
   {
    "id": "h06mabo02:68",
    "jp": "エバ「たぶんこれで\n　$iを破壊できるはずよ！$k\n",
-   "en": ""
+   "en": "Eva: This should be enough to destroy the $i!$k\n"
   },
   {
    "id": "h06mabo02:69",
    "jp": "エバ「ただし・・・・\n　ただ撃てば破壊できる\n　ってわけじゃないの。$k\nエバ「$iから、情報を\n　読みこむために設計された\n　特別な端末に・・・・$k\n",
-   "en": ""
+   "en": "Eva: Only... it's not as simple as pointing it and shooting.$k\nEva: There's a special terminal, designed to read the data off the $i...$k\n"
   },
   {
    "id": "h06mabo02:70",
    "jp": "エバ「$iを\n　セットしなければならない。$k\n",
-   "en": ""
+   "en": "Eva: You have to set the $i in that.$k\n"
   },
   {
    "id": "h06mabo02:71",
    "jp": "エバ「$iが、バックアップした\n　情報を送信するために、\n　自ら、防御シェルを解除する。$k\nエバ「その瞬間を狙って\n　破壊するしかないの。",
-   "en": ""
+   "en": "Eva: To transmit the data it backed up, the $i will drop its own defensive shell.$k\nEva: You have to catch that exact moment and destroy it. There's no other way."
   },
   {
    "id": "h06mabo02:72",
    "jp": "専用端末って？\n失敗したら？",
-   "en": ""
+   "en": "What special terminal?\nWhat if it fails?"
   },
   {
    "id": "h06mabo02:73",
    "jp": "$dエバ「設計図に添付されていた\n　データによれば・・・・$k\nエバ「$i専用の接続端末は\n　オーバーロードの中に\n　あるはずよ。",
-   "en": ""
+   "en": "$dEva: According to the data attached to the blueprint...$k\nEva: The dedicated terminal for the $i should be inside the Overlord."
   },
   {
    "id": "h06mabo02:74",
    "jp": "$dエバ「設計図に添付されていた\n　データによれば・・・・$k\nエバ「$i専用の接続端末は\n　オーバーロードの中に\n　あるはずよ。$k\n",
-   "en": ""
+   "en": "$dEva: According to the data attached to the blueprint...$k\nEva: The dedicated terminal for the $i should be inside the Overlord.$k\n"
   },
   {
    "id": "h06mabo02:75",
    "jp": "$dエバ「もし破壊に失敗すれば、\n　ノアはそのまま\n　復活してしまう・・・・$k\nエバ「とてつもなく\n　危険な賭けね。",
-   "en": ""
+   "en": "$dEva: If you fail to destroy it, Noah comes right back to life...$k\nEva: It's one hell of a dangerous gamble."
   },
   {
    "id": "h06mabo02:76",
    "jp": "$dエバ「もし破壊に失敗すれば、\n　ノアはそのまま\n　復活してしまう・・・・$k\nエバ「とてつもなく\n　危険な賭けね。$k\n",
-   "en": ""
+   "en": "$dEva: If you fail to destroy it, Noah comes right back to life...$k\nEva: It's one hell of a dangerous gamble.$k\n"
   },
   {
    "id": "h06mabo02:77",
    "jp": "エバ「オーバーロードは\n　空中を飛行する巨大な要塞で、\n　同時に空を飛ぶ工場でもある。$k\nエバ「何らかの理由で\n　ノア・システムが\n　破壊された場合・・・・$k\nエバ「$iを探索し\n　ノアを復活させる・・・・\n　それがオーバーロードの役目なの。$k\nエバ「何とかして\n　オーバーロードの中に\n　侵入するしかないわね。$k\n",
-   "en": ""
+   "en": "Eva: The Overlord is a gigantic fortress that travels through the air. It is also a flying factory.$k\nEva: Should the Noah System be destroyed for any reason...$k\nEva: It is to search for the $i and bring Noah back to life... That's the Overlord's job.$k\nEva: Somehow or other, you'll just have to get inside the Overlord.$k\n"
   },
   {
    "id": "h06mabo02:78",
    "jp": "エバ「忍びこむか・・・・\n　撃墜するか・・・・",
-   "en": ""
+   "en": "Eva: Sneak aboard... or shoot it down..."
   },
   {
    "id": "h06mabo02:79",
    "jp": "忍びこむ？\n撃墜する？",
-   "en": ""
+   "en": "Sneak aboard?\nShoot it down?"
   },
   {
    "id": "h06mabo02:80",
    "jp": "$dエバ「空を飛んでるじゃ\n　忍びこみようがないわね。\n　地面に降りてもらわないと・・・・",
-   "en": ""
+   "en": "$dEva: It's up there flying, so there's no sneaking aboard. You'd have to get it to come down to the ground..."
   },
   {
    "id": "h06mabo02:81",
    "jp": "$dエバ「たぶん・・・・\n　そうする以外に\n　方法はないでしょうね。$k\nエバ「力づくで\n　たたき落とす。\n　そういうことだわね。$k",
-   "en": ""
+   "en": "$dEva: Probably... I don't think there's any other way.$k\nEva: Knock it out of the sky by brute force. That's what it comes down to.$k"
   },
   {
    "id": "h06mabo02:82",
    "jp": "$dエバ「オーバーロードを\n　撃墜して、専用端末に\n　$iをセットする・・・・$k\n",
-   "en": ""
+   "en": "$dEva: Shoot down the Overlord, and set the $i in the dedicated terminal...$k\n"
   },
   {
    "id": "h06mabo02:83",
    "jp": "エバ「接続状態になった$iが\n　自ら防御シェルを解除する、\n　その瞬間を狙うの。$k\n",
-   "en": ""
+   "en": "Eva: Once it's connected, the $i will drop its own defensive shell. That's the moment you aim for.$k\n"
   },
   {
    "id": "h06mabo02:84",
    "jp": "エバ「それが\n　$iを破壊する\n　唯一の方法よ！$k\n",
-   "en": ""
+   "en": "Eva: That's the one and only way to destroy the $i!$k\n"
   },
   {
    "id": "h06mabo02:85",
    "jp": "エバ「こんな世界・・・・\n　どうなったって\n　かまやしないけど・・・・$k\nエバ「きっと　この世界で\n　幸せに生きている人たちも\n　いるんでしょうね。$k\nエバ「見知らぬ他人の\n　葬式の鐘は、\n　あなたのために鳴っている$k\nエバ「あなたの一部が死んだことを\n　あなたに知らせるために・・・・$k\n",
-   "en": ""
+   "en": "Eva: This world... I couldn't care less what becomes of it...$k\nEva: But I suppose there must be people living happily in it, too.$k\nEva: When the funeral bell rings for a stranger, never ask for whom it tolls. It tolls for thee...$k\nEva: ...to tell you that a part of you has died...$k\n"
   },
   {
    "id": "h06mabo02:86",
    "jp": "エバ「・・・・そんなことを書いた\n　詩を読んだことがあるわ。$k\nエバ「ひとを救うことで\n　自分が救われる・・・・。$k\n",
-   "en": ""
+   "en": "Eva: ... I read a poem once that said something like that.$k\nEva: By saving others, you save yourself...$k\n"
   },
   {
    "id": "h06mabo02:87",
    "jp": "エバ「それが理解できていれば\n　私も　娘を失なわずに\n　すんだのかしら・・・・。$k",
-   "en": ""
+   "en": "Eva: If I'd understood that, maybe I wouldn't have had to lose my daughter...$k"
   },
   {
    "id": "h06mabo02:88",
    "jp": "エバ「うつら、うつら・・・・\n　はっ・・・・！$k\nエバ「あら、私、\n　居眠りしてたみたい。\n　ごめんなさいね。$k\n",
-   "en": ""
+   "en": "Eva: Nodding... nodding off... Huh...!$k\nEva: Oh, dear. I must've dozed off. Sorry about that.$k\n"
   },
   {
    "id": "h06mabo02:89",
    "jp": "エバ「グラビタイト・・・・\n　最後のひとつを\n　見つけてきたの！？$k\nエバ「さすがだわね！$k\nエバ「たしかに受けとりました。$k$d",
-   "en": ""
+   "en": "Eva: That Gravitite... You found the very last one!?$k\nEva: I knew you had it in you!$k\nEva: Received, with thanks.$k$d"
   },
   {
    "id": "h06mabo02:90",
    "jp": "エバは、手わたされた部品から\nグラビタイトを抽出し、\nノアシード破壊砲に充填した。$k\nノアシード破壊砲の\n威力が上がった！$k$d",
-   "en": ""
+   "en": "Eva extracted the Gravitite from the parts she was handed and charged the Noah Seed Buster with it.$k\nThe Noah Seed Buster's power went up!$k$d"
   },
   {
    "id": "h06mabo02:91",
    "jp": "エバ「これで\n　ノアシード破壊砲の出力は\n　１２０％に上がったはずよ！$k",
-   "en": ""
+   "en": "Eva: That should bring the Noah Seed Buster's output up to 120%!$k"
   },
   {
    "id": "h06mabo02:92",
    "jp": "エバ「私にはもう、あなたに\n　してあげられることは\n　ないみたいね。",
-   "en": ""
+   "en": "Eva: Well, it looks like there's nothing more I can do for you."
   },
   {
    "id": "h06mabo02:93",
    "jp": "聞きたいことが\nまたまた～！",
-   "en": ""
+   "en": "I have questions\nOh, come on!"
   },
   {
    "id": "h06mabo02:94",
    "jp": "$dエバ「人生に疲れた女科学者を\n　まだ働かせる気？$k\nエバ「・・・・でも、あなたのおかげで、\n　忙しくしていられて\n　幸せだったわ。$k\nエバ「悲しさも寂しさも\n　忘れていられた・・・・。$k",
-   "en": ""
+   "en": "$dEva: You'd put a lady scientist who's tired of life back to work?$k\nEva: ... But thanks to you, I got to stay busy. I was happy.$k\nEva: I could forget how sad I was, and how lonely...$k"
   },
   {
    "id": "h06mabo02:95",
    "jp": "エバ「おめでとう！\n　ついに目的を果たしたわね！\n　協力した甲斐があったわ！$k\nエバ「こんな世界・・・・、\n　どうなったって\n　かまやしないけど・・・・$k\nエバ「きっと　この世界で\n　幸せに生きている人たちも\n　いるんでしょうね。$k\nエバ「あなたにも\n　幸せが訪れるといいわね。$k",
-   "en": ""
+   "en": "Eva: Congratulations! You finally did what you set out to do! It was worth helping you!$k\nEva: This world... I couldn't care less what becomes of it...$k\nEva: But I suppose there must be people living happily in it, too.$k\nEva: I hope happiness finds you, too.$k"
   },
   {
    "id": "h06mabo02:96",
    "jp": "どうやら、\n合成ピザを売っている\n自動販売機らしい。$k",
-   "en": ""
+   "en": "It looks like a vending machine that sells synthetic pizza.$k"
   },
   {
    "id": "h06mabo02:97",
    "jp": "どうやら、小型の\n原子力発電機らしい。$k",
-   "en": ""
+   "en": "It looks like a small nuclear power generator.$k"
   }
  ]
 }

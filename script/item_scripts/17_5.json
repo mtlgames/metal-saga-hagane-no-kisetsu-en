@@ -4,22 +4,22 @@
   {
    "id": "item/17_5:0",
    "jp": "#TRG_NAMEに",
-   "en": ""
+   "en": "For #TRG_NAME,"
   },
   {
    "id": "item/17_5:1",
    "jp": "#SEL_ITEMを",
-   "en": ""
+   "en": "took out the #SEL_ITEM"
   },
   {
    "id": "item/17_5:2",
    "jp": "食べさせた。",
-   "en": ""
+   "en": "to eat."
   },
   {
    "id": "item/17_5:4",
    "jp": "素早さが #TEMP アップした。",
-   "en": ""
+   "en": "Speed went up by #TEMP."
   }
  ]
 }

@@ -4,82 +4,82 @@
   {
    "id": "t01deki03:1",
    "jp": "「いやー、キレイだなあ・・・・。$k\n「水の中って、どれだけ眺めても\n　あきませんね～。$k",
-   "en": ""
+   "en": "Wow, it sure is pretty...$k\nI could look down into the water all day long and never get tired of it.$k"
   },
   {
    "id": "t01deki03:2",
    "jp": "「イリヤキンてソルジャー、\n　引退しちまったらしいね。\n　惜しいなぁ。$k\n「近ごろの若いソルジャーは\n　せっかちなヤツが\n　多いらしくてさ。$k\n「未熟なくせに　無茶をして\n　一人前になる前に\n　死んじまうんだ。$k",
-   "en": ""
+   "en": "I hear that soldier Ilyakin's gone and retired. What a shame.$k\nSeems like a lot of the young soldiers these days are in too much of a hurry.$k\nThey're still green, but they take crazy risks, and they wind up dead before they're ever any good.$k"
   },
   {
    "id": "t01deki03:3",
    "jp": "「おいらも　大きくなったら\n　ソルジャーになるんだっ！$k",
-   "en": ""
+   "en": "When I grow up, I'm gonna be a soldier too!$k"
   },
   {
    "id": "t01deki03:4",
    "jp": "「このあたりは\n　クルマで近寄れない場所が\n　多いんだよ。$k\n「だから　肉弾戦に強い\n　ソルジャーや料理人が\n　ここらに集まってくるのさ。$k",
-   "en": ""
+   "en": "There are lots of spots around here you can't get to by car.$k\nThat's why the soldiers and cooks who are good in a bare-knuckle fight all gather here.$k"
   },
   {
    "id": "t01deki03:5",
    "jp": "「ふん。$k\n　で　なんの　ようだ！\n",
-   "en": ""
+   "en": "Hmph.$k\nSo, whaddaya want!?\n"
   },
   {
    "id": "t01deki03:6",
    "jp": "酒をたのむ\n話をする\nおだいじん\n用はない",
-   "en": ""
+   "en": "Order a drink\nTalk\nDrinks on me!\nNothing"
   },
   {
    "id": "t01deki03:7",
    "jp": "「ふん・・・。$k",
-   "en": ""
+   "en": "Hmph...$k"
   },
   {
    "id": "t01deki03:8",
    "jp": "「ふん！\n　おまえと　話すことなんて\n　オレには　ねーよ！$k",
-   "en": ""
+   "en": "Hmph! I got nothin' to say to the likes of you!$k"
   },
   {
    "id": "t01deki03:9",
    "jp": "「なにを　のむ・・・。\n",
-   "en": ""
+   "en": "What'll it be...?\n"
   },
   {
    "id": "t01deki03:10",
    "jp": "「$aか・・・？\n",
-   "en": ""
+   "en": "$a, huh...?\n"
   },
   {
    "id": "t01deki03:11",
    "jp": "「ふん？\n　やめんのか・・・。\n　はっきり　しねえヤツだ。$k",
-   "en": ""
+   "en": "Hmph? Ya don't want it...? Make up your damn mind.$k"
   },
   {
    "id": "t01deki03:12",
    "jp": "「カネが　たりねぇな！\n　でなおしてきな！$k",
-   "en": ""
+   "en": "Ya ain't got the cash! Come back when ya do!$k"
   },
   {
    "id": "t01deki03:13",
    "jp": "「で　だれが　飲むんだ？\n",
-   "en": ""
+   "en": "So, who's drinkin'?\n"
   },
   {
    "id": "t01deki03:14",
    "jp": "「てっきり　ミルクでも\n　飲むのかと　おもったぜ。$k\n「おらよ！　$P$k\n",
-   "en": ""
+   "en": "Had ya figured for a milk drinker.$k\nHere ya go, $P!$k\n"
   },
   {
    "id": "t01deki03:15",
    "jp": "「ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t01deki03:16",
    "jp": "ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t01deki03:17",
@@ -89,327 +89,327 @@
   {
    "id": "t01deki03:18",
    "jp": "「死んでる　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Dead folks can't drink booze!$k\n"
   },
   {
    "id": "t01deki03:19",
    "jp": "「まひしている　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Folks who've gone numb can't drink booze!$k\n"
   },
   {
    "id": "t01deki03:20",
    "jp": "「ほかのヤツが　飲むか？\n",
-   "en": ""
+   "en": "Somebody else drinkin'?\n"
   },
   {
    "id": "t01deki03:21",
    "jp": "$aを　飲みほした！$k\n「けっこうな\n　のみっぷりじゃねーか！\n　もう　一杯　やるか？\n",
-   "en": ""
+   "en": "drank the $a to the last drop!$k\nYou sure can put it away! Have another?\n"
   },
   {
    "id": "t01deki03:22",
    "jp": "「ふん。\n　じゃあ　またな。$k",
-   "en": ""
+   "en": "Hmph. See ya around, then.$k"
   },
   {
    "id": "t01deki03:23",
    "jp": "「なに？！　おだいじん！\n　この店に　いる　客全員に\n　おごるって　いうのか？\n",
-   "en": ""
+   "en": "What!? Drinks on you!? You mean you're treatin' every last customer in the joint?\n"
   },
   {
    "id": "t01deki03:24",
    "jp": "「ま、そーだろーな。\n　デキもしねーことを\n　口にすんなよ！$k",
-   "en": ""
+   "en": "Yeah, that's what I figured. Don't go sayin' things you can't back up!$k"
   },
   {
    "id": "t01deki03:25",
    "jp": "「で　いくらぐらい\n　おごるんだ？\n",
-   "en": ""
+   "en": "So how much are you plannin' to spend?\n"
   },
   {
    "id": "t01deki03:26",
    "jp": "「そんな　はした金じゃ\n　だれも　よろこばね～ぜ！$k\n",
-   "en": ""
+   "en": "Nobody's gonna get excited over that kinda pocket change!$k\n"
   },
   {
    "id": "t01deki03:27",
    "jp": "「ほ～。$nＧも\n　おごるってのか！$k\n「じゃ $nＧ\n　先に　もらうぜ！\n",
-   "en": ""
+   "en": "Ohooo. You're puttin' up $n G, huh!$k\nThen I'll take the $n G up front!\n"
   },
   {
    "id": "t01deki03:28",
    "jp": "「こいつ　カネもねぇのに\n　おだいじんなんて\n　いってるぜ！　みんな！$k\n「がはははははははーーっ！$k\n",
-   "en": ""
+   "en": "Get this, everybody! This joker's flat broke, and he says the drinks are on him!$k\nGah hah hah hah hah hah haaah!$k\n"
   },
   {
    "id": "t01deki03:29",
    "jp": "「おーい！　みんな！\n　この$hさんの\n　おごりだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! The drinks are on $h-san here!$k"
   },
   {
    "id": "t01deki03:30",
    "jp": "「おーい！　みんな！\n　すごい　ニュースだ！$k\n「なんと　この$hさんが\n　$nも　おごって\n　くださったぜ！$k\n「これで　朝まで\n　どんちゃん　さわぎだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! I got some big news!$k\n$h-san here just put up $n G to buy us all drinks!$k\nWe're gonna whoop it up till mornin'!$k"
   },
   {
    "id": "t01deki03:31",
    "jp": "「あんまり　見栄はんなよ！\n　だれも　あんたに　おごって\n　もらおうなんて　おもってねーよ！$k",
-   "en": ""
+   "en": "Quit tryin' to look like a big shot! Nobody here's expectin' you to buy 'em a drink!$k"
   },
   {
    "id": "t01deki03:32",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki03:33",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t01deki03:35",
    "jp": "「ハンターオフィスへ　ようこそ！\n　なんのご用でしょう。\n",
-   "en": ""
+   "en": "Welcome to the Hunter's Office!\nWhat can I do for you?\n"
   },
   {
    "id": "t01deki03:36",
    "jp": "情報を聞く\n今週のターゲット\n賞金をもらう\n用はない",
-   "en": ""
+   "en": "Get Information\nThis Week's Target\nCollect a Bounty\nNothing"
   },
   {
    "id": "t01deki03:37",
    "jp": "「そうですか。\n　ご用のときは　いつでも　来てください。\n　おまちしております。$k",
-   "en": ""
+   "en": "I see. Come by anytime you need us. We'll be waiting.$k"
   },
   {
    "id": "t01deki03:38",
    "jp": "「どのモンスターの事を\n　ききたいのですか？\n",
-   "en": ""
+   "en": "Which monster would you like to hear about?\n"
   },
   {
    "id": "t01deki03:39",
    "jp": "$d「ほかの情報も　ききますか？\n",
-   "en": ""
+   "en": "$dWould you like to hear anything else?\n"
   },
   {
    "id": "t01deki03:40",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki03:41",
    "jp": "「おや　おやめになるんですか。\n　ご用のときは　また　来てください。$k",
-   "en": ""
+   "en": "Oh, changed your mind? Come back whenever you need us.$k"
   },
   {
    "id": "t01deki03:42",
    "jp": "「壁のポスターを\n　しらべて　ください。$k\n「そこに　かいてある\n　モンスターを　たおした人に\n　賞金が　しはらわれます。$k\n「では　がんばってください。$k",
-   "en": ""
+   "en": "Take a look at the posters on the wall.$k\nWhoever defeats a monster shown there will be paid its bounty.$k\nGood luck!$k"
   },
   {
    "id": "t01deki03:43",
    "jp": "「おぉー！\n　$wを\n　たおしたのですね。$k\n「やりましたね！　$pさん！$k\n",
-   "en": ""
+   "en": "Ohhh! You defeated $w!$k\nWell done, $p-san!$k\n"
   },
   {
    "id": "t01deki03:44",
    "jp": "「$wの　賞金は\n",
-   "en": ""
+   "en": "The bounty on $w is\n"
   },
   {
    "id": "t01deki03:45",
    "jp": "　$nＧです！\n　おうけとりに　なりますか？\n",
-   "en": ""
+   "en": " $n G! Would you like to collect it?\n"
   },
   {
    "id": "t01deki03:46",
    "jp": "「では　賞金を\n　お受け取りください。$k\n",
-   "en": ""
+   "en": "Then please accept your bounty.$k\n"
   },
   {
    "id": "t01deki03:47",
    "jp": "「え？　なんと！$k\n「$wも\n　たおしたのですね！\n　すごいですね！　$pさん！$k\n",
-   "en": ""
+   "en": "Huh? Goodness!$k\nYou defeated $w, too! That's amazing, $p-san!$k\n"
   },
   {
    "id": "t01deki03:48",
    "jp": "「これで　世の中も　少しは\n　しずかに　なるでしょう。$k\n「そして　あなたのことは\n　きっと　町のうわさに\n　なりますよ。$k",
-   "en": ""
+   "en": "This should make the world a little more peaceful.$k\nAnd I'm sure you'll be the talk of the town.$k"
   },
   {
    "id": "t01deki03:49",
    "jp": "「ホントに　ＷＡＮＴＥＤモンスターを\n　たおしたんですか？$k\n「嘘をついても　すぐに　ばれますよ。$k",
-   "en": ""
+   "en": "Did you really defeat a WANTED monster?$k\nIf you're lying, we'll find out soon enough, you know.$k"
   },
   {
    "id": "t01deki03:50",
    "jp": "「では　しばらくの間\n　賞金を　おあずかり\n　しておきます。$k\n「なにぶん　大金ですので\n　はやめに　おひきとりに\n　きてください。$k",
-   "en": ""
+   "en": "Then we'll hold on to your bounty for the time being.$k\nIt is a great deal of money, so please come and collect it soon.$k"
   },
   {
    "id": "t01deki03:51",
    "jp": "「$mを\n",
-   "en": ""
+   "en": "Target: $m.\n"
   },
   {
    "id": "t01deki03:52",
    "jp": "　$n体　たおしたのですね。$k\n「おめでとう　ございます。$k\n「報奨金として\n",
-   "en": ""
+   "en": " You've defeated $n, I see.$k\nCongratulations!$k\nAs your reward,\n"
   },
   {
    "id": "t01deki03:53",
    "jp": "　$nＧ　お渡し\n　いたします。$k\n",
-   "en": ""
+   "en": " please accept $n G.$k\n"
   },
   {
    "id": "t01deki03:54",
    "jp": "「また　おこしを\n　お待ちしております。$k",
-   "en": ""
+   "en": "We look forward to your next visit.$k"
   },
   {
    "id": "t01deki03:55",
    "jp": "「現在　$mを\n",
-   "en": ""
+   "en": "Current target: $m.\n"
   },
   {
    "id": "t01deki03:56",
    "jp": "　$n体　たおす依頼を\n　受けてますね。$k\n「$pさんは\n　現在",
-   "en": ""
+   "en": " You've accepted a request to defeat $n.$k\nSo far, $p-san, you have"
   },
   {
    "id": "t01deki03:57",
    "jp": "　$n体\n　たおしてます。$k\n「がんばって　ください。$k",
-   "en": ""
+   "en": " defeated $n.$k\nKeep up the good work!$k"
   },
   {
    "id": "t01deki03:58",
    "jp": "「現在　モンスター退治の依頼は\n　ございません。$k\n「また　あらためて\n　おこしください。$k",
-   "en": ""
+   "en": "There are no monster hunting requests at the moment.$k\nPlease come again another time.$k"
   },
   {
    "id": "t01deki03:59",
    "jp": "「そうですか。\n　またの　おこしを\n　お待ちしております。$k",
-   "en": ""
+   "en": "I see. We look forward to your next visit.$k"
   },
   {
    "id": "t01deki03:60",
    "jp": "　$n体　たおす依頼が　ございます。\n　お受けになりますか？\n",
-   "en": ""
+   "en": " There's a request to defeat $n.\nWill you accept it?\n"
   },
   {
    "id": "t01deki03:61",
    "jp": "「お受けいただけますか。\n　ありがとうございます。$k\n",
-   "en": ""
+   "en": "You'll accept it? Thank you very much.$k\n"
   },
   {
    "id": "t01deki03:62",
    "jp": "　$n体です。\n　では　がんばってください。$k",
-   "en": ""
+   "en": " Number to defeat: $n.\nGood luck out there!$k"
   },
   {
    "id": "t01deki03:64",
    "jp": "零九式安全神話\n電磁海月\nデアボラ一家",
-   "en": ""
+   "en": "Type 09 Safety Myth\nElectro Jellyfish\nDiabola Gang"
   },
   {
    "id": "t01deki03:65",
    "jp": "「これまでに、あまたの賞金稼ぎたちを\n　血祭りにあげてきた、\n　恐怖のセキュリティシステムです。$k\n「キラーヒルズの最深部を\n　侵入者たちから守っている\n　とも言えるんですがね。$k\n「今となっちゃ、\n　とんだありがた迷惑ですな。$k",
-   "en": ""
+   "en": "It's a terrifying security system that has sent countless bounty hunters to a bloody end.$k\nYou could also say it keeps intruders out of the very heart of Killer Hills.$k\nBut these days, that's a favor nobody asked for.$k"
   },
   {
    "id": "t01deki03:66",
    "jp": "「水中に潜む\n　巨大なクラゲの怪物です。$k\n「なんとこの溺死街に出現して、\n　ハイテク海女たちが\n　何人も犠牲に・・・・。$k\n「海女たちに聞けば\n　くわしい情報を\n　入手できるでしょう。$k",
-   "en": ""
+   "en": "It's a monster, a gigantic jellyfish that lurks underwater.$k\nIt showed up right here in Drowntown, and a number of high-tech divers have already fallen victim...$k\nAsk the divers. They should be able to give you the details.$k"
   },
   {
    "id": "t01deki03:67",
    "jp": "「強盗や山賊行為、器物破壊など\n　あちこちの町やその周辺を\n　荒らしまわっている凶悪な連中です。$k\n「その正体は、ミュートと呼ばれる\n　遺伝子操作された人造人間で、\n　心底、人間を憎んでいるのだとか。$k",
-   "en": ""
+   "en": "They're vicious thugs who've been tearing up towns and the country around them. Robbery, banditry, smashing up property, you name it.$k\nThey're what people call Mutes, artificial humans with altered genes. Word is they hate humans to the core.$k"
   },
   {
    "id": "t01deki03:68",
    "jp": "「４番目のモンスター情報を表示します\n$k",
-   "en": ""
+   "en": "Displaying data on monster No. 4.$k"
   },
   {
    "id": "t01deki03:70",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki03:71",
    "jp": "「ここは　ハンター達が\n　たたかいの記録を　つける\n　メモリーセンターよ！$k\n「あなたも　ゲームを\n　セーブしてみる？\n",
-   "en": ""
+   "en": "This is the Memory Center, where Hunters record their battles!$k\nWould you like to save your game, too?\n"
   },
   {
    "id": "t01deki03:72",
    "jp": "「ぽん　ぽん　ぽん・・・と。\n",
-   "en": ""
+   "en": "Stamp, stamp, stamp... There.\n"
   },
   {
    "id": "t01deki03:73",
    "jp": "「どのセーブファイルに\n　セーブしますか？$k$d",
-   "en": ""
+   "en": "Which save file do you want to save to?$k$d"
   },
   {
    "id": "t01deki03:74",
    "jp": "「このファイルで　いいわね？\n",
-   "en": ""
+   "en": "Is this save file all right?\n"
   },
   {
    "id": "t01deki03:75",
    "jp": "「では　セーブしますね。$k\n",
-   "en": ""
+   "en": "Then I'll save your game.$k\n"
   },
   {
    "id": "t01deki03:76",
    "jp": "「はい！　セーブ完了！$k\n「まだ　ゲームを　つづけますか？\n",
-   "en": ""
+   "en": "There! All saved!$k\nDo you want to keep playing?\n"
   },
   {
    "id": "t01deki03:77",
    "jp": "「おやすみなさい。\n　$A\n　$pさん！$k",
-   "en": ""
+   "en": "Good night, $A $p-san!$k"
   },
   {
    "id": "t01deki03:78",
    "jp": "「気をつけてね！$k\n「だって　あなたって\n　ちっとも　つよそうに\n　みえないんですもの。　うふふ。$k",
-   "en": ""
+   "en": "Take care out there!$k\nI mean, you don't look the least bit tough. Heehee.$k"
   },
   {
    "id": "t01deki03:79",
    "jp": "「ゲームを　やめるときは\n　ここで　記録をつけてね！$k\n「でないと　せっかくの\n　苦労が　みずのあわよ！$k",
-   "en": ""
+   "en": "When you want to quit the game, make your record here first!$k\nOtherwise, all your hard work goes right down the drain!$k"
   },
   {
    "id": "t01deki03:80",
    "jp": "ジェシィ「んじゃ、\n　賞金の分配だが・・・・$k\nジェシィ「今回はおまえも\n　ずいぶんがんばったな！$k\nジェシィ「ちゅーことで、\n　半分ずつ山分けだ！$k\nジェシィ「ほんと、\n　太っ腹だぜ、オレって男はよ！$k\nジェシィ「ハンター稼業ってものが\n　どーゆーもんか、おまえも少しは\n　わかってきたようだしな！$k",
-   "en": ""
+   "en": "Jesse: Okay, about splittin' up that bounty...$k\nJesse: This time, you really busted your tail out there, too!$k\nJesse: So we're goin' fifty-fifty, right down the middle!$k\nJesse: Damn, I'm one generous son of a gun!$k\nJesse: And hey, looks like you're startin' to get what this Hunter's trade is all about!$k"
   },
   {
    "id": "t01deki03:81",
    "jp": "ジェシィ「さあて、\n　賞金の分配だが・・・・$k\nジェシィ「今回の賞金は全部・・・・\n",
-   "en": ""
+   "en": "Jesse: Now, then, about splittin' up that bounty...$k\nJesse: This time, the whole damn thing...\n"
   },
   {
    "id": "t01deki03:82",
    "jp": "　おまえにやろう！$k\nジェシィ「装備を買うなり、\n　どんちゃん騒ぎをするなり、\n　好きに使え！$k\nジェシィ「勝つってことが\n　どんなにいいものか、\n　思う存分、味わってみろ。$k\nジェシィ「そして\n　オレたちは、勝ち続ける。$k\nジェシィ「勝ち続けているかぎり\n　何もかもが　うまくいく。\n　人生てのは、そういうもんさ。$k",
-   "en": ""
+   "en": " is yours!$k\nJesse: Buy some gear, throw a wild party, do whatever you like with it!$k\nJesse: You go and find out just how good winnin' tastes. Drink it all in.$k\nJesse: And you and me, we're gonna keep on winnin'.$k\nJesse: Long as you keep on winnin', everything goes your way. That's life for ya.$k"
   },
   {
    "id": "t01deki03:83",
    "jp": "「キラーヒルズで\n　多くの人間を殺した\n　凶悪なモンスターですが・・・・$k\n「さいきん売り出し中のハンター、\n　$pさんにとっては、\n　敵ではなかったということですね。$k",
-   "en": ""
+   "en": "That was a vicious monster that killed scores of people in Killer Hills...$k\nBut it was no match at all for $p-san, the hottest new Hunter around.$k"
   },
   {
    "id": "t01deki03:84",
    "jp": "「溺死街に出現して、\n　何人ものハイテク海女が\n　犠牲になったとか・・・・。$k\n「あなたがいなかったら\n　溺死街はやがて　住める場所では\n　なくなっていたかもしれませんね。$k",
-   "en": ""
+   "en": "It showed up in Drowntown, and I hear a number of high-tech divers fell victim to it...$k\nIf not for you, Drowntown might have ended up a place where nobody could live.$k"
   },
   {
    "id": "t01deki03:85",
    "jp": "「人間を恨むミュートたちの中でも\n　いちばん過激で\n　タチの悪い連中でした。$k\n「あなたを　つけ狙っていたという\n　うわさも流れてますが、\n　本当なんですか？$k",
-   "en": ""
+   "en": "Of all the Mutes with a grudge against humans, they were the most extreme, and the nastiest.$k\nThere's also a rumor going around that they were after you. Is that true?$k"
   }
  ]
 }

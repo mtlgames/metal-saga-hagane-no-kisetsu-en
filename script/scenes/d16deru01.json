@@ -4,12 +4,12 @@
   {
    "id": "d16deru01:1",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d16deru01:2",
    "jp": "メモリースキャンを始めます。$k\n$dどうやら、$pの記憶を\n読み取られているようだ。$k\n$dメモリースキャンＯＫ！$k\nバーチャルリアリティ\n起動！！$k",
-   "en": ""
+   "en": "COMMENCING MEMORY SCAN.$k\n$dIt seems $p's memories are being read.$k\n$dMEMORY SCAN OK!$k\nVIRTUAL REALITY ACTIVATED!!$k"
   }
  ]
 }

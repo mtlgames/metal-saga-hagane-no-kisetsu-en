@@ -4,22 +4,22 @@
   {
    "id": "item/71:1",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/71:2",
    "jp": "タンスの香水を使った。",
-   "en": ""
+   "en": "used the Wardrobe Perfume."
   },
   {
    "id": "item/71:4",
    "jp": "体に防虫剤のような",
-   "en": ""
+   "en": "A smell like mothballs"
   },
   {
    "id": "item/71:5",
    "jp": "匂いが染み付いた。",
-   "en": ""
+   "en": "soaked into the skin."
   }
  ]
 }

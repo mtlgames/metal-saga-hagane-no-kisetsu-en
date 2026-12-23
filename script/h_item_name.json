@@ -4,2682 +4,2682 @@
   {
    "id": "h_item_name:0",
    "jp": "すで",
-   "en": ""
+   "en": "Bare Hands"
   },
   {
    "id": "h_item_name:1",
    "jp": "パチンコ",
-   "en": ""
+   "en": "Slingshot"
   },
   {
    "id": "h_item_name:2",
    "jp": "水中銃",
-   "en": ""
+   "en": "Speargun"
   },
   {
    "id": "h_item_name:3",
    "jp": "駆動チェーンソー",
-   "en": ""
+   "en": "Chainsaw"
   },
   {
    "id": "h_item_name:4",
    "jp": "ショットガン",
-   "en": ""
+   "en": "Shotgun"
   },
   {
    "id": "h_item_name:5",
    "jp": "しばやき砲",
-   "en": ""
+   "en": "Weed Burner"
   },
   {
    "id": "h_item_name:6",
    "jp": "４４マグナム",
-   "en": ""
+   "en": ".44 Magnum"
   },
   {
    "id": "h_item_name:7",
    "jp": "光線銃",
-   "en": ""
+   "en": "Ray Gun"
   },
   {
    "id": "h_item_name:8",
    "jp": "電撃ムチ",
-   "en": ""
+   "en": "Shock Whip"
   },
   {
    "id": "h_item_name:9",
    "jp": "超音波銃",
-   "en": ""
+   "en": "Ultrasonic Gun"
   },
   {
    "id": "h_item_name:10",
    "jp": "ブーメランスパナ",
-   "en": ""
+   "en": "Boomerang Spanner"
   },
   {
    "id": "h_item_name:11",
    "jp": "ひぼたんのドス",
-   "en": ""
+   "en": "Peony Short Sword"
   },
   {
    "id": "h_item_name:12",
    "jp": "ＳＭＧウージー",
-   "en": ""
+   "en": "Uzi SMG"
   },
   {
    "id": "h_item_name:13",
    "jp": "安全マシンガン",
-   "en": ""
+   "en": "Safety Machine Gun"
   },
   {
    "id": "h_item_name:14",
    "jp": "中華包丁グレート",
-   "en": ""
+   "en": "Great Cleaver"
   },
   {
    "id": "h_item_name:15",
    "jp": "アシッドバレット",
-   "en": ""
+   "en": "Acid Bullet"
   },
   {
    "id": "h_item_name:16",
    "jp": "ドラゴンスプレー",
-   "en": ""
+   "en": "Dragon Spray"
   },
   {
    "id": "h_item_name:17",
    "jp": "ラッシャーマイク",
-   "en": ""
+   "en": "Rusher Mike"
   },
   {
    "id": "h_item_name:18",
    "jp": "ブリザードガン",
-   "en": ""
+   "en": "Blizzard Gun"
   },
   {
    "id": "h_item_name:19",
    "jp": "リモコンスパナ",
-   "en": ""
+   "en": "Remote Spanner"
   },
   {
    "id": "h_item_name:20",
    "jp": "バンシーホルン",
-   "en": ""
+   "en": "Banshee Horn"
   },
   {
    "id": "h_item_name:21",
    "jp": "ダマスカス包丁",
-   "en": ""
+   "en": "Damascus Knife"
   },
   {
    "id": "h_item_name:22",
    "jp": "伝説の剣",
-   "en": ""
+   "en": "Legendary Sword"
   },
   {
    "id": "h_item_name:23",
    "jp": "ハンドバルカン",
-   "en": ""
+   "en": "Hand Vulcan"
   },
   {
    "id": "h_item_name:24",
    "jp": "フルメタル",
-   "en": ""
+   "en": "Full Metal"
   },
   {
    "id": "h_item_name:25",
    "jp": "８１ｍｍハンマー",
-   "en": ""
+   "en": "81mm Hammer"
   },
   {
    "id": "h_item_name:26",
    "jp": "殺虫ガン",
-   "en": ""
+   "en": "Bug Spray Gun"
   },
   {
    "id": "h_item_name:27",
    "jp": "火炎放射器",
-   "en": ""
+   "en": "Flamethrower"
   },
   {
    "id": "h_item_name:28",
    "jp": "ジャパネスカ",
-   "en": ""
+   "en": "Japanesca"
   },
   {
    "id": "h_item_name:29",
    "jp": "ランボーの弓矢",
-   "en": ""
+   "en": "Rambo's Bow"
   },
   {
    "id": "h_item_name:30",
    "jp": "バズーカ砲",
-   "en": ""
+   "en": "Bazooka"
   },
   {
    "id": "h_item_name:31",
    "jp": "ハーフガン",
-   "en": ""
+   "en": "HERF Gun"
   },
   {
    "id": "h_item_name:32",
    "jp": "ダブルショットガン",
-   "en": ""
+   "en": "Double Shotgun"
   },
   {
    "id": "h_item_name:33",
    "jp": "レーザーライフル",
-   "en": ""
+   "en": "Laser Rifle"
   },
   {
    "id": "h_item_name:34",
    "jp": "ハウリング砲",
-   "en": ""
+   "en": "Howling Cannon"
   },
   {
    "id": "h_item_name:35",
    "jp": "パルスショッカー",
-   "en": ""
+   "en": "Pulse Shocker"
   },
   {
    "id": "h_item_name:36",
    "jp": "改造オーウェン",
-   "en": ""
+   "en": "Modded Owen"
   },
   {
    "id": "h_item_name:37",
    "jp": "ヌマンバファング",
-   "en": ""
+   "en": "Swamba Fang"
   },
   {
    "id": "h_item_name:38",
    "jp": "ブラストハンマー",
-   "en": ""
+   "en": "Blast Hammer"
   },
   {
    "id": "h_item_name:39",
    "jp": "ＳＭＧグレネ－ド",
-   "en": ""
+   "en": "Grenade SMG"
   },
   {
    "id": "h_item_name:40",
    "jp": "究極イーグル",
-   "en": ""
+   "en": "Ultimate Eagle"
   },
   {
    "id": "h_item_name:41",
    "jp": "漢イーグル",
-   "en": ""
+   "en": "Manly Eagle"
   },
   {
    "id": "h_item_name:42",
    "jp": "ハラキリソード",
-   "en": ""
+   "en": "Harakiri Sword"
   },
   {
    "id": "h_item_name:43",
    "jp": "プラズマショッカー",
-   "en": ""
+   "en": "Plasma Shocker"
   },
   {
    "id": "h_item_name:44",
    "jp": "１３０ｍｍゼウス",
-   "en": ""
+   "en": "130mm Zeus"
   },
   {
    "id": "h_item_name:45",
    "jp": "ロケットパンチ",
-   "en": ""
+   "en": "Rocket Punch"
   },
   {
    "id": "h_item_name:46",
    "jp": "レンジブラスター",
-   "en": ""
+   "en": "Range Blaster"
   },
   {
    "id": "h_item_name:47",
    "jp": "コンコルド砲",
-   "en": ""
+   "en": "Concorde Cannon"
   },
   {
    "id": "h_item_name:48",
    "jp": "ハイテクスパナ",
-   "en": ""
+   "en": "High-Tech Spanner"
   },
   {
    "id": "h_item_name:49",
    "jp": "ビッグガン",
-   "en": ""
+   "en": "Big Gun"
   },
   {
    "id": "h_item_name:50",
    "jp": "ヘルファイア",
-   "en": ""
+   "en": "Hellfire"
   },
   {
    "id": "h_item_name:51",
    "jp": "絶対零度砲",
-   "en": ""
+   "en": "Absolute Zero Gun"
   },
   {
    "id": "h_item_name:52",
    "jp": "刻印のリボルバー",
-   "en": ""
+   "en": "Engraved Revolver"
   },
   {
    "id": "h_item_name:53",
    "jp": "ニトロシャワー",
-   "en": ""
+   "en": "Nitro Shower"
   },
   {
    "id": "h_item_name:54",
    "jp": "超合金鬼包丁",
-   "en": ""
+   "en": "Superalloy Cleaver"
   },
   {
    "id": "h_item_name:55",
    "jp": "ＴＮＴパラノイア",
-   "en": ""
+   "en": "TNT Paranoia"
   },
   {
    "id": "h_item_name:56",
    "jp": "レーザーバズーカ",
-   "en": ""
+   "en": "Laser Bazooka"
   },
   {
    "id": "h_item_name:57",
    "jp": "次元ディスラプター",
-   "en": ""
+   "en": "Dimension Disruptor"
   },
   {
    "id": "h_item_name:58",
    "jp": "デアボラのしっぽ",
-   "en": ""
+   "en": "Diabola's Tail"
   },
   {
    "id": "h_item_name:59",
    "jp": "ノアシード破壊砲",
-   "en": ""
+   "en": "Noah Seed Buster"
   },
   {
    "id": "h_item_name:68",
    "jp": "ポチガン",
-   "en": ""
+   "en": "Pochi Gun"
   },
   {
    "id": "h_item_name:69",
    "jp": "ポチバーナー",
-   "en": ""
+   "en": "Pochi Burner"
   },
   {
    "id": "h_item_name:70",
    "jp": "ポチバルカン",
-   "en": ""
+   "en": "Pochi Vulcan"
   },
   {
    "id": "h_item_name:71",
    "jp": "ポチバズーカ",
-   "en": ""
+   "en": "Pochi Bazooka"
   },
   {
    "id": "h_item_name:72",
    "jp": "ポチレーザー",
-   "en": ""
+   "en": "Pochi Laser"
   },
   {
    "id": "h_item_name:73",
    "jp": "ポチソニック",
-   "en": ""
+   "en": "Pochi Sonic"
   },
   {
    "id": "h_item_name:74",
    "jp": "ポチランチャー",
-   "en": ""
+   "en": "Pochi Launcher"
   },
   {
    "id": "h_item_name:75",
    "jp": "ポチシールド",
-   "en": ""
+   "en": "Pochi Shield"
   },
   {
    "id": "h_item_name:76",
    "jp": "ポチサンダー",
-   "en": ""
+   "en": "Pochi Thunder"
   },
   {
    "id": "h_item_name:77",
    "jp": "ポチブリザード",
-   "en": ""
+   "en": "Pochi Blizzard"
   },
   {
    "id": "h_item_name:78",
    "jp": "ポチウィング",
-   "en": ""
+   "en": "Pochi Wing"
   },
   {
    "id": "h_item_name:79",
    "jp": "ポチインフェルノ",
-   "en": ""
+   "en": "Pochi Inferno"
   },
   {
    "id": "h_item_name:80",
    "jp": "ビンテージはちまき",
-   "en": ""
+   "en": "Vintage Headband"
   },
   {
    "id": "h_item_name:81",
    "jp": "すけすけパンツ",
-   "en": ""
+   "en": "See-Through Panties"
   },
   {
    "id": "h_item_name:82",
    "jp": "麦わらぼうし",
-   "en": ""
+   "en": "Straw Hat"
   },
   {
    "id": "h_item_name:83",
    "jp": "エンジェルリング",
-   "en": ""
+   "en": "Angel Ring"
   },
   {
    "id": "h_item_name:84",
    "jp": "赤いバンダナ",
-   "en": ""
+   "en": "Red Bandana"
   },
   {
    "id": "h_item_name:85",
    "jp": "なべのふた",
-   "en": ""
+   "en": "Pot Lid"
   },
   {
    "id": "h_item_name:86",
    "jp": "野球帽",
-   "en": ""
+   "en": "Baseball Cap"
   },
   {
    "id": "h_item_name:87",
    "jp": "トラジマのぼうし",
-   "en": ""
+   "en": "Tiger-Stripe Cap"
   },
   {
    "id": "h_item_name:88",
    "jp": "風のクーフィーヤ",
-   "en": ""
+   "en": "Keffiyeh of the Wind"
   },
   {
    "id": "h_item_name:89",
    "jp": "競泳ぼうし",
-   "en": ""
+   "en": "Swim Cap"
   },
   {
    "id": "h_item_name:90",
    "jp": "迷彩ベレー",
-   "en": ""
+   "en": "Camo Beret"
   },
   {
    "id": "h_item_name:91",
    "jp": "お風呂イス",
-   "en": ""
+   "en": "Bath Stool"
   },
   {
    "id": "h_item_name:92",
    "jp": "黄金のターバン",
-   "en": ""
+   "en": "Golden Turban"
   },
   {
    "id": "h_item_name:93",
    "jp": "バウパシー",
-   "en": ""
+   "en": "Bowpathy"
   },
   {
    "id": "h_item_name:94",
    "jp": "ＶＩＰお風呂ハット",
-   "en": ""
+   "en": "VIP Bath Hat"
   },
   {
    "id": "h_item_name:95",
    "jp": "アースのちょんまげ",
-   "en": ""
+   "en": "Grounding Topknot"
   },
   {
    "id": "h_item_name:96",
    "jp": "エジプシャン",
-   "en": ""
+   "en": "Egyptian"
   },
   {
    "id": "h_item_name:97",
    "jp": "ゴーグルキャップ",
-   "en": ""
+   "en": "Goggle Cap"
   },
   {
    "id": "h_item_name:98",
    "jp": "怒りのターバン",
-   "en": ""
+   "en": "Turban of Rage"
   },
   {
    "id": "h_item_name:99",
    "jp": "ガスマスク",
-   "en": ""
+   "en": "Gas Mask"
   },
   {
    "id": "h_item_name:100",
    "jp": "超合金ヘッドホン",
-   "en": ""
+   "en": "Superalloy Phones"
   },
   {
    "id": "h_item_name:101",
    "jp": "ぼうだんカツラ",
-   "en": ""
+   "en": "Bulletproof Wig"
   },
   {
    "id": "h_item_name:102",
    "jp": "鉄の鍋",
-   "en": ""
+   "en": "Iron Pot"
   },
   {
    "id": "h_item_name:103",
    "jp": "メディカルマスク",
-   "en": ""
+   "en": "Medical Mask"
   },
   {
    "id": "h_item_name:104",
    "jp": "昔のかぶと",
-   "en": ""
+   "en": "Ancient Helm"
   },
   {
    "id": "h_item_name:105",
    "jp": "ファイバーヘルム",
-   "en": ""
+   "en": "Fiber Helm"
   },
   {
    "id": "h_item_name:106",
    "jp": "ＣＶＣヘルメット",
-   "en": ""
+   "en": "CVC Helmet"
   },
   {
    "id": "h_item_name:107",
    "jp": "あんぜんメット",
-   "en": ""
+   "en": "Safety Helmet"
   },
   {
    "id": "h_item_name:108",
    "jp": "ブロンドヘルム",
-   "en": ""
+   "en": "Blonde Helm"
   },
   {
    "id": "h_item_name:109",
    "jp": "ホッケーマスク",
-   "en": ""
+   "en": "Hockey Mask"
   },
   {
    "id": "h_item_name:110",
    "jp": "サラトガヘルム",
-   "en": ""
+   "en": "Saratoga Helm"
   },
   {
    "id": "h_item_name:111",
    "jp": "ファングヘルム",
-   "en": ""
+   "en": "Fang Helm"
   },
   {
    "id": "h_item_name:112",
    "jp": "ビンテージ腹巻き",
-   "en": ""
+   "en": "Vintage Belly Band"
   },
   {
    "id": "h_item_name:113",
    "jp": "宿なしの服",
-   "en": ""
+   "en": "Hobo's Clothes"
   },
   {
    "id": "h_item_name:114",
    "jp": "じみなふく",
-   "en": ""
+   "en": "Plain Clothes"
   },
   {
    "id": "h_item_name:115",
    "jp": "手づくりの服",
-   "en": ""
+   "en": "Handmade Clothes"
   },
   {
    "id": "h_item_name:116",
    "jp": "ドクロのＴシャツ",
-   "en": ""
+   "en": "Skull T-Shirt"
   },
   {
    "id": "h_item_name:117",
    "jp": "海水パンツ",
-   "en": ""
+   "en": "Swim Trunks"
   },
   {
    "id": "h_item_name:118",
    "jp": "ど派手ドレス",
-   "en": ""
+   "en": "Super Gaudy Dress"
   },
   {
    "id": "h_item_name:119",
    "jp": "デニムのつなぎ",
-   "en": ""
+   "en": "Denim Coveralls"
   },
   {
    "id": "h_item_name:120",
    "jp": "シブいスタジャン",
-   "en": ""
+   "en": "Cool Varsity Jacket"
   },
   {
    "id": "h_item_name:121",
    "jp": "サンタの衣装",
-   "en": ""
+   "en": "Santa Outfit"
   },
   {
    "id": "h_item_name:122",
    "jp": "トゥルー・ブルー",
-   "en": ""
+   "en": "True Blue"
   },
   {
    "id": "h_item_name:123",
    "jp": "金ラメのキモノ",
-   "en": ""
+   "en": "Gold Lamé Kimono"
   },
   {
    "id": "h_item_name:124",
    "jp": "迷彩服",
-   "en": ""
+   "en": "Camo Fatigues"
   },
   {
    "id": "h_item_name:125",
    "jp": "かわのツナギ",
-   "en": ""
+   "en": "Leather Jumpsuit"
   },
   {
    "id": "h_item_name:126",
    "jp": "チキン・プレート",
-   "en": ""
+   "en": "Chicken Plate"
   },
   {
    "id": "h_item_name:127",
    "jp": "ＶＩＰバスローブ",
-   "en": ""
+   "en": "VIP Bathrobe"
   },
   {
    "id": "h_item_name:128",
    "jp": "あんぜん服",
-   "en": ""
+   "en": "Safety Clothes"
   },
   {
    "id": "h_item_name:129",
    "jp": "伝説の鎧",
-   "en": ""
+   "en": "Legendary Armor"
   },
   {
    "id": "h_item_name:130",
    "jp": "フライトスーツ",
-   "en": ""
+   "en": "Flight Suit"
   },
   {
    "id": "h_item_name:131",
    "jp": "サウナレオタード",
-   "en": ""
+   "en": "Sauna Leotard"
   },
   {
    "id": "h_item_name:132",
    "jp": "ダイバースーツ",
-   "en": ""
+   "en": "Diver Suit"
   },
   {
    "id": "h_item_name:133",
    "jp": "メディカルスーツ",
-   "en": ""
+   "en": "Medical Suit"
   },
   {
    "id": "h_item_name:134",
    "jp": "迷彩タキシード",
-   "en": ""
+   "en": "Camo Tuxedo"
   },
   {
    "id": "h_item_name:135",
    "jp": "迷彩ビスチェ",
-   "en": ""
+   "en": "Camo Bustier"
   },
   {
    "id": "h_item_name:136",
    "jp": "ハイレグアーマー",
-   "en": ""
+   "en": "High-Leg Armor"
   },
   {
    "id": "h_item_name:137",
    "jp": "消防服",
-   "en": ""
+   "en": "Fireman's Suit"
   },
   {
    "id": "h_item_name:138",
    "jp": "スタントスーツ",
-   "en": ""
+   "en": "Stunt Suit"
   },
   {
    "id": "h_item_name:139",
    "jp": "超タンクトップ",
-   "en": ""
+   "en": "Super Tank Top"
   },
   {
    "id": "h_item_name:140",
    "jp": "昔のよろい",
-   "en": ""
+   "en": "Ancient Armor"
   },
   {
    "id": "h_item_name:141",
    "jp": "ＣＶＣスーツ",
-   "en": ""
+   "en": "CVC Suit"
   },
   {
    "id": "h_item_name:142",
    "jp": "ケブラーチャイナ",
-   "en": ""
+   "en": "Kevlar Cheongsam"
   },
   {
    "id": "h_item_name:143",
    "jp": "シールドマント",
-   "en": ""
+   "en": "Shield Cloak"
   },
   {
    "id": "h_item_name:144",
    "jp": "鋼のブラジャー",
-   "en": ""
+   "en": "Steel Brassiere"
   },
   {
    "id": "h_item_name:145",
    "jp": "防虫スーツ",
-   "en": ""
+   "en": "Bugproof Suit"
   },
   {
    "id": "h_item_name:146",
    "jp": "メタリックスーツ",
-   "en": ""
+   "en": "Metallic Suit"
   },
   {
    "id": "h_item_name:147",
    "jp": "グリルウォーカー",
-   "en": ""
+   "en": "Grill Walker"
   },
   {
    "id": "h_item_name:148",
    "jp": "サラトガスーツ",
-   "en": ""
+   "en": "Saratoga Suit"
   },
   {
    "id": "h_item_name:149",
    "jp": "ファングスーツ",
-   "en": ""
+   "en": "Fang Suit"
   },
   {
    "id": "h_item_name:150",
    "jp": "サラトガアーマー",
-   "en": ""
+   "en": "Saratoga Armor"
   },
   {
    "id": "h_item_name:151",
    "jp": "バリアビキニ",
-   "en": ""
+   "en": "Barrier Bikini"
   },
   {
    "id": "h_item_name:152",
    "jp": "ビンテージてぶくろ",
-   "en": ""
+   "en": "Vintage Gloves"
   },
   {
    "id": "h_item_name:153",
    "jp": "キッチンてぶくろ",
-   "en": ""
+   "en": "Kitchen Gloves"
   },
   {
    "id": "h_item_name:154",
    "jp": "軍手",
-   "en": ""
+   "en": "Work Gloves"
   },
   {
    "id": "h_item_name:155",
    "jp": "革のてぶくろ",
-   "en": ""
+   "en": "Leather Gloves"
   },
   {
    "id": "h_item_name:156",
    "jp": "メカニックグラブ",
-   "en": ""
+   "en": "Mechanic Gloves"
   },
   {
    "id": "h_item_name:157",
    "jp": "メリケンサック",
-   "en": ""
+   "en": "Brass Knuckles"
   },
   {
    "id": "h_item_name:158",
    "jp": "ヘビメタグローブ",
-   "en": ""
+   "en": "Heavy Metal Gloves"
   },
   {
    "id": "h_item_name:159",
    "jp": "クッキンググラブ",
-   "en": ""
+   "en": "Cooking Gloves"
   },
   {
    "id": "h_item_name:160",
    "jp": "レーサーグローブ",
-   "en": ""
+   "en": "Racer Gloves"
   },
   {
    "id": "h_item_name:161",
    "jp": "アーミーグローブ",
-   "en": ""
+   "en": "Army Gloves"
   },
   {
    "id": "h_item_name:162",
    "jp": "サイバーグローブ",
-   "en": ""
+   "en": "Cyber Gloves"
   },
   {
    "id": "h_item_name:163",
    "jp": "怪力てぶくろ",
-   "en": ""
+   "en": "Superhuman Gloves"
   },
   {
    "id": "h_item_name:164",
    "jp": "ＣＶＣグローブ",
-   "en": ""
+   "en": "CVC Gloves"
   },
   {
    "id": "h_item_name:165",
    "jp": "アープアーム",
-   "en": ""
+   "en": "Earp Arm"
   },
   {
    "id": "h_item_name:166",
    "jp": "ケブラーグラブ",
-   "en": ""
+   "en": "Kevlar Gloves"
   },
   {
    "id": "h_item_name:167",
    "jp": "ガントレット",
-   "en": ""
+   "en": "Gauntlets"
   },
   {
    "id": "h_item_name:168",
    "jp": "サラトガグローブ",
-   "en": ""
+   "en": "Saratoga Gloves"
   },
   {
    "id": "h_item_name:169",
    "jp": "ファンググローブ",
-   "en": ""
+   "en": "Fang Gloves"
   },
   {
    "id": "h_item_name:170",
    "jp": "ビンテージくつした",
-   "en": ""
+   "en": "Vintage Socks"
   },
   {
    "id": "h_item_name:171",
    "jp": "上品なスリッパ",
-   "en": ""
+   "en": "Elegant Slippers"
   },
   {
    "id": "h_item_name:172",
    "jp": "ズック",
-   "en": ""
+   "en": "Canvas Shoes"
   },
   {
    "id": "h_item_name:173",
    "jp": "ぢかたび",
-   "en": ""
+   "en": "Split-Toe Boots"
   },
   {
    "id": "h_item_name:174",
    "jp": "スニーカー",
-   "en": ""
+   "en": "Sneakers"
   },
   {
    "id": "h_item_name:175",
    "jp": "ロンドンブーツ",
-   "en": ""
+   "en": "Platform Boots"
   },
   {
    "id": "h_item_name:176",
    "jp": "ゴムのながぐつ",
-   "en": ""
+   "en": "Rubber Boots"
   },
   {
    "id": "h_item_name:177",
    "jp": "ウェスタンブーツ",
-   "en": ""
+   "en": "Western Boots"
   },
   {
    "id": "h_item_name:178",
    "jp": "鉄のガーターベルト",
-   "en": ""
+   "en": "Iron Garter Belt"
   },
   {
    "id": "h_item_name:179",
    "jp": "あつぞこぐつ",
-   "en": ""
+   "en": "Thick-Soled Shoes"
   },
   {
    "id": "h_item_name:180",
    "jp": "バトルスパイク",
-   "en": ""
+   "en": "Battle Spikes"
   },
   {
    "id": "h_item_name:181",
    "jp": "てつのゲタ",
-   "en": ""
+   "en": "Iron Geta"
   },
   {
    "id": "h_item_name:182",
    "jp": "あんぜんぐつ",
-   "en": ""
+   "en": "Safety Shoes"
   },
   {
    "id": "h_item_name:183",
    "jp": "メディカルブーツ",
-   "en": ""
+   "en": "Medical Boots"
   },
   {
    "id": "h_item_name:184",
    "jp": "ワニのながぐつ",
-   "en": ""
+   "en": "Gator Boots"
   },
   {
    "id": "h_item_name:185",
    "jp": "昔のくつ",
-   "en": ""
+   "en": "Ancient Shoes"
   },
   {
    "id": "h_item_name:186",
    "jp": "メタルレガース",
-   "en": ""
+   "en": "Metal Leg Guards"
   },
   {
    "id": "h_item_name:187",
    "jp": "ＣＶＣブーツ",
-   "en": ""
+   "en": "CVC Boots"
   },
   {
    "id": "h_item_name:188",
    "jp": "ジョニーＤブーツ",
-   "en": ""
+   "en": "Johnny D. Boots"
   },
   {
    "id": "h_item_name:189",
    "jp": "クラッドブーツ",
-   "en": ""
+   "en": "Clad Boots"
   },
   {
    "id": "h_item_name:190",
    "jp": "サラトガブーツ",
-   "en": ""
+   "en": "Saratoga Boots"
   },
   {
    "id": "h_item_name:191",
    "jp": "ファングブーツ",
-   "en": ""
+   "en": "Fang Boots"
   },
   {
    "id": "h_item_name:192",
    "jp": "ポチタイツ",
-   "en": ""
+   "en": "Pochi Tights"
   },
   {
    "id": "h_item_name:193",
    "jp": "ポチレガース",
-   "en": ""
+   "en": "Pochi Leg Guards"
   },
   {
    "id": "h_item_name:194",
    "jp": "ポチハット",
-   "en": ""
+   "en": "Pochi Hat"
   },
   {
    "id": "h_item_name:195",
    "jp": "ポチゴーグル",
-   "en": ""
+   "en": "Pochi Goggles"
   },
   {
    "id": "h_item_name:196",
    "jp": "ポチマスク",
-   "en": ""
+   "en": "Pochi Mask"
   },
   {
    "id": "h_item_name:197",
    "jp": "ポチメット",
-   "en": ""
+   "en": "Pochi Helmet"
   },
   {
    "id": "h_item_name:198",
    "jp": "ポチシャツ",
-   "en": ""
+   "en": "Pochi Shirt"
   },
   {
    "id": "h_item_name:199",
    "jp": "ポチベスト",
-   "en": ""
+   "en": "Pochi Vest"
   },
   {
    "id": "h_item_name:200",
    "jp": "ポチガード",
-   "en": ""
+   "en": "Pochi Guard"
   },
   {
    "id": "h_item_name:201",
    "jp": "ポチメタル",
-   "en": ""
+   "en": "Pochi Metal"
   },
   {
    "id": "h_item_name:202",
    "jp": "ポチアーマー",
-   "en": ""
+   "en": "Pochi Armor"
   },
   {
    "id": "h_item_name:203",
    "jp": "サーモンシステム",
-   "en": ""
+   "en": "Salmon System"
   },
   {
    "id": "h_item_name:204",
    "jp": "ＢＳコントローラ",
-   "en": ""
+   "en": "BS Controller"
   },
   {
    "id": "h_item_name:205",
    "jp": "金属探知機",
-   "en": ""
+   "en": "Metal Detector"
   },
   {
    "id": "h_item_name:206",
    "jp": "空洞探知機",
-   "en": ""
+   "en": "Cavity Detector"
   },
   {
    "id": "h_item_name:207",
    "jp": "お宝探知機",
-   "en": ""
+   "en": "Loot Detector"
   },
   {
    "id": "h_item_name:208",
    "jp": "スーパーお宝探知機",
-   "en": ""
+   "en": "Super Loot Detector"
   },
   {
    "id": "h_item_name:209",
    "jp": "グラビトンレーダー",
-   "en": ""
+   "en": "Graviton Radar"
   },
   {
    "id": "h_item_name:211",
    "jp": "ロックハッカー",
-   "en": ""
+   "en": "Lock Hacker"
   },
   {
    "id": "h_item_name:212",
    "jp": "回復カプセル",
-   "en": ""
+   "en": "Healing Capsule"
   },
   {
    "id": "h_item_name:213",
    "jp": "回復ドリンク",
-   "en": ""
+   "en": "Healing Drink"
   },
   {
    "id": "h_item_name:214",
    "jp": "エナジーカプセル",
-   "en": ""
+   "en": "Energy Capsule"
   },
   {
    "id": "h_item_name:215",
    "jp": "エナジー注射",
-   "en": ""
+   "en": "Energy Shot"
   },
   {
    "id": "h_item_name:216",
    "jp": "まんたんドリンク",
-   "en": ""
+   "en": "Full-Tank Drink"
   },
   {
    "id": "h_item_name:217",
    "jp": "オーロラ弁当",
-   "en": ""
+   "en": "Aurora Lunch Box"
   },
   {
    "id": "h_item_name:218",
    "jp": "オーロラの水",
-   "en": ""
+   "en": "Aurora Water"
   },
   {
    "id": "h_item_name:219",
    "jp": "あやしい薬",
-   "en": ""
+   "en": "Dubious Medicine"
   },
   {
    "id": "h_item_name:220",
    "jp": "干しクラゲ",
-   "en": ""
+   "en": "Dried Jellyfish"
   },
   {
    "id": "h_item_name:221",
    "jp": "再生カプセル",
-   "en": ""
+   "en": "Revival Capsule"
   },
   {
    "id": "h_item_name:222",
    "jp": "わんわんグルメ",
-   "en": ""
+   "en": "Bow-Wow Gourmet"
   },
   {
    "id": "h_item_name:223",
    "jp": "わんわんドリンク",
-   "en": ""
+   "en": "Bow-Wow Drink"
   },
   {
    "id": "h_item_name:224",
    "jp": "わんわんエナジー",
-   "en": ""
+   "en": "Bow-Wow Energy"
   },
   {
    "id": "h_item_name:225",
    "jp": "ポチボンベ",
-   "en": ""
+   "en": "Pochi Tank"
   },
   {
    "id": "h_item_name:226",
    "jp": "修復スプレー１００",
-   "en": ""
+   "en": "Repair Spray 100"
   },
   {
    "id": "h_item_name:227",
    "jp": "修復スプレー２５０",
-   "en": ""
+   "en": "Repair Spray 250"
   },
   {
    "id": "h_item_name:228",
    "jp": "修復スプレー５００",
-   "en": ""
+   "en": "Repair Spray 500"
   },
   {
    "id": "h_item_name:229",
    "jp": "修復スプレーＬ",
-   "en": ""
+   "en": "Repair Spray L"
   },
   {
    "id": "h_item_name:230",
    "jp": "修復スプレーＬＬ",
-   "en": ""
+   "en": "Repair Spray LL"
   },
   {
    "id": "h_item_name:231",
    "jp": "修復アダム",
-   "en": ""
+   "en": "Repair Adam"
   },
   {
    "id": "h_item_name:232",
    "jp": "アルカリワックス",
-   "en": ""
+   "en": "Alkaline Wax"
   },
   {
    "id": "h_item_name:233",
    "jp": "アルカリクリーム",
-   "en": ""
+   "en": "Alkaline Cream"
   },
   {
    "id": "h_item_name:234",
    "jp": "アルカリスプレー",
-   "en": ""
+   "en": "Alkaline Spray"
   },
   {
    "id": "h_item_name:235",
    "jp": "マヒノン",
-   "en": ""
+   "en": "Unparalyzer"
   },
   {
    "id": "h_item_name:236",
    "jp": "マヒノンスーパー",
-   "en": ""
+   "en": "Super Unparalyzer"
   },
   {
    "id": "h_item_name:237",
    "jp": "消火器",
-   "en": ""
+   "en": "Fire Extinguisher"
   },
   {
    "id": "h_item_name:238",
    "jp": "ファイアバスター",
-   "en": ""
+   "en": "Fire Buster"
   },
   {
    "id": "h_item_name:239",
    "jp": "原子力カイロ",
-   "en": ""
+   "en": "Atomic Hand Warmer"
   },
   {
    "id": "h_item_name:240",
    "jp": "アイスバスター",
-   "en": ""
+   "en": "Ice Buster"
   },
   {
    "id": "h_item_name:241",
    "jp": "修理キット",
-   "en": ""
+   "en": "Repair Kit"
   },
   {
    "id": "h_item_name:242",
    "jp": "メカニックキット",
-   "en": ""
+   "en": "Mechanic Kit"
   },
   {
    "id": "h_item_name:243",
    "jp": "ロケット花火",
-   "en": ""
+   "en": "Bottle Rocket"
   },
   {
    "id": "h_item_name:244",
    "jp": "ペンシルミサイル",
-   "en": ""
+   "en": "Pencil Missile"
   },
   {
    "id": "h_item_name:245",
    "jp": "てりゅうだん",
-   "en": ""
+   "en": "Grenade"
   },
   {
    "id": "h_item_name:246",
    "jp": "ＤＤパイナップル",
-   "en": ""
+   "en": "DD Pineapple"
   },
   {
    "id": "h_item_name:247",
    "jp": "カミカゼＢＯＸ",
-   "en": ""
+   "en": "Kamikaze BOX"
   },
   {
    "id": "h_item_name:248",
    "jp": "ＲＰＧ７",
-   "en": ""
+   "en": "RPG-7"
   },
   {
    "id": "h_item_name:249",
    "jp": "投げにくい石",
-   "en": ""
+   "en": "Rough Rock"
   },
   {
    "id": "h_item_name:250",
    "jp": "投げやすい石",
-   "en": ""
+   "en": "Smooth Rock"
   },
   {
    "id": "h_item_name:251",
    "jp": "煙幕花火",
-   "en": ""
+   "en": "Smoke Firework"
   },
   {
    "id": "h_item_name:252",
    "jp": "火炎ビン",
-   "en": ""
+   "en": "Fire Bottle"
   },
   {
    "id": "h_item_name:253",
    "jp": "ニトロビール",
-   "en": ""
+   "en": "Nitro Beer"
   },
   {
    "id": "h_item_name:254",
    "jp": "モロトフのマッチ",
-   "en": ""
+   "en": "Molotov's Match"
   },
   {
    "id": "h_item_name:255",
    "jp": "フリーズ・ボトル",
-   "en": ""
+   "en": "Freeze Bottle"
   },
   {
    "id": "h_item_name:256",
    "jp": "スリープ・ボトル",
-   "en": ""
+   "en": "Sleep Bottle"
   },
   {
    "id": "h_item_name:257",
    "jp": "パニック・ボトル",
-   "en": ""
+   "en": "Panic Bottle"
   },
   {
    "id": "h_item_name:258",
    "jp": "イヴの瞳",
-   "en": ""
+   "en": "Eve's Eye"
   },
   {
    "id": "h_item_name:259",
    "jp": "ネムールＤＸ",
-   "en": ""
+   "en": "Sleepinol DX"
   },
   {
    "id": "h_item_name:260",
    "jp": "サクランＨＩ",
-   "en": ""
+   "en": "Confusinol HI"
   },
   {
    "id": "h_item_name:261",
    "jp": "ＤＤＴスプレー",
-   "en": ""
+   "en": "DDT Spray"
   },
   {
    "id": "h_item_name:262",
    "jp": "濃縮メチル",
-   "en": ""
+   "en": "Concentrated Methyl"
   },
   {
    "id": "h_item_name:263",
    "jp": "スピード・タブ",
-   "en": ""
+   "en": "Speed Tab"
   },
   {
    "id": "h_item_name:264",
    "jp": "ドーピング・タブ",
-   "en": ""
+   "en": "Doping Tab"
   },
   {
    "id": "h_item_name:265",
    "jp": "進軍ラッパ",
-   "en": ""
+   "en": "Charge Bugle"
   },
   {
    "id": "h_item_name:266",
    "jp": "照明弾",
-   "en": ""
+   "en": "Flare"
   },
   {
    "id": "h_item_name:267",
    "jp": "カトール",
-   "en": ""
+   "en": "Skeeterkill"
   },
   {
    "id": "h_item_name:268",
    "jp": "液体カトール",
-   "en": ""
+   "en": "Liquid Skeeterkill"
   },
   {
    "id": "h_item_name:269",
    "jp": "せいすい",
-   "en": ""
+   "en": "Holy Water"
   },
   {
    "id": "h_item_name:270",
    "jp": "やくそう",
-   "en": ""
+   "en": "Medicinal Herb"
   },
   {
    "id": "h_item_name:271",
    "jp": "すうぱあ福袋",
-   "en": ""
+   "en": "Sooper Grab Bag"
   },
   {
    "id": "h_item_name:272",
    "jp": "ねえさんのタオル",
-   "en": ""
+   "en": "Big Sis's Towel"
   },
   {
    "id": "h_item_name:273",
    "jp": "いれずみシール",
-   "en": ""
+   "en": "Tattoo Sticker"
   },
   {
    "id": "h_item_name:274",
    "jp": "いちごの口紅",
-   "en": ""
+   "en": "Strawberry Lipstick"
   },
   {
    "id": "h_item_name:275",
    "jp": "古びたサイコロ",
-   "en": ""
+   "en": "Old Dice"
   },
   {
    "id": "h_item_name:276",
    "jp": "おしゃれシャンプー",
-   "en": ""
+   "en": "Fancy Shampoo"
   },
   {
    "id": "h_item_name:277",
    "jp": "ゲームくん",
-   "en": ""
+   "en": "Game Boyo"
   },
   {
    "id": "h_item_name:278",
    "jp": "スロットちゃん",
-   "en": ""
+   "en": "Slotty"
   },
   {
    "id": "h_item_name:279",
    "jp": "ステルスキューブ",
-   "en": ""
+   "en": "Stealth Cube"
   },
   {
    "id": "h_item_name:280",
    "jp": "青いボトルキャップ",
-   "en": ""
+   "en": "Blue Bottle Cap"
   },
   {
    "id": "h_item_name:281",
    "jp": "赤いボトルキャップ",
-   "en": ""
+   "en": "Red Bottle Cap"
   },
   {
    "id": "h_item_name:282",
    "jp": "黒いボトルキャップ",
-   "en": ""
+   "en": "Black Bottle Cap"
   },
   {
    "id": "h_item_name:283",
    "jp": "白いボトルキャップ",
-   "en": ""
+   "en": "White Bottle Cap"
   },
   {
    "id": "h_item_name:284",
    "jp": "緑のボトルキャップ",
-   "en": ""
+   "en": "Green Bottle Cap"
   },
   {
    "id": "h_item_name:285",
    "jp": "銅のインゴット",
-   "en": ""
+   "en": "Copper Ingot"
   },
   {
    "id": "h_item_name:286",
    "jp": "銀のインゴット",
-   "en": ""
+   "en": "Silver Ingot"
   },
   {
    "id": "h_item_name:287",
    "jp": "金のインゴット",
-   "en": ""
+   "en": "Gold Ingot"
   },
   {
    "id": "h_item_name:288",
    "jp": "スプレー缶（赤）",
-   "en": ""
+   "en": "Spray Can (Red)"
   },
   {
    "id": "h_item_name:289",
    "jp": "スプレー缶（青）",
-   "en": ""
+   "en": "Spray Can (Blue)"
   },
   {
    "id": "h_item_name:290",
    "jp": "スプレー缶（緑）",
-   "en": ""
+   "en": "Spray Can (Green)"
   },
   {
    "id": "h_item_name:291",
    "jp": "スプレー缶（白）",
-   "en": ""
+   "en": "Spray Can (White)"
   },
   {
    "id": "h_item_name:292",
    "jp": "スプレー缶（黒）",
-   "en": ""
+   "en": "Spray Can (Black)"
   },
   {
    "id": "h_item_name:293",
    "jp": "スプレー缶（黄）",
-   "en": ""
+   "en": "Spray Can (Yellow)"
   },
   {
    "id": "h_item_name:294",
    "jp": "スプレー・オチール",
-   "en": ""
+   "en": "Spray-B-Gone"
   },
   {
    "id": "h_item_name:295",
    "jp": "めつぶしハイ",
-   "en": ""
+   "en": "Blinder High"
   },
   {
    "id": "h_item_name:296",
    "jp": "ステロイドサワー",
-   "en": ""
+   "en": "Steroid Sour"
   },
   {
    "id": "h_item_name:297",
    "jp": "超純水ロック",
-   "en": ""
+   "en": "Ultrapure Rocks"
   },
   {
    "id": "h_item_name:298",
    "jp": "いちころ",
-   "en": ""
+   "en": "One-Hit KO"
   },
   {
    "id": "h_item_name:299",
    "jp": "合成おでん",
-   "en": ""
+   "en": "Synthetic Oden"
   },
   {
    "id": "h_item_name:300",
    "jp": "えっちな本",
-   "en": ""
+   "en": "Naughty Book"
   },
   {
    "id": "h_item_name:301",
    "jp": "超常現象の本",
-   "en": ""
+   "en": "Paranormal Book"
   },
   {
    "id": "h_item_name:302",
    "jp": "激しくえっちな本",
-   "en": ""
+   "en": "Super Naughty Book"
   },
   {
    "id": "h_item_name:303",
    "jp": "スロット必勝法",
-   "en": ""
+   "en": "How to Win at Slots"
   },
   {
    "id": "h_item_name:304",
    "jp": "ノアシード",
-   "en": ""
+   "en": "Noah Seed"
   },
   {
    "id": "h_item_name:305",
    "jp": "マリリンの残骸",
-   "en": ""
+   "en": "Marilyn's Wreckage"
   },
   {
    "id": "h_item_name:306",
    "jp": "反重力コンパス",
-   "en": ""
+   "en": "Antigrav Compass"
   },
   {
    "id": "h_item_name:307",
    "jp": "ポジトロン浄水器",
-   "en": ""
+   "en": "Positron Purifier"
   },
   {
    "id": "h_item_name:308",
    "jp": "錆びた電子機器",
-   "en": ""
+   "en": "Rusty Electronics"
   },
   {
    "id": "h_item_name:309",
    "jp": "電子制御ルアー",
-   "en": ""
+   "en": "Computerized Lure"
   },
   {
    "id": "h_item_name:310",
    "jp": "原子力炊飯器",
-   "en": ""
+   "en": "Atomic Rice Cooker"
   },
   {
    "id": "h_item_name:311",
    "jp": "タイムマシン失敗作",
-   "en": ""
+   "en": "Failed Time Machine"
   },
   {
    "id": "h_item_name:312",
    "jp": "空間歪曲トランス",
-   "en": ""
+   "en": "Space Warp Trance"
   },
   {
    "id": "h_item_name:313",
    "jp": "反重力ヨガマット",
-   "en": ""
+   "en": "Antigrav Yoga Mat"
   },
   {
    "id": "h_item_name:314",
    "jp": "対消滅ランプ",
-   "en": ""
+   "en": "Annihilation Lamp"
   },
   {
    "id": "h_item_name:315",
    "jp": "戦車大全（マル秘）",
-   "en": ""
+   "en": "Tank Bible (Secret)"
   },
   {
    "id": "h_item_name:316",
    "jp": "謎めいた設計図",
-   "en": ""
+   "en": "Puzzling Blueprint"
   },
   {
    "id": "h_item_name:317",
    "jp": "油まみれの設計図",
-   "en": ""
+   "en": "Oily Blueprint"
   },
   {
    "id": "h_item_name:318",
    "jp": "何かの設計図",
-   "en": ""
+   "en": "Some Blueprint"
   },
   {
    "id": "h_item_name:319",
    "jp": "暗号の設計図",
-   "en": ""
+   "en": "Coded Blueprint"
   },
   {
    "id": "h_item_name:320",
    "jp": "おかしな設計図",
-   "en": ""
+   "en": "Weird Blueprint"
   },
   {
    "id": "h_item_name:321",
    "jp": "財宝の地図",
-   "en": ""
+   "en": "Treasure Map"
   },
   {
    "id": "h_item_name:322",
    "jp": "薄汚れた設計図",
-   "en": ""
+   "en": "Grimy Blueprint"
   },
   {
    "id": "h_item_name:323",
    "jp": "変色した設計図",
-   "en": ""
+   "en": "Discolored Blueprint"
   },
   {
    "id": "h_item_name:324",
    "jp": "虫のかじった設計図",
-   "en": ""
+   "en": "Bug-Eaten Blueprint"
   },
   {
    "id": "h_item_name:325",
    "jp": "赤ペン入り設計図",
-   "en": ""
+   "en": "Red-Inked Blueprint"
   },
   {
    "id": "h_item_name:326",
    "jp": "青写真の設計図",
-   "en": ""
+   "en": "Cyanotype Blueprint"
   },
   {
    "id": "h_item_name:327",
    "jp": "金色インクの設計図",
-   "en": ""
+   "en": "Gold-Ink Blueprint"
   },
   {
    "id": "h_item_name:328",
    "jp": "奇妙な設計図",
-   "en": ""
+   "en": "Strange Blueprint"
   },
   {
    "id": "h_item_name:329",
    "jp": "緑の紙の設計図",
-   "en": ""
+   "en": "Green Blueprint"
   },
   {
    "id": "h_item_name:330",
    "jp": "字がへたな設計図",
-   "en": ""
+   "en": "Scrawled Blueprint"
   },
   {
    "id": "h_item_name:331",
    "jp": "銀紙包みの設計図",
-   "en": ""
+   "en": "Foil-Wrap Blueprint"
   },
   {
    "id": "h_item_name:332",
    "jp": "ポリタンク",
-   "en": ""
+   "en": "Polytank"
   },
   {
    "id": "h_item_name:333",
    "jp": "日焼け用クリーム",
-   "en": ""
+   "en": "Tanning Cream"
   },
   {
    "id": "h_item_name:334",
    "jp": "トートバッグ",
-   "en": ""
+   "en": "Tote Bag"
   },
   {
    "id": "h_item_name:335",
    "jp": "ちいさな皮袋",
-   "en": ""
+   "en": "Small Leather Pouch"
   },
   {
    "id": "h_item_name:336",
    "jp": "砂金の袋",
-   "en": ""
+   "en": "Bag of Gold Dust"
   },
   {
    "id": "h_item_name:337",
    "jp": "携帯クーラー",
-   "en": ""
+   "en": "Portable Cooler"
   },
   {
    "id": "h_item_name:338",
    "jp": "書斎のカギ",
-   "en": ""
+   "en": "Study Key"
   },
   {
    "id": "h_item_name:339",
    "jp": "キッチンのカギ",
-   "en": ""
+   "en": "Kitchen Key"
   },
   {
    "id": "h_item_name:340",
    "jp": "ビルのカギ",
-   "en": ""
+   "en": "Building Key"
   },
   {
    "id": "h_item_name:341",
    "jp": "地獄のカギ",
-   "en": ""
+   "en": "Hell Key"
   },
   {
    "id": "h_item_name:342",
    "jp": "チタン・キー",
-   "en": ""
+   "en": "Titanium Key"
   },
   {
    "id": "h_item_name:343",
    "jp": "ジルコニウム・キー",
-   "en": ""
+   "en": "Zirconium Key"
   },
   {
    "id": "h_item_name:344",
    "jp": "ハフニウム・キー",
-   "en": ""
+   "en": "Hafnium Key"
   },
   {
    "id": "h_item_name:345",
    "jp": "ラザホジウム・キー",
-   "en": ""
+   "en": "Rutherfordium Key"
   },
   {
    "id": "h_item_name:346",
    "jp": "パスワードのメモ",
-   "en": ""
+   "en": "Password Memo"
   },
   {
    "id": "h_item_name:347",
    "jp": "秘密のメモ",
-   "en": ""
+   "en": "Secret Memo"
   },
   {
    "id": "h_item_name:348",
    "jp": "端末のメモ",
-   "en": ""
+   "en": "Terminal Memo"
   },
   {
    "id": "h_item_name:349",
    "jp": "鉄のプレート",
-   "en": ""
+   "en": "Iron Plate"
   },
   {
    "id": "h_item_name:350",
    "jp": "アリッサのレシピ",
-   "en": ""
+   "en": "Alyssa's Recipe"
   },
   {
    "id": "h_item_name:351",
    "jp": "コックのレシピ",
-   "en": ""
+   "en": "Cook's Recipe"
   },
   {
    "id": "h_item_name:352",
    "jp": "とろろイモのレシピ",
-   "en": ""
+   "en": "Grated Yam Recipe"
   },
   {
    "id": "h_item_name:353",
    "jp": "丸太",
-   "en": ""
+   "en": "Log"
   },
   {
    "id": "h_item_name:354",
    "jp": "こんやくゆびわ",
-   "en": ""
+   "en": "Engagement Ring"
   },
   {
    "id": "h_item_name:355",
    "jp": "おやじの気持ち",
-   "en": ""
+   "en": "Hubby's Feelings"
   },
   {
    "id": "h_item_name:356",
    "jp": "ボロボロの携帯電話",
-   "en": ""
+   "en": "Battered Cell Phone"
   },
   {
    "id": "h_item_name:357",
    "jp": "おそうじモップ",
-   "en": ""
+   "en": "Cleaning Mop"
   },
   {
    "id": "h_item_name:358",
    "jp": "イクラのペンダント",
-   "en": ""
+   "en": "Ikura's Pendant"
   },
   {
    "id": "h_item_name:359",
    "jp": "イクラへの手紙",
-   "en": ""
+   "en": "Letter to Ikura"
   },
   {
    "id": "h_item_name:360",
    "jp": "特大フライパン",
-   "en": ""
+   "en": "Jumbo Frying Pan"
   },
   {
    "id": "h_item_name:361",
    "jp": "ＩＤカード",
-   "en": ""
+   "en": "ID Card"
   },
   {
    "id": "h_item_name:362",
    "jp": "ファングの紹介状",
-   "en": ""
+   "en": "Fang's Introduction"
   },
   {
    "id": "h_item_name:363",
    "jp": "香水の空びん",
-   "en": ""
+   "en": "Empty Perfume Vial"
   },
   {
    "id": "h_item_name:364",
    "jp": "タンスの香水",
-   "en": ""
+   "en": "Wardrobe Perfume"
   },
   {
    "id": "h_item_name:365",
    "jp": "即効ピタット！",
-   "en": ""
+   "en": "Coughstopper!"
   },
   {
    "id": "h_item_name:366",
    "jp": "ザザの手紙",
-   "en": ""
+   "en": "Zaza's Letter"
   },
   {
    "id": "h_item_name:367",
    "jp": "鎮痛剤",
-   "en": ""
+   "en": "Painkiller"
   },
   {
    "id": "h_item_name:368",
    "jp": "プレゼントボックス",
-   "en": ""
+   "en": "Gift Box"
   },
   {
    "id": "h_item_name:369",
    "jp": "伝説のプレゼント",
-   "en": ""
+   "en": "Legendary Present"
   },
   {
    "id": "h_item_name:370",
    "jp": "くまのぬいぐるみ",
-   "en": ""
+   "en": "Teddy Bear"
   },
   {
    "id": "h_item_name:371",
    "jp": "スクリュー",
-   "en": ""
+   "en": "Screw Propeller"
   },
   {
    "id": "h_item_name:372",
    "jp": "ぬめぬめ細胞",
-   "en": ""
+   "en": "Slimy Cells"
   },
   {
    "id": "h_item_name:373",
    "jp": "魔性昆布",
-   "en": ""
+   "en": "Bewitching Kelp"
   },
   {
    "id": "h_item_name:374",
    "jp": "ぴちぴち細胞",
-   "en": ""
+   "en": "Springy Cells"
   },
   {
    "id": "h_item_name:376",
    "jp": "巨大結晶トリュフ",
-   "en": ""
+   "en": "Giant Crystal Truffle"
   },
   {
    "id": "h_item_name:377",
    "jp": "何かの電子部品",
-   "en": ""
+   "en": "Electronic Part"
   },
   {
    "id": "h_item_name:378",
    "jp": "焼けイモ",
-   "en": ""
+   "en": "Baked Potato"
   },
   {
    "id": "h_item_name:379",
    "jp": "マッチョポテト",
-   "en": ""
+   "en": "Macho Potato"
   },
   {
    "id": "h_item_name:380",
    "jp": "感動マッチョポテト",
-   "en": ""
+   "en": "Moving Macho Potato"
   },
   {
    "id": "h_item_name:381",
    "jp": "会心マッチョポテト",
-   "en": ""
+   "en": "Great Macho Potato"
   },
   {
    "id": "h_item_name:382",
    "jp": "失敗トカゲソ",
-   "en": ""
+   "en": "Botched Lizaliso"
   },
   {
    "id": "h_item_name:383",
    "jp": "トカゲソ",
-   "en": ""
+   "en": "Lizaliso"
   },
   {
    "id": "h_item_name:384",
    "jp": "絶妙トカゲソ",
-   "en": ""
+   "en": "Exquisite Lizaliso"
   },
   {
    "id": "h_item_name:385",
    "jp": "ウィングチップス",
-   "en": ""
+   "en": "Wing Chips"
   },
   {
    "id": "h_item_name:386",
    "jp": "足スティック",
-   "en": ""
+   "en": "Leg Sticks"
   },
   {
    "id": "h_item_name:387",
    "jp": "肉のようなもの",
-   "en": ""
+   "en": "Meat-ish Thing"
   },
   {
    "id": "h_item_name:388",
    "jp": "ぬめぬめ焼き",
-   "en": ""
+   "en": "Slimy Grill"
   },
   {
    "id": "h_item_name:389",
    "jp": "ぬめぬめステーキ",
-   "en": ""
+   "en": "Slimy Steak"
   },
   {
    "id": "h_item_name:390",
    "jp": "不活性ワカメスープ",
-   "en": ""
+   "en": "Inert Wakame Soup"
   },
   {
    "id": "h_item_name:391",
    "jp": "活性ワカメスープ",
-   "en": ""
+   "en": "Active Wakame Soup"
   },
   {
    "id": "h_item_name:392",
    "jp": "快傑ワカメスープ",
-   "en": ""
+   "en": "Hero Wakame Soup"
   },
   {
    "id": "h_item_name:393",
    "jp": "ストレンジ豆煮こみ",
-   "en": ""
+   "en": "Strange Bean Stew"
   },
   {
    "id": "h_item_name:394",
    "jp": "残骸盛り",
-   "en": ""
+   "en": "Wreckage Platter"
   },
   {
    "id": "h_item_name:395",
    "jp": "肝ニラ炒め",
-   "en": ""
+   "en": "Liver & Chives"
   },
   {
    "id": "h_item_name:396",
    "jp": "肝ニラ香味炒め",
-   "en": ""
+   "en": "Zesty Liver & Chives"
   },
   {
    "id": "h_item_name:397",
    "jp": "不気味なべ",
-   "en": ""
+   "en": "Eerie Hot Pot"
   },
   {
    "id": "h_item_name:398",
    "jp": "マジカルスープ",
-   "en": ""
+   "en": "Magical Soup"
   },
   {
    "id": "h_item_name:399",
    "jp": "絶妙マジカルスープ",
-   "en": ""
+   "en": "Exquisite Magic Soup"
   },
   {
    "id": "h_item_name:400",
    "jp": "ラジオサラダ",
-   "en": ""
+   "en": "Radio Salad"
   },
   {
    "id": "h_item_name:401",
    "jp": "安心ラジオサラダ",
-   "en": ""
+   "en": "Safe Radio Salad"
   },
   {
    "id": "h_item_name:402",
    "jp": "回転ワイルドスシ",
-   "en": ""
+   "en": "Spinning Wild Sushi"
   },
   {
    "id": "h_item_name:403",
    "jp": "ワイルドスシ",
-   "en": ""
+   "en": "Wild Sushi"
   },
   {
    "id": "h_item_name:404",
    "jp": "特上ワイルドスシ",
-   "en": ""
+   "en": "Deluxe Wild Sushi"
   },
   {
    "id": "h_item_name:405",
    "jp": "黒こげ手羽焼き",
-   "en": ""
+   "en": "Charred Wings"
   },
   {
    "id": "h_item_name:406",
    "jp": "手羽焼き",
-   "en": ""
+   "en": "Grilled Wings"
   },
   {
    "id": "h_item_name:407",
    "jp": "手羽名人焼き",
-   "en": ""
+   "en": "Expert Wings"
   },
   {
    "id": "h_item_name:408",
    "jp": "手羽達人焼き",
-   "en": ""
+   "en": "Master Wings"
   },
   {
    "id": "h_item_name:409",
    "jp": "アメーバカレー",
-   "en": ""
+   "en": "Amoeba Curry"
   },
   {
    "id": "h_item_name:410",
    "jp": "ぬめぬめバーガー",
-   "en": ""
+   "en": "Slimy Burger"
   },
   {
    "id": "h_item_name:411",
    "jp": "トカゲステーキ",
-   "en": ""
+   "en": "Lizard Steak"
   },
   {
    "id": "h_item_name:412",
    "jp": "トカゲハンバーグ",
-   "en": ""
+   "en": "Lizard Patty"
   },
   {
    "id": "h_item_name:413",
    "jp": "テロ貝ぶつ",
-   "en": ""
+   "en": "Terror Clam Chunks"
   },
   {
    "id": "h_item_name:414",
    "jp": "テロ貝刺し",
-   "en": ""
+   "en": "Terror Clam Sashimi"
   },
   {
    "id": "h_item_name:415",
    "jp": "テロ貝薄作り",
-   "en": ""
+   "en": "Thin Terror Sashimi"
   },
   {
    "id": "h_item_name:416",
    "jp": "強力肝ニラ炒め",
-   "en": ""
+   "en": "Mighty Liver & Chives"
   },
   {
    "id": "h_item_name:417",
    "jp": "断然強力肝ニラ炒め",
-   "en": ""
+   "en": "Ultra Liver & Chives"
   },
   {
    "id": "h_item_name:418",
    "jp": "強力マジカルスープ",
-   "en": ""
+   "en": "Mighty Magical Soup"
   },
   {
    "id": "h_item_name:419",
    "jp": "チャンバラヤ",
-   "en": ""
+   "en": "Chanbalaya"
   },
   {
    "id": "h_item_name:420",
    "jp": "くず野菜サラダ",
-   "en": ""
+   "en": "Veggie Scrap Salad"
   },
   {
    "id": "h_item_name:421",
    "jp": "ドラゴラサラダ",
-   "en": ""
+   "en": "Dragora Salad"
   },
   {
    "id": "h_item_name:422",
    "jp": "安心ドラゴラサラダ",
-   "en": ""
+   "en": "Safe Dragora Salad"
   },
   {
    "id": "h_item_name:423",
    "jp": "ラジオスープ",
-   "en": ""
+   "en": "Radio Soup"
   },
   {
    "id": "h_item_name:424",
    "jp": "ハッスルチヂミ",
-   "en": ""
+   "en": "Hustle Chijimi"
   },
   {
    "id": "h_item_name:425",
    "jp": "超ハッスルチヂミ",
-   "en": ""
+   "en": "Super Hustle Chijimi"
   },
   {
    "id": "h_item_name:426",
    "jp": "強力ワイルドスシ",
-   "en": ""
+   "en": "Mighty Wild Sushi"
   },
   {
    "id": "h_item_name:427",
    "jp": "肝バーガー",
-   "en": ""
+   "en": "Liver Burger"
   },
   {
    "id": "h_item_name:428",
    "jp": "怪草酢の物",
-   "en": ""
+   "en": "Pickled Weird Weed"
   },
   {
    "id": "h_item_name:429",
    "jp": "怪草おどり食い",
-   "en": ""
+   "en": "Live Weird Weed"
   },
   {
    "id": "h_item_name:430",
    "jp": "失楽園カレー",
-   "en": ""
+   "en": "Paradise Lost Curry"
   },
   {
    "id": "h_item_name:431",
    "jp": "楽園カレー",
-   "en": ""
+   "en": "Paradise Curry"
   },
   {
    "id": "h_item_name:432",
    "jp": "スーパー楽園カレー",
-   "en": ""
+   "en": "Super Paradise Curry"
   },
   {
    "id": "h_item_name:433",
    "jp": "アホウィング",
-   "en": ""
+   "en": "Albawings"
   },
   {
    "id": "h_item_name:434",
    "jp": "高速アホウィング",
-   "en": ""
+   "en": "Fast Albawings"
   },
   {
    "id": "h_item_name:435",
    "jp": "超高速アホウィング",
-   "en": ""
+   "en": "Superfast Albawings"
   },
   {
    "id": "h_item_name:436",
    "jp": "ぬめぬめぬた",
-   "en": ""
+   "en": "Slimy Nuta"
   },
   {
    "id": "h_item_name:437",
    "jp": "極上ぬめぬめぬた",
-   "en": ""
+   "en": "Finest Slimy Nuta"
   },
   {
    "id": "h_item_name:438",
    "jp": "残骸ケバブ",
-   "en": ""
+   "en": "Wreckage Kebab"
   },
   {
    "id": "h_item_name:439",
    "jp": "マルデケバブ",
-   "en": ""
+   "en": "Meatoid Kebab"
   },
   {
    "id": "h_item_name:440",
    "jp": "大盛マルデケバブ",
-   "en": ""
+   "en": "Large Meatoid Kebab"
   },
   {
    "id": "h_item_name:441",
    "jp": "強力トカゲステーキ",
-   "en": ""
+   "en": "Mighty Lizard Steak"
   },
   {
    "id": "h_item_name:442",
    "jp": "テロ貝の昆布じめ",
-   "en": ""
+   "en": "Kelp-Cured Clam"
   },
   {
    "id": "h_item_name:443",
    "jp": "絶妙昆布じめテロ貝",
-   "en": ""
+   "en": "Fine Kelp-Cured Clam"
   },
   {
    "id": "h_item_name:444",
    "jp": "最強トカゲステーキ",
-   "en": ""
+   "en": "Best Lizard Steak"
   },
   {
    "id": "h_item_name:445",
    "jp": "サボテンぶつ",
-   "en": ""
+   "en": "Cactus Chunks"
   },
   {
    "id": "h_item_name:446",
    "jp": "サボテン刺し",
-   "en": ""
+   "en": "Cactus Sashimi"
   },
   {
    "id": "h_item_name:447",
    "jp": "新鮮サボテン刺し",
-   "en": ""
+   "en": "Fresh Cactus Sashimi"
   },
   {
    "id": "h_item_name:448",
    "jp": "鮮烈サボテン刺し",
-   "en": ""
+   "en": "Vivid Cactus Sashimi"
   },
   {
    "id": "h_item_name:449",
    "jp": "タコ足海鮮",
-   "en": ""
+   "en": "Octopus Seafood"
   },
   {
    "id": "h_item_name:450",
    "jp": "猛烈タコ足海鮮",
-   "en": ""
+   "en": "Fierce Octopus Dish"
   },
   {
    "id": "h_item_name:451",
    "jp": "謎の酢の物",
-   "en": ""
+   "en": "Mystery Vinegar Dish"
   },
   {
    "id": "h_item_name:452",
    "jp": "アスロックぬた",
-   "en": ""
+   "en": "ASROC Nuta"
   },
   {
    "id": "h_item_name:453",
    "jp": "厳選アスロックぬた",
-   "en": ""
+   "en": "Choice ASROC Nuta"
   },
   {
    "id": "h_item_name:454",
    "jp": "ひえひえナタデドコ",
-   "en": ""
+   "en": "Icy Nata de Doco"
   },
   {
    "id": "h_item_name:455",
    "jp": "流動ナタデドコ",
-   "en": ""
+   "en": "Flowing Nata de Doco"
   },
   {
    "id": "h_item_name:456",
    "jp": "超流動ナタデドコ",
-   "en": ""
+   "en": "Superflow Nata Doco"
   },
   {
    "id": "h_item_name:457",
    "jp": "ワイルドカレー",
-   "en": ""
+   "en": "Wild Curry"
   },
   {
    "id": "h_item_name:458",
    "jp": "ぬめサボわさび",
-   "en": ""
+   "en": "Slimy Cactus Wasabi"
   },
   {
    "id": "h_item_name:459",
    "jp": "静音ぬめサボわさび",
-   "en": ""
+   "en": "Quiet Cactus Wasabi"
   },
   {
    "id": "h_item_name:460",
    "jp": "防音ぬめサボわさび",
-   "en": ""
+   "en": "Soundproof Wasabi"
   },
   {
    "id": "h_item_name:461",
    "jp": "ひえひえぬた",
-   "en": ""
+   "en": "Icy Nuta"
   },
   {
    "id": "h_item_name:462",
    "jp": "極上ひえひえぬた",
-   "en": ""
+   "en": "Finest Icy Nuta"
   },
   {
    "id": "h_item_name:463",
    "jp": "南洋ちまき",
-   "en": ""
+   "en": "South Sea Chimaki"
   },
   {
    "id": "h_item_name:464",
    "jp": "秘伝南洋ちまき",
-   "en": ""
+   "en": "Secret S.S. Chimaki"
   },
   {
    "id": "h_item_name:465",
    "jp": "マルデバーベキュー",
-   "en": ""
+   "en": "Meatoid Barbecue"
   },
   {
    "id": "h_item_name:466",
    "jp": "キチンピラフ",
-   "en": ""
+   "en": "Kitchin Pilaf"
   },
   {
    "id": "h_item_name:467",
    "jp": "サボテンスープ",
-   "en": ""
+   "en": "Cactus Soup"
   },
   {
    "id": "h_item_name:468",
    "jp": "清澄サボテンスープ",
-   "en": ""
+   "en": "Clear Cactus Soup"
   },
   {
    "id": "h_item_name:469",
    "jp": "しっぽゲッティ",
-   "en": ""
+   "en": "Tailghetti"
   },
   {
    "id": "h_item_name:470",
    "jp": "マジカル包み焼き",
-   "en": ""
+   "en": "Magical Foil Bake"
   },
   {
    "id": "h_item_name:471",
    "jp": "ハッスルカレー",
-   "en": ""
+   "en": "Hustle Curry"
   },
   {
    "id": "h_item_name:472",
    "jp": "猛烈ハッスルカレー",
-   "en": ""
+   "en": "Fierce Hustle Curry"
   },
   {
    "id": "h_item_name:473",
    "jp": "ファンタ汁",
-   "en": ""
+   "en": "Fanta Soup"
   },
   {
    "id": "h_item_name:474",
    "jp": "あやしげ汁",
-   "en": ""
+   "en": "Fishy Soup"
   },
   {
    "id": "h_item_name:475",
    "jp": "トカゲ汁",
-   "en": ""
+   "en": "Lizard Soup"
   },
   {
    "id": "h_item_name:476",
    "jp": "強力トカゲ汁",
-   "en": ""
+   "en": "Mighty Lizard Soup"
   },
   {
    "id": "h_item_name:477",
    "jp": "絶対ビシソワーズ",
-   "en": ""
+   "en": "Absolute Vichyssoise"
   },
   {
    "id": "h_item_name:478",
    "jp": "スネークスープ",
-   "en": ""
+   "en": "Snake Soup"
   },
   {
    "id": "h_item_name:479",
    "jp": "魚貝の南洋包み焼き",
-   "en": ""
+   "en": "South Sea Foil Bake"
   },
   {
    "id": "h_item_name:480",
    "jp": "魚貝の黄金包み焼き",
-   "en": ""
+   "en": "Golden Seafood Bake"
   },
   {
    "id": "h_item_name:481",
    "jp": "最強ワイルドスシ",
-   "en": ""
+   "en": "Best Wild Sushi"
   },
   {
    "id": "h_item_name:482",
    "jp": "薬膳スネークスープ",
-   "en": ""
+   "en": "Medicinal Snake Soup"
   },
   {
    "id": "h_item_name:483",
    "jp": "超絶スネークスープ",
-   "en": ""
+   "en": "Epic Snake Soup"
   },
   {
    "id": "h_item_name:484",
    "jp": "究極スネークスープ",
-   "en": ""
+   "en": "Ultimate Snake Soup"
   },
   {
    "id": "h_item_name:485",
    "jp": "石焼汁",
-   "en": ""
+   "en": "Hot Stone Soup"
   },
   {
    "id": "h_item_name:486",
    "jp": "オーロラ汁",
-   "en": ""
+   "en": "Aurora Soup"
   },
   {
    "id": "h_item_name:487",
    "jp": "彩色てんぷら盛り",
-   "en": ""
+   "en": "Rainbow Tempura"
   },
   {
    "id": "h_item_name:488",
    "jp": "冷却海鮮ソテー",
-   "en": ""
+   "en": "Chilled Seafood Sauté"
   },
   {
    "id": "h_item_name:489",
    "jp": "灼熱ビビンバ",
-   "en": ""
+   "en": "Scorching Bibimbap"
   },
   {
    "id": "h_item_name:490",
    "jp": "トカゲクッキー",
-   "en": ""
+   "en": "Lizard Cookie"
   },
   {
    "id": "h_item_name:491",
    "jp": "おふくろスープ",
-   "en": ""
+   "en": "Mom's Soup"
   },
   {
    "id": "h_item_name:492",
    "jp": "黒胡椒の細胞焼き",
-   "en": ""
+   "en": "Peppered Cell Grill"
   },
   {
    "id": "h_item_name:493",
    "jp": "伝説カレー",
-   "en": ""
+   "en": "Legendary Curry"
   },
   {
    "id": "h_item_name:494",
    "jp": "ぴちしゃぶサラダ",
-   "en": ""
+   "en": "Springy Shabu Salad"
   },
   {
    "id": "h_item_name:495",
    "jp": "マグネッとろろ",
-   "en": ""
+   "en": "Magnetororo"
   },
   {
    "id": "h_item_name:496",
    "jp": "黄金マグネッとろろ",
-   "en": ""
+   "en": "Golden Magnetororo"
   },
   {
    "id": "h_item_name:497",
    "jp": "海鳴みそスープ",
-   "en": ""
+   "en": "Seasong Miso Soup"
   },
   {
    "id": "h_item_name:498",
    "jp": "活性ワカメ",
-   "en": ""
+   "en": "Active Wakame"
   },
   {
    "id": "h_item_name:500",
    "jp": "大ラフレシ葉",
-   "en": ""
+   "en": "Big Rafflesia Leaf"
   },
   {
    "id": "h_item_name:501",
    "jp": "ハチ足",
-   "en": ""
+   "en": "Bee Leg"
   },
   {
    "id": "h_item_name:502",
    "jp": "クワガタ足",
-   "en": ""
+   "en": "Stag Beetle Leg"
   },
   {
    "id": "h_item_name:503",
    "jp": "ねずみのしっぽ",
-   "en": ""
+   "en": "Mouse Tail"
   },
   {
    "id": "h_item_name:504",
    "jp": "ドラゴラリーフ",
-   "en": ""
+   "en": "Dragora Leaf"
   },
   {
    "id": "h_item_name:505",
    "jp": "ドラゴラにんじん",
-   "en": ""
+   "en": "Dragora Carrot"
   },
   {
    "id": "h_item_name:506",
    "jp": "トカゲ肉",
-   "en": ""
+   "en": "Lizard Meat"
   },
   {
    "id": "h_item_name:507",
    "jp": "リザードフィレ",
-   "en": ""
+   "en": "Lizard Fillet"
   },
   {
    "id": "h_item_name:508",
    "jp": "アスロックツナ",
-   "en": ""
+   "en": "ASROC Tuna Meat"
   },
   {
    "id": "h_item_name:509",
    "jp": "タコ足",
-   "en": ""
+   "en": "Octopus Leg"
   },
   {
    "id": "h_item_name:510",
    "jp": "テロ貝の身",
-   "en": ""
+   "en": "Terror Clam Meat"
   },
   {
    "id": "h_item_name:511",
    "jp": "手羽先",
-   "en": ""
+   "en": "Wing Tip"
   },
   {
    "id": "h_item_name:512",
    "jp": "こうもりの羽",
-   "en": ""
+   "en": "Bat Wing"
   },
   {
    "id": "h_item_name:513",
    "jp": "マルデロース",
-   "en": ""
+   "en": "Meatoid Loin"
   },
   {
    "id": "h_item_name:514",
    "jp": "マルデカルビ",
-   "en": ""
+   "en": "Meatoid Rib"
   },
   {
    "id": "h_item_name:515",
    "jp": "ユニ肉",
-   "en": ""
+   "en": "Uni Meat"
   },
   {
    "id": "h_item_name:516",
    "jp": "ラジオ根",
-   "en": ""
+   "en": "Radio Root"
   },
   {
    "id": "h_item_name:517",
    "jp": "アリ足",
-   "en": ""
+   "en": "Ant Leg"
   },
   {
    "id": "h_item_name:518",
    "jp": "アリ酢",
-   "en": ""
+   "en": "Ant Vinegar"
   },
   {
    "id": "h_item_name:519",
    "jp": "ヘラ肝",
-   "en": ""
+   "en": "Moose Liver"
   },
   {
    "id": "h_item_name:520",
    "jp": "へび肉",
-   "en": ""
+   "en": "Snake Meat"
   },
   {
    "id": "h_item_name:521",
    "jp": "ひえひえ細胞",
-   "en": ""
+   "en": "Icy Cells"
   },
   {
    "id": "h_item_name:522",
    "jp": "アホウ手羽",
-   "en": ""
+   "en": "Alba Wing Tip"
   },
   {
    "id": "h_item_name:523",
    "jp": "アホウ肝",
-   "en": ""
+   "en": "Alba Liver"
   },
   {
    "id": "h_item_name:524",
    "jp": "ミサイルカクタス",
-   "en": ""
+   "en": "Missile Cactus"
   },
   {
    "id": "h_item_name:526",
    "jp": "にんにくモドキ",
-   "en": ""
+   "en": "Mock Garlic"
   },
   {
    "id": "h_item_name:527",
    "jp": "ドコナッツミルク",
-   "en": ""
+   "en": "Doconut Milk"
   },
   {
    "id": "h_item_name:528",
    "jp": "ギャキャベツ",
-   "en": ""
+   "en": "Cabbagag"
   },
   {
    "id": "h_item_name:529",
    "jp": "シャグイモ",
-   "en": ""
+   "en": "Shag Potato"
   },
   {
    "id": "h_item_name:530",
    "jp": "マネネギ",
-   "en": ""
+   "en": "Copyleek"
   },
   {
    "id": "h_item_name:531",
    "jp": "タマネギダマシ",
-   "en": ""
+   "en": "Fake Onion"
   },
   {
    "id": "h_item_name:532",
    "jp": "サバクにんじん",
-   "en": ""
+   "en": "Desert Carrot"
   },
   {
    "id": "h_item_name:533",
    "jp": "ヌマッシュルーム",
-   "en": ""
+   "en": "Swampshroom"
   },
   {
    "id": "h_item_name:534",
    "jp": "トゲニラ",
-   "en": ""
+   "en": "Thorny Chives"
   },
   {
    "id": "h_item_name:535",
    "jp": "ホボトマト",
-   "en": ""
+   "en": "Hobo Tomato"
   },
   {
    "id": "h_item_name:536",
    "jp": "ガビンペーニョ",
-   "en": ""
+   "en": "Gabinpeno"
   },
   {
    "id": "h_item_name:537",
    "jp": "クレイジーライス",
-   "en": ""
+   "en": "Crazy Rice"
   },
   {
    "id": "h_item_name:538",
    "jp": "ストレンジ豆",
-   "en": ""
+   "en": "Strange Beans"
   },
   {
    "id": "h_item_name:539",
    "jp": "結晶トリュフ",
-   "en": ""
+   "en": "Crystal Truffle"
   },
   {
    "id": "h_item_name:540",
    "jp": "オーロラしいたけ",
-   "en": ""
+   "en": "Aurora Shiitake"
   },
   {
    "id": "h_item_name:541",
    "jp": "オアシスわさび",
-   "en": ""
+   "en": "Oasis Wasabi"
   },
   {
    "id": "h_item_name:542",
    "jp": "トロみそ",
-   "en": ""
+   "en": "Toro Miso"
   },
   {
    "id": "h_item_name:543",
    "jp": "漂白サバ",
-   "en": ""
+   "en": "Bleached Mackerel"
   },
   {
    "id": "h_item_name:545",
    "jp": "黄金の磁然薯",
-   "en": ""
+   "en": "Golden Magneyam"
   },
   {
    "id": "h_item_name:546",
    "jp": "磁然薯",
-   "en": ""
+   "en": "Magneyam"
   },
   {
    "id": "h_item_name:547",
    "jp": "冷凍ワカサギ",
-   "en": ""
+   "en": "Frozen Smelt"
   },
   {
    "id": "h_item_name:548",
    "jp": "伝説の黒こしょう",
-   "en": ""
+   "en": "Legendary Pepper"
   }
  ]
 }

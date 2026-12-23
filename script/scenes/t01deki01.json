@@ -4,172 +4,172 @@
   {
    "id": "t01deki01:1",
    "jp": "「マダム・ザザの店へ\n　ようこそ！$k",
-   "en": ""
+   "en": "Welcome to Madam Zaza's!$k"
   },
   {
    "id": "t01deki01:2",
    "jp": "「マダム・ザザは　今ちょっと\n　お出かけになって　おりますです。$k",
-   "en": ""
+   "en": "I'm afraid Madam Zaza has just stepped out for a moment.$k"
   },
   {
    "id": "t01deki01:3",
    "jp": "「パートナーさがしかい？\n　だったら　マダム・ザザに\n　たのんでみるんだな。$k",
-   "en": ""
+   "en": "Lookin' for a partner? Then try askin' Madam Zaza.$k"
   },
   {
    "id": "t01deki01:4",
    "jp": "「レオーニって料理人が\n　パートナーをさがしてるって\n　聞いてきたんだが・・・・。$k\n「どうやらひと足　遅かったらしい。$k\n「腕のいい料理人は　最高だぜ！\n　戦うときは\n　ソルジャー並みに強ェし・・・・$k\n「なんたって、\n　美味いもん　作ってくれるからな～！$k",
-   "en": ""
+   "en": "I came 'cause I heard a cook named Leoni was looking for a partner...$k\nLooks like I got here one step too late.$k\nA good cook's the best there is! In a fight, he's as tough as any soldier...$k\nAnd best of all, he feeds ya some damn tasty grub!$k"
   },
   {
    "id": "t01deki01:5",
    "jp": "「キラーヒルズでまた\n　何人か　やられたらしいな・・・・。$k\n「この調子じゃ、\n　パートナーどころか・・・・$k\n「冒険に行くヤツは\n　皆殺しにされて\n　誰もいなくなっちまいそうだぜ。$k",
-   "en": ""
+   "en": "I hear a few more got killed over at Killer Hills...$k\nAt this rate, forget about findin' a partner...$k\nEverybody who goes adventurin' is gonna get slaughtered, till there's nobody left.$k"
   },
   {
    "id": "t01deki01:6",
    "jp": "「昔建てられたビルの\n　セキュリティシステムが、\n　今では　怪物と化してるんですよ。$k\n「監視カメラや　ガンホールを倒すと、\n　ときどきその残骸から\n　電子部品が手に入ることがあって、$k\n「それを売れば\n　なかなか良い稼ぎに\n　なるらしいですね。$k",
-   "en": ""
+   "en": "The security systems in the old buildings have turned into monsters, you see.$k\nWhen you destroy a Security Camera or a Gunhole, you can sometimes salvage electronic parts from the wreckage.$k\nI hear you can make pretty good money selling them.$k"
   },
   {
    "id": "t01deki01:7",
    "jp": "「あら！　いらっしゃい！\n　色男さん！$k\n「あたし　失恋したばっかで、\n　いま　もー、めっちゃ\n　落ちこんでるって感じ？$k\n「ねー、何か　１杯\n　おごってよ。",
-   "en": ""
+   "en": "Oh! Hey there, handsome!$k\nI just got my heart broken, so I'm, like, totally down in the dumps right now, y'know?$k\nC'mooon, buy me a drink."
   },
   {
    "id": "t01deki01:8",
    "jp": "$d「色男、金と力はなかりけりってね。$k\n　フフフ。いいのよ。\n　期待せずに　待ってるから。$k",
-   "en": ""
+   "en": "$dHandsome men have no money and no muscle. Isn't that what they say?$k\nHeehee. It's okay. I'll be waiting, but I won't get my hopes up.$k"
   },
   {
    "id": "t01deki01:9",
    "jp": "「んまっ♪\n　金も力もある色男！\n　あたしのタイプだわ～ん！$k\n「マスター！\n　このお客さんのおごりで\n　あたしに　$a！$k\n「んじゃ、いっただっきま～す！$k\n　うふふ！　あたしに\n　何か聞きたいことある～？",
-   "en": ""
+   "en": "Ooh♪ A handsome man with money and muscle! You're just my type, sugaaar!$k\nBartender! $a for me, on this customer here!$k\nWell then, bottoms uuup!$k\nTeehee! Is there anything you wanna aaask me?"
   },
   {
    "id": "t01deki01:10",
    "jp": "「ぼん、キュッ、ぼん！　よ！$k\n　ふふふ。\n　そのうち、ちゃんと教えてあげる。$k",
-   "en": ""
+   "en": "Boom, itty-bitty, boom! There you go!$k\nHeehee. One of these days I'll tell you for real.$k"
   },
   {
    "id": "t01deki01:11",
    "jp": "「マダムは・・・・そうねー、\n　溺死街のヌシみたいなもんだわね。$k\n「いかついソルジャーや\n　料理人たちも、マダムには\n　頭が上がらないみたいなの。$k",
-   "en": ""
+   "en": "Madam is... Let's see. I guess you could say she's the queen of Drowntown.$k\nEven the big, scary soldiers and cooks don't dare talk back to Madam.$k"
   },
   {
    "id": "t01deki01:12",
    "jp": "「溺死街を出て、\n　西の海岸近くまで\n　ずうっと行くと・・・・$k\n「キラーヒルズと呼ばれる\n　大昔のビルが建ってるわ。$k\n「ハンターやソルジャーたちには\n　ここらでいちばんの\n　稼ぎ場所なんですってよ。$k",
-   "en": ""
+   "en": "If you leave Drowntown and keep heading west, almost all the way to the coast...$k\nThere's a building from way, way back. They call it Killer Hills.$k\nFor Hunters and soldiers, it's the best place around here to make money, or so they say.$k"
   },
   {
    "id": "t01deki01:13",
    "jp": "「東の方角に　\n　犬どもが支配してやがる\n　土地がある。$k\n「だが　さいきん\n　どうも　そこの犬どもの\n　ようすがおかしくてな・・・・。$k\n「何か異変が\n　起きてるようなんだ。$k",
-   "en": ""
+   "en": "Over to the east, there's a stretch of land that's run by a bunch of damn dogs.$k\nBut lately them dogs have been actin' kinda funny...$k\nI figure somethin' strange is goin' on out there.$k"
   },
   {
    "id": "t01deki01:14",
    "jp": "「何にも釣れないや。$k",
-   "en": ""
+   "en": "I'm not getting a single bite.$k"
   },
   {
    "id": "t01deki01:15",
    "jp": "「マダム・ザザって\n　謎の多いひとなんですよ。$k\n「いったいどんな　過去を\n　背負ってるんだろう・・・・。$k",
-   "en": ""
+   "en": "Madam Zaza is a woman of many mysteries, you know.$k\nI wonder what kind of past she's carrying around with her...$k"
   },
   {
    "id": "t01deki01:16",
    "jp": "「$i？\n　めちゃくちゃ　いい香りのする\n　キノコだってうわさだな。$k\n「オレは見たこともないが、\n　どこか　この近くの場所で\n　採れることがあるらしいぜ。$k",
-   "en": ""
+   "en": "$i? Word is that's a mushroom that smells outta this world.$k\nI've never seen one myself, but they say ya can pick 'em somewhere right around here.$k"
   },
   {
    "id": "t01deki01:17",
    "jp": "「犬のテリトリーに\n　行ってきたってェ！？$k\n「ホラふくのも\n　いいかげんにしろや！\n　アホタレが！$k",
-   "en": ""
+   "en": "You've been to Dog Territory, ya say!?$k\nI've had it up to here with your tall tales! Ya big dope!$k"
   },
   {
    "id": "t01deki01:18",
    "jp": "「マダム・ザザは\n　まだ店には\n　顔を出されてないようです。$k",
-   "en": ""
+   "en": "It appears Madam Zaza has yet to show herself in the bar.$k"
   },
   {
    "id": "t01deki01:19",
    "jp": "「あら？\n　お金が足りないの？$k",
-   "en": ""
+   "en": "Oh? You don't have enough money?$k"
   },
   {
    "id": "t01deki01:20",
    "jp": "「あら？$k\n　もう行っちゃうの？\n　またお酒おごってね！$k",
-   "en": ""
+   "en": "Oh?$k\nLeaving already? Buy me another drink sometime!$k"
   },
   {
    "id": "t01deki01:27",
    "jp": "酒をおごる\nまた今度",
-   "en": ""
+   "en": "Buy her a drink\nMaybe next time"
   },
   {
    "id": "t01deki01:29",
    "jp": "３サイズ\nマダム・ザザのこと\nこのあたりのこと\nまたね",
-   "en": ""
+   "en": "Your measurements\nMadam Zaza\nThis area\nSee you"
   },
   {
    "id": "t01deki01:88",
    "jp": "「ふん。$k\n　で　なんの　ようだ！\n",
-   "en": ""
+   "en": "Hmph.$k\nSo, whaddaya want!?\n"
   },
   {
    "id": "t01deki01:89",
    "jp": "酒をたのむ\n話をする\nおだいじん\n用はない",
-   "en": ""
+   "en": "Order a drink\nTalk\nDrinks on me!\nNothing"
   },
   {
    "id": "t01deki01:90",
    "jp": "「ふん・・・。$k",
-   "en": ""
+   "en": "Hmph...$k"
   },
   {
    "id": "t01deki01:91",
    "jp": "「ふん！\n　おまえと　話すことなんて\n　オレには　ねーよ！$k",
-   "en": ""
+   "en": "Hmph! I got nothin' to say to the likes of you!$k"
   },
   {
    "id": "t01deki01:92",
    "jp": "「なにを　のむ・・・。\n",
-   "en": ""
+   "en": "What'll it be...?\n"
   },
   {
    "id": "t01deki01:93",
    "jp": "「$aか・・・？\n",
-   "en": ""
+   "en": "$a, huh...?\n"
   },
   {
    "id": "t01deki01:94",
    "jp": "「ふん？\n　やめんのか・・・。\n　はっきり　しねえヤツだ。$k",
-   "en": ""
+   "en": "Hmph? Ya don't want it...? Make up your damn mind.$k"
   },
   {
    "id": "t01deki01:95",
    "jp": "「カネが　たりねぇな！\n　でなおしてきな！$k",
-   "en": ""
+   "en": "Ya ain't got the cash! Come back when ya do!$k"
   },
   {
    "id": "t01deki01:96",
    "jp": "「で　だれが　飲むんだ？\n",
-   "en": ""
+   "en": "So, who's drinkin'?\n"
   },
   {
    "id": "t01deki01:97",
    "jp": "「てっきり　ミルクでも\n　飲むのかと　おもったぜ。$k\n「おらよ！　$P$k\n",
-   "en": ""
+   "en": "Had ya figured for a milk drinker.$k\nHere ya go, $P!$k\n"
   },
   {
    "id": "t01deki01:98",
    "jp": "「ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t01deki01:99",
    "jp": "ごく・・・\n",
-   "en": ""
+   "en": "Glug...\n"
   },
   {
    "id": "t01deki01:100",
@@ -179,82 +179,82 @@
   {
    "id": "t01deki01:101",
    "jp": "「死んでる　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Dead folks can't drink booze!$k\n"
   },
   {
    "id": "t01deki01:102",
    "jp": "「まひしている　ヤツは\n　酒は　飲めねぇぜ！$k\n",
-   "en": ""
+   "en": "Folks who've gone numb can't drink booze!$k\n"
   },
   {
    "id": "t01deki01:103",
    "jp": "「ほかのヤツが　飲むか？\n",
-   "en": ""
+   "en": "Somebody else drinkin'?\n"
   },
   {
    "id": "t01deki01:104",
    "jp": "$aを　飲みほした！$k\n「けっこうな\n　のみっぷりじゃねーか！\n　もう　一杯　やるか？\n",
-   "en": ""
+   "en": "drank the $a to the last drop!$k\nYou sure can put it away! Have another?\n"
   },
   {
    "id": "t01deki01:105",
    "jp": "「ふん。\n　じゃあ　またな。$k",
-   "en": ""
+   "en": "Hmph. See ya around, then.$k"
   },
   {
    "id": "t01deki01:106",
    "jp": "「なに？！　おだいじん！\n　この店に　いる　客全員に\n　おごるって　いうのか？\n",
-   "en": ""
+   "en": "What!? Drinks on you!? You mean you're treatin' every last customer in the joint?\n"
   },
   {
    "id": "t01deki01:107",
    "jp": "「ま、そーだろーな。\n　デキもしねーことを\n　口にすんなよ！$k",
-   "en": ""
+   "en": "Yeah, that's what I figured. Don't go sayin' things you can't back up!$k"
   },
   {
    "id": "t01deki01:108",
    "jp": "「で　いくらぐらい\n　おごるんだ？\n",
-   "en": ""
+   "en": "So how much are you plannin' to spend?\n"
   },
   {
    "id": "t01deki01:109",
    "jp": "「そんな　はした金じゃ\n　だれも　よろこばね～ぜ！$k\n",
-   "en": ""
+   "en": "Nobody's gonna get excited over that kinda pocket change!$k\n"
   },
   {
    "id": "t01deki01:110",
    "jp": "「ほ～。$nＧも\n　おごるってのか！$k\n「じゃ $nＧ\n　先に　もらうぜ！\n",
-   "en": ""
+   "en": "Ohooo. You're puttin' up $n G, huh!$k\nThen I'll take the $n G up front!\n"
   },
   {
    "id": "t01deki01:111",
    "jp": "「こいつ　カネもねぇのに\n　おだいじんなんて\n　いってるぜ！　みんな！$k\n「がはははははははーーっ！$k\n",
-   "en": ""
+   "en": "Get this, everybody! This joker's flat broke, and he says the drinks are on him!$k\nGah hah hah hah hah hah haaah!$k\n"
   },
   {
    "id": "t01deki01:112",
    "jp": "「おーい！　みんな！\n　この$hさんの\n　おごりだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! The drinks are on $h-san here!$k"
   },
   {
    "id": "t01deki01:113",
    "jp": "「おーい！　みんな！\n　すごい　ニュースだ！$k\n「なんと　この$hさんが\n　$nも　おごって\n　くださったぜ！$k\n「これで　朝まで\n　どんちゃん　さわぎだ！$k",
-   "en": ""
+   "en": "Heeey! Everybody! I got some big news!$k\n$h-san here just put up $n G to buy us all drinks!$k\nWe're gonna whoop it up till mornin'!$k"
   },
   {
    "id": "t01deki01:114",
    "jp": "「あんまり　見栄はんなよ！\n　だれも　あんたに　おごって\n　もらおうなんて　おもってねーよ！$k",
-   "en": ""
+   "en": "Quit tryin' to look like a big shot! Nobody here's expectin' you to buy 'em a drink!$k"
   },
   {
    "id": "t01deki01:115",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki01:116",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t01deki01:124",
@@ -264,107 +264,107 @@
   {
    "id": "t01deki01:125",
    "jp": "レオーニ「俺には　決まった奴が\n　いるん$k\nレオーニ「あ、$p！\n　待ってたぜ！\n　俺の力が必要か？",
-   "en": ""
+   "en": "Leoni: Sorry, pal, I already got me a part--$k\nLeoni: Oh, $p! I've been waitin' for ya! Ya need my help?"
   },
   {
    "id": "t01deki01:126",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t01deki01:127",
    "jp": "レオーニ「よし、来た！\n　このときを　待ってたぜ！$k",
-   "en": ""
+   "en": "Leoni: All right, here we go! This is what I've been waitin' for!$k"
   },
   {
    "id": "t01deki01:128",
    "jp": "レオーニ「そうか…。\n　がっくり…$k",
-   "en": ""
+   "en": "Leoni: That so... Well, damn...$k"
   },
   {
    "id": "t01deki01:129",
    "jp": "レオーニ「俺は　ここにいる。\n　必要なときは　声を\n　かけてくれ。$k",
-   "en": ""
+   "en": "Leoni: I'll be right here, pal. Give me a shout when ya need me.$k"
   },
   {
    "id": "t01deki01:130",
    "jp": "メグ「もう　$pの奴！\n　いっつもメグを　置いてけぼりに\n　するんだから！$k\nメグ「ほんっと！\n　つかえな…$k\nメグ「あ！$p！\n　メグを　迎えに来てくれたのね。\n　うれしい！",
-   "en": ""
+   "en": "Meg: Ooh, that $p! Always going off and leaving Meg behind!$k\nMeg: I mean, honestly! What a usele...$k\nMeg: Oh! $p! You came to get Meg, didn't you? I'm so happy!"
   },
   {
    "id": "t01deki01:131",
    "jp": "いっしょに行こう\n話かけただけー",
-   "en": ""
+   "en": "Come with me\nJust saying hi"
   },
   {
    "id": "t01deki01:132",
    "jp": "メグ「やったー！\n　ね、ね。\n　今度はどこへ行くの。$k",
-   "en": ""
+   "en": "Meg: Yaaay! So, so? Where are we going this time?$k"
   },
   {
    "id": "t01deki01:133",
    "jp": "メグ「なによそれー！\n　おちょくってんの！$k",
-   "en": ""
+   "en": "Meg: What's that supposed to mean!? Are you making fun of me!?$k"
   },
   {
    "id": "t01deki01:134",
    "jp": "メグ「メグは　ここにいるわ。\n　用があるときは\n　声を　かけてね。$k",
-   "en": ""
+   "en": "Meg: Meg'll be right here. Just call me when you need me, okay?$k"
   },
   {
    "id": "t01deki01:135",
    "jp": "マリオン「……。$k\nマリオン「$pか。\n　久しぶりだな。\n　私に用か？",
-   "en": ""
+   "en": "Marion: ...$k\nMarion: $p, huh. Been a while. You want something?"
   },
   {
    "id": "t01deki01:136",
    "jp": "力を貸して\n用はない",
-   "en": ""
+   "en": "Lend me a hand\nNothing"
   },
   {
    "id": "t01deki01:137",
    "jp": "マリオン「$pの頼みなら\n　断れないね。\n　わかったよ。$k",
-   "en": ""
+   "en": "Marion: Can't say no when it's you asking, $p. All right.$k"
   },
   {
    "id": "t01deki01:138",
    "jp": "マリオン「そうか。\n　用があるなら\n　いつもで　来るといい。$k",
-   "en": ""
+   "en": "Marion: I see. If you do need something, come by. Anytime.$k"
   },
   {
    "id": "t01deki01:139",
    "jp": "マリオン「私は　ここにいるわ。\n　私の力が必要になったら\n　いつでも　言って。$k",
-   "en": ""
+   "en": "Marion: I'll be here. If you need me, say so. Anytime.$k"
   },
   {
    "id": "t01deki01:140",
    "jp": "サージ「やっぱり、僕の友達は\n　ロボだけなんだね。\n　ちぇっ。$k\nサージ「あ、$p！\n　$p　キタ－－－ッ！$k\nサージ「へへー。\n　やっぱり、僕がいないと\n　さびしいんでしょ。",
-   "en": ""
+   "en": "Surge: So Robo really is the only friend I've got. Hmph.$k\nSurge: Oh, $p! Whoa! $p is HEEEERE!$k\nSurge: Heh heh. I knew it. You get lonely without me, don'tcha?"
   },
   {
    "id": "t01deki01:141",
    "jp": "友達だからな\nそんなことないよ",
-   "en": ""
+   "en": "We're friends, aren't we?\nNope, not a bit"
   },
   {
    "id": "t01deki01:142",
    "jp": "サージ「へへへ。\n　じゃあ、またいっしょに\n　冒険だ！$k",
-   "en": ""
+   "en": "Surge: Heh heh heh. Then we're off on another adventure!$k"
   },
   {
    "id": "t01deki01:143",
    "jp": "サージ「ちぇっ！　なんだよ！\n　もうおまえなんて\n　友達じゃないやい！$k",
-   "en": ""
+   "en": "Surge: Hmph! Fine! Then you're not my friend anymore!$k"
   },
   {
    "id": "t01deki01:144",
    "jp": "サージ「僕は　ここにいるよ。\n　コンピュータの事で\n　何かあったら僕にまかせて。$k",
-   "en": ""
+   "en": "Surge: I'll be right here. If anything comes up with a computer, leave it to me.$k"
   },
   {
    "id": "t01deki01:145",
    "jp": "しかし、$Pは\n死んでいるので\n別れられない。$k\nストームストーンにいる\nドクター・ミンチに\n生き返らせてもらおう。$k",
-   "en": ""
+   "en": "But $P is dead and can't leave the party.$k\nAsk Dr. Minchi in Storm Stone for a revival.$k"
   }
  ]
 }

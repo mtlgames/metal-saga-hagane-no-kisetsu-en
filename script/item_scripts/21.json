@@ -4,17 +4,17 @@
   {
    "id": "item/21:3",
    "jp": "#TRG_NAMEに",
-   "en": ""
+   "en": "For #TRG_NAME,"
   },
   {
    "id": "item/21:4",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/21:7",
    "jp": "耐久力が #TEMP 回復した。",
-   "en": ""
+   "en": "Recovered #TEMP Durability."
   }
  ]
 }

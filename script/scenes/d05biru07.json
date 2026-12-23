@@ -4,22 +4,22 @@
   {
    "id": "d05biru07:1",
    "jp": "「いらっしゃいませ～！$k\n　ここは\n　武器と防具のお店よ～ん！$k\n$d「って。・・・・冗談だよ。\n　こんなところに\n　店があるわけねーだろ。$k\n「だが自動販売機は\n　まだ使えるみたいだぜ。\n　調べてみなよ。$k",
-   "en": ""
+   "en": "Welcooome!$k\nThis is the weapon and armor shop, sweetie!$k\n$dNah... just kiddin'. Who the hell'd open a shop in a place like this?$k\nLooks like the Vending Machines still work, though. Go have a look.$k"
   },
   {
    "id": "d05biru07:2",
    "jp": "「クルマじゃ　キラーヒルズまで\n　たどりつけねーんだぜ。$k\n　わかるか？$k\n「ここじゃあ、自分の体ァ張って\n　戦うしか　ねえってことさ。$k",
-   "en": ""
+   "en": "Ya can't make it all the way to Killer Hills in a car, y'know.$k\nGet what I'm sayin'?$k\nOut here, the only thing ya got to fight with is your own damn hide.$k"
   },
   {
    "id": "d05biru07:3",
    "jp": "エレベーターに乗りますか？",
-   "en": ""
+   "en": "Take the elevator?"
   },
   {
    "id": "d05biru07:4",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   }
  ]
 }

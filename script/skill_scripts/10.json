@@ -4,12 +4,12 @@
   {
    "id": "skill/10:1",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "skill/10:2",
    "jp": "しのびあしで歩き出した。",
-   "en": ""
+   "en": "set off on tiptoe."
   }
  ]
 }

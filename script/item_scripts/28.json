@@ -4,27 +4,27 @@
   {
    "id": "item/28:3",
    "jp": "#TRG_NAMEに",
-   "en": ""
+   "en": "For #TRG_NAME,"
   },
   {
    "id": "item/28:4",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/28:8",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/28:9",
    "jp": "ダメージが #TRG_NUM 回復した。",
-   "en": ""
+   "en": "had #TRG_NUM damage repaired."
   },
   {
    "id": "item/28:10",
    "jp": "状態が「#TEMP」になった。",
-   "en": ""
+   "en": "Condition is now \"#TEMP\"."
   }
  ]
 }

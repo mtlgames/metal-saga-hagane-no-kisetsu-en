@@ -4,102 +4,102 @@
   {
    "id": "t02toro04:1",
    "jp": "「おっとう　おっとう\n　しっかりしておくれよー！$k\n「おらを　残して\n　死なないでくれよー。$k",
-   "en": ""
+   "en": "Pa! Pa! Hang on, pleeease!$k\nDon't ya die an' leave me all alooone!$k"
   },
   {
    "id": "t02toro04:2",
    "jp": "「くるしい…。\n　た、たすけて…。$k",
-   "en": ""
+   "en": "It hurts... H-Help me...$k"
   },
   {
    "id": "t02toro04:3",
    "jp": "「そこで寝ている男な。\n　工場に行って戻ってきたら\n　あのザマよ。$k\n「いったい、あそこじゃ\n　何をしているじゃろな。$k",
-   "en": ""
+   "en": "See that fella sleeping there? He went to the factory, and that's the shape he came back in.$k\nI wonder what in blazes they're doin' in that place, eh?$k"
   },
   {
    "id": "t02toro04:4",
    "jp": "ツリソゲ「ウ～ィ、ひっく！\n　何だァ、テメェはァ！$k\nツリソゲ「はっはーん！\n　$iが　欲しいのかァ？\n　図星だろ？　けけけ！",
-   "en": ""
+   "en": "Skilling: Urrrp, *hic*! Who the hell're youuu!?$k\nSkilling: Ahaaa! Ya want the $i, do ya? Bull's-eye, huh? Heh heh heh!"
   },
   {
    "id": "t02toro04:5",
    "jp": "お宝探知機？\nあばよ",
-   "en": ""
+   "en": "Loot Detector?\nSee ya"
   },
   {
    "id": "t02toro04:6",
    "jp": "$dツリソゲ「何だァ、帰るのかァ！\n　けっ！\n　どいつもこいつも、くたばりやがれ！$k",
-   "en": ""
+   "en": "$dSkilling: Whaaa, leavin' already!? Tch! Go drop dead, the whole damn lotta ya!$k"
   },
   {
    "id": "t02toro04:7",
    "jp": "$dツリソゲ「そいつを使うとよォ、\n　そこらに　とり残した　お宝が\n　あるかどうか・・・・$k\nツリソゲ「ぴぴぴっと\n　教えてくれるってぇシロモノよォ！\n　おそれいったか、バカヤロー！",
-   "en": ""
+   "en": "$dSkilling: Ya use that thing, see, an' if there's any loot left lyin' around...$k\nSkilling: ...it goes beep-beep-beep an' tells ya sho! How d'ya like that, ya damn fool!"
   },
   {
    "id": "t02toro04:8",
    "jp": "話を信じる\n信じない",
-   "en": ""
+   "en": "Believe him\nDon't believe him"
   },
   {
    "id": "t02toro04:9",
    "jp": "$dツリソゲ「そんなもん、\n　あるわけないってェ？\n　それが、あるんだな、これが！$k\nツリソゲ「だがよ、へへへ。\n　人間なんてのは\n　他人を信じたら　おしめえさ！$k\nツリソゲ「オレぁもう、\n　誰も信じねーってんだよ、\n　クソッタレがぁ～！$k",
-   "en": ""
+   "en": "$dSkilling: No way there's such a thing, ya say? Well, there ish, see!$k\nSkilling: But lemme tell ya, heh heh heh. Once ya start trustin' other people, yer finished!$k\nSkilling: Me, I ain't trustin' nobody no more, damn it aaall!$k"
   },
   {
    "id": "t02toro04:10",
    "jp": "$dツリソゲ「へっ・・・・。\n　あれは、オレのだ！\n　オレのものだったんだよォ！$k\nツリソゲ「それをシリングの野郎が\n　横取りして　逃げやがった！\n　オレを見捨ててよォ！$k\nツリソゲ「ただのパートナーじゃねえ、\n　親友だと思ってたんだぜ！\n　なのにあの野郎！$k\nツリソゲ「シリングぅぅぉぉぁあ！\n　今度会ったるら\n　ぶっ殺したられろり～！$k",
-   "en": ""
+   "en": "$dSkilling: Heh... That thing's mine! It was mine, I tell yaaa!$k\nSkilling: An' that bastard Shilling swiped it an' ran! Left me to die, he did!$k\nSkilling: He washn't just my partner. I thought he was my best friend! An' then that bastard...!$k\nSkilling: Shilliiing! Nexsht time I shee ya, I'm gonna kill ya deaaad!$k"
   },
   {
    "id": "t02toro04:11",
    "jp": "ツリソゲ「ウ～ィ、ひっく！\n　何だァ、テメェはァ！$k\nツリソゲ「はっはーん！\n　$iが　欲しいのかァ？\n　図星だろ？　けけけ！",
-   "en": ""
+   "en": "Skilling: Urrrp, *hic*! Who the hell're youuu!?$k\nSkilling: Ahaaa! Ya want the $i, do ya? Bull's-eye, huh? Heh heh heh!"
   },
   {
    "id": "t02toro04:12",
    "jp": "探知機を見せる\nあばよ",
-   "en": ""
+   "en": "Show the detector\nSee ya"
   },
   {
    "id": "t02toro04:13",
    "jp": "$dツリソゲ「ん・・・・？？？\n　なんだ・・・・？$k\nツリソゲ「こっ・・・・、\n　これはっ！$k\nツリソゲ「オレの！\n　おっ・・・・、オレの\n　$iじゃねーかァっ！$k\nツリソゲ「テメェ、いったい\n　どこでこれをォおっ！？",
-   "en": ""
+   "en": "$dSkilling: Huh...??? What's this...?$k\nSkilling: Th-This is...!$k\nSkilling: That's mine! M-My... That's my $i!$k\nSkilling: You! Where the hell'd ya get thiiis!?"
   },
   {
    "id": "t02toro04:14",
    "jp": "伝言を伝える\nどこだと思う？",
-   "en": ""
+   "en": "Give him the message\nWhere do you think?"
   },
   {
    "id": "t02toro04:15",
    "jp": "$dツリソゲ「会ったのか・・・・！？\n　会ったんだな！\n　シリングの野郎にぃい！",
-   "en": ""
+   "en": "$dSkilling: You met him...!? You met him, didn't yaaa! That bastard Shilling!"
   },
   {
    "id": "t02toro04:16",
    "jp": "伝言を伝える\n立ち去る",
-   "en": ""
+   "en": "Give him the message\nLeave"
   },
   {
    "id": "t02toro04:17",
    "jp": "$dツリソゲ「んま、まっ、\n　待ってくれっ！$k\nツリソゲ「ヤツは・・・・\n　達者でいるのか？$k",
-   "en": ""
+   "en": "$dSkilling: W-Wai... Wait!$k\nSkilling: Is he... Is he doin' all right?$k"
   },
   {
    "id": "t02toro04:18",
    "jp": "$d$hは、ツリソゲに\nシリングから託された\n伝言を伝えた。$k$d",
-   "en": ""
+   "en": "$d$h gave Skilling the message that Shilling had sent along.$k$d"
   },
   {
    "id": "t02toro04:19",
    "jp": "ツリソゲ「そうか・・・・。\n　ヤツめ、オレの墓を・・・・。\n　オレが死んだと思ったのか・・・・。$k\nツリソゲ「あのバカ野郎・・・・、\n　昔っから　そそっかしいところが\n　あったからなァ。$k\nツリソゲ「生きてやがったか・・・・。\n　でもって、オレの墓をなァ。\n　バカタレが！　ははは！$k",
-   "en": ""
+   "en": "Skilling: I see... So he made me a grave... He thought I was dead...$k\nSkilling: That damn idiot... He always did go off half-cocked, even in the old days.$k\nSkilling: So the bastard's alive... And makin' me a grave, no less. The big dope! Hahaha!$k"
   },
   {
    "id": "t02toro04:20",
    "jp": "ツリソゲ「ありがとよ。\n　おかげで\n　恨みも晴れたぜ。$k\nツリソゲ「へっ。\n　こんなことになっちまうとよォ、$k\nツリソゲ「本気で恨んでたのか\n　寂しかっただけなのか・・・・、\n　それさえわかんなくなっちまうなァ。$k\nツリソゲ「どのみち　その探知機は\n　オレにはもう　用なしだ。\n　あんたの好きにするがいい。$k\nツリソゲ「ああ・・・・、\n　今夜は久しぶりに\n　うめえ酒が飲めそうだぜ・・・・$k",
-   "en": ""
+   "en": "Skilling: Thanks. Now I can finally let go of that grudge.$k\nSkilling: Heh. Funny thing, now that it's come to this...$k\nSkilling: Did I really hate him, or was I just lonely...? I can't even tell anymore.$k\nSkilling: Anyhow, I got no more use for that detector. Do whatever you like with it.$k\nSkilling: Ahh... Tonight, for the first time in ages, the booze is gonna taste good...$k"
   }
  ]
 }

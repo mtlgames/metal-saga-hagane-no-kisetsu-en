@@ -4,12 +4,12 @@
   {
    "id": "skill/20:4",
    "jp": "#MAIN_CHARは#TRG_NAMEに",
-   "en": ""
+   "en": "#MAIN_CHAR gave #TRG_NAME"
   },
   {
    "id": "skill/20:5",
    "jp": "最も危険な修理をした。",
-   "en": ""
+   "en": "the most dangerous repair of all."
   }
  ]
 }

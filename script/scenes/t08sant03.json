@@ -4,267 +4,267 @@
   {
    "id": "t08sant03:1",
    "jp": "「おぉ、あなたが\n　伝説のサンタ様ですか。",
-   "en": ""
+   "en": "Ohhh, might you be the legendary Santa-sama?"
   },
   {
    "id": "t08sant03:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t08sant03:3",
    "jp": "$d「やはり、目をみれば\n　わかります。$k",
-   "en": ""
+   "en": "$dI knew it. I could see it in your eyes.$k"
   },
   {
    "id": "t08sant03:4",
    "jp": "$d「そんなはずはない。\n　私には　わかります。$k",
-   "en": ""
+   "en": "$dThat cannot be. I know what I see.$k"
   },
   {
    "id": "t08sant03:5",
    "jp": "\n「この村にはこういう\n　言い伝えがあります。$k\n「村が危機に陥れば、神の煙突から\n　荷物をいっぱい持った者が現れ\n　村の危機を救ってくれる。$k\n「これが伝説のサンタの\n　言い伝えじゃ。$k\n「あなた様はまさに\n　その伝説のサンタ様！$k\n",
-   "en": ""
+   "en": "\nA legend has been handed down in this village.$k\nWhen the village is in peril, one laden with baggage shall appear from God's Chimney and deliver us from danger.$k\nThat, you see, is the legend of the legendary Santa.$k\nAnd you, good sir, are that very same legendary Santa-sama!$k\n"
   },
   {
    "id": "t08sant03:6",
    "jp": "わかった\nいやだ",
-   "en": ""
+   "en": "Okay\nNo way"
   },
   {
    "id": "t08sant03:7",
    "jp": "$d「さすが、伝説のサンタ様じゃ。\n　これで　村も大丈夫だ。$k\n「聖なる泉は　洞窟を登った先の\n　ご神木の西にある洞窟の中です。\n　そこの怪物を退治してください。$k",
-   "en": ""
+   "en": "$dThat's the legendary Santa-sama for you! Now the village is saved.$k\nClimb up through the cave to the Sacred Tree. The Holy Spring is inside the cave to the west of it. Please, slay the monster there.$k"
   },
   {
    "id": "t08sant03:8",
    "jp": "「さすが、伝説のサンタ様じゃ。\n　これで　村も大丈夫だ。$k\n「聖なる泉は　洞窟を登った先の\n　ご神木の西にある洞窟の中です。\n　そこの怪物を退治してください。$k",
-   "en": ""
+   "en": "That's the legendary Santa-sama for you! Now the village is saved.$k\nClimb up through the cave to the Sacred Tree. The Holy Spring is inside the cave to the west of it. Please, slay the monster there.$k"
   },
   {
    "id": "t08sant03:9",
    "jp": "$d「ん？？？　歳のせいか\n　耳が遠くなりまして…。$k\n「どうか、村を・・・\n　私たちを救ってくだされ。$k",
-   "en": ""
+   "en": "$dEh??? It must be my age. My hearing isn't what it was...$k\nPlease, I beg you, save the village... Save us all.$k"
   },
   {
    "id": "t08sant03:10",
    "jp": "「あなたが　伝説のサンタ様。\n　どうか、この子たちの為にも\n　泉の怪物を倒してください。$k",
-   "en": ""
+   "en": "So you're the legendary Santa-sama. Please, for these children's sake, too, beat the monster at the spring.$k"
   },
   {
    "id": "t08sant03:11",
    "jp": "「はぁ、はぁ…。\n　く、苦しいよー。$k",
-   "en": ""
+   "en": "Hahh, hahh... I-I feel awful...$k"
   },
   {
    "id": "t08sant03:12",
    "jp": "「えーーん！\n　喉渇いて、眠れないよー。$k",
-   "en": ""
+   "en": "Waaah! I'm so thirsty I can't sleeeep!$k"
   },
   {
    "id": "t08sant03:13",
    "jp": "「おぉ、伝説のサンタ様。\n　あなた様のおかげで\n　村は救われました。$k\n「なんと、お礼を申せばよいか。$k\n「そうだ！　村に伝わるこの伝説の\n　プレゼントボックスを\n　お受け取りください。$k\n「これは　昔、この村を救った\n　伝説のサンタ様が残して\n　行った物です。$k$d",
-   "en": ""
+   "en": "Ohhh, legendary Santa-sama. Thanks to you, the village has been saved.$k\nHow can we ever thank you?$k\nI know! Please accept this legendary Gift Box, handed down in our village.$k\nIt was left here long ago by the legendary Santa-sama who saved us then.$k$d"
   },
   {
    "id": "t08sant03:14",
    "jp": "$hは　$iを\nもらった。$k",
-   "en": ""
+   "en": "$h got the $i.$k"
   },
   {
    "id": "t08sant03:15",
    "jp": "「おぉ、伝説のサンタ様。\n　あなた様のおかげで\n　村は救われました。$k",
-   "en": ""
+   "en": "Ohhh, legendary Santa-sama. Thanks to you, the village has been saved.$k"
   },
   {
    "id": "t08sant03:16",
    "jp": "「伝説のサンタ様！\n　ありがとうございます。$k\n「子供たちもすっかり\n　元気になりました。$k",
-   "en": ""
+   "en": "Legendary Santa-sama! Thank you so much.$k\nThe children are all better now, too.$k"
   },
   {
    "id": "t08sant03:17",
    "jp": "「遊び疲れて寝てるんですよ。\n　この子たちの寝顔を見てると\n　ほんと幸せを感じるわ。$k",
-   "en": ""
+   "en": "They played till they dropped, and now they're fast asleep. Just looking at their little faces makes me so happy.$k"
   },
   {
    "id": "t08sant03:18",
    "jp": "「あーん、待って…。\n　すーすー。$k",
-   "en": ""
+   "en": "Waaah, wait for me... Zzz, zzz...$k"
   },
   {
    "id": "t08sant03:19",
    "jp": "「すやすや…。$k",
-   "en": ""
+   "en": "Zzzzz... Zzzzz...$k"
   },
   {
    "id": "t08sant03:20",
    "jp": "「どうかお願いじゃ！\n　村を救ってくだされ。$k\n「実は　近頃、聖なる泉に\n　怪物が現れたのじゃ。\n　そのせいで、水が汲めぬ。$k\n「泉に近づく者は皆、襲われ\n　帰らぬ者となっておる。$k\n「どうか、村を・・・\n　私たちを救ってくだされ。",
-   "en": ""
+   "en": "Please, I beg you! Save our village!$k\nThe truth is, a monster has lately appeared at the Holy Spring, and now we cannot draw any water.$k\nEveryone who goes near the spring is attacked, and not one has ever returned.$k\nPlease, I beg you, save the village... Save us all."
   },
   {
    "id": "t08sant03:35",
    "jp": "「いらっしゃい！\n　うちは　人間用道具を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in items for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t08sant03:36",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t08sant03:37",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t08sant03:38",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t08sant03:39",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t08sant03:40",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t08sant03:41",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t08sant03:42",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t08sant03:43",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t08sant03:44",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t08sant03:45",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t08sant03:46",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t08sant03:47",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t08sant03:48",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t08sant03:49",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t08sant03:50",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t08sant03:51",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t08sant03:52",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t08sant03:53",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t08sant03:54",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t08sant03:55",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t08sant03:56",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t08sant03:57",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t08sant03:58",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t08sant03:59",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t08sant03:60",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t08sant03:61",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t08sant03:62",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t08sant03:63",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t08sant03:64",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t08sant03:65",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t08sant03:66",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t08sant03:67",
    "jp": "「いらっしゃい！\n　うちは　人間用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for people!$k\nWhat can I do for you?\n"
   }
  ]
 }

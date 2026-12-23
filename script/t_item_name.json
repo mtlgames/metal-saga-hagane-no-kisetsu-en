@@ -4,2117 +4,2117 @@
   {
    "id": "t_item_name:0",
    "jp": "ハンビー",
-   "en": ""
+   "en": "Humvee"
   },
   {
    "id": "t_item_name:1",
    "jp": "バルカンハンビー",
-   "en": ""
+   "en": "Vulcan Humvee"
   },
   {
    "id": "t_item_name:2",
    "jp": "ミサイルハンビー",
-   "en": ""
+   "en": "Missile Humvee"
   },
   {
    "id": "t_item_name:3",
    "jp": "ハンビーＶＶＭ",
-   "en": ""
+   "en": "Humvee VVM"
   },
   {
    "id": "t_item_name:4",
    "jp": "ハンビーＶＭＭ",
-   "en": ""
+   "en": "Humvee VMM"
   },
   {
    "id": "t_item_name:5",
    "jp": "ダイナマイトバギー",
-   "en": ""
+   "en": "Dynamite Buggy"
   },
   {
    "id": "t_item_name:6",
    "jp": "重装ハンビーＣＶ",
-   "en": ""
+   "en": "Heavy Humvee CV"
   },
   {
    "id": "t_item_name:7",
    "jp": "重装ハンビーＣＭ",
-   "en": ""
+   "en": "Heavy Humvee CM"
   },
   {
    "id": "t_item_name:8",
    "jp": "重装ハンビーＭＶ",
-   "en": ""
+   "en": "Heavy Humvee MV"
   },
   {
    "id": "t_item_name:9",
    "jp": "重装ハンビーＭＭ",
-   "en": ""
+   "en": "Heavy Humvee MM"
   },
   {
    "id": "t_item_name:10",
    "jp": "装甲車",
-   "en": ""
+   "en": "Armored Car"
   },
   {
    "id": "t_item_name:11",
    "jp": "装甲フォックス",
-   "en": ""
+   "en": "Armored Fox"
   },
   {
    "id": "t_item_name:12",
    "jp": "装甲タートル",
-   "en": ""
+   "en": "Armored Turtle"
   },
   {
    "id": "t_item_name:13",
    "jp": "ミサイルＦＯＸ",
-   "en": ""
+   "en": "Missile FOX"
   },
   {
    "id": "t_item_name:14",
    "jp": "キャノンＦＯＸ",
-   "en": ""
+   "en": "Cannon FOX"
   },
   {
    "id": "t_item_name:15",
    "jp": "タイガータートル",
-   "en": ""
+   "en": "Tiger Turtle"
   },
   {
    "id": "t_item_name:16",
    "jp": "モグラタートル",
-   "en": ""
+   "en": "Mole Turtle"
   },
   {
    "id": "t_item_name:17",
    "jp": "ロケットＦＯＸ",
-   "en": ""
+   "en": "Rocket FOX"
   },
   {
    "id": "t_item_name:18",
    "jp": "ドラゴンＦＯＸ",
-   "en": ""
+   "en": "Dragon FOX"
   },
   {
    "id": "t_item_name:19",
    "jp": "キャノンＦＯＸ-２",
-   "en": ""
+   "en": "Cannon FOX-2"
   },
   {
    "id": "t_item_name:20",
    "jp": "ドラゴンタートルＣ",
-   "en": ""
+   "en": "Dragon Turtle C"
   },
   {
    "id": "t_item_name:21",
    "jp": "ドラゴンタートルＭ",
-   "en": ""
+   "en": "Dragon Turtle M"
   },
   {
    "id": "t_item_name:22",
    "jp": "ドラゴンタートルＷ",
-   "en": ""
+   "en": "Dragon Turtle W"
   },
   {
    "id": "t_item_name:23",
    "jp": "ゲパルトＮＥＯ",
-   "en": ""
+   "en": "Gepard NEO"
   },
   {
    "id": "t_item_name:24",
    "jp": "ゲパルトＮＥＯ－Ｐ",
-   "en": ""
+   "en": "Gepard NEO-P"
   },
   {
    "id": "t_item_name:25",
    "jp": "ゲパルトＮＥＯ－Ｘ",
-   "en": ""
+   "en": "Gepard NEO-X"
   },
   {
    "id": "t_item_name:26",
    "jp": "ゲパルトＮＥＯ－Ｍ",
-   "en": ""
+   "en": "Gepard NEO-M"
   },
   {
    "id": "t_item_name:27",
    "jp": "ゲパルトⅡ－Ｐ２",
-   "en": ""
+   "en": "Gepard II-P2"
   },
   {
    "id": "t_item_name:28",
    "jp": "ゲパルトⅡ－Ｘ",
-   "en": ""
+   "en": "Gepard II-X"
   },
   {
    "id": "t_item_name:29",
    "jp": "ゲパルトⅡ－Ｃ１",
-   "en": ""
+   "en": "Gepard II-C1"
   },
   {
    "id": "t_item_name:30",
    "jp": "ゲパルトⅢ",
-   "en": ""
+   "en": "Gepard III"
   },
   {
    "id": "t_item_name:31",
    "jp": "ヤークトゲパルト",
-   "en": ""
+   "en": "Jagdgepard"
   },
   {
    "id": "t_item_name:32",
    "jp": "アマデウス",
-   "en": ""
+   "en": "Amadeus"
   },
   {
    "id": "t_item_name:33",
    "jp": "ゲパルトⅢ－Ｃ",
-   "en": ""
+   "en": "Gepard III-C"
   },
   {
    "id": "t_item_name:34",
    "jp": "ゲパルトⅢ改",
-   "en": ""
+   "en": "Gepard III Custom"
   },
   {
    "id": "t_item_name:35",
    "jp": "ゲパルトⅢ－Ｓ",
-   "en": ""
+   "en": "Gepard III-S"
   },
   {
    "id": "t_item_name:36",
    "jp": "ゲパルトⅢ－Ｄ",
-   "en": ""
+   "en": "Gepard III-D"
   },
   {
    "id": "t_item_name:37",
    "jp": "ヤークトゲパルトＩＩ",
-   "en": ""
+   "en": "Jagdgepard II"
   },
   {
    "id": "t_item_name:38",
    "jp": "ヤークトゲパルトＩＩＩ",
-   "en": ""
+   "en": "Jagdgepard III"
   },
   {
    "id": "t_item_name:39",
    "jp": "ゲパルトムジーク",
-   "en": ""
+   "en": "Gepard Musik"
   },
   {
    "id": "t_item_name:40",
    "jp": "ゲパルトマウル",
-   "en": ""
+   "en": "Gepard Maul"
   },
   {
    "id": "t_item_name:41",
    "jp": "アマデウスＩＩ",
-   "en": ""
+   "en": "Amadeus II"
   },
   {
    "id": "t_item_name:42",
    "jp": "カノーネアマデウス",
-   "en": ""
+   "en": "Kanone Amadeus"
   },
   {
    "id": "t_item_name:43",
    "jp": "ミサイルアマデウス",
-   "en": ""
+   "en": "Missile Amadeus"
   },
   {
    "id": "t_item_name:44",
    "jp": "フィフティーズ",
-   "en": ""
+   "en": "Fifties"
   },
   {
    "id": "t_item_name:45",
    "jp": "ジルバ",
-   "en": ""
+   "en": "Jitterbug"
   },
   {
    "id": "t_item_name:46",
    "jp": "リーゼント",
-   "en": ""
+   "en": "Pompadour"
   },
   {
    "id": "t_item_name:47",
    "jp": "サイドバーンズ",
-   "en": ""
+   "en": "Sideburns"
   },
   {
    "id": "t_item_name:48",
    "jp": "７８ＳＰツイスト",
-   "en": ""
+   "en": "78SP Twist"
   },
   {
    "id": "t_item_name:49",
    "jp": "スーパーグリース",
-   "en": ""
+   "en": "Super Grease"
   },
   {
    "id": "t_item_name:50",
    "jp": "アトミックエイジ",
-   "en": ""
+   "en": "Atomic Age"
   },
   {
    "id": "t_item_name:51",
    "jp": "バルカンモンローＭ",
-   "en": ""
+   "en": "Vulcan Monroe M"
   },
   {
    "id": "t_item_name:52",
    "jp": "バルカンモンローＷ",
-   "en": ""
+   "en": "Vulcan Monroe W"
   },
   {
    "id": "t_item_name:53",
    "jp": "キャノンモンローＭ",
-   "en": ""
+   "en": "Cannon Monroe M"
   },
   {
    "id": "t_item_name:54",
    "jp": "キャノンモンローＷ",
-   "en": ""
+   "en": "Cannon Monroe W"
   },
   {
    "id": "t_item_name:55",
    "jp": "ミサイルモンローＭ",
-   "en": ""
+   "en": "Missile Monroe M"
   },
   {
    "id": "t_item_name:56",
    "jp": "ミサイルモンローＷ",
-   "en": ""
+   "en": "Missile Monroe W"
   },
   {
    "id": "t_item_name:57",
    "jp": "突撃砲",
-   "en": ""
+   "en": "Assault Gun"
   },
   {
    "id": "t_item_name:58",
    "jp": "突撃砲-改",
-   "en": ""
+   "en": "Assault Gun Custom"
   },
   {
    "id": "t_item_name:59",
    "jp": "ドリルタンク",
-   "en": ""
+   "en": "Drill Tank"
   },
   {
    "id": "t_item_name:60",
    "jp": "スーパー突撃砲",
-   "en": ""
+   "en": "Super Assault Gun"
   },
   {
    "id": "t_item_name:61",
    "jp": "ウイング突撃砲",
-   "en": ""
+   "en": "Wing Assault Gun"
   },
   {
    "id": "t_item_name:62",
    "jp": "ダイナソー突撃砲",
-   "en": ""
+   "en": "Dinosaur Assault Gun"
   },
   {
    "id": "t_item_name:63",
    "jp": "フェルディナント",
-   "en": ""
+   "en": "Ferdinand"
   },
   {
    "id": "t_item_name:64",
    "jp": "キャノンビートル",
-   "en": ""
+   "en": "Cannon Beetle"
   },
   {
    "id": "t_item_name:65",
    "jp": "ウルティマ突撃砲",
-   "en": ""
+   "en": "Ultima Assault Gun"
   },
   {
    "id": "t_item_name:66",
    "jp": "マストドン突撃砲",
-   "en": ""
+   "en": "Mastodon Assault Gun"
   },
   {
    "id": "t_item_name:67",
    "jp": "スツーカ",
-   "en": ""
+   "en": "Stuka"
   },
   {
    "id": "t_item_name:68",
    "jp": "ハーピー",
-   "en": ""
+   "en": "Harpy"
   },
   {
    "id": "t_item_name:69",
    "jp": "トリケラトプス",
-   "en": ""
+   "en": "Triceratops"
   },
   {
    "id": "t_item_name:70",
    "jp": "プテラノドン",
-   "en": ""
+   "en": "Pteranodon"
   },
   {
    "id": "t_item_name:71",
    "jp": "フェルディナント２",
-   "en": ""
+   "en": "Ferdinand 2"
   },
   {
    "id": "t_item_name:72",
    "jp": "キマイラ",
-   "en": ""
+   "en": "Chimera"
   },
   {
    "id": "t_item_name:73",
    "jp": "ランドヘラクレス",
-   "en": ""
+   "en": "Land Hercules"
   },
   {
    "id": "t_item_name:74",
    "jp": "スカイヘラクレス",
-   "en": ""
+   "en": "Sky Hercules"
   },
   {
    "id": "t_item_name:75",
    "jp": "エイブラムス",
-   "en": ""
+   "en": "Abrams"
   },
   {
    "id": "t_item_name:76",
    "jp": "エイブラムスⅡ",
-   "en": ""
+   "en": "Abrams II"
   },
   {
    "id": "t_item_name:77",
    "jp": "エイブラムスⅢ",
-   "en": ""
+   "en": "Abrams III"
   },
   {
    "id": "t_item_name:78",
    "jp": "雷帝エイブラムス",
-   "en": ""
+   "en": "Thunder Czar Abrams"
   },
   {
    "id": "t_item_name:79",
    "jp": "氷帝エイブラムス",
-   "en": ""
+   "en": "Ice Czar Abrams"
   },
   {
    "id": "t_item_name:80",
    "jp": "暴君エイブラムス",
-   "en": ""
+   "en": "Tyrant Abrams"
   },
   {
    "id": "t_item_name:81",
    "jp": "雷神エイブラムス",
-   "en": ""
+   "en": "Thunder God Abrams"
   },
   {
    "id": "t_item_name:82",
    "jp": "鬼神エイブラムス",
-   "en": ""
+   "en": "Fierce God Abrams"
   },
   {
    "id": "t_item_name:83",
    "jp": "風神エイブラムス",
-   "en": ""
+   "en": "Wind God Abrams"
   },
   {
    "id": "t_item_name:84",
    "jp": "全能エイブラムス",
-   "en": ""
+   "en": "Almighty Abrams"
   },
   {
    "id": "t_item_name:85",
    "jp": "シンカ",
-   "en": ""
+   "en": "Evolution"
   },
   {
    "id": "t_item_name:86",
    "jp": "ラマルク",
-   "en": ""
+   "en": "Lamarck"
   },
   {
    "id": "t_item_name:87",
    "jp": "ダーウィン",
-   "en": ""
+   "en": "Darwin"
   },
   {
    "id": "t_item_name:88",
    "jp": "ラマルク＋",
-   "en": ""
+   "en": "Lamarck+"
   },
   {
    "id": "t_item_name:89",
    "jp": "ダーウィン＋",
-   "en": ""
+   "en": "Darwin+"
   },
   {
    "id": "t_item_name:90",
    "jp": "ラマルクＩＩ＋",
-   "en": ""
+   "en": "Lamarck II+"
   },
   {
    "id": "t_item_name:91",
    "jp": "ダーウィンＩＩ＋",
-   "en": ""
+   "en": "Darwin II+"
   },
   {
    "id": "t_item_name:92",
    "jp": "ラマルクＩＩＥ",
-   "en": ""
+   "en": "Lamarck IIE"
   },
   {
    "id": "t_item_name:93",
    "jp": "ダーウィンＩＩＥ",
-   "en": ""
+   "en": "Darwin IIE"
   },
   {
    "id": "t_item_name:94",
    "jp": "ネオ・ラマルク",
-   "en": ""
+   "en": "Neo Lamarck"
   },
   {
    "id": "t_item_name:95",
    "jp": "ラマルク２５５",
-   "en": ""
+   "en": "Lamarck 255"
   },
   {
    "id": "t_item_name:96",
    "jp": "ネオ・ダーウィン",
-   "en": ""
+   "en": "Neo Darwin"
   },
   {
    "id": "t_item_name:97",
    "jp": "ダーウィン２５５",
-   "en": ""
+   "en": "Darwin 255"
   },
   {
    "id": "t_item_name:98",
    "jp": "ウルフ",
-   "en": ""
+   "en": "Wolf"
   },
   {
    "id": "t_item_name:99",
    "jp": "ウルフ改",
-   "en": ""
+   "en": "Wolf Custom"
   },
   {
    "id": "t_item_name:100",
    "jp": "Ｒウルフ",
-   "en": ""
+   "en": "R-Wolf"
   },
   {
    "id": "t_item_name:101",
    "jp": "ＲウルフｍｋⅡ",
-   "en": ""
+   "en": "R-Wolf mk II"
   },
   {
    "id": "t_item_name:102",
    "jp": "ケルベロス",
-   "en": ""
+   "en": "Cerberus"
   },
   {
    "id": "t_item_name:103",
    "jp": "ドリルウルフ",
-   "en": ""
+   "en": "Drill Wolf"
   },
   {
    "id": "t_item_name:104",
    "jp": "ワーウルフ",
-   "en": ""
+   "en": "Werewolf"
   },
   {
    "id": "t_item_name:105",
    "jp": "フェンリルＬＷ",
-   "en": ""
+   "en": "Fenrir LW"
   },
   {
    "id": "t_item_name:106",
    "jp": "フェンリルＬＤ",
-   "en": ""
+   "en": "Fenrir LD"
   },
   {
    "id": "t_item_name:107",
    "jp": "フェンリルＷＤ",
-   "en": ""
+   "en": "Fenrir WD"
   },
   {
    "id": "t_item_name:108",
    "jp": "究極Ｒウルフ",
-   "en": ""
+   "en": "Ultimate R-Wolf"
   },
   {
    "id": "t_item_name:109",
    "jp": "Ｆ－２１クーガ",
-   "en": ""
+   "en": "F-21 Cougar"
   },
   {
    "id": "t_item_name:110",
    "jp": "クーガアタッカー",
-   "en": ""
+   "en": "Cougar Attacker"
   },
   {
    "id": "t_item_name:111",
    "jp": "クーガファイター",
-   "en": ""
+   "en": "Cougar Fighter"
   },
   {
    "id": "t_item_name:112",
    "jp": "シークーガ",
-   "en": ""
+   "en": "Sea Cougar"
   },
   {
    "id": "t_item_name:113",
    "jp": "キャノンクーガ",
-   "en": ""
+   "en": "Cannon Cougar"
   },
   {
    "id": "t_item_name:114",
    "jp": "ミサイルクーガ",
-   "en": ""
+   "en": "Missile Cougar"
   },
   {
    "id": "t_item_name:115",
    "jp": "バルカンクーガ",
-   "en": ""
+   "en": "Vulcan Cougar"
   },
   {
    "id": "t_item_name:116",
    "jp": "クーガシューター",
-   "en": ""
+   "en": "Cougar Shooter"
   },
   {
    "id": "t_item_name:117",
    "jp": "クーガデストロイア",
-   "en": ""
+   "en": "Cougar Destroyer"
   },
   {
    "id": "t_item_name:118",
    "jp": "クーガドリラー",
-   "en": ""
+   "en": "Cougar Driller"
   },
   {
    "id": "t_item_name:119",
    "jp": "Ａ／Ａモア",
-   "en": ""
+   "en": "A/A Moa"
   },
   {
    "id": "t_item_name:120",
    "jp": "エピオルニス",
-   "en": ""
+   "en": "Aepyornis"
   },
   {
    "id": "t_item_name:121",
    "jp": "Ｆ／Ａモア",
-   "en": ""
+   "en": "F/A Moa"
   },
   {
    "id": "t_item_name:122",
    "jp": "エピオルニスＩＩ",
-   "en": ""
+   "en": "Aepyornis II"
   },
   {
    "id": "t_item_name:123",
    "jp": "Ｆ／Ｆモア",
-   "en": ""
+   "en": "F/F Moa"
   },
   {
    "id": "t_item_name:124",
    "jp": "エピオルニスＩＩＩ",
-   "en": ""
+   "en": "Aepyornis III"
   },
   {
    "id": "t_item_name:125",
    "jp": "ファイティングモア",
-   "en": ""
+   "en": "Fighting Moa"
   },
   {
    "id": "t_item_name:126",
    "jp": "エピオルニスＩＶ",
-   "en": ""
+   "en": "Aepyornis IV"
   },
   {
    "id": "t_item_name:127",
    "jp": "ストライクモア",
-   "en": ""
+   "en": "Strike Moa"
   },
   {
    "id": "t_item_name:128",
    "jp": "エピオルニスＶ",
-   "en": ""
+   "en": "Aepyornis V"
   },
   {
    "id": "t_item_name:129",
    "jp": "Ｆ／Ａドードー",
-   "en": ""
+   "en": "F/A Dodo"
   },
   {
    "id": "t_item_name:130",
    "jp": "ドードーファイター",
-   "en": ""
+   "en": "Dodo Fighter"
   },
   {
    "id": "t_item_name:131",
    "jp": "ドードーアタッカー",
-   "en": ""
+   "en": "Dodo Attacker"
   },
   {
    "id": "t_item_name:132",
    "jp": "スターリン",
-   "en": ""
+   "en": "Stalin"
   },
   {
    "id": "t_item_name:133",
    "jp": "スターリン－ＶＶ",
-   "en": ""
+   "en": "Stalin-VV"
   },
   {
    "id": "t_item_name:134",
    "jp": "スターリン－ＶＭ",
-   "en": ""
+   "en": "Stalin-VM"
   },
   {
    "id": "t_item_name:135",
    "jp": "スターリン－ＭＭ",
-   "en": ""
+   "en": "Stalin-MM"
   },
   {
    "id": "t_item_name:136",
    "jp": "スターリン－ＶＶ改",
-   "en": ""
+   "en": "Stalin-VV Custom"
   },
   {
    "id": "t_item_name:137",
    "jp": "スターリン－ＶＭ改",
-   "en": ""
+   "en": "Stalin-VM Custom"
   },
   {
    "id": "t_item_name:138",
    "jp": "スターリン－ＭＭ改",
-   "en": ""
+   "en": "Stalin-MM Custom"
   },
   {
    "id": "t_item_name:139",
    "jp": "スターリン－ＶＨ",
-   "en": ""
+   "en": "Stalin-VH"
   },
   {
    "id": "t_item_name:140",
    "jp": "スターリン－ＶＴ",
-   "en": ""
+   "en": "Stalin-VT"
   },
   {
    "id": "t_item_name:141",
    "jp": "スターリン－ＨＴ",
-   "en": ""
+   "en": "Stalin-HT"
   },
   {
    "id": "t_item_name:142",
    "jp": "スターリンⅡ－ＶＤ",
-   "en": ""
+   "en": "Stalin II-VD"
   },
   {
    "id": "t_item_name:143",
    "jp": "スターリンⅡ－ＶＴ",
-   "en": ""
+   "en": "Stalin II-VT"
   },
   {
    "id": "t_item_name:144",
    "jp": "スターリンⅡ－ＤＴ",
-   "en": ""
+   "en": "Stalin II-DT"
   },
   {
    "id": "t_item_name:145",
    "jp": "スターリンⅢ－ＶＧ",
-   "en": ""
+   "en": "Stalin III-VG"
   },
   {
    "id": "t_item_name:146",
    "jp": "スターリンⅢ－ＶＬ",
-   "en": ""
+   "en": "Stalin III-VL"
   },
   {
    "id": "t_item_name:147",
    "jp": "スターリンⅢ－ＧＬ",
-   "en": ""
+   "en": "Stalin III-GL"
   },
   {
    "id": "t_item_name:148",
    "jp": "星型ビートル",
-   "en": ""
+   "en": "Radial Beetle"
   },
   {
    "id": "t_item_name:149",
    "jp": "星型ビートル改",
-   "en": ""
+   "en": "Radial Beetle Custom"
   },
   {
    "id": "t_item_name:150",
    "jp": "星型ビートルターボ",
-   "en": ""
+   "en": "Radial Beetle Turbo"
   },
   {
    "id": "t_item_name:151",
    "jp": "星型ビートルＴⅡ",
-   "en": ""
+   "en": "Radial Beetle T II"
   },
   {
    "id": "t_item_name:152",
    "jp": "ジャンゴ",
-   "en": ""
+   "en": "Django"
   },
   {
    "id": "t_item_name:153",
    "jp": "ブーストジャンゴ",
-   "en": ""
+   "en": "Boost Django"
   },
   {
    "id": "t_item_name:154",
    "jp": "ＤＯＨＣジャンゴ",
-   "en": ""
+   "en": "DOHC Django"
   },
   {
    "id": "t_item_name:155",
    "jp": "電子制御ジャンゴ",
-   "en": ""
+   "en": "EFI Django"
   },
   {
    "id": "t_item_name:156",
    "jp": "カイオウ",
-   "en": ""
+   "en": "Kaiou"
   },
   {
    "id": "t_item_name:157",
    "jp": "カイオウターボ",
-   "en": ""
+   "en": "Kaiou Turbo"
   },
   {
    "id": "t_item_name:158",
    "jp": "カイオウツインＴ",
-   "en": ""
+   "en": "Kaiou Twin T"
   },
   {
    "id": "t_item_name:159",
    "jp": "カイオウＳＣ",
-   "en": ""
+   "en": "Kaiou SC"
   },
   {
    "id": "t_item_name:160",
    "jp": "ブル",
-   "en": ""
+   "en": "Bull"
   },
   {
    "id": "t_item_name:161",
    "jp": "ギガブル",
-   "en": ""
+   "en": "Giga Bull"
   },
   {
    "id": "t_item_name:162",
    "jp": "オメガブル",
-   "en": ""
+   "en": "Omega Bull"
   },
   {
    "id": "t_item_name:163",
    "jp": "トルネード",
-   "en": ""
+   "en": "Tornado"
   },
   {
    "id": "t_item_name:164",
    "jp": "トルネードⅡ",
-   "en": ""
+   "en": "Tornado II"
   },
   {
    "id": "t_item_name:165",
    "jp": "トルネードⅢ",
-   "en": ""
+   "en": "Tornado III"
   },
   {
    "id": "t_item_name:166",
    "jp": "トルネードⅣ",
-   "en": ""
+   "en": "Tornado IV"
   },
   {
    "id": "t_item_name:167",
    "jp": "トルネードⅤ",
-   "en": ""
+   "en": "Tornado V"
   },
   {
    "id": "t_item_name:168",
    "jp": "クーリー",
-   "en": ""
+   "en": "Kuhli"
   },
   {
    "id": "t_item_name:169",
    "jp": "強力クーリー",
-   "en": ""
+   "en": "Mighty Kuhli"
   },
   {
    "id": "t_item_name:170",
    "jp": "最強クーリー",
-   "en": ""
+   "en": "Supreme Kuhli"
   },
   {
    "id": "t_item_name:171",
    "jp": "超絶クーリー",
-   "en": ""
+   "en": "Epic Kuhli"
   },
   {
    "id": "t_item_name:172",
    "jp": "インパルス",
-   "en": ""
+   "en": "Impulse"
   },
   {
    "id": "t_item_name:173",
    "jp": "インパルスターボ",
-   "en": ""
+   "en": "Impulse Turbo"
   },
   {
    "id": "t_item_name:174",
    "jp": "インパルスターボⅡ",
-   "en": ""
+   "en": "Impulse Turbo II"
   },
   {
    "id": "t_item_name:175",
    "jp": "インパルスターボⅢ",
-   "en": ""
+   "en": "Impulse Turbo III"
   },
   {
    "id": "t_item_name:176",
    "jp": "Ｖ２４ハルク",
-   "en": ""
+   "en": "V24 Hulk"
   },
   {
    "id": "t_item_name:177",
    "jp": "Ｖ３２ハルク",
-   "en": ""
+   "en": "V32 Hulk"
   },
   {
    "id": "t_item_name:178",
    "jp": "Ｖ４８ハルク",
-   "en": ""
+   "en": "V48 Hulk"
   },
   {
    "id": "t_item_name:179",
    "jp": "Ｖ６４ハルク",
-   "en": ""
+   "en": "V64 Hulk"
   },
   {
    "id": "t_item_name:180",
    "jp": "ルドルフ",
-   "en": ""
+   "en": "Rudolf"
   },
   {
    "id": "t_item_name:181",
    "jp": "ルドルフターボ",
-   "en": ""
+   "en": "Rudolf Turbo"
   },
   {
    "id": "t_item_name:182",
    "jp": "ルドルフツインＴ",
-   "en": ""
+   "en": "Rudolf Twin T"
   },
   {
    "id": "t_item_name:183",
    "jp": "ルドルフ可変バルブ",
-   "en": ""
+   "en": "Rudolf VVT"
   },
   {
    "id": "t_item_name:184",
    "jp": "シルフィードα",
-   "en": ""
+   "en": "Sylphide α"
   },
   {
    "id": "t_item_name:185",
    "jp": "シルフィードβ",
-   "en": ""
+   "en": "Sylphide β"
   },
   {
    "id": "t_item_name:186",
    "jp": "シルフィードγ",
-   "en": ""
+   "en": "Sylphide γ"
   },
   {
    "id": "t_item_name:187",
    "jp": "シルフィードΩ",
-   "en": ""
+   "en": "Sylphide Ω"
   },
   {
    "id": "t_item_name:188",
    "jp": "ヌードカルメン",
-   "en": ""
+   "en": "Nude Carmen"
   },
   {
    "id": "t_item_name:189",
    "jp": "ＯＨＣカルメン",
-   "en": ""
+   "en": "OHC Carmen"
   },
   {
    "id": "t_item_name:190",
    "jp": "ターボカルメン",
-   "en": ""
+   "en": "Turbo Carmen"
   },
   {
    "id": "t_item_name:191",
    "jp": "ロケットカルメン",
-   "en": ""
+   "en": "Rocket Carmen"
   },
   {
    "id": "t_item_name:192",
    "jp": "Ｗロケットカルメン",
-   "en": ""
+   "en": "W Rocket Carmen"
   },
   {
    "id": "t_item_name:193",
    "jp": "レジェンダリー",
-   "en": ""
+   "en": "Legendary"
   },
   {
    "id": "t_item_name:194",
    "jp": "ターボレジェンド",
-   "en": ""
+   "en": "Turbo Legend"
   },
   {
    "id": "t_item_name:195",
    "jp": "ＤＯＨＣレジェンド",
-   "en": ""
+   "en": "DOHC Legend"
   },
   {
    "id": "t_item_name:196",
    "jp": "電子制御レジェンド",
-   "en": ""
+   "en": "EFI Legend"
   },
   {
    "id": "t_item_name:197",
    "jp": "ＧＤＩ－レジェンド",
-   "en": ""
+   "en": "GDI Legend"
   },
   {
    "id": "t_item_name:198",
    "jp": "オメガレジェンド",
-   "en": ""
+   "en": "Omega Legend"
   },
   {
    "id": "t_item_name:199",
    "jp": "Ｖ４８コング",
-   "en": ""
+   "en": "V48 Kong"
   },
   {
    "id": "t_item_name:200",
    "jp": "Ｖ６６コング",
-   "en": ""
+   "en": "V66 Kong"
   },
   {
    "id": "t_item_name:201",
    "jp": "Ｖ１００コング",
-   "en": ""
+   "en": "V100 Kong"
   },
   {
    "id": "t_item_name:202",
    "jp": "ドルフィン３Ｇｈｚ",
-   "en": ""
+   "en": "Dolphin 3GHz"
   },
   {
    "id": "t_item_name:203",
    "jp": "デファクトＨＡＬ",
-   "en": ""
+   "en": "De Facto HAL"
   },
   {
    "id": "t_item_name:204",
    "jp": "レトロムード",
-   "en": ""
+   "en": "Retro Mood"
   },
   {
    "id": "t_item_name:205",
    "jp": "ナビィ２０１１",
-   "en": ""
+   "en": "Navi 2011"
   },
   {
    "id": "t_item_name:206",
    "jp": "スパシーボⅢ",
-   "en": ""
+   "en": "Spasibo III"
   },
   {
    "id": "t_item_name:207",
    "jp": "ウォズニアクＳⅠ",
-   "en": ""
+   "en": "Wozniak SI"
   },
   {
    "id": "t_item_name:208",
    "jp": "エミー",
-   "en": ""
+   "en": "Emmy"
   },
   {
    "id": "t_item_name:209",
    "jp": "９９式神話",
-   "en": ""
+   "en": "Type 99 Myth"
   },
   {
    "id": "t_item_name:210",
    "jp": "ラクター",
-   "en": ""
+   "en": "Lactor"
   },
   {
    "id": "t_item_name:211",
    "jp": "アクセルノイマン",
-   "en": ""
+   "en": "Axel Noman"
   },
   {
    "id": "t_item_name:212",
    "jp": "調和伝説",
-   "en": ""
+   "en": "Harmony Legend"
   },
   {
    "id": "t_item_name:213",
    "jp": "ヴェトロツキー",
-   "en": ""
+   "en": "Vetrotsky"
   },
   {
    "id": "t_item_name:214",
    "jp": "ＳＯＬＯＭＯＮ３",
-   "en": ""
+   "en": "SOLOMON 3"
   },
   {
    "id": "t_item_name:215",
    "jp": "アビオトロン",
-   "en": ""
+   "en": "Aviotron"
   },
   {
    "id": "t_item_name:216",
    "jp": "βレンタロニクス",
-   "en": ""
+   "en": "β-Rentalonics"
   },
   {
    "id": "t_item_name:217",
    "jp": "４５ミリ砲",
-   "en": ""
+   "en": "45mm Cannon"
   },
   {
    "id": "t_item_name:218",
    "jp": "４８ミリ砲",
-   "en": ""
+   "en": "48mm Cannon"
   },
   {
    "id": "t_item_name:219",
    "jp": "５５ミリ砲",
-   "en": ""
+   "en": "55mm Cannon"
   },
   {
    "id": "t_item_name:220",
    "jp": "７５ミリ砲",
-   "en": ""
+   "en": "75mm Cannon"
   },
   {
    "id": "t_item_name:221",
    "jp": "８８ミリ砲",
-   "en": ""
+   "en": "88mm Cannon"
   },
   {
    "id": "t_item_name:222",
    "jp": "９０ミリロングＴ",
-   "en": ""
+   "en": "90mm Long T"
   },
   {
    "id": "t_item_name:223",
    "jp": "火炎放射砲",
-   "en": ""
+   "en": "Flame Cannon"
   },
   {
    "id": "t_item_name:224",
    "jp": "８８ミリスパルク",
-   "en": ""
+   "en": "88mm Spark"
   },
   {
    "id": "t_item_name:225",
    "jp": "９５ミリ砲",
-   "en": ""
+   "en": "95mm Cannon"
   },
   {
    "id": "t_item_name:226",
    "jp": "９２ミリスパルク",
-   "en": ""
+   "en": "92mm Spark"
   },
   {
    "id": "t_item_name:227",
    "jp": "９８ミリ砲",
-   "en": ""
+   "en": "98mm Cannon"
   },
   {
    "id": "t_item_name:228",
    "jp": "１０５ミリキャノン",
-   "en": ""
+   "en": "105mm Cannon"
   },
   {
    "id": "t_item_name:229",
    "jp": "１１５ミリロングＴ",
-   "en": ""
+   "en": "115mm Long T"
   },
   {
    "id": "t_item_name:230",
    "jp": "１０５ミリバースト",
-   "en": ""
+   "en": "105mm Burst"
   },
   {
    "id": "t_item_name:231",
    "jp": "１２０ミリキャノン",
-   "en": ""
+   "en": "120mm Cannon"
   },
   {
    "id": "t_item_name:232",
    "jp": "１２０ミリロングＴ",
-   "en": ""
+   "en": "120mm Long T"
   },
   {
    "id": "t_item_name:233",
    "jp": "１２５ミリキャノン",
-   "en": ""
+   "en": "125mm Cannon"
   },
   {
    "id": "t_item_name:234",
    "jp": "１１５ミリスパルク",
-   "en": ""
+   "en": "115mm Spark"
   },
   {
    "id": "t_item_name:235",
    "jp": "１１５ミリバースト",
-   "en": ""
+   "en": "115mm Burst"
   },
   {
    "id": "t_item_name:236",
    "jp": "１２５ミリロングＴ",
-   "en": ""
+   "en": "125mm Long T"
   },
   {
    "id": "t_item_name:237",
    "jp": "１３５ミリキャノン",
-   "en": ""
+   "en": "135mm Cannon"
   },
   {
    "id": "t_item_name:238",
    "jp": "１２０ミリスパルク",
-   "en": ""
+   "en": "120mm Spark"
   },
   {
    "id": "t_item_name:239",
    "jp": "タイガーバーン",
-   "en": ""
+   "en": "Tiger Burn"
   },
   {
    "id": "t_item_name:240",
    "jp": "１４０ミリスパルク",
-   "en": ""
+   "en": "140mm Spark"
   },
   {
    "id": "t_item_name:241",
    "jp": "１５５ミリキャノン",
-   "en": ""
+   "en": "155mm Cannon"
   },
   {
    "id": "t_item_name:242",
    "jp": "Ｕ－シャーク砲",
-   "en": ""
+   "en": "U-Shark Cannon"
   },
   {
    "id": "t_item_name:243",
    "jp": "１５５ミリスパルク",
-   "en": ""
+   "en": "155mm Spark"
   },
   {
    "id": "t_item_name:244",
    "jp": "１８０ミリバースト",
-   "en": ""
+   "en": "180mm Burst"
   },
   {
    "id": "t_item_name:245",
    "jp": "１６５ミリロングＴ",
-   "en": ""
+   "en": "165mm Long T"
   },
   {
    "id": "t_item_name:246",
    "jp": "１６５ミリゴースト",
-   "en": ""
+   "en": "165mm Ghost"
   },
   {
    "id": "t_item_name:247",
    "jp": "１７７ミリアモルフ",
-   "en": ""
+   "en": "177mm Amorph"
   },
   {
    "id": "t_item_name:248",
    "jp": "１９５ミリバースト",
-   "en": ""
+   "en": "195mm Burst"
   },
   {
    "id": "t_item_name:249",
    "jp": "１９５ミリキャノン",
-   "en": ""
+   "en": "195mm Cannon"
   },
   {
    "id": "t_item_name:250",
    "jp": "２０５ミリひぼたん",
-   "en": ""
+   "en": "205mm Peony"
   },
   {
    "id": "t_item_name:251",
    "jp": "２０５ミリキャノン",
-   "en": ""
+   "en": "205mm Cannon"
   },
   {
    "id": "t_item_name:252",
    "jp": "２２５ミリヒュドラ",
-   "en": ""
+   "en": "225mm Hydra"
   },
   {
    "id": "t_item_name:253",
    "jp": "２２０ミリガイア",
-   "en": ""
+   "en": "220mm Gaea"
   },
   {
    "id": "t_item_name:254",
    "jp": "サウルス砲",
-   "en": ""
+   "en": "Saurus Cannon"
   },
   {
    "id": "t_item_name:255",
    "jp": "オーディン砲",
-   "en": ""
+   "en": "Odin Cannon"
   },
   {
    "id": "t_item_name:256",
    "jp": "７．７ミリ機銃",
-   "en": ""
+   "en": "7.7mm Machine Gun"
   },
   {
    "id": "t_item_name:257",
    "jp": "９ミリ機銃",
-   "en": ""
+   "en": "9mm Machine Gun"
   },
   {
    "id": "t_item_name:258",
    "jp": "ガトリングガン",
-   "en": ""
+   "en": "Gatling Gun"
   },
   {
    "id": "t_item_name:259",
    "jp": "１３ミリ機銃",
-   "en": ""
+   "en": "13mm Machine Gun"
   },
   {
    "id": "t_item_name:260",
    "jp": "１１ミリバルカン",
-   "en": ""
+   "en": "11mm Vulcan"
   },
   {
    "id": "t_item_name:261",
    "jp": "９ミリチェインガン",
-   "en": ""
+   "en": "9mm Chaingun"
   },
   {
    "id": "t_item_name:262",
    "jp": "１５ミリバルカン",
-   "en": ""
+   "en": "15mm Vulcan"
   },
   {
    "id": "t_item_name:263",
    "jp": "コブラジェッター",
-   "en": ""
+   "en": "Cobra Jetter"
   },
   {
    "id": "t_item_name:264",
    "jp": "１６ミリ機銃",
-   "en": ""
+   "en": "16mm Machine Gun"
   },
   {
    "id": "t_item_name:265",
    "jp": "ビームランサー",
-   "en": ""
+   "en": "Beam Lancer"
   },
   {
    "id": "t_item_name:266",
    "jp": "サンダーブラスト",
-   "en": ""
+   "en": "Thunder Blast"
   },
   {
    "id": "t_item_name:267",
    "jp": "ナパームジェッター",
-   "en": ""
+   "en": "Napalm Jetter"
   },
   {
    "id": "t_item_name:268",
    "jp": "１３ミリチェイン",
-   "en": ""
+   "en": "13mm Chain"
   },
   {
    "id": "t_item_name:269",
    "jp": "スマッシュホルン",
-   "en": ""
+   "en": "Smash Horn"
   },
   {
    "id": "t_item_name:270",
    "jp": "アサルトレーザー",
-   "en": ""
+   "en": "Assault Laser"
   },
   {
    "id": "t_item_name:271",
    "jp": "冷凍光線銃",
-   "en": ""
+   "en": "Freeze Ray"
   },
   {
    "id": "t_item_name:272",
    "jp": "スレイザー砲",
-   "en": ""
+   "en": "Slaser Cannon"
   },
   {
    "id": "t_item_name:273",
    "jp": "バスターフルート",
-   "en": ""
+   "en": "Buster Flute"
   },
   {
    "id": "t_item_name:274",
    "jp": "フリーズガン",
-   "en": ""
+   "en": "Freeze Gun"
   },
   {
    "id": "t_item_name:275",
    "jp": "ヘビースモーカー",
-   "en": ""
+   "en": "Heavy Smoker"
   },
   {
    "id": "t_item_name:276",
    "jp": "バーナードラゴン",
-   "en": ""
+   "en": "Burner Dragon"
   },
   {
    "id": "t_item_name:277",
    "jp": "２２ミリバルカン",
-   "en": ""
+   "en": "22mm Vulcan"
   },
   {
    "id": "t_item_name:278",
    "jp": "ひぼたんバルカン",
-   "en": ""
+   "en": "Peony Vulcan"
   },
   {
    "id": "t_item_name:279",
    "jp": "サンダーストーム",
-   "en": ""
+   "en": "Thunderstorm"
   },
   {
    "id": "t_item_name:280",
    "jp": "アベックＲミサイル",
-   "en": ""
+   "en": "Couple's R Missiles"
   },
   {
    "id": "t_item_name:281",
    "jp": "スマートミサイル",
-   "en": ""
+   "en": "Smart Missile"
   },
   {
    "id": "t_item_name:282",
    "jp": "Ｒミサイル・ソロ",
-   "en": ""
+   "en": "Solo R Missile"
   },
   {
    "id": "t_item_name:283",
    "jp": "ＡＴＭデビル",
-   "en": ""
+   "en": "ATM Devil"
   },
   {
    "id": "t_item_name:284",
    "jp": "タップダンサー",
-   "en": ""
+   "en": "Tap Dancer"
   },
   {
    "id": "t_item_name:285",
    "jp": "ナパームボンバー",
-   "en": ""
+   "en": "Napalm Bomber"
   },
   {
    "id": "t_item_name:286",
    "jp": "一撃必殺神話",
-   "en": ""
+   "en": "One-Hit Kill Myth"
   },
   {
    "id": "t_item_name:287",
    "jp": "ホーミングＣＡＴ",
-   "en": ""
+   "en": "Homing CAT"
   },
   {
    "id": "t_item_name:288",
    "jp": "ピッチングマシン",
-   "en": ""
+   "en": "Pitching Machine"
   },
   {
    "id": "t_item_name:289",
    "jp": "マニアックシェフ",
-   "en": ""
+   "en": "Maniac Chef"
   },
   {
    "id": "t_item_name:290",
    "jp": "大天弓",
-   "en": ""
+   "en": "Great Heaven Bow"
   },
   {
    "id": "t_item_name:291",
    "jp": "ドッペルゲンガー",
-   "en": ""
+   "en": "Doppelganger"
   },
   {
    "id": "t_item_name:292",
    "jp": "カルマクラッシャー",
-   "en": ""
+   "en": "Karma Crusher"
   },
   {
    "id": "t_item_name:293",
    "jp": "ゴージャス鉄球",
-   "en": ""
+   "en": "Gorgeous Iron Ball"
   },
   {
    "id": "t_item_name:294",
    "jp": "オクトパスポッド",
-   "en": ""
+   "en": "Octopus Pod"
   },
   {
    "id": "t_item_name:295",
    "jp": "ＬＩピーナッツ",
-   "en": ""
+   "en": "LI Peanuts"
   },
   {
    "id": "t_item_name:296",
    "jp": "ニトロスイーパー",
-   "en": ""
+   "en": "Nitro Sweeper"
   },
   {
    "id": "t_item_name:297",
    "jp": "ツイスタージンガー",
-   "en": ""
+   "en": "Twist Dozinger"
   },
   {
    "id": "t_item_name:298",
    "jp": "レーンサイクロン",
-   "en": ""
+   "en": "Rain Cyclone"
   },
   {
    "id": "t_item_name:299",
    "jp": "ノーザンウインド",
-   "en": ""
+   "en": "Northern Wind"
   },
   {
    "id": "t_item_name:300",
    "jp": "ライジング＝ダンテ",
-   "en": ""
+   "en": "Rising Dante"
   },
   {
    "id": "t_item_name:301",
    "jp": "サンダーボルト",
-   "en": ""
+   "en": "Thunderbolt"
   },
   {
    "id": "t_item_name:302",
    "jp": "ＡＴＭひぼたん",
-   "en": ""
+   "en": "ATM Peony"
   },
   {
    "id": "t_item_name:303",
    "jp": "ＤＤＴシャワー",
-   "en": ""
+   "en": "DDT Shower"
   },
   {
    "id": "t_item_name:304",
    "jp": "デンジャラス鉄球",
-   "en": ""
+   "en": "Dangerous Iron Ball"
   },
   {
    "id": "t_item_name:305",
    "jp": "ポーラーブリザード",
-   "en": ""
+   "en": "Polar Blizzard"
   },
   {
    "id": "t_item_name:306",
    "jp": "ソプラノトロン",
-   "en": ""
+   "en": "Sopranotron"
   },
   {
    "id": "t_item_name:307",
    "jp": "ラストレインボウ",
-   "en": ""
+   "en": "Last Rainbow"
   },
   {
    "id": "t_item_name:308",
    "jp": "ＡＴパトリオット",
-   "en": ""
+   "en": "AT Patriot"
   },
   {
    "id": "t_item_name:309",
    "jp": "レーザーゴーゴン",
-   "en": ""
+   "en": "Laser Gorgon"
   },
   {
    "id": "t_item_name:310",
    "jp": "ブラインドイージス",
-   "en": ""
+   "en": "Blind Aegis"
   },
   {
    "id": "t_item_name:311",
    "jp": "ビートルキャノン",
-   "en": ""
+   "en": "Beetle Cannon"
   },
   {
    "id": "t_item_name:312",
    "jp": "レーザーキャノン",
-   "en": ""
+   "en": "Laser Cannon"
   },
   {
    "id": "t_item_name:313",
    "jp": "フリーズキャノン",
-   "en": ""
+   "en": "Freeze Cannon"
   },
   {
    "id": "t_item_name:314",
    "jp": "ファイアキャノン",
-   "en": ""
+   "en": "Fire Cannon"
   },
   {
    "id": "t_item_name:315",
    "jp": "ストームキャノン",
-   "en": ""
+   "en": "Storm Cannon"
   },
   {
    "id": "t_item_name:316",
    "jp": "ジェミニキャノン",
-   "en": ""
+   "en": "Gemini Cannon"
   },
   {
    "id": "t_item_name:317",
    "jp": "ストームキャノン改",
-   "en": ""
+   "en": "Storm Cannon Custom"
   },
   {
    "id": "t_item_name:318",
    "jp": "ジェミニキャノン改",
-   "en": ""
+   "en": "Gemini Cannon Custom"
   },
   {
    "id": "t_item_name:319",
    "jp": "プラズマキャノン",
-   "en": ""
+   "en": "Plasma Cannon"
   },
   {
    "id": "t_item_name:320",
    "jp": "ヘラクレスキャノン",
-   "en": ""
+   "en": "Hercules Cannon"
   },
   {
    "id": "t_item_name:321",
    "jp": "拡散音波砲",
-   "en": ""
+   "en": "Wide Sonic Cannon"
   },
   {
    "id": "t_item_name:322",
    "jp": "電磁熱線砲",
-   "en": ""
+   "en": "EM Heat Ray Cannon"
   },
   {
    "id": "t_item_name:323",
    "jp": "サンダーキャノン",
-   "en": ""
+   "en": "Thunder Cannon"
   },
   {
    "id": "t_item_name:324",
    "jp": "ストームキャノンⅡ",
-   "en": ""
+   "en": "Storm Cannon II"
   },
   {
    "id": "t_item_name:325",
    "jp": "ジェミニキャノンⅡ",
-   "en": ""
+   "en": "Gemini Cannon II"
   },
   {
    "id": "t_item_name:326",
    "jp": "超電磁重力砲",
-   "en": ""
+   "en": "Super EM Grav Cannon"
   },
   {
    "id": "t_item_name:327",
    "jp": "拡散レーザー砲",
-   "en": ""
+   "en": "Wide Laser Cannon"
   },
   {
    "id": "t_item_name:328",
    "jp": "キャノンタイフーン",
-   "en": ""
+   "en": "Cannon Typhoon"
   },
   {
    "id": "t_item_name:329",
    "jp": "ジェミニキャノンⅢ",
-   "en": ""
+   "en": "Gemini Cannon III"
   },
   {
    "id": "t_item_name:330",
    "jp": "２５５ミリキャノン",
-   "en": ""
+   "en": "255mm Cannon"
   },
   {
    "id": "t_item_name:331",
    "jp": "９ミリ機関銃",
-   "en": ""
+   "en": "9mm Repeater"
   },
   {
    "id": "t_item_name:332",
    "jp": "ダブルチェインガン",
-   "en": ""
+   "en": "Double Chaingun"
   },
   {
    "id": "t_item_name:333",
    "jp": "１６ミリ機関銃",
-   "en": ""
+   "en": "16mm Repeater"
   },
   {
    "id": "t_item_name:334",
    "jp": "２０ミリチェインガン",
-   "en": ""
+   "en": "20mm Chaingun"
   },
   {
    "id": "t_item_name:335",
    "jp": "２４ミリチェインガン",
-   "en": ""
+   "en": "24mm Chaingun"
   },
   {
    "id": "t_item_name:336",
    "jp": "２０ミリバルカン",
-   "en": ""
+   "en": "20mm Vulcan"
   },
   {
    "id": "t_item_name:337",
    "jp": "スマートメーザー",
-   "en": ""
+   "en": "Smart Maser"
   },
   {
    "id": "t_item_name:338",
    "jp": "ブラストメーザー",
-   "en": ""
+   "en": "Blast Maser"
   },
   {
    "id": "t_item_name:339",
    "jp": "２４ミリバルカン",
-   "en": ""
+   "en": "24mm Vulcan"
   },
   {
    "id": "t_item_name:340",
    "jp": "２８ミリバルカン砲",
-   "en": ""
+   "en": "28mm Vulcan"
   },
   {
    "id": "t_item_name:341",
    "jp": "バスターミサイル",
-   "en": ""
+   "en": "Buster Missile"
   },
   {
    "id": "t_item_name:342",
    "jp": "モンローミサイル",
-   "en": ""
+   "en": "Monroe Missile"
   },
   {
    "id": "t_item_name:343",
    "jp": "タイガーミサイル",
-   "en": ""
+   "en": "Tiger Missile"
   },
   {
    "id": "t_item_name:344",
    "jp": "ＩＭヒステリック",
-   "en": ""
+   "en": "IM Hysteric"
   },
   {
    "id": "t_item_name:345",
    "jp": "ツングースカ砲",
-   "en": ""
+   "en": "Tunguska Cannon"
   },
   {
    "id": "t_item_name:346",
    "jp": "ロケットデビル",
-   "en": ""
+   "en": "Rocket Devil"
   },
   {
    "id": "t_item_name:347",
    "jp": "ロケットサタン",
-   "en": ""
+   "en": "Rocket Satan"
   },
   {
    "id": "t_item_name:348",
    "jp": "ＡＲＨマムシポッド",
-   "en": ""
+   "en": "ARH Pit Viper Pod"
   },
   {
    "id": "t_item_name:349",
    "jp": "多弾頭バルムンク",
-   "en": ""
+   "en": "MIRV Balmung"
   },
   {
    "id": "t_item_name:350",
    "jp": "サンバーンＸＸ",
-   "en": ""
+   "en": "Sunburn XX"
   },
   {
    "id": "t_item_name:351",
    "jp": "クラスタードラゴン",
-   "en": ""
+   "en": "Cluster Dragon"
   },
   {
    "id": "t_item_name:352",
    "jp": "ＡＲＨパンドラ",
-   "en": ""
+   "en": "ARH Pandora"
   },
   {
    "id": "t_item_name:353",
    "jp": "ドラゴンブレス",
-   "en": ""
+   "en": "Dragon Breath"
   },
   {
    "id": "t_item_name:354",
    "jp": "ビームヤヌス",
-   "en": ""
+   "en": "Beam Janus"
   },
   {
    "id": "t_item_name:355",
    "jp": "ＡＴＡバーミューダ",
-   "en": ""
+   "en": "ATA Bermuda"
   },
   {
    "id": "t_item_name:356",
    "jp": "ツンドラ砲",
-   "en": ""
+   "en": "Tundra Cannon"
   },
   {
    "id": "t_item_name:357",
    "jp": "ジェネラルフロスト",
-   "en": ""
+   "en": "General Frost"
   },
   {
    "id": "t_item_name:358",
    "jp": "ＡＴＡサルガッソー",
-   "en": ""
+   "en": "ATA Sargasso"
   },
   {
    "id": "t_item_name:359",
    "jp": "レーニン砲",
-   "en": ""
+   "en": "Lenin Cannon"
   },
   {
    "id": "t_item_name:360",
    "jp": "３８ミリ機関砲",
-   "en": ""
+   "en": "38mm Autocannon"
   },
   {
    "id": "t_item_name:361",
    "jp": "４５ミリ機関砲",
-   "en": ""
+   "en": "45mm Autocannon"
   },
   {
    "id": "t_item_name:362",
    "jp": "４連装機関砲",
-   "en": ""
+   "en": "Quad Autocannon"
   },
   {
    "id": "t_item_name:363",
    "jp": "４連装機関砲改",
-   "en": ""
+   "en": "Quad Autocannon C"
   },
   {
    "id": "t_item_name:364",
    "jp": "ファイナルブラスト",
-   "en": ""
+   "en": "Final Blast"
   },
   {
    "id": "t_item_name:365",
    "jp": "デビルウイング",
-   "en": ""
+   "en": "Devil Wing"
   },
   {
    "id": "t_item_name:366",
    "jp": "イカルスウイング",
-   "en": ""
+   "en": "Icarus Wing"
   },
   {
    "id": "t_item_name:367",
    "jp": "ジェミニブリザード",
-   "en": ""
+   "en": "Gemini Blizzard"
   },
   {
    "id": "t_item_name:368",
    "jp": "ドラゴンウイング",
-   "en": ""
+   "en": "Dragon Wing"
   },
   {
    "id": "t_item_name:369",
    "jp": "モンローウイング",
-   "en": ""
+   "en": "Monroe Wing"
   },
   {
    "id": "t_item_name:370",
    "jp": "ヘルズウイング",
-   "en": ""
+   "en": "Hell's Wing"
   },
   {
    "id": "t_item_name:371",
    "jp": "ルシファーウイング",
-   "en": ""
+   "en": "Lucifer Wing"
   },
   {
    "id": "t_item_name:372",
    "jp": "ドリルブレード",
-   "en": ""
+   "en": "Drill Blade"
   },
   {
    "id": "t_item_name:373",
    "jp": "モグラドリル",
-   "en": ""
+   "en": "Mole Drill"
   },
   {
    "id": "t_item_name:374",
    "jp": "ビークドリル",
-   "en": ""
+   "en": "Beak Drill"
   },
   {
    "id": "t_item_name:375",
    "jp": "ドラゴンドリル",
-   "en": ""
+   "en": "Dragon Drill"
   },
   {
    "id": "t_item_name:376",
    "jp": "シャイニングドリル",
-   "en": ""
+   "en": "Shining Drill"
   },
   {
    "id": "t_item_name:377",
    "jp": "２重反転ドリル",
-   "en": ""
+   "en": "Contra-Drill"
   },
   {
    "id": "t_item_name:378",
    "jp": "マンモスドリル",
-   "en": ""
+   "en": "Mammoth Drill"
   },
   {
    "id": "t_item_name:379",
    "jp": "デンジャラスドリル",
-   "en": ""
+   "en": "Dangerous Drill"
   },
   {
    "id": "t_item_name:380",
    "jp": "デーモンドリル",
-   "en": ""
+   "en": "Demon Drill"
   },
   {
    "id": "t_item_name:381",
    "jp": "すきまテープ式フタ",
-   "en": ""
+   "en": "Gap-Taped Hatch"
   },
   {
    "id": "t_item_name:382",
    "jp": "アジャスター付フタ",
-   "en": ""
+   "en": "Adjustable Hatch"
   },
   {
    "id": "t_item_name:383",
    "jp": "アイアン・キャップ",
-   "en": ""
+   "en": "Iron Cap"
   },
   {
    "id": "t_item_name:384",
    "jp": "鋼鉄のフタ",
-   "en": ""
+   "en": "Steel Hatch"
   },
   {
    "id": "t_item_name:385",
    "jp": "超合金キャップ",
-   "en": ""
+   "en": "Superalloy Cap"
   },
   {
    "id": "t_item_name:386",
    "jp": "鉄のフカヒレ",
-   "en": ""
+   "en": "Iron Shark Fin"
   },
   {
    "id": "t_item_name:387",
    "jp": "ドッグシステム",
-   "en": ""
+   "en": "Dog System"
   },
   {
    "id": "t_item_name:388",
    "jp": "医療キット",
-   "en": ""
+   "en": "Medical Kit"
   },
   {
    "id": "t_item_name:389",
    "jp": "消火装置",
-   "en": ""
+   "en": "Fire Suppressor"
   },
   {
    "id": "t_item_name:390",
    "jp": "アルカリコート",
-   "en": ""
+   "en": "Alkaline Coat"
   },
   {
    "id": "t_item_name:391",
    "jp": "ミラーコート",
-   "en": ""
+   "en": "Mirror Coat"
   },
   {
    "id": "t_item_name:392",
    "jp": "ステルスコート",
-   "en": ""
+   "en": "Stealth Coat"
   },
   {
    "id": "t_item_name:393",
    "jp": "ファイヤコート",
-   "en": ""
+   "en": "Fire Coat"
   },
   {
    "id": "t_item_name:394",
    "jp": "アイスコート",
-   "en": ""
+   "en": "Ice Coat"
   },
   {
    "id": "t_item_name:395",
    "jp": "アースチェイン",
-   "en": ""
+   "en": "Grounding Chain"
   },
   {
    "id": "t_item_name:396",
    "jp": "うさぎちゃん",
-   "en": ""
+   "en": "Bunny Mascot"
   },
   {
    "id": "t_item_name:397",
    "jp": "安全おまもり",
-   "en": ""
+   "en": "Safety Charm"
   },
   {
    "id": "t_item_name:398",
    "jp": "換気装置",
-   "en": ""
+   "en": "Ventilator"
   },
   {
    "id": "t_item_name:399",
    "jp": "ヒーター",
-   "en": ""
+   "en": "Heater"
   },
   {
    "id": "t_item_name:400",
    "jp": "クーラー",
-   "en": ""
+   "en": "Cooler"
   },
   {
    "id": "t_item_name:401",
    "jp": "オートエアコン",
-   "en": ""
+   "en": "Auto Air Con"
   },
   {
    "id": "t_item_name:402",
    "jp": "完全空調マダラグマ",
-   "en": ""
+   "en": "Madaragma Total A/C"
   },
   {
    "id": "t_item_name:403",
    "jp": "迷彩シールド",
-   "en": ""
+   "en": "Camo Shield"
   },
   {
    "id": "t_item_name:404",
    "jp": "電磁バリア",
-   "en": ""
+   "en": "EM Barrier"
   },
   {
    "id": "t_item_name:405",
    "jp": "パラボラレーダー",
-   "en": ""
+   "en": "Parabola Radar"
   },
   {
    "id": "t_item_name:406",
    "jp": "クラクションＡ",
-   "en": ""
+   "en": "Horn A"
   },
   {
    "id": "t_item_name:407",
    "jp": "クラクションＬ",
-   "en": ""
+   "en": "Horn L"
   },
   {
    "id": "t_item_name:408",
    "jp": "クラクションＲ",
-   "en": ""
+   "en": "Horn R"
   },
   {
    "id": "t_item_name:409",
    "jp": "てつクズ",
-   "en": ""
+   "en": "Scrap Iron"
   },
   {
    "id": "t_item_name:419",
    "jp": "レール",
-   "en": ""
+   "en": "Rail"
   },
   {
    "id": "t_item_name:420",
    "jp": "ナマリタケ",
-   "en": ""
+   "en": "Leadshroom"
   },
   {
    "id": "t_item_name:421",
    "jp": "ビッグナマリタケ",
-   "en": ""
+   "en": "Big Leadshroom"
   },
   {
    "id": "t_item_name:422",
    "jp": "とりのふん",
-   "en": ""
+   "en": "Bird Droppings"
   },
   {
    "id": "t_item_name:423",
    "jp": "不発弾",
-   "en": ""
+   "en": "Dud Shell"
   },
   {
    "id": "t_item_name:424",
    "jp": "りゅう弾",
-   "en": ""
+   "en": "HE Shell"
   },
   {
    "id": "t_item_name:425",
    "jp": "ナパーム弾",
-   "en": ""
+   "en": "Napalm Shell"
   },
   {
    "id": "t_item_name:426",
    "jp": "冷凍弾",
-   "en": ""
+   "en": "Freeze Shell"
   },
   {
    "id": "t_item_name:427",
    "jp": "徹甲弾",
-   "en": ""
+   "en": "AP Shell"
   },
   {
    "id": "t_item_name:428",
    "jp": "ホローチャージ",
-   "en": ""
+   "en": "Hollow Charge"
   },
   {
    "id": "t_item_name:429",
    "jp": "ＡＰＦＳＤＳ弾",
-   "en": ""
+   "en": "APFSDS Shell"
   },
   {
    "id": "t_item_name:430",
    "jp": "ドリル弾",
-   "en": ""
+   "en": "Drill Shell"
   },
   {
    "id": "t_item_name:431",
    "jp": "ロケット弾",
-   "en": ""
+   "en": "Rocket Shell"
   }
  ]
 }

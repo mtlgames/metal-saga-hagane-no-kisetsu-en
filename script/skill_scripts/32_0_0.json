@@ -4,17 +4,17 @@
   {
    "id": "skill/32_0_0:0",
    "jp": "インストールするアプリがありません。",
-   "en": ""
+   "en": "There are no apps to install."
   },
   {
    "id": "skill/32_0_0:1",
    "jp": "マシン・タンク系のモンスターから",
-   "en": ""
+   "en": "You can get them from Machine and Tank"
   },
   {
    "id": "skill/32_0_0:2",
    "jp": "特技の吸出しで入手できます。",
-   "en": ""
+   "en": "monsters with the \"Extract\" skill."
   }
  ]
 }

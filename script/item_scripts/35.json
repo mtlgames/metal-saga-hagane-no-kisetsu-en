@@ -4,22 +4,22 @@
   {
    "id": "item/35:1",
    "jp": "#TRG_NAMEは",
-   "en": ""
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/35:2",
    "jp": "#SEL_ITEMをぬった。",
-   "en": ""
+   "en": "applied the #SEL_ITEM."
   },
   {
    "id": "item/35:5",
    "jp": "唇がイチゴ色に染まる。",
-   "en": ""
+   "en": "Those lips turn strawberry red."
   },
   {
    "id": "item/35:7",
    "jp": "男らしさが #TEMP ダウンした。",
-   "en": ""
+   "en": "Manliness went down by #TEMP."
   }
  ]
 }

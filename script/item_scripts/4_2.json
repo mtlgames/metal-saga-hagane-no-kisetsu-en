@@ -4,22 +4,22 @@
   {
    "id": "item/4_2:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/4_2:1",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/4_2:4",
    "jp": "#SEL_ITEMが",
-   "en": ""
+   "en": "The #SEL_ITEM"
   },
   {
    "id": "item/4_2:5",
    "jp": "反応した。",
-   "en": ""
+   "en": "reacted."
   }
  ]
 }

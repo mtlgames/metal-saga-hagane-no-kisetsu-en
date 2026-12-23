@@ -4,22 +4,22 @@
   {
    "id": "item/59:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/59:1",
    "jp": "#SEL_ITEMを見た。",
-   "en": ""
+   "en": "looked at the #SEL_ITEM."
   },
   {
    "id": "item/59:3",
    "jp": "「ＰＡＶＩＬＩＯＮ」と",
-   "en": ""
+   "en": "\"PAVILION\""
   },
   {
    "id": "item/59:4",
    "jp": "書かれている。",
-   "en": ""
+   "en": "is written on it."
   }
  ]
 }

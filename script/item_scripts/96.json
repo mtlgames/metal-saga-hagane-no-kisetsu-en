@@ -4,17 +4,17 @@
   {
    "id": "item/96:1",
    "jp": "#TRG_NAMEに",
-   "en": ""
+   "en": "For #TRG_NAME,"
   },
   {
    "id": "item/96:2",
    "jp": "#SEL_ITEMを使った。",
-   "en": ""
+   "en": "used the #SEL_ITEM."
   },
   {
    "id": "item/96:6",
    "jp": "#TRG_NAMEが生き返った。",
-   "en": ""
+   "en": "#TRG_NAME came back to life."
   }
  ]
 }

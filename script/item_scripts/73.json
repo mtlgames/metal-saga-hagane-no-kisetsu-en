@@ -4,32 +4,32 @@
   {
    "id": "item/73:0",
    "jp": "#MAIN_CHARは",
-   "en": ""
+   "en": "#MAIN_CHAR"
   },
   {
    "id": "item/73:1",
    "jp": "#SEL_ITEMを",
-   "en": ""
+   "en": "took out the #SEL_ITEM"
   },
   {
    "id": "item/73:2",
    "jp": "読もうとした。",
-   "en": ""
+   "en": "and tried to read it."
   },
   {
    "id": "item/73:4",
    "jp": "しかし、なにやら",
-   "en": ""
+   "en": "But it was in some kind of"
   },
   {
    "id": "item/73:5",
    "jp": "暗号のような言葉で",
-   "en": ""
+   "en": "language like a secret code"
   },
   {
    "id": "item/73:6",
    "jp": "読めなかった。",
-   "en": ""
+   "en": "and couldn't be read."
   }
  ]
 }

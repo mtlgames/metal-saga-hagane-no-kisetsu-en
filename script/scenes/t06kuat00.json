@@ -4,452 +4,452 @@
   {
    "id": "t06kuat00:1",
    "jp": "「ここは　クアトロホール。　\n　クルマの改造なら　この町で\n　できない事は　ないのよ。$k",
-   "en": ""
+   "en": "This is Quattro Hole. When it comes to modifying vehicles, there's nothing you can't get done in this town.$k"
   },
   {
    "id": "t06kuat00:2",
    "jp": "「ここは　見張り台だ。\n　バカと　見張りは　高い所に\n　のぼるのさ。$k",
-   "en": ""
+   "en": "This is the lookout tower. Fools and lookouts love to climb up high.$k"
   },
   {
    "id": "t06kuat00:3",
    "jp": "「ここは　自販機酒場だ。\n　誰にも　遠慮なく好きに\n　飲める所が　いいのさ。$k",
-   "en": ""
+   "en": "This is the vending machine bar. What's nice about it is you can drink all you like and not worry about anybody.$k"
   },
   {
    "id": "t06kuat00:4",
    "jp": "「ぷっはぁ～。\n　仕事のあとの一杯は\n　たまんねーーぜ！$k",
-   "en": ""
+   "en": "Pwahhh! Nothin' beats a cold one after work!$k"
   },
   {
    "id": "t06kuat00:5",
    "jp": "「あた、あたた・・・。\n　あた・・・りじゃ。　$k",
-   "en": ""
+   "en": "Ow, ow-ow-ow... W... ow... Wow! It's a winner, sonny!$k"
   },
   {
    "id": "t06kuat00:6",
    "jp": "「やっと、町に辿り着いたけん\n　ここ　来る途中で　せっかく\n　汲んだ水を　飲んでしまったと。$k\n「歩いて　運ぶんは無理ばい。\n　ここで　水を売れば\n　カネになるって聞いたのに…。$k",
-   "en": ""
+   "en": "Finally made it to town, but on the way here I went an' drank all the water I'd drawn.$k\nCan't haul it on foot, no sir. An' I'd heard you can make a heap o' money sellin' water in this town...$k"
   },
   {
    "id": "t06kuat00:7",
    "jp": "「俺は　情報屋だよ。\n　何か聞きてぃのか？",
-   "en": ""
+   "en": "I'm an informant. Got somethin' ya wanna ask?"
   },
   {
    "id": "t06kuat00:8",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat00:9",
    "jp": "「何を教えるかは　カネしだいだ。\n　で、いくら出す？\n",
-   "en": ""
+   "en": "What I tell ya depends on what ya pay. So, how much?\n"
   },
   {
    "id": "t06kuat00:10",
    "jp": "「そんなはしたガネで\n　教えられる情報はないぜ！\n　出直してきな。$k",
-   "en": ""
+   "en": "I got no info for that kinda chump change! Come back when you're serious.$k"
   },
   {
    "id": "t06kuat00:11",
    "jp": "「バロックブリッジという橋から\n　河口に下ると\n　不思議な泉があるらしいぜ。$k",
-   "en": ""
+   "en": "They say if ya head downriver from a bridge called Baroque Bridge, there's a strange spring by the river mouth.$k"
   },
   {
    "id": "t06kuat00:12",
    "jp": "「レッドバレーのどこかに\n　かつて　空を飛んでいた\n　クルマがあるらしいぜ。$k",
-   "en": ""
+   "en": "They say somewhere in Red Valley there's a car that used to fly through the sky.$k"
   },
   {
    "id": "t06kuat00:13",
    "jp": "「キラーハウスって\n　呼ばれている館の\n　場所を教えてやるよ。$k\n「そうだなー。\n　お、あんたの持っているそれ。\n　ＢＳコントローラっていうやつ。$k\n「これに　場所を入力してやろう。$k\n「ぴっぴっぴっと！$k\n「これでよし！\n　これでキラーハウスの場所が\n　わかるはずだぜ。$k",
-   "en": ""
+   "en": "I'll tell ya where to find a mansion they call the Killer House.$k\nLemme see... Oh, that thing ya got there. BS Controller, ain't it?$k\nI'll punch the location into this.$k\nBeep, beep, boop!$k\nThat oughta do it! Now ya can find the Killer House.$k"
   },
   {
    "id": "t06kuat00:16",
    "jp": "「あははは！　豪気だねー。\n　いくら俺がカネに汚くても\n　そんなには　受け取れないよ！$k\n「勘弁してくれ！$k",
-   "en": ""
+   "en": "Ah ha ha ha! Big spender, huh? I may be a greedy bastard, but even I can't take that much!$k\nGimme a break!$k"
   },
   {
    "id": "t06kuat00:17",
    "jp": "「用がねぇなら\n　消えてくれ！$k",
-   "en": ""
+   "en": "If ya got no business with me, beat it!$k"
   },
   {
    "id": "t06kuat00:18",
    "jp": "$d「この先の自販機で\n　買物をしたけりゃ\n　１００Ｇだしな！",
-   "en": ""
+   "en": "$dYa wanna buy somethin' from the vending machines back there? Cough up 100 G!"
   },
   {
    "id": "t06kuat00:19",
    "jp": "出す\n出さない",
-   "en": ""
+   "en": "Pay\nDon't pay"
   },
   {
    "id": "t06kuat00:20",
    "jp": "「へへへ。\n　ものわかりがいいじゃねーか。$k",
-   "en": ""
+   "en": "Heh heh heh. Now, there's somebody who catches on quick.$k"
   },
   {
    "id": "t06kuat00:21",
    "jp": "$d「ほら、通っていいぜ！$k",
-   "en": ""
+   "en": "$dThere, go on through!$k"
   },
   {
    "id": "t06kuat00:22",
    "jp": "$d「へへへ。\n　好きなモノを買いな。$k\n「なに、もっと退いてくれだと。\n　へへへ。$k",
-   "en": ""
+   "en": "$dHeh heh heh. Buy whatever ya like.$k\nWhat, ya want me to back up some more? Heh heh heh.$k"
   },
   {
    "id": "t06kuat00:23",
    "jp": "$d「って、この自販機だけは\n　俺の物だーっ！$k",
-   "en": ""
+   "en": "$dHey, wait, not this one! This vending machine's miiine!$k"
   },
   {
    "id": "t06kuat00:24",
    "jp": "$d$pは　あしもとに\nなにやら　バラバラと\n落ちているのに　気づいた。$k\nなんと！\nそれは$iだった。$k\n$d$pは\n$iを　",
-   "en": ""
+   "en": "$d$p noticed something scattered underfoot.$k\nWell, what do you know! It was $i.$k\n$d$p picked up $i "
   },
   {
    "id": "t06kuat00:25",
    "jp": "$nコ\n手に入れた。$k",
-   "en": ""
+   "en": "x$n!$k"
   },
   {
    "id": "t06kuat00:26",
    "jp": "「ちぇっ。\n　しけた奴だ。\n　ここは　とおさねーぞ。$k",
-   "en": ""
+   "en": "Tch. Cheapskate. You ain't gettin' through here.$k"
   },
   {
    "id": "t06kuat00:27",
    "jp": "$d「って、おまえ　カネ持って\n　ねーじゃねーか。$k",
-   "en": ""
+   "en": "$dHey, wait a sec, ya don't have the money!$k"
   },
   {
    "id": "t06kuat00:28",
    "jp": "「おいおいおい！\n　ないカネを出すって言われても\n　情報は出せないぜ！$k\n「おとといきやがれ！$k",
-   "en": ""
+   "en": "Whoa, whoa, whoa! Ya can offer me money ya don't have, but ya ain't gettin' any info for it!$k\nCome back the day before never!$k"
   },
   {
    "id": "t06kuat00:29",
    "jp": "「おっと。\n　悪いな、ネタ切れだ。$k\n「また何か仕入れたら　教えてやるよ。\n　もちろん、カネはもらうがな。$k\n「じゃあな！$k",
-   "en": ""
+   "en": "Whoops. Sorry, I'm fresh outta tips.$k\nI'll let ya know when I pick up somethin' new. For a price, o' course.$k\nSee ya!$k"
   },
   {
    "id": "t06kuat00:31",
    "jp": "「いらっしゃい！\n　うちは　人間用品を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in goods for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat00:32",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t06kuat00:33",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t06kuat00:34",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t06kuat00:35",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t06kuat00:36",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t06kuat00:37",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t06kuat00:38",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t06kuat00:39",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t06kuat00:40",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t06kuat00:41",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat00:42",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat00:43",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t06kuat00:44",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t06kuat00:45",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t06kuat00:46",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t06kuat00:47",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t06kuat00:48",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t06kuat00:49",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t06kuat00:50",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t06kuat00:51",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t06kuat00:52",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t06kuat00:53",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t06kuat00:54",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t06kuat00:55",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t06kuat00:56",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t06kuat00:57",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t06kuat00:58",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t06kuat00:59",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat00:60",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t06kuat00:61",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t06kuat00:62",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t06kuat00:63",
    "jp": "「いらっしゃい！\n　うちは　人間用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat00:64",
    "jp": "「いらっしゃい！\n　うちは　人間用道具を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in items for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat00:65",
    "jp": "そうかも\n無理\nマリリン？",
-   "en": ""
+   "en": "Maybe so\nI can't\nMarilyn?"
   },
   {
    "id": "t06kuat00:66",
    "jp": "無理\nマリリン？",
-   "en": ""
+   "en": "I can't\nMarilyn?"
   },
   {
    "id": "t06kuat00:67",
    "jp": "キミは機械だから\nなんとなく",
-   "en": ""
+   "en": "Because you're a machine\nJust because"
   },
   {
    "id": "t06kuat00:68",
    "jp": "戦う\n立ち去る",
-   "en": ""
+   "en": "Fight\nWalk away"
   },
   {
    "id": "t06kuat00:69",
    "jp": "愛ゆえに\n人類を救うため",
-   "en": ""
+   "en": "For love\nTo save humanity"
   },
   {
    "id": "t06kuat00:70",
    "jp": "「愛って・・・・\n　何？$k",
-   "en": ""
+   "en": "Love... What is it?$k"
   },
   {
    "id": "t06kuat00:71",
    "jp": "$d「あなたはわたしを\n　愛せる？$k\n「そうしたら、\n　わたしもあなたを\n　愛せるの？",
-   "en": ""
+   "en": "$dCan you love me?$k\nIf you do, will I be able to love you?"
   },
   {
    "id": "t06kuat00:72",
    "jp": "「あなたはわたしを\n　愛してくれる？",
-   "en": ""
+   "en": "Will you love me?"
   },
   {
    "id": "t06kuat00:73",
    "jp": "「どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "t06kuat00:74",
    "jp": "「そうよ。\n　わたしは\n　マリリン・グレイ。$k\n$dマリリン「わたしは\n　愛をしらないから、\n　愛について　もっと学びたい。$k",
-   "en": ""
+   "en": "Yes. I am Marilyn Gray.$k\n$dMarilyn: I don't know love, so I want to learn more about it.$k"
   },
   {
    "id": "t06kuat00:75",
    "jp": "「わたしは機械なの？\n　機械は誰かを\n　愛することはできないの？",
-   "en": ""
+   "en": "Am I a machine? Can't a machine love anyone?"
   },
   {
    "id": "t06kuat00:76",
    "jp": "「なんとなくって・・・・\n　何？\n　それも愛なの？$k",
-   "en": ""
+   "en": "Just because... What is that? Is that love, too?$k"
   },
   {
    "id": "t06kuat00:77",
    "jp": "$d「なぜ戦うの・・・・？\n　愛せないから戦うの？\n　それとも愛してるから？",
-   "en": ""
+   "en": "$dWhy do you fight...? Do you fight because you can't love? Or because you do love?"
   },
   {
    "id": "t06kuat00:78",
    "jp": "「テキ　ショウメツ・・・・\n　セントウ　モード　ヲ　カイジョ・・・・$k\n$d「アイ　ニ　ツイテ\n　モット　マナビタイ・・・・$k",
-   "en": ""
+   "en": "ENEMY ELIMINATED... COMBAT MODE DISENGAGED...$k\n$dWISH TO LEARN MORE... ABOUT LOVE...$k"
   },
   {
    "id": "t06kuat00:79",
    "jp": "$d$pは、\nかつてマリリン・グレイだったものの\n残骸を抱きあげた。$k\n激しい戦闘でひどく損傷しているが、\n人形のような美しい顔には\n傷ひとつついていない。$k\nその顔はまるで、\n静かに\n微笑んでいるかのように見えた。$k\n$d$pは\n$iを回収した。$k",
-   "en": ""
+   "en": "$d$p gently lifted up the wreckage of what had once been Marilyn Gray.$k\nThe fierce battle had left her badly damaged, but there wasn't a single scratch on her beautiful, doll-like face.$k\nIt looked almost as if she were quietly smiling.$k\n$d$p recovered the $i.$k"
   },
   {
    "id": "t06kuat00:80",
    "jp": "マリリン「愛って・・・・\n　何？$k",
-   "en": ""
+   "en": "Marilyn: Love... What is it?$k"
   },
   {
    "id": "t06kuat00:81",
    "jp": "$dマリリン「あなたはわたしを\n　愛せる？$k\nマリリン「そうしたら、\n　わたしもあなたを\n　愛せるの？",
-   "en": ""
+   "en": "$dMarilyn: Can you love me?$k\nMarilyn: If you do, will I be able to love you?"
   },
   {
    "id": "t06kuat00:82",
    "jp": "マリリン「あなたはわたしを\n　愛してくれる？",
-   "en": ""
+   "en": "Marilyn: Will you love me?"
   },
   {
    "id": "t06kuat00:83",
    "jp": "マリリン「どうして？",
-   "en": ""
+   "en": "Marilyn: Why?"
   },
   {
    "id": "t06kuat00:84",
    "jp": "マリリン「そうよ。\n　わたしは\n　マリリン・グレイ。\n$dマリリン「わたしは\n　愛をしらないから、\n　愛について　もっと学びたい。$k",
-   "en": ""
+   "en": "Marilyn: Yes. I am Marilyn Gray.\n$dMarilyn: I don't know love, so I want to learn more about it.$k"
   },
   {
    "id": "t06kuat00:85",
    "jp": "マリリン「わたしは機械なの？\n　機械は誰かを\n　愛することはできないの？",
-   "en": ""
+   "en": "Marilyn: Am I a machine? Can't a machine love anyone?"
   },
   {
    "id": "t06kuat00:86",
    "jp": "マリリン「なんとなくって・・・・\n　何？\n　それも愛なの？$k",
-   "en": ""
+   "en": "Marilyn: Just because... What is that? Is that love, too?$k"
   },
   {
    "id": "t06kuat00:87",
    "jp": "$dマリリン「なぜ戦うの・・・・？\n　愛せないから戦うの？\n　それとも愛してるから？",
-   "en": ""
+   "en": "$dMarilyn: Why do you fight...? Do you fight because you can't love? Or because you do love?"
   },
   {
    "id": "t06kuat00:88",
    "jp": "マリリン「テキ　ショウメツ・・・・\n　セントウ　モード　ヲ　カイジョ・・・・$k\n$dマリリン「アイ　ニ　ツイテ\n　モット　マナビタイ・・・・$k",
-   "en": ""
+   "en": "Marilyn: ENEMY ELIMINATED... COMBAT MODE DISENGAGED...$k\n$dMarilyn: WISH TO LEARN MORE... ABOUT LOVE...$k"
   },
   {
    "id": "t06kuat00:89",
    "jp": "返事がない。\nどうやら、生きてはいないようだ。$k",
-   "en": ""
+   "en": "No answer. There doesn't seem to be any life left.$k"
   },
   {
    "id": "t06kuat00:90",
    "jp": "「ウ～ィ、ひっく！\n　やっぱ、金庫破りと言やァ\n　名人ギンバだろ！\n",
-   "en": ""
+   "en": "Urrrp, *hic*! Ya wanna talk safecrackers, ya gotta talk Silvertooth, the old master! Am I right!?\n"
   },
   {
    "id": "t06kuat00:91",
    "jp": "そうだね\nさあね",
-   "en": ""
+   "en": "Sure are\nWho knows"
   },
   {
    "id": "t06kuat00:92",
    "jp": "「そうだよ！　ウ～ィ！\n　あたりきしゃりきの\n　こんこんちきよォ！$k",
-   "en": ""
+   "en": "Damn right I am! Urrrp! Righty-ho, right as rain, righter'n a right-hand lane!$k"
   },
   {
    "id": "t06kuat00:93",
    "jp": "「さあねって、おまえ！\n　ギンバをしらねーのか！？\n　あ～ん？$k\n「ギンバの腕にかかりゃ\n　どんな金庫もパカンと開くってな。\n　カミ技らしいぜェ、マジで。$k",
-   "en": ""
+   "en": "\"Who knows\"!? Hey, you! Ya never heard o' Silvertooth!? Huuuh?$k\nThey say once Silvertooth gets his hands on it, any safe pops right open. Got the touch of a god, I hear. No kiddin'.$k"
   }
  ]
 }

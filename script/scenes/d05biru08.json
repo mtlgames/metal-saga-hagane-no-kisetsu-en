@@ -4,67 +4,67 @@
   {
    "id": "d05biru08:1",
    "jp": "「くそ・・・・。\n　ちょっと　無理しすぎたか\n　オレたち。$k",
-   "en": ""
+   "en": "Damn... Guess we pushed it... a little too far, huh, you and me.$k"
   },
   {
    "id": "d05biru08:2",
    "jp": "$d「ん・・・・、ああ・・・・。\n　もう　回復カプセルも\n　残ってねえや・・・・。$k",
-   "en": ""
+   "en": "$dHuh...? Yeah... Ain't even got... a Healing Capsule left...$k"
   },
   {
    "id": "d05biru08:3",
    "jp": "$d「せっかく　最高のパートナーに\n　めぐり合えたって\n　言うのにヨ・・・・。$k",
-   "en": ""
+   "en": "$dAnd here I'd finally... gone and met the best partner ever, too...$k"
   },
   {
    "id": "d05biru08:4",
    "jp": "$d「バカ言ってんじゃねーよ・・・・。\n　お前こそ　最高だったぜ・・・・。$k",
-   "en": ""
+   "en": "$dDon't talk crap... You're the one who was the best...$k"
   },
   {
    "id": "d05biru08:5",
    "jp": "$d「バカヤロ～・・・・。\n　最高は　おまえだってばよ・・・・。$k",
-   "en": ""
+   "en": "$dYou big dummy... The best was you, I'm tellin' ya...$k"
   },
   {
    "id": "d05biru08:6",
    "jp": "$d「何を言う～・・・・。\n　お前が　最高だってーの・・・・。$k",
-   "en": ""
+   "en": "$dThe hell it was... You were the best, I said...$k"
   },
   {
    "id": "d05biru08:7",
    "jp": "$d「・・・・。\n　まぁ　い～か。\n　どっちでも・・・・。$k\n「あんたらも\n　こんな目に　あわねえよーに・・・・\n　準備だけは　しっかりな・・・・。$k",
-   "en": ""
+   "en": "$d... Ahh, whatever. Either way's fine...$k\nHey, you folks... Don't end up like us... Make damn sure... you come prepared...$k"
   },
   {
    "id": "d05biru08:8",
    "jp": "「ザザのばーさんの・・・・\n　言うとおりに　してりゃ・・・・$k",
-   "en": ""
+   "en": "If only we'd done... what old lady Zaza told us...$k"
   },
   {
    "id": "d05biru08:9",
    "jp": "「このリフトは　今\n　上の階に行ってて\n　使えないらしい・・・・。$k\n「やっぱ　奥のエレベーターで\n　最上階まで\n　上がってみるしか　ないのか・・・・。$k",
-   "en": ""
+   "en": "Looks like this lift's up on one of the higher floors right now. Can't use it...$k\nGuess there's nothin' for it but to take the elevator in the back up to the top floor...$k"
   },
   {
    "id": "d05biru08:10",
    "jp": "エレベーターに乗りますか？",
-   "en": ""
+   "en": "Take the elevator?"
   },
   {
    "id": "d05biru08:11",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "d05biru08:12",
    "jp": "何階に行きますか？",
-   "en": ""
+   "en": "Which floor?"
   },
   {
    "id": "d05biru08:13",
    "jp": "Ｂ１\n１Ｆ\n２Ｆ\n３Ｆ\n４Ｆ\nやめる",
-   "en": ""
+   "en": "B1\n1F\n2F\n3F\n4F\nCancel"
   }
  ]
 }

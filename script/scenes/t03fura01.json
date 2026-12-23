@@ -4,737 +4,737 @@
   {
    "id": "t03fura01:1",
    "jp": "「ガッポーネ様の許可がない方には\n　当オフィスのご利用は\n　遠慮させていただいております。$k",
-   "en": ""
+   "en": "We must ask those without Gappone-sama's permission to refrain from using this office.$k"
   },
   {
    "id": "t03fura01:2",
    "jp": "「許可のない方には\n　何もお売りできません。$k",
-   "en": ""
+   "en": "We can't sell anything to anyone without permission.$k"
   },
   {
    "id": "t03fura01:3",
    "jp": "「あなたには\n　許可がでてませんね。$k\n「そうすると、当店の品物は\n　お売りできません。$k",
-   "en": ""
+   "en": "You haven't been given permission, I see.$k\nIn that case, we can't sell you any of our goods.$k"
   },
   {
    "id": "t03fura01:4",
    "jp": "「申し訳ございません。\n　許可が出てない方には\n　お売りできません。$k",
-   "en": ""
+   "en": "I'm terribly sorry. We can't sell to anyone who hasn't been given permission.$k"
   },
   {
    "id": "t03fura01:5",
    "jp": "サトル「なぁなぁ、頼むから\n　薬を売ってくれよー。\n　姉ちゃんが　苦しんでるんだ。$k\n「ダメだ！ダメだ！\n　許可がでてない者には\n　売れない決まりなんだよ。$k\nサトル「今回だけだよー。\n　売ってくれよー。$k",
-   "en": ""
+   "en": "Satoru: Hey, c'mon, please! Sell me some medicine! My sis is hurtin' bad.$k\nNo! No! Those are the rules. We can't sell to anyone who hasn't been given permission.$k\nSatoru: Just this once! Pleeease sell me some!$k"
   },
   {
    "id": "t03fura01:6",
    "jp": "「姉ちゃんが　オラが薬を\n　買って帰ってくるのを\n　待ってるんだ。$k\n「オラが　薬を持って\n　帰らないと・・・。\n　えぐえぐ・・・。",
-   "en": ""
+   "en": "My sis is waitin' for me to buy medicine an' come home.$k\nIf I don't bring it back to her... *sob*... *sob*..."
   },
   {
    "id": "t03fura01:7",
    "jp": "薬をあげる\n立ち去る",
-   "en": ""
+   "en": "Give him medicine\nWalk away"
   },
   {
    "id": "t03fura01:8",
    "jp": "$d「誰か　薬を\n　売ってくれよー。$k",
-   "en": ""
+   "en": "$dWon't somebody sell me some mediciiine?$k"
   },
   {
    "id": "t03fura01:9",
    "jp": "$d「え！　ホントかい！\n　ありがとう！\n　あ、これ、お金。",
-   "en": ""
+   "en": "$dHuh!? For real!? Thank you! Oh, here, the money."
   },
   {
    "id": "t03fura01:10",
    "jp": "受け取る\n受け取らない",
-   "en": ""
+   "en": "Take it\nDon't take it"
   },
   {
    "id": "t03fura01:11",
    "jp": "$d「はい、１００Ｇ。\n",
-   "en": ""
+   "en": "$dHere ya go, 100 G.\n"
   },
   {
    "id": "t03fura01:12",
    "jp": "$d「えっ　いいの？\n　・・・・・・。$k\n「じゃあ、このお金で\n　姉ちゃんに美味いもんを\n　食わしてやるよ。$k\n",
-   "en": ""
+   "en": "$dHuh? You sure? ...$k\nThen I'll use this money to get my sis somethin' yummy to eat.$k\n"
   },
   {
    "id": "t03fura01:13",
    "jp": "「お兄さん　ありがと！$k",
-   "en": ""
+   "en": "Thanks a whole bunch!$k"
   },
   {
    "id": "t03fura01:14",
    "jp": "「お姉さん　ありがと！$k",
-   "en": ""
+   "en": "Thanks a whole bunch!$k"
   },
   {
    "id": "t03fura01:15",
    "jp": "「ここでは　ガッポーネ様の許可が\n　ないと買物もできないわよ。$k\n「でも、うちのお店なら\n　そんなのなくてもＯＫよ。\n　どう、うち来る？",
-   "en": ""
+   "en": "Around here you can't even go shopping without Gappone-sama's permission.$k\nBut at my shop, you don't need any of that. How about it? Wanna come?"
   },
   {
    "id": "t03fura01:16",
    "jp": "行く\n行かない",
-   "en": ""
+   "en": "Leave\nStay"
   },
   {
    "id": "t03fura01:17",
    "jp": "$d「じゃあ、こっちへ来て。$k",
-   "en": ""
+   "en": "$dThen step this way.$k"
   },
   {
    "id": "t03fura01:18",
    "jp": "$d「あら、そう。\n　その気になったら\n　私に声をかけてね。$k",
-   "en": ""
+   "en": "$dOh, okay. If you change your mind, just let me know.$k"
   },
   {
    "id": "t03fura01:19",
    "jp": "「買物ができなくて、困ってるな。\n　回復カプセルぐらいなら\n　奥の自販機で買えるぞ。$k",
-   "en": ""
+   "en": "Can't buy anything, huh? That's rough. You can at least get a Healing Capsule from the vending machine in back.$k"
   },
   {
    "id": "t03fura01:20",
    "jp": "「自販機は　自販機で\n　便利だぜ。\n　当りも　あるしな。$k",
-   "en": ""
+   "en": "Vending machines have their own charm, y'know. They're handy. And sometimes ya even win a free one.$k"
   },
   {
    "id": "t03fura01:21",
    "jp": "「ここの宿屋に泊まると\n　ときどき　帰ってこない人が\n　いるっていう噂じゃよ。$k\n「ひっひっひ。$k\n「そんなことより\n　香水でも　買ってくれぬか？",
-   "en": ""
+   "en": "They say some folks who stay at this inn never come back.$k\nHee hee hee.$k\nBut never mind that. Won't ye buy some perfume?"
   },
   {
    "id": "t03fura01:22",
    "jp": "買う\n買わない",
-   "en": ""
+   "en": "Buy\nDon't buy"
   },
   {
    "id": "t03fura01:23",
    "jp": "$d「どういう香水が\n　欲しいんじゃ？",
-   "en": ""
+   "en": "$dWhat sort of perfume would ye like, eh?"
   },
   {
    "id": "t03fura01:24",
    "jp": "わからない\nなんでもいい\n香水の空びんを見せる",
-   "en": ""
+   "en": "I don't know\nAnything's fine\nShow the empty perfume vial"
   },
   {
    "id": "t03fura01:25",
    "jp": "$d「わからないんじゃ\n　売れないねー。$k",
-   "en": ""
+   "en": "$dIf ye don't know, I can't sell ye any.$k"
   },
   {
    "id": "t03fura01:26",
    "jp": "$d「なんでもいいって\n　言われても　こまるね。$k",
-   "en": ""
+   "en": "$dAnything's fine, ye say? That's no help to me.$k"
   },
   {
    "id": "t03fura01:27",
    "jp": "$d「めずらしい香水だね。\n　それなら、まだあったよ。\n　１びん　１００Ｇじゃよ。",
-   "en": ""
+   "en": "$dNow that's a rare perfume. But I've still got some of it left. 100 G a vial, it is."
   },
   {
    "id": "t03fura01:28",
    "jp": "$d「そうかい。\n　残念だねー。\n　ひっひっひ。$k",
-   "en": ""
+   "en": "$dI see. What a pityyy. Hee hee hee.$k"
   },
   {
    "id": "t03fura01:29",
    "jp": "$d「ほれ、お求めの香水じゃ。$k",
-   "en": ""
+   "en": "$dHere, the perfume ye asked for.$k"
   },
   {
    "id": "t03fura01:30",
    "jp": "$d$hは\n$iを　手にいれた。$k$d",
-   "en": ""
+   "en": "$d$h got the $i!$k$d"
   },
   {
    "id": "t03fura01:31",
    "jp": "「また　買いに\n　来てくだされ。\n　ひっひっひ。$k",
-   "en": ""
+   "en": "Do come and buy from me again. Hee hee hee.$k"
   },
   {
    "id": "t03fura01:32",
    "jp": "$d「おやおやおや。\n　おカネがないのかい。\n　残念だねー。ひっひっひ。$k",
-   "en": ""
+   "en": "$dMy, my, my. No money, have ye? What a pityyy. Hee hee hee.$k"
   },
   {
    "id": "t03fura01:33",
    "jp": "ファング「バーナータイガーに\n　スレイプニル、１０００－イヴか。\n　どれも強敵だぜ！$k\nファング「おまえは　$h。\n　ＷＡＮＴＥＤの情報でも\n　聞きに来たか。$k\n",
-   "en": ""
+   "en": "Fang: Burner Tiger, Sleipnir, 1000-Eve. Tough customers, every one of 'em!$k\nFang: Hey, you're $h. Here for the scoop on the WANTED monsters?$k\n"
   },
   {
    "id": "t03fura01:34",
    "jp": "ファング「この町は　ガッポーネの許可が\n　ないと、ＷＡＮＴＥＤの情報も\n　聞く事ができないぜ！",
-   "en": ""
+   "en": "Fang: In this town, you can't even get the scoop on the WANTED monsters without Gappone's permission!"
   },
   {
    "id": "t03fura01:35",
    "jp": "ガッポーネって何者？\nガッポーネに会いたい",
-   "en": ""
+   "en": "Who's this Gappone?\nI want to meet Gappone"
   },
   {
    "id": "t03fura01:36",
    "jp": "$dファング「この町を仕切る悪党だ。\n　この町の者は　奴を恐れて\n　いいなりさ。$k\nファング「奴と関わると\n　ロクなことにはならないぜ。$k\n",
-   "en": ""
+   "en": "$dFang: The crook who runs this town. Folks here are so scared of him, they do whatever he says.$k\nFang: Get mixed up with him and nothing good'll come of it.$k\n"
   },
   {
    "id": "t03fura01:37",
    "jp": "$dファング「奴と関わると\n　ロクなことにはならないぜ。$k\n",
-   "en": ""
+   "en": "$dFang: Get mixed up with him and nothing good'll come of it.$k\n"
   },
   {
    "id": "t03fura01:38",
    "jp": "ファング「どうしても　会いたいなら\n　俺が紹介状を書いてやるぜ。",
-   "en": ""
+   "en": "Fang: If you really gotta meet him, I'll write you a letter of introduction."
   },
   {
    "id": "t03fura01:39",
    "jp": "会いたい\nやめとく",
-   "en": ""
+   "en": "I want to meet him\nNever mind"
   },
   {
    "id": "t03fura01:40",
    "jp": "$dファング「そうか。\n　その気になったら\n　また来いよ。$k\nファング「俺の紹介状なら\n　いつでも書いてやるぜ。$k",
-   "en": ""
+   "en": "$dFang: Okay. If you change your mind, come on back.$k\nFang: I'll write you that letter anytime.$k"
   },
   {
    "id": "t03fura01:41",
    "jp": "$dファング「それなら、俺が紹介状を\n　書いてやる。\n　ちょっと、待ってろ。$k$d",
-   "en": ""
+   "en": "$dFang: In that case, I'll write you a letter of introduction. Hang on a sec.$k$d"
   },
   {
    "id": "t03fura01:42",
    "jp": "ファングが　紹介状を\n書いている。$k\nカキ、カキ、カキ・・・。$k$d",
-   "en": ""
+   "en": "Fang is writing a letter of introduction.$k\nScribble, scribble, scribble...$k$d"
   },
   {
    "id": "t03fura01:43",
    "jp": "ファング「ほれ、紹介状だ！$k$d",
-   "en": ""
+   "en": "Fang: Here. One letter of introduction!$k$d"
   },
   {
    "id": "t03fura01:44",
    "jp": "$hは\n$iを　受け取った。$k$d",
-   "en": ""
+   "en": "$h received $i.$k$d"
   },
   {
    "id": "t03fura01:45",
    "jp": "ファング「紹介状を　となりのビルの\n　２階のクラブの男に\n　見せるといいぜ！$k",
-   "en": ""
+   "en": "Fang: Show that letter to the man at the club, second floor of the building next door!$k"
   },
   {
    "id": "t03fura01:46",
    "jp": "\nファング「そうすれば、ガッポーネに\n　会わせてくれるぜ！$k\nファング「奴には　気をつけろよ！$k",
-   "en": ""
+   "en": "\nFang: Do that and they'll let you see Gappone!$k\nFang: Watch yourself around him!$k"
   },
   {
    "id": "t03fura01:47",
    "jp": "ファング「お！$h。\n　許可は　無事もらったようだな。\n　俺も推薦した甲斐があるぜ！$k\nファング「俺は　これから\n　スレイプニル退治さ。$k\nファング「奴の退治は　クルマがないと\n　厳しいと言われているが\n　なーに　俺ならチョロイもんさ！$k\nファング「おっと、おまえさんも\n　商売敵だったな。\n　しゃべりすぎちまった。$k\nファング「じゃーな！$k",
-   "en": ""
+   "en": "Fang: Oh! $h. Looks like you got your permission, no problem. Glad I put in a word for you!$k\nFang: Me, I'm off to take down Sleipnir.$k\nFang: They say it's a tough one to beat without a vehicle, but hey, for me it's a cinch!$k\nFang: Whoops. You're the competition too, aren't you? Said too much.$k\nFang: See ya!$k"
   },
   {
    "id": "t03fura01:100",
    "jp": "「いらっしゃい！\n　うちは　人間用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t03fura01:101",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t03fura01:102",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t03fura01:103",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t03fura01:104",
    "jp": "「$iですね！\n　いくつ　売ってくれますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like to sell?\n"
   },
   {
    "id": "t03fura01:105",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t03fura01:106",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t03fura01:107",
    "jp": "「$iですね！\n　いくつ　買いますか？\n",
-   "en": ""
+   "en": "The $i, then!\nHow many would you like?\n"
   },
   {
    "id": "t03fura01:108",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t03fura01:109",
    "jp": "「$nコで",
-   "en": ""
+   "en": "$n of those comes to"
   },
   {
    "id": "t03fura01:110",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t03fura01:111",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura01:112",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t03fura01:113",
    "jp": "「はい　$iを\n",
-   "en": ""
+   "en": "Here you go: $i,\n"
   },
   {
    "id": "t03fura01:114",
    "jp": "　$nコです。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": " $n in all.$k\nHow about buying something else?\n"
   },
   {
    "id": "t03fura01:115",
    "jp": "「$iですね！\n　誰が　装備しますか？\n",
-   "en": ""
+   "en": "The $i, then!\nWho will equip it?\n"
   },
   {
    "id": "t03fura01:116",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nThen how about buying something else?\n"
   },
   {
    "id": "t03fura01:117",
    "jp": "「では、かばんに\n　いれておきますね。$k\n「ほかにも　何か　買ってください。\n",
-   "en": ""
+   "en": "Then I'll just pop it in your bag.$k\nHow about buying something else?\n"
   },
   {
    "id": "t03fura01:118",
    "jp": "「はい　$Pさん！\n",
-   "en": ""
+   "en": "Here you go, $P-san!\n"
   },
   {
    "id": "t03fura01:119",
    "jp": "$Pは\n",
-   "en": ""
+   "en": "$P\n"
   },
   {
    "id": "t03fura01:120",
    "jp": "$iを\n装備した。\n",
-   "en": ""
+   "en": "equipped the $i.\n"
   },
   {
    "id": "t03fura01:121",
    "jp": "「$Pさんは\n　装備できませんが\n　よろしいですか？\n",
-   "en": ""
+   "en": "$P-san can't equip that. Is that all right?\n"
   },
   {
    "id": "t03fura01:122",
    "jp": "「そうですよね。$k\n「ほかに　何か　買ってください。\n",
-   "en": ""
+   "en": "I didn't think so.$k\nThen how about buying something else?\n"
   },
   {
    "id": "t03fura01:123",
    "jp": "どこに　装備しますか？\n",
-   "en": ""
+   "en": "Where will you equip it?\n"
   },
   {
    "id": "t03fura01:124",
    "jp": "「おや？\n　これ以上　持てないようですね。$k\n「いらない物を売るか\n　トランクルームに預けてくると\n　いいよ。$k\n",
-   "en": ""
+   "en": "Oh? It looks like you can't carry any more.$k\nTry selling what you don't need, or leave it at the Trunk Room.$k\n"
   },
   {
    "id": "t03fura01:125",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t03fura01:126",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t03fura01:127",
    "jp": "　$nコ\n",
-   "en": ""
+   "en": " x$n\n"
   },
   {
    "id": "t03fura01:128",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t03fura01:129",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t03fura01:130",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t03fura01:131",
    "jp": "「おや？\n　おやめになるんですね。$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t03fura01:132",
    "jp": "「いらっしゃい！\n　うちは　人間用道具を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in items for people!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t03fura01:200",
    "jp": "「いらっしゃいませ！\n　ここは宿屋です。\n　お泊りですか？",
-   "en": ""
+   "en": "Welcome! This is an inn. Would you like to stay the night?"
   },
   {
    "id": "t03fura01:201",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura01:202",
    "jp": "$d「では　どの部屋に\n　お泊りに　なりますか？",
-   "en": ""
+   "en": "$dThen which room would you like?"
   },
   {
    "id": "t03fura01:203",
    "jp": "２０２号室\n２０３号室\n２０４号室\n３０３号室\nやめる",
-   "en": ""
+   "en": "Room 202\nRoom 203\nRoom 204\nRoom 303\nNever mind"
   },
   {
    "id": "t03fura01:204",
    "jp": "$d「さようで　ございますか？\n　では　また　おこしください。$k",
-   "en": ""
+   "en": "$dIs that so? Then please come again.$k"
   },
   {
    "id": "t03fura01:205",
    "jp": "$d「２０２号室",
-   "en": ""
+   "en": "$dRoom 202"
   },
   {
    "id": "t03fura01:206",
    "jp": "$d「２０３号室",
-   "en": ""
+   "en": "$dRoom 203"
   },
   {
    "id": "t03fura01:207",
    "jp": "$d「２０４号室",
-   "en": ""
+   "en": "$dRoom 204"
   },
   {
    "id": "t03fura01:208",
    "jp": "$d「３０３号室",
-   "en": ""
+   "en": "$dRoom 303"
   },
   {
    "id": "t03fura01:209",
    "jp": "で　ございますね。\n　承知いたしました。$k\n",
-   "en": ""
+   "en": ", then. Very good.$k\n"
   },
   {
    "id": "t03fura01:210",
    "jp": "「お$n人様で\n",
-   "en": ""
+   "en": "For a party of $n, that comes to\n"
   },
   {
    "id": "t03fura01:211",
    "jp": "　$nＧに　なりますが\n　よろしいでしょうか？",
-   "en": ""
+   "en": " $n G. Is that all right?"
   },
   {
    "id": "t03fura01:212",
    "jp": "$d「では　どうぞ　ごゆっくり\n　おやすみください。$k",
-   "en": ""
+   "en": "$dThen please make yourselves at home, and sleep well.$k"
   },
   {
    "id": "t03fura01:213",
    "jp": "$d「お客様！　残念ながら　お金が\n　足らないようで　ございます。$k\n「ほかの部屋に　なさっては\n　いかがでしょうか？",
-   "en": ""
+   "en": "$dI'm terribly sorry, sir, but it seems you don't have enough money.$k\nPerhaps you'd care to take another room?"
   },
   {
    "id": "t03fura01:214",
    "jp": "$d「ほかの部屋に　なさいますか？",
-   "en": ""
+   "en": "$dWould you like another room?"
   },
   {
    "id": "t03fura01:215",
    "jp": "$dぷーーーん！$k\n蚊が　$n匹　あらわれた！$k\n",
-   "en": ""
+   "en": "$dBzzzzzzz!$k\nMosquito attack! $n of them!$k\n"
   },
   {
    "id": "t03fura01:216",
    "jp": "$d$iを\n使いますか？",
-   "en": ""
+   "en": "$dUse the $i?"
   },
   {
    "id": "t03fura01:217",
    "jp": "$hは\n$iを\n使った！$k\n",
-   "en": ""
+   "en": "$h used the $i!$k\n"
   },
   {
    "id": "t03fura01:218",
    "jp": "蚊を　$n匹　退治した！$k\n",
-   "en": ""
+   "en": "Mosquitoes wiped out: $n!$k\n"
   },
   {
    "id": "t03fura01:219",
    "jp": "$Pは\n血を　吸われた！$k\n",
-   "en": ""
+   "en": "$P got bitten and lost some blood!$k\n"
   },
   {
    "id": "t03fura01:300",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura01:301",
    "jp": "「ここは　ハンターたちが\n　たたかいの記録を　つける\n　メモリーセンターよ！$k\n「あなたも　ゲームを\n　セーブしてみる？\n",
-   "en": ""
+   "en": "This is the Memory Center, where Hunters record their battles!$k\nWould you like to save your game, too?\n"
   },
   {
    "id": "t03fura01:302",
    "jp": "「ぽん　ぽん　ぽん・・・と。\n",
-   "en": ""
+   "en": "Stamp, stamp, stamp... There.\n"
   },
   {
    "id": "t03fura01:303",
    "jp": "「どのセーブファイルに\n　セーブしますか？$k$d",
-   "en": ""
+   "en": "Which save file do you want to save to?$k$d"
   },
   {
    "id": "t03fura01:304",
    "jp": "「このファイルで　いいわね？\n",
-   "en": ""
+   "en": "Is this save file all right?\n"
   },
   {
    "id": "t03fura01:305",
    "jp": "「では　セーブしますね。$k\n",
-   "en": ""
+   "en": "Then I'll save your game.$k\n"
   },
   {
    "id": "t03fura01:306",
    "jp": "「はい！　セーブ完了！$k\n「まだ　ゲームを　つづけますか？\n",
-   "en": ""
+   "en": "There! All saved!$k\nDo you want to keep playing?\n"
   },
   {
    "id": "t03fura01:307",
    "jp": "「おやすみなさい。\n　$A\n　$pさん！$k",
-   "en": ""
+   "en": "Good night, $A $p-san!$k"
   },
   {
    "id": "t03fura01:308",
    "jp": "「気をつけてね！$k\n「だって　あなたって\n　ちっとも　つよそうに\n　みえないんですもの。　うふふ。$k",
-   "en": ""
+   "en": "Take care out there!$k\nI mean, you don't look the least bit tough. Heehee.$k"
   },
   {
    "id": "t03fura01:309",
    "jp": "「ゲームを　やめるときは\n　ここで　記録をつけてね！$k\n「でないと　せっかくの\n　苦労が　みずのあわよ！$k",
-   "en": ""
+   "en": "When you want to quit the game, make your record here first!$k\nOtherwise, all your hard work goes right down the drain!$k"
   },
   {
    "id": "t03fura01:310",
    "jp": "「ハンターオフィスへ　ようこそ！\n　なんのご用でしょう。\n",
-   "en": ""
+   "en": "Welcome to the Hunter's Office!\nWhat can I do for you?\n"
   },
   {
    "id": "t03fura01:311",
    "jp": "情報を聞く\n今週のターゲット\n賞金をもらう\n用はない",
-   "en": ""
+   "en": "Get Information\nThis Week's Target\nCollect a Bounty\nNothing"
   },
   {
    "id": "t03fura01:312",
    "jp": "「そうですか。\n　ご用のときは　いつでも　来てください。\n　おまちしております。$k",
-   "en": ""
+   "en": "I see. Come by anytime you need us. We'll be waiting.$k"
   },
   {
    "id": "t03fura01:313",
    "jp": "「どのモンスターの事を\n　ききたいのですか？\n",
-   "en": ""
+   "en": "Which monster would you like to hear about?\n"
   },
   {
    "id": "t03fura01:314",
    "jp": "スレイプニル\nバーナータイガー\n１０００－イヴ\nジョニ－Ｄバッド",
-   "en": ""
+   "en": "Sleipnir\nBurner Tiger\n1000-Eve\nJohnny D. Bad"
   },
   {
    "id": "t03fura01:315",
    "jp": "「ロケット基地の中を、\n　野生の馬のごとく\n　駆け回っているようです。$k\n「ロケット基地には、まだまだ\n　未発見のお宝があるようですが・・・・$k\n「こいつのおかげで、\n　宝さがしも命がけ\n　ということに。$k\n",
-   "en": ""
+   "en": "It seems to be galloping around inside the Rocket Base like a wild horse.$k\nThere's still plenty of undiscovered treasure in the Rocket Base, it seems, but...$k\nThanks to this thing, treasure hunting there means risking your life.$k\n"
   },
   {
    "id": "t03fura01:316",
    "jp": "「最近、石像の森に現れた\n　大型の戦車モンスターです。$k\n「動くものなら何でも撃つという\n　凶悪ぶりで、サブワイからの\n　避難民たちが大勢殺されました。$k\n「アリの軍団に襲われて町は壊滅、\n　逃げ出した人々は\n　途中でこいつに襲われる・・・・$k\n「サブワイの住人たちは\n　本当に悲惨ですなぁ・・・・。$k\n",
-   "en": ""
+   "en": "This is a large tank monster that recently appeared in the Forest of Statues.$k\nIt's so vicious it shoots at anything that moves. It's killed a great many refugees from Subwai.$k\nAn army of ants wipes out their town, they run for it, and on the way this thing attacks them...$k\nIt's just tragic, what the people of Subwai have been through...$k\n"
   },
   {
    "id": "t03fura01:317",
    "jp": "「１０００－イヴ　と表記して\n　サウザンド・イヴと読むそうで。$k\n「サブワイの町を襲った\n　アリの軍団にとっては、\n　女王アリのような存在です。$k\n「アリ軍団の持つ高度な群知能は\n　こいつが、そのかなめと\n　なっているものと思われます。$k\n「１０００－イヴを倒さないかぎり、\n　あの町が救われることは\n　ないでしょう。$k\n",
-   "en": ""
+   "en": "It's written \"1000-Eve\" but pronounced \"Thousand Eve,\" or so I'm told.$k\nTo the army of ants that attacked the town of Subwai, it's something like a queen ant.$k\nThe ant army has a highly advanced swarm intelligence, and this thing is thought to be the key to it.$k\nUntil 1000-Eve is defeated, there's probably no saving that town.$k\n"
   },
   {
    "id": "t03fura01:318",
    "jp": "「町の顔役、ガッポーネさんが\n　自ら賞金を懸けたという、\n　凶悪なお尋ね者です。$k\n「その理由は\n　誰も知らないんですがね。$k\n「うわさでは、\n　手下をおおぜい殺されたとか。$k\n「このジョニーって野郎は\n　ミュートだそうで、人間を恨んでても\n　さほど不思議じゃないわけですが。$k\n",
-   "en": ""
+   "en": "A vicious wanted man. They say Gappone-san, the big man in town, put up the bounty himself.$k\nNobody knows the reason, mind you.$k\nRumor has it he killed a whole lot of Gappone-san's men.$k\nThis Johnny fellow's a Mute, they say, so it's not all that strange if he has a grudge against humans.$k\n"
   },
   {
    "id": "t03fura01:320",
    "jp": "「ほかの情報も　ききますか？\n",
-   "en": ""
+   "en": "Would you like to hear anything else?\n"
   },
   {
    "id": "t03fura01:321",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura01:322",
    "jp": "「おや　おやめになるんですか。\n　ご用のときは　また　来てください。$k",
-   "en": ""
+   "en": "Oh, changed your mind? Come back whenever you need us.$k"
   },
   {
    "id": "t03fura01:323",
    "jp": "「壁のポスターを\n　しらべて　ください。$k\n「そこに　かいてある\n　モンスターを　たおした人に\n　賞金が　しはらわれます。$k\n「では　がんばってください。$k",
-   "en": ""
+   "en": "Take a look at the posters on the wall.$k\nWhoever defeats a monster shown there will be paid its bounty.$k\nGood luck!$k"
   },
   {
    "id": "t03fura01:324",
    "jp": "「おぉー！\n　$wを\n　たおしたのですね。$k\n　やりましたね！　$pさん！$k\n",
-   "en": ""
+   "en": "Ohhh! You defeated $w!$k\nWell done, $p-san!$k\n"
   },
   {
    "id": "t03fura01:325",
    "jp": "「$wの　賞金は\n",
-   "en": ""
+   "en": "The bounty on $w is\n"
   },
   {
    "id": "t03fura01:326",
    "jp": "　$nＧです！\n　おうけとりに　なりますか？\n",
-   "en": ""
+   "en": " $n G! Would you like to collect it?\n"
   },
   {
    "id": "t03fura01:327",
    "jp": "「では　賞金を\n　お受け取りください。$k\n",
-   "en": ""
+   "en": "Then please accept your bounty.$k\n"
   },
   {
    "id": "t03fura01:328",
    "jp": "「え？　なんと！\n「$wも\n　たおしたのですね！\n　すごいですね！　$pさん！$k\n",
-   "en": ""
+   "en": "Huh? Goodness!\nYou defeated $w, too! That's amazing, $p-san!$k\n"
   },
   {
    "id": "t03fura01:329",
    "jp": "「これで　世の中も　少しは\n　しずかに　なるでしょう。$k\n「そして　あなたのことは\n　きっと　町のうわさに\n　なりますよ。$k",
-   "en": ""
+   "en": "This should make the world a little more peaceful.$k\nAnd I'm sure you'll be the talk of the town.$k"
   },
   {
    "id": "t03fura01:330",
    "jp": "「ホントに　ＷＡＮＴＥＤモンスターを\n　たおしたんですか？$k\n「嘘をついても　すぐに　ばれますよ。$k",
-   "en": ""
+   "en": "Did you really defeat a WANTED monster?$k\nIf you're lying, we'll find out soon enough, you know.$k"
   },
   {
    "id": "t03fura01:331",
    "jp": "「では　しばらくの間\n　賞金を　おあずかり\n　しておきます。$k\n「なにぶん　大金ですので\n　はやめに　おひきとりに\n　きてください。$k",
-   "en": ""
+   "en": "Then we'll hold on to your bounty for the time being.$k\nIt is a great deal of money, so please come and collect it soon.$k"
   },
   {
    "id": "t03fura01:332",
    "jp": "「$mを\n",
-   "en": ""
+   "en": "Target: $m.\n"
   },
   {
    "id": "t03fura01:333",
    "jp": "　$n体　たおしたのですね。$k\n「おめでとう　ございます。$k\n「報奨金として\n",
-   "en": ""
+   "en": " You've defeated $n, I see.$k\nCongratulations!$k\nAs your reward,\n"
   },
   {
    "id": "t03fura01:334",
    "jp": "　$nＧ　お渡し\n　いたします。$k\n",
-   "en": ""
+   "en": " please accept $n G.$k\n"
   },
   {
    "id": "t03fura01:335",
    "jp": "「また　おこしを\n　お待ちしております。$k",
-   "en": ""
+   "en": "We look forward to your next visit.$k"
   },
   {
    "id": "t03fura01:336",
    "jp": "「現在　$mを\n",
-   "en": ""
+   "en": "Current target: $m.\n"
   },
   {
    "id": "t03fura01:337",
    "jp": "　$n体　たおす依頼を\n　受けてますね。$k\n「$pさんは\n　現在",
-   "en": ""
+   "en": " You've accepted a request to defeat $n.$k\nSo far, $p-san, you have"
   },
   {
    "id": "t03fura01:338",
    "jp": "　$n体\n　たおしてます。$k\n「がんばって　ください。$k",
-   "en": ""
+   "en": " defeated $n.$k\nKeep up the good work!$k"
   },
   {
    "id": "t03fura01:339",
    "jp": "「現在　モンスター退治の依頼は\n　ございません。$k\n「また　あらためて\n　おこしください。$k",
-   "en": ""
+   "en": "There are no monster hunting requests at the moment.$k\nPlease come again another time.$k"
   },
   {
    "id": "t03fura01:340",
    "jp": "「そうですか。\n　またの　おこしを\n　お待ちしております。$k",
-   "en": ""
+   "en": "I see. We look forward to your next visit.$k"
   },
   {
    "id": "t03fura01:341",
    "jp": "　$n体　たおす依頼が　ございます。\n　お受けになりますか？\n",
-   "en": ""
+   "en": " There's a request to defeat $n.\nWill you accept it?\n"
   },
   {
    "id": "t03fura01:342",
    "jp": "「お受けいただけますか。\n　ありがとうございます。$k\n",
-   "en": ""
+   "en": "You'll accept it? Thank you very much.$k\n"
   },
   {
    "id": "t03fura01:343",
    "jp": "　$n体です。\n　では　がんばってください。$k",
-   "en": ""
+   "en": " Number to defeat: $n.\nGood luck out there!$k"
   },
   {
    "id": "t03fura01:344",
    "jp": "「大破壊の前の時代、\n　世界的な大企業だった\n　神話コーポレーションが・・・・$k\n「究極の自動兵器として\n　作り出したものだと\n　うわさされています。$k\n",
-   "en": ""
+   "en": "In the age before the Great Destruction, Shinwa Corporation was one of the biggest companies in the world...$k\nRumor has it they built this thing to be the ultimate automated weapon.$k\n"
   },
   {
    "id": "t03fura01:345",
    "jp": "「狂ったＣユニットに操られて、\n　無人のまま、石像の森をさまよう\n　おそるべき火炎戦車・・・・$k\n「さいきん売り出し中のハンター、\n　$pさんにとっては、\n　敵ではなかったということですね。$k\n",
-   "en": ""
+   "en": "A fearsome flame tank, controlled by a C-Unit gone mad, roaming the Forest of Statues with nobody aboard...$k\nBut it was no match at all for $p-san, the hottest new Hunter around.$k\n"
   },
   {
    "id": "t03fura01:346",
    "jp": "「サブワイの町を襲った\n　ロボットアリどもは\n　こいつのために働いていたんですね$k\n「これであのあたりも\n　静かになってくれると\n　いいんですが。$k\n",
-   "en": ""
+   "en": "So those robot ants that attacked the town of Subwai were working for this thing.$k\nLet's hope things quiet down around there now.$k\n"
   },
   {
    "id": "t03fura01:347",
    "jp": "「もとはトロの町に住んでいた\n　ミュートだそうで・・・・$k\n「人間を憎むあまり、自分の体を\n　改造して、怪物になったのだと\n　うわさされています。$k\n",
-   "en": ""
+   "en": "They say he was a Mute who used to live in the town of Toro...$k\nRumor has it he hated humans so much that he modified his own body and became a monster.$k\n"
   }
  ]
 }

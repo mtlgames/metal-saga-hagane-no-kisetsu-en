@@ -4,27 +4,27 @@
   {
    "id": "t03fura15:1",
    "jp": "「おまえは　人間か？",
-   "en": ""
+   "en": "Are you a human?"
   },
   {
    "id": "t03fura15:2",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t03fura15:3",
    "jp": "$d「人間にしては　正直な奴だ。\n　いいことを教えてやろう。$k\n「この先のマンホールには\n　けっして入るんじゃないぞ。$k",
-   "en": ""
+   "en": "$dYou're honest, for a human. I'll tell you something useful.$k\nDon't you ever go down the manhole up ahead.$k"
   },
   {
    "id": "t03fura15:4",
    "jp": "$d「嘘をつくな！\n　だから、人間なんて\n　キライなんだ！$k$d",
-   "en": ""
+   "en": "$dLiar! This is why I hate humans!$k$d"
   },
   {
    "id": "t03fura15:5",
    "jp": "ミュートが襲ってきた！$k",
-   "en": ""
+   "en": "The Mute attacked!$k"
   }
  ]
 }

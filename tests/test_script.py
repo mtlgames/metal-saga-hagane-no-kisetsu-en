@@ -65,8 +65,10 @@ def test_edits_come_back(orig):
     img, docs = Image(orig), script.load()
     groups, want = textgroups.groups(docs), {}
     for name, doc in docs.items():
+        for e in doc["entries"]:
+            e["en"] = ""
         e = doc["entries"][len(doc["entries"]) // 2]
-        e["en"] = e["jp"] + " and more" * 3
+        e["en"] =e["jp"] + " and more" * 3
         stored = e["en"] if name == "banner.json" else textlayout.layout(groups[e["id"]], e["en"], name == "arm9.json")
         want[e["id"]] = stored if name == "banner.json" else engine.text(stored).replace(engine.SPACE, "\uf8f0")
     assert script.insert(img, docs) == len(docs) == len(want)

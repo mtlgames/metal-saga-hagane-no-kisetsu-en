@@ -4,847 +4,847 @@
   {
    "id": "t06kuat01:1",
    "jp": "「いらっしゃい！\n　うちは　クルマ用道具を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in items for vehicles!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat01:2",
    "jp": "「$iですね！\n",
-   "en": ""
+   "en": "The $i, then!\n"
   },
   {
    "id": "t06kuat01:3",
    "jp": "「おや？\n　クルマは　どこですか？$k\n「自分の　クルマを持っているなら\n　乗ってきてください。$k\n「あ、そうそう。\n　レンタルタンクはだめですよ。$k\n",
-   "en": ""
+   "en": "Oh? Where's your vehicle?$k\nIf you have a vehicle of your own, please come back in it.$k\nOh, that's right. No rental tanks, please.$k\n"
   },
   {
    "id": "t06kuat01:4",
    "jp": "「$tには\n　$iは\n　装備できませんよ！$k\n",
-   "en": ""
+   "en": "$t can't be fitted with the $i!$k\n"
   },
   {
    "id": "t06kuat01:5",
    "jp": "「おや？\n　$tには\n　もう積み込めませんよ！$k\n「荷物を　へらしたら\n　また　きてください。$k",
-   "en": ""
+   "en": "Oh? $t can't hold any more cargo!$k\nPlease lighten the load and come back.$k"
   },
   {
    "id": "t06kuat01:6",
    "jp": "「おや？$tに\n　この$iを　積み込むと\n　重量オーバーですよ。$k\n「もっと　エンジンの\n　馬力をアップしてから\n　来て下さいね。$k",
-   "en": ""
+   "en": "Oh? If you load the $i onto $t, it'll be overloaded.$k\nPlease boost your Engine's horsepower first, then come back.$k"
   },
   {
    "id": "t06kuat01:7",
    "jp": "「はい　$iを\n　$tに\n　積み込んでおきます。$k\n「ほかにも　何か　買ってください。$k\n",
-   "en": ""
+   "en": "All right, I'll load the $i onto $t.$k\nHow about buying something else?$k\n"
   },
   {
    "id": "t06kuat01:8",
    "jp": "「それを　売るなんて\n　とんでもない！$k\n「それを　売ると\n　クルマが　うごかなく　なりますよ！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "Sell that? Perish the thought!$k\nIf you sell it, your vehicle won't move!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t06kuat01:9",
    "jp": "「$iなら\n",
-   "en": ""
+   "en": "For the $i,\n"
   },
   {
    "id": "t06kuat01:10",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat01:11",
    "jp": "なにか買う\nなにか売る\n用はない",
-   "en": ""
+   "en": "Buy\nSell\nNothing"
   },
   {
    "id": "t06kuat01:12",
    "jp": "「では　また\n　いらしてください。$k",
-   "en": ""
+   "en": "Come again!$k"
   },
   {
    "id": "t06kuat01:13",
    "jp": "「なにを　売ってくれますか？$k$d",
-   "en": ""
+   "en": "What would you like to sell?$k$d"
   },
   {
    "id": "t06kuat01:14",
    "jp": "「おや？\n　おやめになるんですね。$k\n",
-   "en": ""
+   "en": "Oh? Changed your mind?$k\n"
   },
   {
    "id": "t06kuat01:15",
    "jp": "　$nＧに\n　なりますが　よろしいですか？\n",
-   "en": ""
+   "en": " $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat01:16",
    "jp": "「おや？\n　お金が　足りませんね。$k\n",
-   "en": ""
+   "en": "Oh? I'm afraid you don't have enough money.$k\n"
   },
   {
    "id": "t06kuat01:17",
    "jp": "「それは　当店では\n　買い取れません！$k\n「ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "We can't buy that here!$k\nPlease sell us something else.$k$d"
   },
   {
    "id": "t06kuat01:18",
    "jp": "　$nＧで　買い取りますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " I can give you $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat01:19",
    "jp": "「そうですか・・・。\n　では　ほかのものを\n　売ってください。$k$d",
-   "en": ""
+   "en": "I see... Then please sell us something else.$k$d"
   },
   {
    "id": "t06kuat01:20",
    "jp": "「ありがとう　ございます。$k\n　ほかにも　売ってください。$k$d",
-   "en": ""
+   "en": "Thank you very much.$k\nPlease sell us something else, too.$k$d"
   },
   {
    "id": "t06kuat01:21",
    "jp": "「ほかにも\n　ご用は　ありますか？\n",
-   "en": ""
+   "en": "Can I help you with anything else?\n"
   },
   {
    "id": "t06kuat01:22",
    "jp": "「何に　いたしましょう。\n",
-   "en": ""
+   "en": "What would you like?\n"
   },
   {
    "id": "t06kuat01:23",
    "jp": "「いらっしゃい！\n　うちは　クルマ用装備を\n　あつかっている店だよ！$k\n「お客さん　ご用かい？\n",
-   "en": ""
+   "en": "Welcome! We deal in gear for vehicles!$k\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat01:25",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat01:26",
    "jp": "「ここは　ハンター達が\n　たたかいの記録を　つける\n　メモリーセンターよ！$k\n「あなたも　ゲームを\n　セーブしてみる？\n",
-   "en": ""
+   "en": "This is the Memory Center, where Hunters record their battles!$k\nWould you like to save your game, too?\n"
   },
   {
    "id": "t06kuat01:27",
    "jp": "「ぽん　ぽん　ぽん・・・と。\n",
-   "en": ""
+   "en": "Stamp, stamp, stamp... There.\n"
   },
   {
    "id": "t06kuat01:28",
    "jp": "「どのセーブファイルに\n　セーブしますか？$k$d",
-   "en": ""
+   "en": "Which save file do you want to save to?$k$d"
   },
   {
    "id": "t06kuat01:29",
    "jp": "「このファイルで　いいわね？\n",
-   "en": ""
+   "en": "Is this save file all right?\n"
   },
   {
    "id": "t06kuat01:30",
    "jp": "「では　セーブしますね。$k\n",
-   "en": ""
+   "en": "Then I'll save your game.$k\n"
   },
   {
    "id": "t06kuat01:31",
    "jp": "「はい！　セーブ完了！$k\n「まだ　ゲームを　つづけますか？\n",
-   "en": ""
+   "en": "There! All saved!$k\nDo you want to keep playing?\n"
   },
   {
    "id": "t06kuat01:32",
    "jp": "「おやすみなさい。\n　$A\n　$pさん！$k",
-   "en": ""
+   "en": "Good night, $A $p-san!$k"
   },
   {
    "id": "t06kuat01:33",
    "jp": "「気をつけてね！$k\n「だって　あなたって\n　ちっとも　つよそうに\n　みえないんですもの。　うふふ。$k",
-   "en": ""
+   "en": "Take care out there!$k\nI mean, you don't look the least bit tough. Heehee.$k"
   },
   {
    "id": "t06kuat01:34",
    "jp": "「ゲームを　やめるときは\n　ここで　記録をつけてね！$k\n「でないと　せっかくの\n　苦労が　みずのあわよ！$k",
-   "en": ""
+   "en": "When you want to quit the game, make your record here first!$k\nOtherwise, all your hard work goes right down the drain!$k"
   },
   {
    "id": "t06kuat01:35",
    "jp": "「ハンターオフィスへ　ようこそ！\n　なんのご用でしょう。\n",
-   "en": ""
+   "en": "Welcome to the Hunter's Office!\nWhat can I do for you?\n"
   },
   {
    "id": "t06kuat01:36",
    "jp": "情報を聞く\n今週のターゲット\n賞金をもらう\n用はない",
-   "en": ""
+   "en": "Get Information\nThis Week's Target\nCollect a Bounty\nNothing"
   },
   {
    "id": "t06kuat01:37",
    "jp": "「そうですか。\n　ご用のときは　いつでも　来てください。\n　おまちしております。$k",
-   "en": ""
+   "en": "I see. Come by anytime you need us. We'll be waiting.$k"
   },
   {
    "id": "t06kuat01:38",
    "jp": "「どのモンスターの事を\n　ききたいのですか？\n",
-   "en": ""
+   "en": "Which monster would you like to hear about?\n"
   },
   {
    "id": "t06kuat01:39",
    "jp": "キラーキッチン\nカミカゼの騎士\nグラマー・スターリン\nヤマトサウルス\nマリリン・グレイ\nキューバ",
-   "en": ""
+   "en": "Killer Kitchen\nKamikaze Knight\nGlamour Stalin\nYamatosaurus\nMarilyn Gray\nCuba"
   },
   {
    "id": "t06kuat01:44",
    "jp": "$d「ほかの情報も　ききますか？\n",
-   "en": ""
+   "en": "$dWould you like to hear anything else?\n"
   },
   {
    "id": "t06kuat01:45",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat01:46",
    "jp": "「おや　おやめになるんですか。\n　ご用のときは　また　来てください。$k",
-   "en": ""
+   "en": "Oh, changed your mind? Come back whenever you need us.$k"
   },
   {
    "id": "t06kuat01:47",
    "jp": "「壁のポスターを\n　しらべて　ください。$k\n「そこに　かいてある\n　モンスターを　たおした人に\n　賞金が　しはらわれます。$k\n「では　がんばってください。$k",
-   "en": ""
+   "en": "Take a look at the posters on the wall.$k\nWhoever defeats a monster shown there will be paid its bounty.$k\nGood luck!$k"
   },
   {
    "id": "t06kuat01:48",
    "jp": "「おぉー！\n　$wを\n　たおしたのですね。$k\n「やりましたね！　$pさん！$k\n",
-   "en": ""
+   "en": "Ohhh! You defeated $w!$k\nWell done, $p-san!$k\n"
   },
   {
    "id": "t06kuat01:49",
    "jp": "「$wの　賞金は\n",
-   "en": ""
+   "en": "The bounty on $w is\n"
   },
   {
    "id": "t06kuat01:50",
    "jp": "　$nＧです！\n　おうけとりに　なりますか？\n",
-   "en": ""
+   "en": " $n G! Would you like to collect it?\n"
   },
   {
    "id": "t06kuat01:51",
    "jp": "「では　賞金を\n　お受け取りください。$k\n",
-   "en": ""
+   "en": "Then please accept your bounty.$k\n"
   },
   {
    "id": "t06kuat01:52",
    "jp": "「え？　なんと！$k\n「$wも\n　たおしたのですね！\n　すごいですね！　$pさん！$k\n",
-   "en": ""
+   "en": "Huh? Goodness!$k\nYou defeated $w, too! That's amazing, $p-san!$k\n"
   },
   {
    "id": "t06kuat01:53",
    "jp": "「これで　世の中も　少しは\n　しずかに　なるでしょう。$k\n「そして　あなたのことは\n　きっと　町のうわさに\n　なりますよ。$k",
-   "en": ""
+   "en": "This should make the world a little more peaceful.$k\nAnd I'm sure you'll be the talk of the town.$k"
   },
   {
    "id": "t06kuat01:54",
    "jp": "「ホントに　ＷＡＮＴＥＤモンスターを\n　たおしたんですか？$k\n「嘘をついても　すぐに　ばれますよ。$k",
-   "en": ""
+   "en": "Did you really defeat a WANTED monster?$k\nIf you're lying, we'll find out soon enough, you know.$k"
   },
   {
    "id": "t06kuat01:55",
    "jp": "「では　しばらくの間\n　賞金を　おあずかり\n　しておきます。$k\n「なにぶん　大金ですので\n　はやめに　おひきとりに\n　きてください。$k",
-   "en": ""
+   "en": "Then we'll hold on to your bounty for the time being.$k\nIt is a great deal of money, so please come and collect it soon.$k"
   },
   {
    "id": "t06kuat01:56",
    "jp": "「$mを\n",
-   "en": ""
+   "en": "Target: $m.\n"
   },
   {
    "id": "t06kuat01:57",
    "jp": "　$n体　たおしたのですね。$k\n「おめでとう　ございます。$k\n「報奨金として\n",
-   "en": ""
+   "en": " You've defeated $n, I see.$k\nCongratulations!$k\nAs your reward,\n"
   },
   {
    "id": "t06kuat01:58",
    "jp": "　$nＧ　お渡し\n　いたします。$k\n",
-   "en": ""
+   "en": " please accept $n G.$k\n"
   },
   {
    "id": "t06kuat01:59",
    "jp": "「また　おこしを\n　お待ちしております。$k",
-   "en": ""
+   "en": "We look forward to your next visit.$k"
   },
   {
    "id": "t06kuat01:60",
    "jp": "「現在　$mを\n",
-   "en": ""
+   "en": "Current target: $m.\n"
   },
   {
    "id": "t06kuat01:61",
    "jp": "　$n体　たおす依頼を\n　受けてますね。$k\n「$pさんは\n　現在",
-   "en": ""
+   "en": " You've accepted a request to defeat $n.$k\nSo far, $p-san, you have"
   },
   {
    "id": "t06kuat01:62",
    "jp": "　$n体\n　たおしてます。$k\n「がんばって　ください。$k",
-   "en": ""
+   "en": " defeated $n.$k\nKeep up the good work!$k"
   },
   {
    "id": "t06kuat01:63",
    "jp": "「現在　モンスター退治の依頼は\n　ございません。$k\n「また　あらためて\n　おこしください。$k",
-   "en": ""
+   "en": "There are no monster hunting requests at the moment.$k\nPlease come again another time.$k"
   },
   {
    "id": "t06kuat01:64",
    "jp": "「そうですか。\n　またの　おこしを\n　お待ちしております。$k",
-   "en": ""
+   "en": "I see. We look forward to your next visit.$k"
   },
   {
    "id": "t06kuat01:65",
    "jp": "　$n体\n　たおす依頼が　ございます。\n　お受けになりますか？\n",
-   "en": ""
+   "en": " There's a request to defeat $n.\nWill you accept it?\n"
   },
   {
    "id": "t06kuat01:66",
    "jp": "「お受けいただけますか。\n　ありがとうございます。$k\n",
-   "en": ""
+   "en": "You'll accept it? Thank you very much.$k\n"
   },
   {
    "id": "t06kuat01:67",
    "jp": "　$n体です。\n　では　がんばってください。$k",
-   "en": ""
+   "en": " Number to defeat: $n.\nGood luck out there!$k"
   },
   {
    "id": "t06kuat01:68",
    "jp": "「この町の南に、\n　ニードルロックと呼ばれる\n　不毛の荒野があります。$k\n「そこに、蜃気楼のように\n　現れたり、消えたりする\n　不気味な家があるそうで。$k\n「その家にたどりついた旅人は\n　台所の怪物に\n　食われてしまうとか・・・・。$k\n「ひょっとしたら、\n　ただの怪談話かもしれません。\n　そうであることを願います。\n$k",
-   "en": ""
+   "en": "South of this town, there's a barren wasteland called Needle Rock.$k\nThey say an eerie house appears and disappears out there, like a mirage.$k\nAnd that travelers who reach the house get eaten by a monster in the kitchen...$k\nMaybe it's nothing but a ghost story. I certainly hope so.\n$k"
   },
   {
    "id": "t06kuat01:69",
    "jp": "「謎に包まれた怪物で、\n　暴走する爆弾、としか\n　言いようがないのです。$k\n「残念ながら、ここしばらく\n　有力な目撃情報も\n　入ってきていません。$k\n「いったいどこにいるのか\n　こっちが教えてもらいたい\n　くらいです。\n$k",
-   "en": ""
+   "en": "That monster is shrouded in mystery. The best I can call it is a runaway bomb.$k\nUnfortunately, we haven't had a solid sighting in quite some time.$k\nWhere in the world is it? Frankly, I wish somebody would tell us.\n$k"
   },
   {
    "id": "t06kuat01:70",
    "jp": "「レッドバレーをうろつく\n　最強の戦車型モンスターです。$k\n「とにかく\n　ドでかくて、ぶ厚くて、\n　ぶっといんだそうで。$k\n「出会ったら、倒すことより\n　逃げることを考えたほうが\n　いいかもしれませんよ。\n$k",
-   "en": ""
+   "en": "That's the strongest tank-type monster there is, and it prowls Red Valley.$k\nAll I hear is that it's huge, it's thick, and it's really, really wide.$k\nIf you run into it, you might want to think less about beating it and more about running away.\n$k"
   },
   {
    "id": "t06kuat01:71",
    "jp": "「地上をのし歩く戦艦です。\n　あまりにも巨大なために\n　はるか彼方からでも見えますよ。$k\n「おおむね機嫌が良いときは\n　こちらから手出しをしないかぎり\n　襲ってはこないと言われています。$k\n「もし、怒らせたら・・・・\n　とんでもない目に\n　あわされることでしょう。\n$k",
-   "en": ""
+   "en": "It's a battleship that stomps across the land. It's so gigantic you can see it from far, far away.$k\nThey say that when it's in a good mood, it generally won't attack unless you strike first.$k\nBut if you make it mad... I expect you'll be in for a world of hurt.\n$k"
   },
   {
    "id": "t06kuat01:72",
    "jp": "「美しい女の姿をして、\n　さびしそうに、ひとり街角に\n　たたずんでいるそうですよ。$k\n「だがその正体は\n　男を誘惑しては殺す\n　殺人アンドロイドです。$k\n「この町でも\n　何人もの犠牲者が出ています。$k\n「美しいバラにはトゲがある、と。\n　まぁ、そういうことですか？\n$k",
-   "en": ""
+   "en": "They say she looks like a beautiful woman, standing all alone on a street corner, lonesome as can be.$k\nBut in reality, she's a killer android who lures men in and murders them.$k\nShe's claimed quite a few victims in this very town.$k\nEvery rose has its thorns. I suppose that's the moral here?\n$k"
   },
   {
    "id": "t06kuat01:73",
    "jp": "「うわさでは\n　オーバーロードが地上に\n　産み落としていった怪物だとか。$k\n「まるで落とした財布でも\n　捜してるみたいに、\n　同じ場所をうろうろしています。$k\n「ここからレッドバレーに向かえば\n　確実に出会えます。\n　死ぬかもしれませんがね。\n$k",
-   "en": ""
+   "en": "Rumor has it that Overlord gave birth to that monster, dropped it down here on the ground, and flew off.$k\nIt keeps wandering around the same spot, as if it were looking for a wallet it dropped.$k\nHead for Red Valley from here and you're sure to meet it. You may also die, mind you.\n$k"
   },
   {
    "id": "t06kuat01:75",
    "jp": "「いらっしゃいませ！\n　ここは宿屋です。\n　お泊りですか？",
-   "en": ""
+   "en": "Welcome! This is an inn. Would you like to stay the night?"
   },
   {
    "id": "t06kuat01:76",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat01:77",
    "jp": "$d「では　どの部屋に\n　お泊りに　なりますか？",
-   "en": ""
+   "en": "$dThen which room would you like?"
   },
   {
    "id": "t06kuat01:78",
    "jp": "鉄の間\n鋼の間\n鉄の間\n鋼の間\nやめる",
-   "en": ""
+   "en": "Iron Room\nSteel Room\nIron Room\nSteel Room\nNever mind"
   },
   {
    "id": "t06kuat01:79",
    "jp": "$d「さようで　ございますか？\n　では　また　おこしください。$k",
-   "en": ""
+   "en": "$dIs that so? Then please come again.$k"
   },
   {
    "id": "t06kuat01:80",
    "jp": "$d「鉄の間",
-   "en": ""
+   "en": "$dThe Iron Room"
   },
   {
    "id": "t06kuat01:81",
    "jp": "$d「鋼の間",
-   "en": ""
+   "en": "$dThe Steel Room"
   },
   {
    "id": "t06kuat01:82",
    "jp": "$d「２０４号室",
-   "en": ""
+   "en": "$dRoom 204"
   },
   {
    "id": "t06kuat01:83",
    "jp": "$d「３０３号室",
-   "en": ""
+   "en": "$dRoom 303"
   },
   {
    "id": "t06kuat01:84",
    "jp": "で　ございますね。\n　承知いたしました。$k\n",
-   "en": ""
+   "en": ", then. Very good.$k\n"
   },
   {
    "id": "t06kuat01:85",
    "jp": "「お$n人様で\n",
-   "en": ""
+   "en": "For a party of $n, that comes to\n"
   },
   {
    "id": "t06kuat01:86",
    "jp": "　$nＧに　なりますが\n　よろしいでしょうか？",
-   "en": ""
+   "en": " $n G. Is that all right?"
   },
   {
    "id": "t06kuat01:87",
    "jp": "$d「では　どうぞ　ごゆっくり\n　おやすみください。$k",
-   "en": ""
+   "en": "$dThen please make yourselves at home, and sleep well.$k"
   },
   {
    "id": "t06kuat01:88",
    "jp": "$d「お客様！　残念ながら　お金が\n　足らないようで　ございます。$k\n「ほかの部屋に　なさっては\n　いかがでしょうか？",
-   "en": ""
+   "en": "$dI'm terribly sorry, sir, but it seems you don't have enough money.$k\nPerhaps you'd care to take another room?"
   },
   {
    "id": "t06kuat01:89",
    "jp": "$d「ほかの部屋に　なさいますか？",
-   "en": ""
+   "en": "$dWould you like another room?"
   },
   {
    "id": "t06kuat01:90",
    "jp": "$dぷーーーん！$k\n蚊が　$n匹　あらわれた！$k\n",
-   "en": ""
+   "en": "$dBzzzzzzz!$k\nMosquito attack! $n of them!$k\n"
   },
   {
    "id": "t06kuat01:91",
    "jp": "$d$iを\n使いますか？",
-   "en": ""
+   "en": "$dUse the $i?"
   },
   {
    "id": "t06kuat01:92",
    "jp": "$pは\n$iを\n使った！$k\n",
-   "en": ""
+   "en": "$p used the $i!$k\n"
   },
   {
    "id": "t06kuat01:93",
    "jp": "蚊を　$n匹　退治した！$k\n",
-   "en": ""
+   "en": "Mosquitoes wiped out: $n!$k\n"
   },
   {
    "id": "t06kuat01:94",
    "jp": "$Pは\n血を　吸われた！$k",
-   "en": ""
+   "en": "$P got bitten and lost some blood!$k"
   },
   {
    "id": "t06kuat01:95",
    "jp": "「満タンサービスへ\n　ようこそ。$k\n「補給ですか？\n",
-   "en": ""
+   "en": "Welcome to the Fill-Up Service.$k\nAre you here for a refill?\n"
   },
   {
    "id": "t06kuat01:96",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat01:97",
    "jp": "「はい　かしこまりました。$k\n",
-   "en": ""
+   "en": "Certainly.$k\n"
   },
   {
    "id": "t06kuat01:98",
    "jp": "$d「耐久力がへったり\n　弾がなくなったら\n　うちへ　きてください。$k",
-   "en": ""
+   "en": "$dIf your Durability drops or you run out of ammo, please come and see us.$k"
   },
   {
    "id": "t06kuat01:99",
    "jp": "$d「あれ？！おクルマは\n　どこでしょう？$k\n「おクルマに　乗ってきてください。\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dHuh!? Where might your vehicle be?$k\nPlease come back in your vehicle. We'll be waiting.$k"
   },
   {
    "id": "t06kuat01:100",
    "jp": "$d「おや？！　お客様。\n　その　おクルマは\n　すでに　満タンですよ。$k\n「またの　おこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dOh!? But sir, that vehicle is already full.$k\nWe look forward to your next visit.$k"
   },
   {
    "id": "t06kuat01:101",
    "jp": "$d「ん！？\n　壊れているパーツが　ありますね。$k\n「それらは　修理しないと\n　満タンにできませんよ。$k\n「なので、壊れていないものだけ\n　満タンにしますが\n　よろしいですか？",
-   "en": ""
+   "en": "$dHm!? Some of your parts are broken.$k\nWe can't fill those up until they've been repaired.$k\nSo we'll fill up only what isn't broken. Is that all right?"
   },
   {
    "id": "t06kuat01:102",
    "jp": "$d「では　破損箇所を\n　修理しますか？",
-   "en": ""
+   "en": "$dThen would you like the damage repaired?"
   },
   {
    "id": "t06kuat01:103",
    "jp": "$d「そうですか。\n　では　また　おこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dI see. We look forward to your next visit.$k"
   },
   {
    "id": "t06kuat01:104",
    "jp": "$d「どれを　補給しましょう？\n",
-   "en": ""
+   "en": "$dWhich part shall we refill?\n"
   },
   {
    "id": "t06kuat01:105",
    "jp": "$d「おや？\n　おやめに　なるんですね。$k\n「では　またのおこしを\n　お待ちして　おります。$k",
-   "en": ""
+   "en": "$dOh? Changed your mind?$k\nThen we look forward to your next visit.$k"
   },
   {
    "id": "t06kuat01:106",
    "jp": "$d「$iですね。\n　なにを　補給しましょう？\n",
-   "en": ""
+   "en": "$dThe $i, then.\nWhat shall we refill?\n"
   },
   {
    "id": "t06kuat01:107",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": ""
+   "en": "Both\nAmmo\nDurability\nNever Mind"
   },
   {
    "id": "t06kuat01:108",
    "jp": "$d「おや？\n　おやめになるんですね。$k\n「では　ほかを補給しますか？\n",
-   "en": ""
+   "en": "$dOh? Changed your mind?$k\nThen shall we refill another part?\n"
   },
   {
    "id": "t06kuat01:109",
    "jp": "$d「$iの\n　弾薬と　耐久力の\n　両方を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "$dBoth Ammo and Durability for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t06kuat01:110",
    "jp": "　しめて　$nＧに　なりますが\n　よろしいですか？\n",
-   "en": ""
+   "en": " a total of $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat01:111",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\n"
   },
   {
    "id": "t06kuat01:112",
    "jp": "「弾薬と耐久力を\n　選んで　補給しますか？\n",
-   "en": ""
+   "en": "Would you like to choose between Ammo and Durability instead?\n"
   },
   {
    "id": "t06kuat01:113",
    "jp": "$d「では　なにを　補給しましょう？\n",
-   "en": ""
+   "en": "$dThen what shall we refill?\n"
   },
   {
    "id": "t06kuat01:114",
    "jp": "「$i　満タン！\n",
-   "en": ""
+   "en": "$i: full!\n"
   },
   {
    "id": "t06kuat01:115",
    "jp": "「チェック　完了！$k\n「はい！\n　お待たせ　しました！$k\n",
-   "en": ""
+   "en": "Check complete!$k\nThere! Thank you for waiting!$k\n"
   },
   {
    "id": "t06kuat01:116",
    "jp": "「次は　どこを　補給しましょう？\n",
-   "en": ""
+   "en": "Which part shall we refill next?\n"
   },
   {
    "id": "t06kuat01:117",
    "jp": "「もう　補給できる\n　場所はないですね。$k\n「ご利用\n　ありがとう　ございましたー！$k",
-   "en": ""
+   "en": "There's nothing left to refill.$k\nThank you for your business!$k"
   },
   {
    "id": "t06kuat01:118",
    "jp": "「$iの\n　弾薬を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "Ammo for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t06kuat01:119",
    "jp": "「$i　弾薬満タン！\n",
-   "en": ""
+   "en": "$i: Ammo full!\n"
   },
   {
    "id": "t06kuat01:120",
    "jp": "「バラ売りなら\n　１発　$nＧですが\n　補給しますか？\n",
-   "en": ""
+   "en": "If you'd rather buy it loose, it's $n G per round. Would you like some?\n"
   },
   {
    "id": "t06kuat01:121",
    "jp": "$d「では　何発　補給しますか？\n",
-   "en": ""
+   "en": "$dThen how many rounds shall we load?\n"
   },
   {
    "id": "t06kuat01:122",
    "jp": "$d「$iの　弾薬を\n",
-   "en": ""
+   "en": "$dAmmo for the $i:\n"
   },
   {
    "id": "t06kuat01:123",
    "jp": "　$n発　補給ですね。\n　かしこまりました。$k\n「そうしますと　しめて\n",
-   "en": ""
+   "en": " $n-round refill. Certainly.$k\nThat comes to\n"
   },
   {
    "id": "t06kuat01:124",
    "jp": "「$i",
-   "en": ""
+   "en": "$i"
   },
   {
    "id": "t06kuat01:125",
    "jp": "　$n発　補給！\n",
-   "en": ""
+   "en": " -- $n-round refill!\n"
   },
   {
    "id": "t06kuat01:126",
    "jp": "$d「$iの\n　耐久力を補給ですね。$k\n「そうしますと　満タンですと\n",
-   "en": ""
+   "en": "$dDurability for the $i, then.$k\nA full refill comes to\n"
   },
   {
    "id": "t06kuat01:127",
    "jp": "「$i　耐久力満タン！\n",
-   "en": ""
+   "en": "$i: Durability full!\n"
   },
   {
    "id": "t06kuat01:128",
    "jp": "$d「こちらを　すべて　満タンですね。\n",
-   "en": ""
+   "en": "$dA full refill for everything here, then:\n"
   },
   {
    "id": "t06kuat01:129",
    "jp": "$d「そうですか。$k\n",
-   "en": ""
+   "en": "$dI see.$k\n"
   },
   {
    "id": "t06kuat01:130",
    "jp": "$d「では　どこかを　えらんで\n　補給しますか？\n",
-   "en": ""
+   "en": "$dThen would you like to choose a part to refill?\n"
   },
   {
    "id": "t06kuat01:131",
    "jp": "「全補給　完了！$k\n「はい！\n　お待たせ　しました！$k\n「ご利用\n　ありがとう　ございましたー！$k",
-   "en": ""
+   "en": "Full refill complete!$k\nThere! Thank you for waiting!$k\nThank you for your business!$k"
   },
   {
    "id": "t06kuat01:132",
    "jp": "「では　ほかを補給しますか？\n",
-   "en": ""
+   "en": "Then shall we refill another part?\n"
   },
   {
    "id": "t06kuat01:133",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": ""
+   "en": "Fill Up\nRepair\nNever Mind"
   },
   {
    "id": "t06kuat01:134",
    "jp": "はい\nいいえ",
-   "en": ""
+   "en": "Yes\nNo"
   },
   {
    "id": "t06kuat01:135",
    "jp": "「ここは　クルマの\n　修理屋だ。$k\n「どこか　イカれたのか？\n",
-   "en": ""
+   "en": "This here's a car repair shop.$k\nSomethin' busted on ya?\n"
   },
   {
    "id": "t06kuat01:136",
    "jp": "$d「直したい　クルマが　あったら\n　いつでも　声を　かけてくれ！\n　格安で　直して　やるからよ！$k",
-   "en": ""
+   "en": "$dYou ever got a ride needs fixin', just holler! I'll patch it up for ya dirt cheap!$k"
   },
   {
    "id": "t06kuat01:137",
    "jp": "$d「どれ　みせてみな。$k\n",
-   "en": ""
+   "en": "$dAll right, lemme have a look.$k\n"
   },
   {
    "id": "t06kuat01:138",
    "jp": "「どうした？！\n　クルマは？$k\n「修理したいクルマがあったら\n　乗ってくるか　牽引してくるか\n　してくるんだな。",
-   "en": ""
+   "en": "What gives!? Where's your car?$k\nYou got a ride needs fixin', ya gotta drive it here or tow it here."
   },
   {
    "id": "t06kuat01:139",
    "jp": "わかった\n牽引？",
-   "en": ""
+   "en": "Got it\nTow it?"
   },
   {
    "id": "t06kuat01:140",
    "jp": "$d「じゃあ　まってるぜ！$k",
-   "en": ""
+   "en": "$dRight, I'll be waitin'!$k"
   },
   {
    "id": "t06kuat01:141",
    "jp": "$d「おめぇ　ハンターなのに\n　そんなことも　知らねぇのか！$k\n「牽引ってのはな。\n　クルマに乗って　他のクルマを\n　引っ張ることだ。$k\n「そうすれば、動かないクルマも\n　修理屋まで　もっていけるのさ。$k\n「自分のクルマが１台しかないときは\n　レンタルタンク屋で　クルマを\n　借りるといいぜ！$k",
-   "en": ""
+   "en": "$dYou're a Hunter, and ya don't even know that!?$k\nTowin' is when ya get in one ride and haul another one behind ya.$k\nThat way, ya can get even a dead ride over to the repair shop.$k\nIf ya only got one ride to your name, go borrow one from a rental tank shop!$k"
   },
   {
    "id": "t06kuat01:142",
    "jp": "$d「大丈夫ですね。\n　どこも　こわれてはいませんよ。\n　それではまたお越しください。$k",
-   "en": ""
+   "en": "$dYou're all right. Nothing's broken.\nPlease come again.$k"
   },
   {
    "id": "t06kuat01:143",
    "jp": "$d「えーーっ！\n　このクルマには\n　エンジンがありませんよ！$k\n",
-   "en": ""
+   "en": "$dWhaaat!? This vehicle doesn't have an Engine!$k\n"
   },
   {
    "id": "t06kuat01:144",
    "jp": "$d「えーーっ！\n　このクルマには\n　Ｃ－ユニットがありませんよ！$k\n",
-   "en": ""
+   "en": "$dWhaaat!? This vehicle doesn't have a C-Unit!$k\n"
   },
   {
    "id": "t06kuat01:145",
    "jp": "「さては、捨てちゃいましたね。$k\n「クルマは\n　エンジンと　Ｃ－ユニットがないと\n　壊れてなくても　走れませんよ！$k\n",
-   "en": ""
+   "en": "Aha. You threw it away, didn't you?$k\nWithout an Engine and a C-Unit, a vehicle won't run even if nothing's broken!$k\n"
   },
   {
    "id": "t06kuat01:146",
    "jp": "「今のままじゃ\n　修理しても　はしれませんが\n　それでもよろしいですか？\n",
-   "en": ""
+   "en": "As it is now, it won't run even if we repair it. Shall we go ahead anyway?\n"
   },
   {
    "id": "t06kuat01:147",
    "jp": "「どこかのクルマ用品店で\n　エンジンと　Ｃ－ユニットを\n　そろえるとよいですよ。$k",
-   "en": ""
+   "en": "You'll want to pick up an Engine and a C-Unit at a vehicle shop somewhere.$k"
   },
   {
    "id": "t06kuat01:148",
    "jp": "小破",
-   "en": ""
+   "en": "Damaged"
   },
   {
    "id": "t06kuat01:149",
    "jp": "中破",
-   "en": ""
+   "en": "Badly Damaged"
   },
   {
    "id": "t06kuat01:150",
    "jp": "大破",
-   "en": ""
+   "en": "Wrecked"
   },
   {
    "id": "t06kuat01:151",
    "jp": "鉄くず同然",
-   "en": ""
+   "en": "Scrap"
   },
   {
    "id": "t06kuat01:152",
    "jp": "$d「$iが\n　$S！$k\n",
-   "en": ""
+   "en": "$dThe $i is $S!$k\n"
   },
   {
    "id": "t06kuat01:153",
    "jp": "「これを　修理しますと\n　$nＧ　かかりますが\n　よろしいですか？\n",
-   "en": ""
+   "en": "Repairing this will cost $n G.\nIs that all right?\n"
   },
   {
    "id": "t06kuat01:154",
    "jp": "$d「かしこまりました。\n",
-   "en": ""
+   "en": "$dCertainly.\n"
   },
   {
    "id": "t06kuat01:155",
    "jp": "「はい！　修理いたしました！$k\n「パーツは破損するまえに\n　補給するのが基本ですよ。$k\n「補給のさいには\n　また　うちに　来て下さいませ。$k",
-   "en": ""
+   "en": "There! All repaired!$k\nThe golden rule is to refill your parts before they break.$k\nAnd when you need that refill, please come and see us again.$k"
   },
   {
    "id": "t06kuat01:156",
    "jp": "$d「え？！\n　修理しないのですか！$k\n「あんまり　むちゃしますと\n　とりかえしの\n　つかない事に　なりますよ。$k\n「修理も補給も大切ですよー。$k　",
-   "en": ""
+   "en": "$dWhat!? You're not going to repair it!?$k\nIf you push it too hard, there'll be no undoing the damage.$k\nRepairs and refills both matter, you know!$k "
   },
   {
    "id": "t06kuat01:157",
    "jp": "$d「なんと！\n　お金がたりませんね！\n　ざんねんです。$k",
-   "en": ""
+   "en": "$dOh, my! You don't have enough money! What a shame.$k"
   },
   {
    "id": "t06kuat01:158",
    "jp": "$d「うわぁ～！\n　これは　ひどいですねー！$k",
-   "en": ""
+   "en": "$dWhoooa! This is in terrible shape!$k"
   },
   {
    "id": "t06kuat01:159",
    "jp": "$d「どこを直しましょう？",
-   "en": ""
+   "en": "$dWhich part shall we fix?"
   },
   {
    "id": "t06kuat01:160",
    "jp": "$d「これを　全部　直しますと\n　$nＧ　かかりますが\n　よろしいですか？",
-   "en": ""
+   "en": "$dFixing all of this will cost $n G.\nIs that all right?"
   },
   {
    "id": "t06kuat01:161",
    "jp": "$d「はい、かしこまりました！\n　すぐ　修理いたしますので\n　少々お待ちくださいませ。\n",
-   "en": ""
+   "en": "$dYes, certainly! We'll repair it right away, so please wait just a moment.\n"
   },
   {
    "id": "t06kuat01:162",
    "jp": "「はい！ 直りました。$k\n「あと　これは　サービスです。$k\n$hは\n$iを　もらった。$k\n",
-   "en": ""
+   "en": "There! All fixed.$k\nOh, and this is on the house.$k\n$h received the $i.$k\n"
   },
   {
    "id": "t06kuat01:163",
    "jp": "$d「クルマは　こまめに\n　補給するのことが\n　大事ですよ。$k\n「ま　これからも\n　当店をよろしくお願い致します！$k",
-   "en": ""
+   "en": "$dIt's important to refill your vehicle regularly.$k\nWell, we hope you'll keep on coming to us!$k"
   },
   {
    "id": "t06kuat01:164",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n「どこか　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\nWould you like to choose one part to fix?"
   },
   {
    "id": "t06kuat01:165",
    "jp": "$d「$iを直すんですね。\n",
-   "en": ""
+   "en": "$dYou want the $i fixed, then.\n"
   },
   {
    "id": "t06kuat01:166",
    "jp": "　$nＧ　かかりますが　よろしいですか？\n",
-   "en": ""
+   "en": " That will cost $n G. Is that all right?\n"
   },
   {
    "id": "t06kuat01:167",
    "jp": "「はい！ 直りました。$k\n",
-   "en": ""
+   "en": "There! All fixed.$k\n"
   },
   {
    "id": "t06kuat01:168",
    "jp": "$d「ほかにも　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dWould you like to choose another part to fix?"
   },
   {
    "id": "t06kuat01:169",
    "jp": "$d「なんと！\n　お金がたりませんね！$k\n「ほかを　えらんで\n　なおしますか？",
-   "en": ""
+   "en": "$dOh, my!\nYou don't have enough money!$k\nWould you like to choose a different part to fix?"
   },
   {
    "id": "t06kuat01:170",
    "jp": "「コンピュータが\n　狂ってしまった世界では\n　台所さえ地獄と化す・・・・$k\n「いやまったく、\n　恐ろしい話です。$k",
-   "en": ""
+   "en": "In a world where the computers have gone mad, even the kitchen turns into hell...$k\nBrrr. What a terrifying story.$k"
   },
   {
    "id": "t06kuat01:171",
    "jp": "「この怪物を倒すのは\n　至難の技と\n　言われていたんですが・・・・$k\n「さすがは\n　$pさんですね！\n　たいしたもんだ！$k",
-   "en": ""
+   "en": "They used to say that beating this monster was next to impossible...$k\nBut that's $p-san for you! Really impressive work!$k"
   },
   {
    "id": "t06kuat01:172",
    "jp": "「戦車タイプのモンスターとしては\n　最強といううわさも\n　あったのですが・・・・$k\n「さいきん売り出し中のハンター、\n　$pさんにとっては、\n　敵ではなかったということですね。$k",
-   "en": ""
+   "en": "There were rumors it was the strongest tank-type monster of them all...$k\nBut it was no match at all for $p-san, the hottest new Hunter around.$k"
   },
   {
    "id": "t06kuat01:173",
    "jp": "「またものスゴいのを\n　倒したもんですね！\n　$pさん！$k\n「もはや地上に敵なし！\n　ですか！？$k",
-   "en": ""
+   "en": "You've gone and beaten another monster of a monster, $p-san!$k\nSo there's no one left on land who can match you, eh!?$k"
   },
   {
    "id": "t06kuat01:174",
    "jp": "「見た目はかわいい女の子なのに\n　何かでスイッチが入ると\n　殺人マシーンと化す・・・・$k\n「女の子に近づくのが\n　怖くなりますね。\n　くわばらくわばら・・・・$k",
-   "en": ""
+   "en": "She looks like a cute girl, but then something flips her switch and she turns into a killing machine...$k\nIt's enough to make a man scared of going near girls. Heaven help us...$k"
   },
   {
    "id": "t06kuat01:175",
    "jp": "「長いこと、こいつが\n　あのあたりを　うろついていたのは\n　何か　探していたんでしょうか・・・$k\n「ともかく　あなたのおかげで、\n　クアトロホール周辺も\n　ぐっと安全になりましたよ！$k",
-   "en": ""
+   "en": "It spent such a long time wandering around out there. I wonder if it was looking for something...$k\nAnyway, thanks to you, the area around Quattro Hole is a whole lot safer!$k"
   }
  ]
 }
