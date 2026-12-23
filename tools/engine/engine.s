@@ -225,6 +225,11 @@ LIMIT   = 0x2C
 .org 0x0207DC20 0x0207DC28 win6
     str r2, [r4, #UNREAD]
     strb r2, [r4, #WINBUF]
+; the original never sets the answer of a list (+0x478) in a new window. Hellhole's key slot (d13heru05) waits for that answer without
+; opening a list: with -1 left in the memory it waited for good. The reload of the 0 written just before makes the room
+.org 0x0207DCA8 0x0207DCB0 win_answer
+    str r2, [r4, #0x478]
+    strh r2, [r3, #0x40]
 .org 0x0207DD94 0x0207DD98 win_size
     .word WINBUF + BUFSIZE
 .org 0x0207CDE8 0x0207CDEC choice_buffer

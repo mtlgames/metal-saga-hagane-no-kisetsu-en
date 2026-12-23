@@ -23,6 +23,16 @@ Fixed (`work/fix_pt1.tsv`, `work/fix_pt2.tsv`):
 - [x] ch13/gar step 0032, t00suto09:357 - "Changed your mind?" after a finished deposit - fixed: "Very well. Can I help you with anything else?"
 - [x] t04sabu01:31 (seen while checking a fix) - "Repair it?But there was nobody..." - fixed: 86 messages that another one can follow in the same box now end with a line break (`tools/joins.py`, `script/seams.txt`; the lint and `tests/test_story.py` keep it so)
 - [x] ch7b/ellie3 step 0001, t06kuat04:17 - "Leave It / Keep It" can be read the wrong way round - fixed: "Hand It Over / Keep It"
+- [x] ch7b/scr3 step 0004, t06kuat04:35 - "Clang!Now I only need ..." - fixed with the seams above
+- [x] ch7b/scr3 step 0004, scr50 step 0001, t06kuat04:37 - he counts down from 500.00 tons and then says "50 tons" (the original's slip: its script wants 500.00) - fixed: "500 tons"
+- [x] **ch10b/key2 step 0001, d13heru05 - the game hung at Hellhole's key slot, in our build only** - fixed: a wait of the original reads memory it never set; the window's constructor now sets it (`docs/re/engine.md`, "A wait on unset memory"; test in `tests/test_engine.py`, route `key_slot`). The same presses reach the fight now, as in the original
+- [x] ch12b/meg step 0001, d17last00:13 - Meg's typed dots stood on a line of their own - fixed: they carry on from her sentence
+- [x] newgame step 0183, h00nohj04:1 - Kiki says "this" without her lisp - fixed: "thith"
+- [x] newgame step 0245, 15 copies - "Is this save file all right?" sounds as if the file were damaged - fixed: "Save to this file?"
+- [x] newgame step 0312, world00 - one sentence cut by Jesse's name - fixed: two sentences
+- [x] ch13b/trunk2 step 0003, t00suto09:80 - "Changed your mind?" after something was bought - ruled: the same line answers a declined purchase, as in Japanese (おやめになるんですね); the bought item is not touched
+- [x] ch12b/noah1 step 0022 - "Please name your vehicle." after the last battle - no bug: the game asks the first time the hero gets into a car (0x02078BB8 sets bit 0 of its record), and the jump's hero never had one
+- [x] ch5b - chapters 5 and 6, second round: no issues
 - [x] ch7b/marW step 0003, ch8b/medicine4 step 0002 - "the Marilyn's Wreckage", "dear" - fixed, see above
 
 No bugs:

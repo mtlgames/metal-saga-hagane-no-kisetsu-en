@@ -183,6 +183,13 @@ def test_battle_text_ends_in_two_nuls(orig):
         assert tf.battle(img.arm9, at)[0] == want       # and nothing of the string after it
 
 
+def test_a_new_window_has_no_list_answer(orig):
+    """Hellhole's key slot waits for a list's answer without opening a list: a new window must hold 0 there, not old memory (-1 hangs)."""
+    img = Image(orig)
+    script.insert(img, script.load())
+    assert struct.unpack_from("<2I", img.arm9, 0x0207DCA8 - engine.BASE) == (0xE5842478, 0xE1C324B0)      # str r2, [r4, #0x478]
+
+
 def test_stored_breaks():
     laid = tl.layout(["help"], LONG.replace("$p", "Dan").replace("$i", "key"))
     assert laid.count("\n") >= 2 and all(tl.width(ln) <= tl.HELP_PX for ln in laid.split("\n"))

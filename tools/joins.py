@@ -107,9 +107,10 @@ def joins():
 
 
 def meant(room, a, first, second):
-    """Pieces that belong on one line: dots typed one message at a time, and "Had the $i", which its own sentence goes on from."""
+    """Pieces that belong on one line: dots typed one message at a time (Meg's too, at the end of her sentence), and "Had the $i",
+    which its own sentence goes on from."""
     dots = set(".$k\n")
-    return set(first) <= dots and set(second) <= dots or f"{room}:{a}" == "t06kuat05:54"
+    return set(first) <= dots and set(second) <= dots or f"{room}:{a}" in ("t06kuat05:54", "d17last00:13")
 
 
 def seams():

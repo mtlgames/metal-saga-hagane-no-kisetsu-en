@@ -97,6 +97,16 @@ block, so `choice_width` makes it 21. `tools/qa.py ink` measures every answer bo
   copies do no harm there. The piece size alone doesn't cure it, keeping off line 0 does.
 - `tools/probes/drawlog.lua` logs `PEN DEAD` when the ARM7 writes no pen reading for 60 frames, and `tools/tour.py` fails that scene.
 
+## A wait on unset memory (Hellhole's key slot)
+
+`win_answer` (0x0207DCA8, in the window's constructor) sets the answer of a list (+0x478) to 0 in a new window; the original leaves it unset.
+
+- **Why:** d13heru05 opens the item list (statement 0x1F) and then waits with `yield 0x9`, "a list was answered", which passes when the
+  window has been open (+0xE >= 15) and +0x478 isn't -1. No other script pairs the two (the rest use `yield 0x5`). In the Japanese ROM that memory happened to
+  hold 0x11FFFFFF, in ours, where the heap starts elsewhere, 0xFFFFFFFF: the game waited for good and couldn't be finished.
+- Moving the heap can wake other reads of unset memory. A freeze that only our build has: compare the memory the wait reads in both ROMs.
+- Suite "flow" plays it (`key_slot`). It must start at the question (word 521): from word 563 no window has been open and both ROMs stall.
+
 ## For the translation
 
 - Tight boxes: `file_time` 33 px, `compare` 34, `arcade_choice` 42, `status_label` and `tank_stat` 46, `equip_slot` 58. Item names 106 px,

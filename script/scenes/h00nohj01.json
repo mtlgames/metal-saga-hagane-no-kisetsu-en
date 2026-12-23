@@ -89,7 +89,7 @@
   {
    "id": "h00nohj01:18",
    "jp": "ジェシィ「だれが\n　おぢさんだって？$k",
-   "en": "Jesse: Who're you callin' an old uncle?$k"
+   "en": "Jesse: First \"old mister,\" now \"Uncle\"? Who're you callin' old?$k"
   },
   {
    "id": "h00nohj01:19",
@@ -499,7 +499,7 @@
   {
    "id": "h00nohj01:101",
    "jp": "$dこのセーブファイルで\nよろしいですか？\n",
-   "en": "$dIs this save file all right?\n"
+   "en": "$dSave to this file?\n"
   },
   {
    "id": "h00nohj01:102",
@@ -669,7 +669,7 @@
   {
    "id": "h00nohj01:135",
    "jp": "$d「手がかりを\n　タイムカプセルに入れ、\n　地上絵の沼に隠す」",
-   "en": "$d\"Put the clue in a time capsule and hide it in the Geoglyph Swamp.\""
+   "en": "$d\"Clue sealed in a time capsule and hidden in the Geoglyph Swamp.\""
   },
   {
    "id": "h00nohj01:136",

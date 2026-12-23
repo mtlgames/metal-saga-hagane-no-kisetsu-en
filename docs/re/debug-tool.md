@@ -19,6 +19,25 @@ off for a release. How the game works underneath: [scene-script.md](scene-script
 names, highest numbers), FLAGS={n,..}, AILMENTS={a,b,c}, PARTY={n,..}, LOOK=N (every enemy looks like monster N; its header says what
 each does). There is no fast mode: the emulator already runs headless at several times real speed.
 
+## Playtests: chapters with their story flags
+
+`docs/playtester-brief.md` tells a playtester how; these are for whoever runs the round.
+
+| To | Run |
+|---|---|
+| start a session in a chapter (40 starts), or in any room | `python -X utf8 tools/debug/chapters.py start NAME_or_ROOM SESSION [--need FLAG..] [--party N] [--ride N] [--door N]` |
+| play one event from its first line | the same with `--at WORD`, the last number of `ROOM:0:WORD` in a guide |
+| write a chapter's guide (its events, flags and first lines) | `python -X utf8 tools/debug/chapters.py guide N` |
+| prove that every start works | `python -X utf8 tools/debug/chapters.py check` (copies the build to `work/playtest/rc.nds` first) |
+| see a reported step on the Japanese ROM | `python -X utf8 tools/debug/chapters.py original SESSION STEP` -> `pair.png` (English left) and 50 pictures of the step |
+| ask which flags an event needs, or who uses a flag | `python -X utf8 tools/debug/story.py need FLAG`, `uses FLAG`, `events REGEX` |
+| read every answer list with its question | `python -X utf8 tools/answers.py OUTDIR --parts 6` |
+| find messages that run into each other | `python -X utf8 tools/joins.py` |
+
+The game is played on from a start with the skill's `play.py`. `cheat.lua` holds GOD, WIN and NOENC for a whole session. A jump that
+freezes usually lacks a person the scene moves: the flags that place people are at the top of the room's script. Marion joins only a hero
+with a living companion. Baby Noah can't be beaten with WIN on: every hit heals him, in the original too.
+
 ## Files
 
 - `scenes.py`: the scene list and the only place to edit it. It writes `scene_list.lua` and `scenes.tsv`; `tests/test_debug.py`

@@ -189,7 +189,7 @@
   {
    "id": "h00nohj00:38",
    "jp": "クリフ「オレはだいじょうぶだァ！\n　隠れてろォ！\n　撃たれるぞォ！$k\nクリフ「ジェシィ！\n　ついて来いっ！$k",
-   "en": "Cliff: I'm all riiight! Stay dooown! They'll shoot youuu!$k\nCliff: Jesse! Follow me!$k"
+   "en": "Cliff: I'm all right! Stay hidden! You'll get shot!$k\nCliff: Jesse! Follow me!$k"
   },
   {
    "id": "h00nohj00:39",
@@ -224,7 +224,7 @@
   {
    "id": "h00nohj00:45",
    "jp": "$dキキ「くすん。\n　会えないのは悲ちいけど、\n　よかった。$k",
-   "en": "$dKiki: *sniff* It'th thad that I can't see him, but I'm glad.$k"
+   "en": "$dKiki: *sniff* It'th sad that Kiki can't see him, but Kiki'th glad.$k"
   },
   {
    "id": "h00nohj00:46",
@@ -494,7 +494,7 @@
   {
    "id": "h00nohj00:101",
    "jp": "$dこのセーブファイルで\nよろしいですか？\n",
-   "en": "$dIs this save file all right?\n"
+   "en": "$dSave to this file?\n"
   },
   {
    "id": "h00nohj00:102",

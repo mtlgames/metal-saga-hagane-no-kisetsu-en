@@ -22,3 +22,4 @@ haggle	haggle	2500 -	AUTO=1 EVERY=60
 restaurant	restaurant_count	2000 -	AUTO=1 EVERY=60
 bar	bar_drinks	2500 -	AUTO=1 EVERY=60
 name_vehicle	name_vehicle	6 t17,124;20 -;6 t228,56;200 -	EVERY=60
+key_slot	d13heru05:521	60 -;6 t128,84;110 -;6 t228,105;110 -;6 t128,84;110 -;6 t100,48;110 -;6 t100,48;110 -;6 t128,84;110 -;6 t128,84;110 -;6 t128,84;110 -;6 t128,84;300 -	FULL=1 EVERY=60
