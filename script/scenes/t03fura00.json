@@ -134,12 +134,12 @@
   {
    "id": "t03fura00:27",
    "jp": "$hは\n$iを\nあげた。$k$d",
-   "en": "$h gave him the $i.$k$d"
+   "en": "$h gave him some $i.$k$d"
   },
   {
    "id": "t03fura00:28",
    "jp": "「こ、これだよー。\n　おっかぁのつくった\n　$iと同じだー。$k$d",
-   "en": "Th-This is it! It's just like the $i my ma used to make.$k$d"
+   "en": "Th-This is it! It's $i, just like my ma used to make!$k$d"
   },
   {
    "id": "t03fura00:29",
@@ -284,7 +284,7 @@
   {
    "id": "t03fura00:57",
    "jp": "$hは\n$iを\n受け取った。$k$d",
-   "en": "$h received $i.$k$d"
+   "en": "$h received the $i.$k$d"
   },
   {
    "id": "t03fura00:58",

@@ -318,6 +318,8 @@ def problems(entry, en, terms):
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want, have = tokens(jp), tokens(en)
+    if entry["id"] in textfit.NO_ITEM:
+        del want["$i"]
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     out += format_problems(entry, en)

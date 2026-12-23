@@ -99,12 +99,12 @@
   {
    "id": "h11taki01:20",
    "jp": "「浄水装置を\n　修理してくれたんだってね。\n　ありがとう！$k\n「ついでに、畑で\n　$iを１０個ばかり\n　とってきてくれないかな？$k",
-   "en": "I hear you fixed our water purifier. Thank you!$k\nWhile you're at it, could you go pick me 10 of our $i from the field?$k"
+   "en": "I hear you fixed our water purifier. Thank you!$k\nWhile you're at it, could you go pick some of our $i from the field? 10 should do it.$k"
   },
   {
    "id": "h11taki01:21",
    "jp": "「おお！\n　ごくろうさま！$k\n「$iを１０個、\n　たしかに受けとったよ！\n　じゃあ、つぎは・・・・$k\n「わたしがシリングさんの\n　居所を教える番だね！\n　あんたは良い人だとわかったから。$k\n",
-   "en": "Ohh! Good work!$k\n10 of our $i, all present and accounted for! Now, next up is...$k\nMy turn to tell you where to find Shilling-san! Now that I know you're a good person.$k\n"
+   "en": "Ohh! Good work!$k\nOur $i, all 10 present and accounted for! Now, next up is...$k\nMy turn to tell you where to find Shilling-san! Now that I know you're a good person.$k\n"
   },
   {
    "id": "h11taki01:22",

@@ -53,3 +53,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` §Tours: a stopped tour leaves `emu.py`'s `saves-*` folders behind; clear run folders with rmtree.
 - `translation.md`: grep for strings that are only a full-width space. They are the Japanese indent as a piece of its own and push joined English lines to the right.
 - `jp_left.py --halfwidth`: a font that puts extra Latin letters on half-width kana codes makes every such label count as Japanese.
+- `emulator-qa.md` §Agent playtest: chapter starts come out of the scripts. Read which story flags each event's ifs want and who sets them (`tools/debug/story.py`), warp there with those on, and hand the playtester that list as a guide.
+- `emulator-qa.md` §Agent playtest: a makers' leftover "skip the opening?" branch lists the flags that are on after the opening. Take the base set from there, not from a chain worked out by hand.
+- `emulator-qa.md` §Agent playtest: `play.py` runs share the machine's emulator slots with every other project. A session made by the warp's own run (copy its state and shot to step 0000) costs one slot wait instead of two.
+- `assets/release.py`: `xdelta3 -C 8,1,4,65536,8192,1024,1024` ran over 3 minutes on a 64 MB DS ROM with long padding (stopped); `-C 8,1,4,65536,512,64,1024` takes 5 s, and patchaudit.py passes.
+- `assets/release.py`: gates that don't depend on each other can run side by side on a copy of the build; only qa_gate over the manifests has to come after the steps that write them.
+- `translation.md` §Review: short answer lists get translated without their question ("Leave" for 行く after "Wanna come?"). One review pass over question + answers + what each answer leads to (`tools/answers.py`) finds them.

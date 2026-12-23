@@ -24,6 +24,9 @@ BATTLE = {"monster": 104, "member": 62, "target": 104, "weapon": 118, "item": 11
           "skill:": 112, "num": 36}
 
 
+# Lines whose $i is a slip in the original, so the English writes the words out: the script loads no item (the names stand in brackets
+# after it, and the box shows pages of garbage), or it loads the sum of money as an item number ("got Big Rafflesia Leaf G").
+NO_ITEM = {"d07umin03:2", "t04sabu01:34"}
 # strings whose %s is no item name: what the game puts there
 FILLED = {"arm9:0ED394": ""}    # the text already in the line
 boxes = textlayout.boxes
@@ -91,8 +94,9 @@ def problems(sid, groups, jp, en, box):
         out.append(f"formats {formats(en)}, the game fills {formats(jp)}")
     if "$" in re.sub(r"\$[A-Za-z]", "", en):
         out.append("a dollar sign can't be shown: `$` starts a code")
-    if codes(jp) != codes(en):
-        out.append(f"codes {sorted(codes(en))}, the Japanese has {sorted(codes(jp))}")
+    want = codes(jp) - ({"$i"} if sid in NO_ITEM else set())
+    if want != codes(en):
+        out.append(f"codes {sorted(codes(en))}, the Japanese has {sorted(want)}")
     if unknown := set(re.findall(r"#[A-Z_]+", en)) - textlayout.HASH.keys():
         out.append(f"unknown codes {sorted(unknown)}")
     laid = textlayout.filled(groups, textlayout.layout(groups, en, arm9))

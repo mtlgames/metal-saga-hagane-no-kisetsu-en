@@ -514,7 +514,7 @@
   {
    "id": "arm9:0D553C",
    "jp": "ダウナーフロア",
-   "en": "Downer Floor"
+   "en": "Lower Floor"
   },
   {
    "id": "arm9:0D554C",
@@ -4269,7 +4269,7 @@
   {
    "id": "arm9:0DE748",
    "jp": "「ジョニービーーム！",
-   "en": "Johnny Beeeam!"
+   "en": ": Johnny Beeeam!"
   },
   {
    "id": "arm9:0DE760",
@@ -4784,7 +4784,7 @@
   {
    "id": "arm9:0DF0F0",
    "jp": "「悩殺ＭＣを聞けーっ！",
-   "en": "Get a load of my drop-dead sexy MCing!"
+   "en": ": Get a load of my drop-dead sexy MCing!"
   },
   {
    "id": "arm9:0DF108",
@@ -4799,7 +4799,7 @@
   {
    "id": "arm9:0DF138",
    "jp": "「チョーキングだぜっ！",
-   "en": "Time to bend some strings!"
+   "en": ": Time to bend some strings!"
   },
   {
    "id": "arm9:0DF150",
@@ -4834,7 +4834,7 @@
   {
    "id": "arm9:0DF1E0",
    "jp": "「超絶エレキをくらえ！",
-   "en": "Eat my mind-blowing electric guitar!"
+   "en": ": Eat my mind-blowing electric guitar!"
   },
   {
    "id": "arm9:0DF1F8",
@@ -5114,7 +5114,7 @@
   {
    "id": "arm9:0DF720",
    "jp": "「筋肉シーーーールド！",
-   "en": "Muscle Shieeeeld!"
+   "en": ": Muscle Shieeeeld!"
   },
   {
    "id": "arm9:0DF738",
@@ -5284,7 +5284,7 @@
   {
    "id": "arm9:0DFAF4",
    "jp": "「ボマーリーゼント発射！",
-   "en": "Bomber Pompadour, fire!"
+   "en": ": Bomber Pompadour, fire!"
   },
   {
    "id": "arm9:0DFB10",
@@ -5449,7 +5449,7 @@
   {
    "id": "arm9:0DFE90",
    "jp": "「タナカチョーーーップ！",
-   "en": "Tanaka Chooooop!"
+   "en": ": Tanaka Chooooop!"
   },
   {
    "id": "arm9:0DFEAC",
@@ -5459,12 +5459,12 @@
   {
    "id": "arm9:0DFEC8",
    "jp": "「タナカフルスロットル！",
-   "en": "Tanaka Full Throttle!"
+   "en": ": Tanaka Full Throttle!"
   },
   {
    "id": "arm9:0DFEE4",
    "jp": "「タナカビーーーーーム！",
-   "en": "Tanaka Beeeeeeam!"
+   "en": ": Tanaka Beeeeeeam!"
   },
   {
    "id": "arm9:0DFF00",
@@ -5704,7 +5704,7 @@
   {
    "id": "arm9:0E04CC",
    "jp": "「ツインターボドロップキック！",
-   "en": "Twin Turbo Dropkick!"
+   "en": ": Twin Turbo Dropkick!"
   },
   {
    "id": "arm9:0E04EC",
@@ -5724,12 +5724,12 @@
   {
    "id": "arm9:0E05AC",
    "jp": "「タナカスープレックス２０１０！",
-   "en": "Tanaka Suplex 2010!"
+   "en": ": Tanaka Suplex 2010!"
   },
   {
    "id": "arm9:0E72F0",
    "jp": "ＢＳレーザーを起動させた！",
-   "en": " activates the BS Laser!"
+   "en": "activates the BS Laser!"
   },
   {
    "id": "arm9:0E730C",
@@ -5739,7 +5739,7 @@
   {
    "id": "arm9:0E7324",
    "jp": "すでに起動されていた！",
-   "en": " is already active!"
+   "en": "is already active!"
   },
   {
    "id": "arm9:0E733C",
@@ -5829,7 +5829,7 @@
   {
    "id": "arm9:0E74D0",
    "jp": "鉄くず同然になった！",
-   "en": " is now scrap!"
+   "en": "is now scrap!"
   },
   {
    "id": "arm9:0E74E8",
@@ -5839,7 +5839,7 @@
   {
    "id": "arm9:0E74F0",
    "jp": "大破した！",
-   "en": " is wrecked!"
+   "en": "is wrecked!"
   },
   {
    "id": "arm9:0E74FC",
@@ -5849,7 +5849,7 @@
   {
    "id": "arm9:0E7504",
    "jp": "中破した！",
-   "en": " is badly damaged!"
+   "en": "is badly damaged!"
   },
   {
    "id": "arm9:0E7510",
@@ -5859,7 +5859,7 @@
   {
    "id": "arm9:0E7518",
    "jp": "破損した！",
-   "en": " is damaged!"
+   "en": "is damaged!"
   },
   {
    "id": "arm9:0E7524",
@@ -6034,7 +6034,7 @@
   {
    "id": "arm9:0E77F8",
    "jp": "[item]を使った！",
-   "en": " uses [item]!"
+   "en": "uses [item]!"
   },
   {
    "id": "arm9:0E7808",
@@ -6044,12 +6044,12 @@
   {
    "id": "arm9:0E7810",
    "jp": "[item]を使おうとしたが",
-   "en": " tries to use [item],"
+   "en": "tries to use [item],"
   },
   {
    "id": "arm9:0E7824",
    "jp": "もう無かった！",
-   "en": " but it's all gone!"
+   "en": "but it's all gone!"
   },
   {
    "id": "arm9:0E7834",
@@ -6059,7 +6059,7 @@
   {
    "id": "arm9:0E783C",
    "jp": "[item]を使った！",
-   "en": " uses [item]!"
+   "en": "uses [item]!"
   },
   {
    "id": "arm9:0E784C",
@@ -6174,7 +6174,7 @@
   {
    "id": "arm9:0E7A54",
    "jp": "[target]を応急手当した！",
-   "en": " gives [target] First Aid!"
+   "en": "gives [target] First Aid!"
   },
   {
    "id": "arm9:0E7A68",
@@ -6184,7 +6184,7 @@
   {
    "id": "arm9:0E7A70",
    "jp": "カミカゼアタックを仕掛けた！",
-   "en": " launches a Kamikaze Attack!"
+   "en": "launches a Kamikaze Attack!"
   },
   {
    "id": "arm9:0E7A90",
@@ -6254,12 +6254,12 @@
   {
    "id": "arm9:0E7C0C",
    "jp": "バトルパソコンの",
-   "en": " runs the Battle Computer app"
+   "en": "runs the Battle Computer app"
   },
   {
    "id": "arm9:0E7C20",
    "jp": "[skill:FF]！",
-   "en": " [skill:FF]!"
+   "en": "[skill:FF]!"
   },
   {
    "id": "arm9:0E7C28",
@@ -6269,7 +6269,7 @@
   {
    "id": "arm9:0E7C30",
    "jp": "アプリを吸い出そうとした！",
-   "en": " tries to extract an app!"
+   "en": "tries to extract an app!"
   },
   {
    "id": "arm9:0E7C4C",
@@ -6304,7 +6304,7 @@
   {
    "id": "arm9:0E7CF4",
    "jp": "バージョンアップした！",
-   "en": " an Upgrade!"
+   "en": "an Upgrade!"
   },
   {
    "id": "arm9:0E7D0C",
@@ -6929,7 +6929,7 @@
   {
    "id": "arm9:0E8C88",
    "jp": "[monster]の残骸から[nl][item]を見つけた！",
-   "en": "The wreckage of [monster][nl]contained the [item]!"
+   "en": "The remains of [monster][nl]contained the [item]!"
   },
   {
    "id": "arm9:0E8CA4",

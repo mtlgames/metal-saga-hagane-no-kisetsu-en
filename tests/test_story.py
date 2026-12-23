@@ -30,6 +30,29 @@ def test_raid_on_the_farm_comes_in_order():
     assert order[-5:] == [120, 125, 126, 127, 128]
 
 
+def unloaded_names():
+    """Messages whose English prints $i in a function that loads no item before it (the box then shows pages of garbage).
+    Statements that pick or name an item: 0x11 sets it, 0x19-0x20 and 0x24-0x25 are the shop, bag and bar lists."""
+    import pys
+    import story
+    names = {0x11, *range(0x19, 0x21), 0x24, 0x25}
+    out = []
+    for room, sc in pys.scenes():
+        for k in range(len(sc.funcs)):
+            loaded = False
+            for i, op, arg, pushed in story.walk(sc, k):
+                if op != story.STMT:
+                    continue
+                loaded |= arg[0] in names
+                if arg[0] == 0 and pushed and not loaded and "$i" in story.english().get((room, pushed[-1]), ""):
+                    out.append(f"{room}:{pushed[-1]}")
+    return out
+
+
+def test_no_message_prints_an_item_that_was_never_loaded():
+    assert unloaded_names() == []
+
+
 def test_a_start_has_no_flag_its_own_chapter_sets():
     import chapters
     import story

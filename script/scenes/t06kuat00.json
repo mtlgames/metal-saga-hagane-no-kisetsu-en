@@ -109,7 +109,7 @@
   {
    "id": "t06kuat00:24",
    "jp": "$d$pは　あしもとに\nなにやら　バラバラと\n落ちているのに　気づいた。$k\nなんと！\nそれは$iだった。$k\n$d$pは\n$iを　",
-   "en": "$d$p noticed something scattered underfoot.$k\nWell, what do you know! It was $i.$k\n$d$p picked up $i "
+   "en": "$d$p noticed something scattered underfoot.$k\nWell, what do you know! It was some $i.$k\n$d$p picked up $i "
   },
   {
    "id": "t06kuat00:25",
@@ -379,7 +379,7 @@
   {
    "id": "t06kuat00:79",
    "jp": "$d$pは、\nかつてマリリン・グレイだったものの\n残骸を抱きあげた。$k\n激しい戦闘でひどく損傷しているが、\n人形のような美しい顔には\n傷ひとつついていない。$k\nその顔はまるで、\n静かに\n微笑んでいるかのように見えた。$k\n$d$pは\n$iを回収した。$k",
-   "en": "$d$p gently lifted up the wreckage of what had once been Marilyn Gray.$k\nThe fierce battle had left her badly damaged, but there wasn't a single scratch on her beautiful, doll-like face.$k\nIt looked almost as if she were quietly smiling.$k\n$d$p recovered the $i.$k"
+   "en": "$d$p gently lifted up the wreckage of what had once been Marilyn Gray.$k\nThe fierce battle had left her badly damaged, but there wasn't a single scratch on her beautiful, doll-like face.$k\nIt looked almost as if she were quietly smiling.$k\n$d$p recovered $i.$k"
   },
   {
    "id": "t06kuat00:80",

@@ -1,4 +1,42 @@
 # Bugs
 
 What playtesters and players reported. `[x]` lines end with what was done: fixed, or ruled no bug and why. An open line stops a release
-(`tools/release.py`).
+(`tools/release.py`). "Same in the original" means the step was replayed on the Japanese ROM (`tools/debug/chapters.py original`).
+
+## Agent playtest of the release candidate, 2026-12-24 (ROM c34a3d3e, sessions in `work/playtest/chN/`)
+
+Fixed (`work/fix_pt1.tsv`, `work/fix_pt2.tsv`):
+
+- [x] ch5/beko_n3 step 0006, d07umin03:2 - Beko's gifts: pages of garbage instead of three item names. The script loads no item for `$i` there; the Japanese has the names typed in after it and the English had dropped them - fixed: names written out. `tests/test_story.py` now fails on any line that prints an item nobody loaded (this was the only one)
+- [x] ch11/m13 step 0004, arm9:0DFE90 - "Super TanakaTanaka Chooooop!" - fixed: "Super Tanaka: Tanaka Chooooop!", and the other 10 battle cries
+- [x] ch12/e_exit step 0001, arm9:0D553C - "Downer Floor" - fixed: "Lower Floor"
+- [x] ch6/office step 0004, t03fura01:16 - "Wanna come?" answered with "Leave / Stay", the wrong way round - fixed: "Go / Stay here". All 462 answer lists were then read against their questions (`tools/answers.py`)
+- [x] t00suto05:57 (from that reading) - fixed: "I'll butt out / You butt out"
+- [x] ch1/newgame steps 0146-0148, h00nohj01:53 - "I'll go get it" hands the ring over - fixed: "I'll give it to you"
+- [x] ch1/newgame step 0148, h00nohj01:89 - Kiki's lisp drops out in the middle of a line - fixed
+- [x] ch8/jesse6 step 0002, t04sabu03:2 and :10 - a little girl calls Satoru's sister "dear" - fixed: "miss"
+- [x] ch7/tank3 step 0009, t06kuat03:78 - "the tank you have in mind, sonny:" announces a name that never comes - fixed: a question
+- [x] ch2/e_wrench 0001, ch3b/zlater 0001, ch6/at_garage 0001, ch6/at_marion 0001, ch8b/satoru 0002 - "the Hubby's Feelings", "the Zaza's Letter", "the Mom's Soup", "received Secret Memo", "the Coughstopper!." - fixed, and every line whose script names one fixed item was read with that item in it: also "the Marilyn's Wreckage", "It was Full-Tank Drink", "a whole heap of Healing Capsule", "10 of our Fake Onion". Lines that take any item keep "the"
+- [x] t04sabu01:34 (from that reading) - "received Big Rafflesia Leaf G": the original loads 500 as an item number - fixed: "received 500 G". The script gives neither money nor item; that is the original's fault and stays
+- [x] ch13/tank step 0068, arm9:0E77F8 - "Hunter / _uses Dried Jellyfish!" with a stray blank - fixed, with the 15 other lines the battle window starts on a line of their own
+- [x] ch3b/queen step 0004, arm9:0E8C88 - a plant leaves "wreckage" - fixed: "The remains of ..."
+- [x] ch13/gar step 0032, t00suto09:357 - "Changed your mind?" after a finished deposit - fixed: "Very well. Can I help you with anything else?"
+
+No bugs:
+
+- [x] ch8/siege2 step 0026 - Marion doesn't join a hero who is alone - same in the original: the script wants a living companion
+- [x] ch9/kira05 step 0003 - Meg leaves without a message after the futon - same in the original
+- [x] ch9/desert402 step 0004 - Pepperman says goodbye and stays - same in the original
+- [x] ch2/bang step 0010 - an empty box while Jesse fires at Swamba - same in the original
+- [x] ch13/gar step 0030 - garbled tiles for some frames of a dark fade - same in the original
+- [x] ch1late - bright green behind the logo at the save after the credits - same in the original
+- [x] ch1late/farm_ingrid step 0019 - the hero's crying portrait stays on through a fade, without its box - same in the original
+- [x] ch10/at_sun step 0004 - the game stops after Cowrie's line - only after a jump that leaves Sunset out (flag 1114): with him there the scene plays to its end
+- [x] ch1/newgame step 0036, ch13 step 0143 - "Help" opens Quick Save and Message Speed - the original's button says ヘルプ too, and the picture stays as reviewed
+- [x] ch9/ambush step 0010, ch3/deki03 step 0008, ch3/office4 step 0004 - a name alone on its line ("Hunter / drank the ...", "Hunter defeats / the pack of monsters!") - the original's own line break; long names need it
+- [x] ch10/geo_d3 step 0005 - Nadimod's errand breaks after "and" - a list with one item a line, as in the original
+- [x] ch10/ingrid step 0003 - "Paralysis Gas" but "freezing gas" - capitals mark the conditions the game names (Sleep, Poison, Paralysis); freezing and tear gas are none
+- [x] ch3/jelly step 0002 - Tsunade says both her name and "I" - as the Japanese does (glossary.md)
+- [x] ch7/tank3 step 0007 - "Darwin+" reads like "Darwint" in the small font - the font as chosen in phase 5; every "+" item shows it
+- [x] ch7/ride3 step 0010 - the page clears before the choices open - the original has the same page break (t06kuat03:27)
+- [x] ch3b/feed3 step 0001 - the dog's present isn't named - the original has no such message either

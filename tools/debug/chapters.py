@@ -2,10 +2,11 @@
 
   python -X utf8 tools/debug/chapters.py list                 the starts
   python -X utf8 tools/debug/chapters.py start NAME SESSION   a play.py session at that start, cheats on; prints the first shot
-  python -X utf8 tools/debug/chapters.py start ROOM SESSION [--need FLAG..] [--flags FLAG..] [--party N..] [--ride N] [--door N]
+  python -X utf8 tools/debug/chapters.py start ROOM SESSION [--need FLAG..] [--flags FLAG..] [--party N..] [--ride N] [--door N] [--at WORD]
                                                               the same in any room: --need also sets all a flag needs before it
   python -X utf8 tools/debug/chapters.py guide CHAPTER        the chapter's events and ways between rooms, for its playtester
-  python -X utf8 tools/debug/chapters.py check                every start gives a room one can act in -> work/playtest/starts/
+  python -X utf8 tools/debug/chapters.py original SESSION STEP the same start and presses on the Japanese ROM, beside that step's shot
+  python -X utf8 tools/debug/chapters.py check               every start gives a room one can act in -> work/playtest/starts/
 A start has the story flags the chapter's events want from earlier chapters (tools/debug/story.py), and no flag its own events set.
 A session is bound to the ROM it was made with: work/playtest/rc.nds, the copy of the build that `check` makes, so that rebuilding
 disturbs nobody's game (--rom for another; the build itself while there is no copy).
@@ -28,6 +29,7 @@ import pys  # noqa: E402
 import story  # noqa: E402
 from scenes import AREAS  # noqa: E402
 from skill import SKILL  # noqa: E402
+from textfiles import ROM  # noqa: E402
 
 PY = [sys.executable, "-X", "utf8"]
 BUILD, RC = ROOT / "build/metalsaga_en.nds", ROOT / "work/playtest/rc.nds"
@@ -104,7 +106,7 @@ def lua(value):
     return f"'{value}'" if isinstance(value, str) else str(value)
 
 
-def start(session, rom, room, flags, party, ride, door, cheats=("GOD", "WIN", "NOENC")):
+def start(session, rom, room, flags, party, ride, door, cheats=("GOD", "WIN", "NOENC"), at=None):
     """Warp there from a cold boot, keep the state, and open a play.py session on it. -> (exit code, output)"""
     session = Path(session)
     if (session / "rom.txt").exists():
@@ -114,7 +116,7 @@ def start(session, rom, room, flags, party, ride, door, cheats=("GOD", "WIN", "N
     boot.mkdir(parents=True)
     want = {"room": room, "door": door, "flags": flags, "party": party, "full": "true"}
     table = "{" + ",".join(f"{k}={v if k == 'full' else lua(v)}" for k, v in want.items())
-    table += (f",ride={ride}" if ride else "") + "}"
+    table += (f",ride={ride}" if ride else "") + (f",at={at}" if at is not None else "") + "}"
     state = session / "0000.dst"
     r = subprocess.run([*PY, f"{SKILL}/scripts/emu.py", str(rom), "--out", str(boot), "--frames", "900", "--script", "tools/debug/chapter.lua",
                         "--var", f"CHAPTER={table}", "--var", "RICH=1", "--state-out", str(state)],
@@ -132,12 +134,47 @@ def start(session, rom, room, flags, party, ride, door, cheats=("GOD", "WIN", "N
     return 0, str(session / "0000.png")
 
 
+def scene_start(room, word):
+    """The word to start at so that the event at `word` plays: the beginning of the innermost if around it that has a message before
+    it (the middle of a statement would crash the game: its operands are pushed first)."""
+    ops = story.walk(dict(pys.scenes())[room], 0)
+    ends = [(i + 2, i + 1 + pys.signed(arg[0])) for i, op, arg, _ in ops if op == story.JZ]
+    around = sorted((lo for lo, hi in ends if lo <= word < hi), reverse=True)
+    says = [i for i, op, arg, _ in ops if op == story.STMT and arg[0] == 0]
+    return next((lo for lo in around if any(lo < s <= word for s in says)), around[-1] if around else 0)
+
+
 def begin(name, session, rom, a=None):
     if name in STARTS:
         chapter, room, party, extra = STARTS[name]
         return start(session, rom, room, before(chapter, extra), party, None, 1)
     flags = OPENED + [f for f, _ in story.need(a.need)] + a.flags
-    return start(session, rom, name, sorted(set(flags)), a.party, a.ride, a.door, a.cheats)
+    return start(session, rom, name, sorted(set(flags)), a.party, a.ride, a.door, a.cheats,
+                 None if a.at is None else scene_start(name, a.at))
+
+
+def original(session, step):
+    """Replay a session made by start() on the Japanese ROM up to `step`; the two shots side by side."""
+    session = Path(session)
+    table = re.search(r'(\{room=.*\})\]=\], "=--var CHAPTER"', (session / "_boot/_run.lua").read_text("utf-8"))[1]     # as emu.py wrote it
+    rows = [ln.split("\t") for ln in (session / "log.tsv").read_text("utf-8").splitlines()]
+    route = ";".join(["900 -", *(r[2] for r in rows if 0 < int(r[0]) <= step)])
+    out = session / f"_jp{step:04}"
+    long = lambda r: sum(int(s.split()[0]) for s in r[2].split(";"))  # noqa: E731
+    end = 900 + sum(long(r) for r in rows if 0 < int(r[0]) <= step)
+    last = next(long(r) for r in rows if int(r[0]) == step)
+    shots = ",".join(str(n) for n in range(end - last, end, max(3, last // 50)))      # the step itself, about 50 pictures -> f*.png
+    cheats = [a for a in (session / "script.txt").read_text("utf-8").splitlines() if "=" in a]
+    r = subprocess.run([*PY, f"{SKILL}/scripts/emu.py", str(ROM), "--out", str(out), "--route-str", route, "--shots", shots,
+                        "--script", "tools/debug/chapter.lua", "--script", "tools/debug/cheat.lua", "--var", f"CHAPTER={table}", "--var", "RICH=1",
+                        *(x for c in cheats for x in ("--var", c))], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode:
+        return r.returncode, (r.stdout + r.stderr)[-600:]
+    pair = Image.new("RGB", (1028, 768), "purple")
+    pair.paste(Image.open(session / f"{step:04}.png").convert("RGB"), (0, 0))
+    pair.paste(Image.open(out / "final.png").convert("RGB").resize((512, 768), Image.NEAREST), (516, 0))
+    pair.save(out / "pair.png")
+    return 0, str(out / "pair.png")
 
 
 def guide(chapter):
@@ -175,7 +212,7 @@ def check(rom):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=("list", "start", "guide", "check"))
+    ap.add_argument("what", choices=("list", "start", "guide", "check", "original"))
     ap.add_argument("name", nargs="?")
     ap.add_argument("session", nargs="?")
     ap.add_argument("--rom", default=str(RC if RC.exists() else BUILD))
@@ -184,12 +221,17 @@ def main():
     ap.add_argument("--party", type=int, nargs="*", default=[])
     ap.add_argument("--ride", type=int)
     ap.add_argument("--door", type=int, default=1)
+    ap.add_argument("--at", type=int, help="play the event at this word (the last number of ROOM:0:WORD in the guide), from the start of its scene")
     ap.add_argument("--cheats", nargs="*", default=["GOD", "WIN", "NOENC"], help="cheat.lua's switches for a room start (none: --cheats)")
     a = ap.parse_args()
     if a.what == "list":
         print("\n".join(f"{n}\tchapter {c}\t{room}" for n, (c, room, _, _) in STARTS.items()))
     elif a.what == "guide":
         guide(int(a.name))
+    elif a.what == "original":
+        code, text = original(a.name, int(a.session))
+        print(text)
+        sys.exit(code)
     elif a.what == "check":
         if bad := check(a.rom):
             sys.exit("FAILED\n  " + "\n  ".join(bad))

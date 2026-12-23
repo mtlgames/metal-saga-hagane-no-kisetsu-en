@@ -37,6 +37,9 @@ tool calls as the command that makes it.
   `chapters.py start ROOM SESSION2 --need FLAG.. [--flags FLAG..] [--party N..] [--ride N] [--door N]` starts a new session in any room;
   `--need F` turns on flag F and all that comes before it, `--flags` just these. People: 1 Jesse, 2 Pochi, 3 Leoni, 4 Meg, 5 Marion,
   6 Surge; one human companion and the dog at most. Jump rather than spend more than 8 calls on finding the way.
+- **The cheapest way to an event: `--at WORD`.** `chapters.py start ROOM SESSION2 --at WORD [--need FLAG..] [--party N]` plays an event of the
+  guide from the first line of its scene. WORD is the last number of the guide's `ROOM:0:WORD` (function 0 only). Then just tap on.
+  A blank name or item in it comes from the jump, not from the text.
 - **Cheats are on** (HP stays full, enemies fall at one hit, no encounters in rooms): so a level 1 hero, much money, all vehicles parked
   in the start room and a few odd items in the bag are no bugs. In a jump an item from another event may be missing or blank.
 
@@ -50,6 +53,12 @@ tool calls as the command that makes it.
 
 **Before you file an issue that could be the game's own behaviour** (a freeze, an odd empty box, something out of order), say in the line
 that you suspect the original does it too; the controller replays it on the Japanese ROM.
+
+No bugs, checked on the original: a name alone on its line in "Hunter / drank the ..." and "Hunter defeats / the pack of monsters!"; people
+who say goodbye and still stand there; a companion who leaves without a message (futon of the Killer House); an empty box for two seconds
+while something is fired; a choice over an empty box; Tsunade saying her own name for "I"; Marion refusing a hero who is alone.
+
+Helper scripts: put your chapter in their names. All playtesters share one scratchpad.
 
 ## How to spend the budget
 The main events of the chapter first, in the guide's order, then its side stories, shops and signs. Choose the odd answer at choices

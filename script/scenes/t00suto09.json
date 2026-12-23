@@ -264,7 +264,7 @@
   {
    "id": "t00suto09:53",
    "jp": "$d$hは\n$iを　手に入れた。$k",
-   "en": "$d$h got the $i!$k"
+   "en": "$d$h got $i!$k"
   },
   {
    "id": "t00suto09:67",
@@ -1044,7 +1044,7 @@
   {
    "id": "t00suto09:357",
    "jp": "$d「おやめに　なるのですか。\n　では　他に　ご用は？",
-   "en": "$dChanged your mind? Then can I help you with anything else?"
+   "en": "$dVery well. Can I help you with anything else?"
   },
   {
    "id": "t00suto09:358",
