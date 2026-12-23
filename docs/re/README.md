@@ -15,3 +15,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | encoding, text files, pointer formats, control codes, box limits, free space | formats verified; most code meanings, buffer limits and spare RAM are guesses |
 | [font.md](font.md) | font file, drawing functions | file and the two main hooks verified; the rest read from code |
 | [graphics.md](graphics.md) | picture formats; every picture with Japanese lettering (the redraw list) | verified; limits listed at its end |
+| [scene-script.md](scene-script.md) | main loop, save data and save file, scene script machine, message window, battle units, free RAM | verified by the debug tool; guesses marked |
+| [debug-tool.md](debug-tool.md) | how to reach any scene, show any string, edit a save | in use |

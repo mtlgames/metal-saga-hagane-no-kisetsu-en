@@ -7,6 +7,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/metalsaga_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/setup_check.py`  (build, doctor, smoke)
+- Debug tool: `python -X utf8 tools/debug/regen.py` proves all scenes, saves and the string viewer (4 min; states in `work/states/`). One scene, any string, save editing: `docs/re/debug-tool.md`. New scenes go in `tools/debug/scenes.py`.
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (from phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, `pip install ndspy pytest numpy pillow keystone-engine capstone`, then `fetch_emu.py desmume --version qa-5` and `fetch_emu.py xdelta3 --version v3.1.0` (skill `scripts/`).

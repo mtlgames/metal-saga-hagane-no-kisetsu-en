@@ -11,3 +11,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - `graphics.md`: a flattened map render hides lettering under opaque layers: draw layer 1 last, and have reviewers check covered layers too.
 - `graphics.md`: parallel survey reviewers overwrote each other's scripts in the shared scratch folder: name a subfolder per agent in the dispatch.
 - `emulator-qa.md`: the DeSmuME QA fork without `--debugger` missed one `L.on_exec` hook (AMSJ 0x0207AE90) while another in the same run fired; pass `--debugger` when a hook's silence matters.
+- `emulator-qa.md`: `emu.py` joins the driver and all `--script` files into one: a global or `--var` named like one of the driver's (`KEYS`, `SHOTS`) collides, and each script's top-level locals are visible to the next. Pick other names.
+- `emulator-qa.md`: a string viewer that really touches the screen moves the party once the box closes, and the event it walks into gets logged as the string shown. Do what the box does on a touch in RAM instead, and check that the script on screen is your own.
+- `emulator-qa.md`: a warp's proof flag can pass on the wrong picture (AMSJ: two Megs in an edited save): look at a sheet of all proof shots once, and feed the check one broken save to see it fail.
+- `emulator-qa.md`: compare the scene list with the game's own scene files in a test: that found the world map's story talk and the elevator, which no menu tour would have.
+- `emulator-qa.md`: god mode that refills HP every frame doesn't survive one hit above max HP; hold HP far above it.

@@ -1,0 +1,49 @@
+{
+  "_about": "Save file fields for tools/debug/save.py. File: 0x20 header (SDSM), 3 slots of 0x3020, quick-save marks at 0x9080. Offsets are inside a slot; RAM = 0x02165070 + 0x14 + offset up to 0x2F1C, story flags at RAM +0x33D4. party1-3: person number + 1 (0 = empty); seat 2 takes the human companion, seat 3 the dog (3).Types: u8 s8 u16 s16 u32, textN = Shift-JIS text of N bytes with its NUL.",
+  "slot_start": 32,
+  "slot_size": 12320,
+  "slots": 3,
+  "crc": 12316,
+  "fields": {
+    "time": [0, "u32"],
+    "gold": [4, "u32"],
+    "area": [8, "s16"],
+    "room": [10, "s8"],
+    "door": [11, "s8"],
+    "x": [12, "u32"],
+    "y": [16, "u32"],
+    "party1": [20, "u8"],
+    "party2": [21, "u8"],
+    "party3": [22, "u8"],
+    "driving": [23, "u8"]
+  },
+  "people": {
+    "start": 28,
+    "size": 108,
+    "names": ["hero", "jessie", "pochi", "leoni", "meg", "marion", "surge"],
+    "fields": {
+      "name": [0, "text11"],
+      "condition": [41, "s8"],
+      "level": [43, "u8"],
+      "exp": [44, "u32"],
+      "hp": [48, "u16"],
+      "maxhp": [50, "u16"]
+    }
+  },
+  "vehicles": {
+    "start": 784,
+    "size": 348,
+    "count": 11,
+    "fields": {
+      "flags": [0, "u16"],
+      "kind": [2, "s8"],
+      "name": [4, "text16"],
+      "area": [20, "s16"],
+      "room": [22, "s8"],
+      "x": [24, "u32"],
+      "y": [28, "u32"]
+    }
+  },
+  "bag": {"count": 4614, "start": 5896, "entries": 216},
+  "flags": {"start": 12060, "bytes": 256}
+}
