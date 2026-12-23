@@ -1,0 +1,61 @@
+# Where each picture of docs/re/graphics.md is seen in English in the game: resource, shot of tools/qa.py's tour under work/qa/run/en, what to
+# look at. Every shot comes from a cold boot. "-": loaded but never drawn. tools/qa.py check compares this list with the survey
+/system/title/title_d_obj	scenes/title/final	Start Adventure, Delete File
+/system/title/title_u	scenes/title/final	Metal Saga, Season of Steel
+/system/name/nme_obj01	scenes/name_entry/final	ABC, abc, Hira, Kata
+/map/dungeon/sys_obj01	scenes/menu/final	Items to Help, MONEY
+/map/world/sys_obj01	scenes/world_map_menu/final	Items to Help, MONEY
+/minigame/mg_bang/sys_obj01	flow/shooting/f000720	MONEY
+/combat/sys/cmd/btl_obj01	scenes/fight_tank/final	Attack to Run, Swap Weapon
+/system/status/sts_obj02	pictures/ailments_1/final	Poison, Cold, Burn (ailments_2: Acid, Daze, Sleep; ailments_3: Numb, Dead)
+/system/status/sts_obj03	-	a broken vehicle's icon blinks; the labels in this file are never drawn, in the original either
+/system/cmd/cmd_obj01	scenes/menu_items/final	Sort, Swap (menu_equip: Status, Equip, Skills; tank_part: Items, Shells)
+/system/cmd/file_obj01	pictures/file_clear/final	Clear badge
+/system/cmd/tnk_shp	boxes/design/final	MONEY
+/system/vendor/obj/jihanki_obj01	scenes/vending_03/final	SOLD, MONEY
+/jukebox/jukebox_bg02	scenes/jukebox_01/final	Back
+/jukebox/jukebox_obj01	scenes/jukebox_01/final	Back
+/poster/pos_03	pictures/poster_done/final	DONE stamp
+/system/computer/com_s_door	scenes/computer_03/final	Door Control, Shinwa
+/system/computer/com_s_hor	pictures/hologram_switches/final	Hologram Control, Scenery, People, Monsters
+/system/computer/com_s_hor_obj	pictures/hologram_switches/final	OFF, ALL
+/system/computer/com_s_rift	pictures/lift_floors/final	Lift Control, Shinwa
+/system/computer/com_s_rift_obj	pictures/lift_floors/final	Basement 1, 3, 4
+/system/computer/input_device_obj	pictures/hack_button/final	Hacking
+/minigame/mg_bang/mg_bang01	flow/shooting/f001200	Score, Shells Left
+/minigame/mg_bang/mg_bang04	flow/shooting/f000720	Tank Bang Bang
+/minigame/mg_slot/mg_slot01	flow/slots/f000900	Hunter Slots
+/minigame/mg_slot/mg_slot02	flow/slots/f000900	Hunter Slots, Quit
+/minigame/mg_slot/mg_slot04	flow/slots/f001140	Quit
+/system/bs/bst_103	scenes/picture_103/final	Story
+/system/bs/bst_104	scenes/picture_104/final	Artwork
+/system/bs/bst_105	scenes/picture_105/final	Music
+/system/bs/bst_106	scenes/picture_106/final	Metal Saga, Season of Steel
+/system/bs/bst_107	scenes/picture_107/final	opening text
+/system/bs/bst_108	scenes/picture_108/final	opening text
+/system/bs/bst_109	scenes/picture_109/final	opening text
+/system/bs/bst_270	flow/opening_text/f004000	opening text, its last lines as they scroll
+/system/bs/bst_271	scenes/picture_271/final	The next day
+/system/bs/bst_272	scenes/picture_272/final	Metal Saga, Season of Steel
+/system/bs/bst_260	scenes/picture_260/final	hint
+/system/bs/bst_261	scenes/picture_261/final	password, 1 of 7
+/system/bs/bst_262	scenes/picture_262/final	password, 2 of 7
+/system/bs/bst_263	scenes/picture_263/final	password, 3 of 7
+/system/bs/bst_264	scenes/picture_264/final	password, 4 of 7
+/system/bs/bst_265	scenes/picture_265/final	password, 5 of 7
+/system/bs/bst_266	scenes/picture_266/final	password, 6 of 7
+/system/bs/bst_267	scenes/picture_267/final	password, 7 of 7
+/system/bs/bst_268	scenes/picture_268/final	hint, lower half
+/ending/ending00	flow/credits/f001500	staff roll
+/ending/ending01	flow/credits/f002250	staff roll
+/ending/ending02	flow/credits/f006500	staff roll
+/ending/ending03	flow/credits/f006750	staff roll
+/ending/ending04	flow/credits/f007500	staff roll
+/ending/ending05	flow/credits/f008000	staff roll
+/ending/ending06	flow/credits/f008500	staff roll
+/ending/ending07	flow/credits/f009000	staff roll
+/ending/ending08	flow/credits/f009500	staff roll
+/ending/ending09	flow/credits/f010250	staff roll
+/ending/ending10	flow/credits/f009750	staff roll
+/combat/mon/m080	pictures/truck_oxhorse/final	A Man's Way
+/combat/mon/m081	pictures/truck_top_bull/final	A Man's Way

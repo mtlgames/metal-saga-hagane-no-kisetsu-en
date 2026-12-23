@@ -15,6 +15,7 @@ HEAD, NAME = 13, 15  # font sizes
 WEIGHT = 700             # bold
 WIDTHS = (87.5, 75, 62)  # semi-condensed, narrower for a line that would not fit
 LIGHT = 230          # the outline's grey
+MAX_W = 180         # the roll is drawn up to 1.4 times as wide at the screen's ends, where the widest Japanese line (208 px) is cut
 
 # Each line: (top, bottom of the Japanese line in the tall picture, is a heading, English).
 # Beside a name: the kanji and how sure the reading is (sure / likely / guess).
@@ -150,9 +151,10 @@ def shift(m, dy, dx):
 
 
 def draw_line(tall, top, bottom, head, text):
-    for wide in WIDTHS:  # a narrower cut for the long lines
-        a, base, cap = letters(text, HEAD if head else NAME, wide)
-        if a.shape[1] <= 248:
+    size = HEAD if head else NAME
+    for smaller, wide in [(0, w) for w in WIDTHS] + [(n, WIDTHS[-1]) for n in (1, 2, 3, 4)]:  # long lines: narrower, then smaller
+        a, base, cap = letters(text, size - smaller, wide)
+        if a.shape[1] <= MAX_W - 4:
             break
     a = np.pad(a, ((0, 0), (2, 2)))
     core = a >= 0.45
@@ -166,7 +168,7 @@ def draw_line(tall, top, bottom, head, text):
     grey = LIGHT * (1 - dark)
 
     width = a.shape[1]
-    if width > 252:
+    if width > MAX_W:
         raise ValueError(f"{text}: {width} px wide")
     x = (256 - width + 1) // 2
     y = (top + bottom + cap) // 2 - base

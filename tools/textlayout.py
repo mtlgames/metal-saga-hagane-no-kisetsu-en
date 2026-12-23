@@ -8,13 +8,14 @@ Works on the text of script/*.json, before engine.text().
 """
 import re
 from functools import lru_cache
+from itertools import combinations_with_replacement
 from pathlib import Path
 
 import engine
 
 ROOT = Path(__file__).resolve().parents[1]
 
-WINDOW_PX, HELP_PX, ARCADE_PX = 222, 240, 240
+WINDOW_PX, HELP_PX, ARCADE_PX = 220, 240, 240
 # widest value of each variable: a person's name, a vehicle's, an item's, 8 digits
 PERSON, VEHICLE, H_ITEM, ITEM, NUMBER = 62, 84, 106, 118, 48
 CODES = {"p": PERSON, "P": PERSON, "h": PERSON, "i": ITEM, "I": ITEM, "n": NUMBER, "N": NUMBER, "t": VEHICLE, "T": VEHICLE}
@@ -79,7 +80,36 @@ def narrow(s):
     return "".join(engine.narrow(p) if len(p) == 1 else p for p in PIECE.findall(s))
 
 
+# Labels before a value: {group: (pattern, px)}. Blanks fill each up to px, so that what follows stands in a column.
+COLUMN = {"equip_slot": (r"[\w ]+: *", 56), "tank_stat": (r"\w+: *", 46), "hole": (r".* ", 72)}
+ARMOUR = 10, 51                 # "Defense:       →    ": the label's bytes (the game writes its digits at fixed places), and its px
+BLANKS = {1: engine.BLANK, 3: engine.SPACE, 4: engine.BLANK4, 6: engine.FIGURE}
+
+
+def column(s, px):
+    s = s.rstrip()
+    rest = px - width(s)
+    return s + engine.FIGURE * (rest // 6) + engine.SPACE * (rest % 6 // 3) + engine.BLANK * (rest % 3) if rest >= 0 else s + engine.SPACE
+
+
+def armour(en):
+    label, arrow, _ = re.split(" *(→) *", en)
+    size, px = ARMOUR
+    for fill in combinations_with_replacement(sorted(BLANKS, reverse=True), size - len(label)):
+        if sum(fill) == px - width(label):
+            return label + "".join(BLANKS[n] for n in fill) + engine.FIGURE * 5 + arrow + engine.FIGURE * 4
+    raise ValueError(f"no {size - len(label)} blanks widen {label} to {px} px")
+
+
 def layout(groups, en, arm9=False):
+    for g in set(groups) & COLUMN.keys():
+        if re.fullmatch(COLUMN[g][0], en):
+            px = COLUMN[g][1]
+            return column(narrow(en) if width(en.rstrip()) > px else en, px)
+    if "armour" in groups and "→" in en:        # the marker build has its own text there
+        return armour(en)
+    if "design_line" in groups:     # each line has a place of its own; the Japanese indents under its opening bracket
+        return en.lstrip()
     if "message" in groups and arm9:
         return wrap(en, WINDOW_PX)
     if "help" in groups:

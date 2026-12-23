@@ -219,7 +219,7 @@ def bang():
     px = g.orig(name)
     old = g.orig(name)[86:136, 14:46]
     white, dark = pick(name, old, (255, 255, 255)), pick(name, old, (49, 0, 0))
-    for y0, y1, tops, lines in ((83, 105, (84, 94), ("Hits", "Points")), (115, 137, (116, 126), ("Shells", "Left"))):
+    for y0, y1, tops, lines in ((83, 105, (89,), ("Score",)), (115, 137, (116, 126), ("Shells", "Left"))):
         px[y0:y1, 9:48] = px[y0:y1, 8:9]
         for y, text in zip(tops, lines):
             m = g.mask(text, BOLD, 11, axes=[500], spacing=1)

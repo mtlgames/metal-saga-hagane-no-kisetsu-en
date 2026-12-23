@@ -1,0 +1,15 @@
+# Pictures with text that no plain scene shows (tools/qa.py, suite "pictures"): name, scene, touches, vars. The computers' passwords:
+# PROMISE7 for the lift, PAVILION for the holograms; the hack button needs Surge (companion 6) in the party
+lift_floors	computer_02	500 -;6 t146,73;12 -;6 t182,73;12 -;6 t128,73;12 -;6 t92,73;12 -;6 t191,55;12 -;6 t200,73;12 -;6 t119,55;12 -;6 t146,36;12 -;6 t218,82;400 -
+hologram_switches	computer_04	500 -;6 t146,73;12 -;6 t47,55;12 -;6 t101,91;12 -;6 t191,55;12 -;6 t74,73;12 -;6 t191,55;12 -;6 t128,73;12 -;6 t110,73;12 -;6 t218,82;400 -
+hologram_memo	computer_16	500 -;6 t146,73;12 -;6 t47,55;12 -;6 t101,91;12 -;6 t191,55;12 -;6 t74,73;12 -;6 t191,55;12 -;6 t128,73;12 -;6 t110,73;12 -;6 t218,82;400 -
+hack_button	computer_01	400 -	PARTY={6}
+truck_oxhorse	fight_foot	500 -	LOOK=10
+truck_top_bull	fight_foot	500 -	LOOK=141
+file_clear	sav:work/saves/case_clear.dsv	620 -;6 t128,54;200 -
+ailments_1	menu_status	200 -	AILMENTS={1,2,3}
+ailments_2	menu_status	200 -	AILMENTS={4,5,6}
+ailments_3	menu_status	200 -	AILMENTS={7,8,1}
+poster_done	poster_01	200 -	FLAGS={440}
+poster_done_7	poster_07	200 -	FLAGS={446}
+save_yes_no	save_choose	6 t120,30;60 -

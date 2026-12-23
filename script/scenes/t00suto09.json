@@ -4,7 +4,7 @@
   {
    "id": "t00suto09:1",
    "jp": "「$Tって\n　いいクルマだよね。\n　うらやましいなー。$k",
-   "en": "Nice ride you got there, that $T. Man, I'm jealous.$k"
+   "en": "Nice ride you got there. $T, huh? Man, I'm jealous.$k"
   },
   {
    "id": "t00suto09:2",
@@ -1029,7 +1029,7 @@
   {
    "id": "t00suto09:354",
    "jp": "$d「ん？！\n　$pさんからは\n　なにも　預かってませんよ！$k\n「では　また　預けるものでも\n　ありましたら　お持ちくださいませ。$k",
-   "en": "$dHm?! We aren't holding anything for you, $p-san!$k\nIf you ever have something to deposit, please bring it in.$k"
+   "en": "$dHm!? We aren't holding anything for you, $p-san!$k\nIf you ever have something to deposit, please bring it in.$k"
   },
   {
    "id": "t00suto09:355",

@@ -40,6 +40,8 @@ SAVED = {
     **dict.fromkeys((0xEA230, 0xEA38C, 0xEA398, 0xEA434, 0xEA500, 0xEA56C, 0xEA5CC, 0xEA69C, 0xEA8FC, 0xEADF8, 0xEAE10,
                      0xEAE28, 0xEAE40), 35),
     0xED190: 127, 0xED274: 11, 0xED32C: 15, 0x100810: 31, 0x100808: 4, 0x109C0C: 31}
+# Titles that are English in the original, so script/ doesn't have them: stored again for the engine's narrow space
+JUKEBOX = {0xEA278: "Get It!", 0xEADCC: "The Season of Steel", 0x1086F4: "No Track"}
 
 
 # ---- one string ----
@@ -227,8 +229,8 @@ def english_arm9(img, en):
     SAVED's. Sets img.moved: {string id: RAM address}."""
     data, strings = bytearray(img.arm9), {}
     for p in tf.arm9(img.arm9):
-        text = en.get(f"{p.at:06X}")
-        if p.kind not in ("text", "battle") or not text:
+        text = en.get(f"{p.at:06X}") or JUKEBOX.get(p.at)
+        if p.kind not in ("text", "battle") and p.at not in JUKEBOX or not text:
             continue
         raw = encode_battle(engine.text(text)) if TOKEN.search(text) else encode(engine.text(text))
         room = SAVED.get(p.at, p.end - p.at - 1 if p.at in tf.FIXED else len(raw))
@@ -307,6 +309,8 @@ def insert(img, docs, english=True):
         if path not in ("arm9", "banner"):
             en = {k: engine.text(v) for k, v in en.items()}
         new = {e["id"][len(prefix) + 1:]: en.get(e["id"][len(prefix) + 1:], e["jp"]) for e in entries}
+        if english and path.endswith(".pys"):   # eleven scenes print the Japanese indent before a joined line ("Glug...")
+            new = {k: engine.SPACE if v == "\u3000" else v for k, v in new.items()}
         if new.keys() != want.keys() or len(entries) != len(want):
             raise ValueError(f"script/{name} doesn't list the strings of {path}")
         done += len(en)

@@ -4,8 +4,8 @@
       -> OUT/<scene>/final.png and log.txt (every string drawn, tools/probes/drawlog.lua)
   python -X utf8 tools/tour.py --routes FILE [REGEX]
       FILE: one "name<TAB>scene<TAB>touches" per line; the touches ("6 t60,43;50 -") follow the scene's own. The run ends
-      with the route. Extra --var after a third tab: "RIDE=1 WIN=1". Scene "sav:FILE": no warp, the touches start at
-      power-on with that save file in the cartridge
+      with the route. Extra --var after a third tab: "RIDE=1 WIN=1"; EVERY=60 there keeps a shot every 60 frames (fNNNNNN.png).
+      Scene "sav:FILE": no warp, the touches start at power-on with that save file in the cartridge
   python -X utf8 tools/tour.py --draws [--out work/tour]     OUT/draws.tsv: scene, caller, x, y, address, text
   python -X utf8 tools/tour.py --sheet REGEX [--out ..]      contact sheets of the final frames, OUT/sheet_N.png
 REGEX matches whole names of tools/debug/scenes.tsv, or of FILE. Exit 1 when a scene didn't reach its proof.
@@ -43,7 +43,8 @@ def jobs_of(rows):
     out = []
     for name, scene, touches, extra in rows:
         frames = max(START + length(SCENES.get(scene, {}).get("keys", "")) + length(touches) + 60, 0)
-        out.append((name, scene, frames, [f"PRESS='{touches}'", *extra.split()]))
+        waits = "AUTO=1" in extra and re.fullmatch(r"\d+ -", touches)     # only how long warp.lua plays on by itself
+        out.append((name, scene, frames, [*([] if waits else [f"PRESS='{touches}'"]), *extra.split()]))
     return out
 
 
@@ -56,18 +57,20 @@ def run(job):
            "--timeout", "240"]
     saved = scene.startswith("sav:")
     if saved:
-        cmd += ["--sav", str(ROOT / scene[4:]), "--route-str", extra[0][len("PRESS='"):-1]]
+        cmd += ["--sav", str(ROOT / scene[4:]), "--route-str", extra[0][len("PRESS='"):-1],
+                *(x for v in extra if v.startswith("EVERY=") for x in ("--shot-every", v[6:]))]
     else:
         cmd += ["--frames", str(frames), "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'"]
         for v in [*a.var, *extra]:
-            cmd += ["--var", v]
+            cmd += ["--shot-every", v[6:]] if v.startswith("EVERY=") else ["--var", v]
     if not a.no_log:
         cmd += ["--script", str(ROOT / "tools/probes/drawlog.lua")]
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
                        env=dict(os.environ, EMU_SLOTS=str(a.jobs + 8)))
     log = (out / "log.txt").read_text("utf-8", errors="replace") if (out / "log.txt").exists() else ""
     ok = saved or "SCENE_OK" in log if extra else re.findall(r"^SCENE_(OK|FAIL)", log, re.M)[-1:] == ["OK"]
-    return name, r.returncode == 0 and ok, (r.stdout + r.stderr)[-200:]
+    pen = re.search(r"^PEN DEAD.*", log, re.M)      # touch no longer works from there on (tools/probes/drawlog.lua)
+    return name, r.returncode == 0 and ok and not pen, (pen[0] if pen else (r.stdout + r.stderr)[-200:])
 
 
 def run_all(jobs, a):

@@ -1,4 +1,5 @@
 """Phase 5: the English engine, the text layout, and what tools/textfit.py lets through."""
+import re
 import struct
 import sys
 from pathlib import Path
@@ -97,6 +98,29 @@ def test_compare_labels_clear_their_values(orig):
         assert 169 + tl.width(tl.narrow(word)) - 1 <= 220 - 6 * digits
 
 
+def test_columns():
+    """What stands after a label starts at the same x on every row."""
+    for group, words, px in (("equip_slot", ("Weapon 1:", "Head: ", "Body: ", "Arms: ", "Feet: "), 56),
+                             ("tank_stat", ("Attack:", "Defense:", "Modified:"), 46),
+                             ("hole", ("Cannon Type ", "Machine Gun Type ", "S-E Type ", "Built-In Weapon "), 72)):
+        assert {tl.width(tl.layout([group], w)) for w in words} == {px}
+    rows = [tl.layout(["armour"], f"{w}  →  ") for w in ("Defense:", "Attack:", "Speed:", "Manliness:")]
+    raw = [script.encode(engine.text(r)) for r in rows]
+    assert {(len(r), r.index("→".encode("cp932"))) for r in raw} == {(21, 15)}      # the game writes the digits at fixed bytes
+    assert {tl.width(r[:10]) for r in rows} == {51}
+    assert tl.layout(["armour"], "[a12]") == "[a12]"                                # the marker build's own text
+
+
+def test_names_keep_together():
+    gap = engine.BLANK * engine.SPACE_PX
+    assert engine.text("Dr. L, or Dr. Legend") == f"Dr.{gap}L,~or~Dr.~Legend".replace("~", engine.SPACE)
+
+
+def test_amounts_keep_their_unit():
+    gap = engine.BLANK * engine.SPACE_PX
+    assert engine.text("1,000 G, $n G, 5 Good, 10 to go") == f"1,000{gap}G,~$n{gap}G,~5~Good,~10~to~go".replace("~", engine.SPACE)
+
+
 def test_help_table():
     data = engine.help_table([b"one", b"", b"one", b"two"])
     offsets = struct.unpack_from("<4I", data)
@@ -110,6 +134,14 @@ def test_widths():
     assert engine.width("illi") < engine.width("WMWM")
     assert tl.width("$p 100%% % 8d 100% down") == tl.PERSON + engine.width(" 100%  100% down") + 48
     assert tl.width("%s") == tl.ITEM and tl.width("%3d") == 18 and tl.width("%d") == 30
+
+
+def test_drink_column():
+    """engine.s pads the drinks to DRINK_PX, so that the prices line up: no name may be wider."""
+    px = int(re.search(r"^DRINK_PX = (\d+)", (engine.HERE / "engine.s").read_text("utf-8"), re.M)[1])
+    data = script.load()
+    group = textgroups.groups(data)
+    assert max(tl.width(e["en"]) for e in data["arm9.json"]["entries"] if "drink" in group[e["id"]]) == px
 
 
 LONG = "The tank rolled over the ridge at dawn and nobody in the village dared to look out of a window until the noise had " \

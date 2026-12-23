@@ -30,6 +30,7 @@ CASES = {
     # seat 2 is the one human companion, seat 3 the dog: a second human shows up twice
     "case_party": {"party2": 4, "party3": 3,"leoni.name": "ＷＷＷＷＷ", "vehicle1.name": "ＷＷＷＷＷＷＷ"},
     "case_items": {**{f"item.{i}": 99 for i in range(1, 60)}, "flag.10": 1},
+    "case_clear": {"flag.0": 1},
 }
 
 

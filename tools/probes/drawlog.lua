@@ -3,6 +3,16 @@
 -- TEXT <address> f<frame> draw<align>|expand <caller> <x>,<y> <hex bytes>     (docs/re/text.md: draw_string, expand_string)
 -- draw   0x02030BFC draw_string(font, canvas, text, align): canvas s16 x at +8, y at +10; align 0 left, 1 centre, 2 right of x
 -- expand 0x0207AE90 expand_string(window, out, text): script and message text before its $ codes are filled in
+-- PEN DEAD f<frame>: the ARM7 stopped reading the touch screen, and nothing starts it again (docs/re/engine.md, "Touch"). The word it
+-- writes several times a frame is cleared here every frame; tour.py fails the scene
+local dead = 0
+L.on_frame(function(n)
+  if n < 300 or dead < 0 then return end
+  dead = memory.readword(0x027FFFAC) == 0x1234 and dead + 1 or 0
+  if dead == 60 then L.log("PEN DEAD f" .. n - 59); dead = -1 end      -- a battle's loading stops it for a moment
+  memory.writeword(0x027FFFAC, 0x1234)
+end)
+
 local seen = {}
 local function bytes(at)
   local out = {}

@@ -75,6 +75,28 @@ marker build in `docs/boxes/`. Room was measured from the Japanese layout (x of 
 Two boxes are measured with another group's string in them, because their own couldn't be brought up: `price` (damage words in
 the repair list) and `vending` (the prize line).
 
+**Columns.** Digits are 6 px with their free pixel column at the right. Blanks: 0xA0 is 3 px, 0x20 6 px (U+2007 in `latin` text, for number
+columns), 0x7F 1 px and 0xDD 4 px, which `textlayout.column()` uses to start the second column of a line at one place whatever
+the label's width (`COLUMN`: equipment slots, tank stats, drill holes). An amount keeps its unit: `engine.text()` puts 3 px of 0x7F between a
+number and G, t or tons, where no line breaks. `drink_pad` lines up the prices of the bar's drinks.
+
+**Answer boxes** (0x0207CDB4) are as wide as their longest line in tiles. A box 18 to 20 tiles wide hung over by a sliver of the next screen
+block, so `choice_width` makes it 21. `tools/qa.py ink` measures every answer box and centred text.
+
+**Titles that were English already** (three in the jukebox) aren't in `script/`; `script.JUKEBOX` stores them again, so they get the narrow space too.
+
+## Touch
+
+`vram_copy` (0x02007E58) replaces the SDK's DMA copy to video memory. It sends 4 KB at a time and starts none on lines 259 to 262, 0 and 1.
+
+- **Why:** in the first English build no computer on a map took a touch in DeSmuME, so no password could be typed and the game couldn't be finished. The ARM7
+  reads the pen by a timer that it sets for line 0 of the next frame. DeSmuME stops both processors while a DMA runs. The text layer of a
+  computer is one copy of 48 KB; the English text is drawn faster than the Japanese, so that copy ran from line 253 to line 13. The timer
+  passed its moment, was never set again, and the pen was dead until the screen closed.
+- Measured in DeSmuME only. A real console stops only the processor that started the copy, so it probably never had the fault; the smaller
+  copies do no harm there. The piece size alone doesn't cure it, keeping off line 0 does.
+- `tools/probes/drawlog.lua` logs `PEN DEAD` when the ARM7 writes no pen reading for 60 frames, and `tools/tour.py` fails that scene.
+
 ## For the translation
 
 - Tight boxes: `file_time` 33 px, `compare` 34, `arcade_choice` 42, `status_label` and `tank_stat` 46, `equip_slot` 58. Item names 106 px,

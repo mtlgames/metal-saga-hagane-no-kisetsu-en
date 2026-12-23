@@ -43,4 +43,13 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` §Debug tool: a scene that starts mid-script can print garbage from an unset variable. Check the original before hunting a text bug, and set the variable in the scene.
 - `translation.md` §Story pass: monster names need the pictures. A gun caterpillar was "Potato Vulcan" (イモ = イモムシ) and a dandelion bomb "Bombpoppo" until a reviewer opened the sprites. Give the names batch a contact sheet of the monsters.
 - `translation.md` §Story pass: every fresh review of an unchanged chapter brings new Minor points. Fix the text in one or two rounds, then change it only for Critical and Important ones, or it never settles.
+- `platform-nds.md`: DeSmuME stops both processors during a DMA. A long copy to video memory across line 0 makes the ARM7 miss its touch timer, and the pen stays dead until the screen is set up again. A faster (English) text engine can move a copy there. Copy in small pieces off lines 259 to 1.
+- `emulator-qa.md` §Hooks: have the draw log report "no pen reading for 60 frames". A screen that takes no touch looks perfect on every sheet.
+- `emulator-qa.md` §Tours: tours with fixed button presses don't show a dead screen either. Type each password, press each switch once, and look for the change.
+- `emulator-qa.md` §Text coverage: feeding every string through the game's own window, answer box and battle log (viewer with a BLOCK list) gave full coverage in 5 minutes. Playing scenes reached a fraction.
+- `graphics.md` §Survey: tie every survey row to a shot in a table the gate reads. That found four rows nobody had seen in the game.
+- `qa_gate.py init`: a sheet's build is judged by the file's time. A sheet maker that leaves identical files untouched gets them all "stale": touch them, once every scene was toured on the new build.
+- `qa_gate.py todo` lists only sheets without a current verdict. A sheet whose `issue` was a false alarm must go into a chunk by hand after the brief is changed.
+- `emulator-qa.md` §Tours: a stopped tour leaves `emu.py`'s `saves-*` folders behind; clear run folders with rmtree.
+- `translation.md`: grep for strings that are only a full-width space. They are the Japanese indent as a piece of its own and push joined English lines to the right.
 - `jp_left.py --halfwidth`: a font that puts extra Latin letters on half-width kana codes makes every such label count as Japanese.

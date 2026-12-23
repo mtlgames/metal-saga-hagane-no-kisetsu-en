@@ -39,7 +39,7 @@
   {
    "id": "t03fura08:8",
    "jp": "「ガッポーネ様の許可のない者には\n　エンジンの改造は　できねーんだ。\n　それが　この町の掟さ。$k",
-   "en": "Can't modify your engine without Gappone-sama's permission. That's the law in this town.$k"
+   "en": "Can't modify your Engine without Gappone-sama's permission. That's the law in this town.$k"
   },
   {
    "id": "t03fura08:9",
@@ -74,7 +74,7 @@
   {
    "id": "t03fura08:15",
    "jp": "「ガッポーネ様の許可がないと\n　エンジンは売れないんだ。\n　すまねーな。$k",
-   "en": "Can't sell you an engine without Gappone-sama's permission. Sorry, pal.$k"
+   "en": "Can't sell you an Engine without Gappone-sama's permission. Sorry, pal.$k"
   },
   {
    "id": "t03fura08:16",
@@ -409,7 +409,7 @@
   {
    "id": "t03fura08:515",
    "jp": "「おっとっと。$k\n「$tに\n　$iを積むと\n　重量オーバーになっちまう。$k\n「エンジンの馬力を上げるか、\n　荷物を軽くするかして\n　また来るといい。$k",
-   "en": "Whoa there.$k\nLoad the $i, and $t will be overloaded.$k\nGet more horsepower outta your engine or lighten your load, then come on back.$k"
+   "en": "Whoa there.$k\nLoad the $i, and $t will be overloaded.$k\nGet more horsepower outta your Engine or lighten your load, then come on back.$k"
   },
   {
    "id": "t03fura08:516",
@@ -519,7 +519,7 @@
   {
    "id": "t03fura08:540",
    "jp": "「ん？$k\n「$tに\n　$iを積むと\n　重量オーバーだな。$k\n「もっと馬力の出る\n　エンジン積んでから\n　出なおしてこいや！$k",
-   "en": "Hm?$k\nLoad the $i, and $t will be overloaded.$k\nStick in an engine with more horsepower and try again!$k"
+   "en": "Hm?$k\nLoad the $i, and $t will be overloaded.$k\nStick in an Engine with more horsepower and try again!$k"
   },
   {
    "id": "t03fura08:541",
@@ -629,7 +629,7 @@
   {
    "id": "t03fura08:565",
    "jp": "「ありゃりゃ。\n　ダメだ～。$k\n「$tに\n　$iを積むと\n　重量オーバーだね～。$k\n「もうちょっとマシな\n　エンジン積んで来てよ。$k",
-   "en": "Uh-oh. No gooood.$k\nLoad the $i, and $t will be overloaaaded.$k\nCome back with a halfway decent engine, okay?$k"
+   "en": "Uh-oh. No gooood.$k\nLoad the $i, and $t will be overloaaaded.$k\nCome back with a halfway decent Engine, okay?$k"
   },
   {
    "id": "t03fura08:566",

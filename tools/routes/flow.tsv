@@ -1,0 +1,24 @@
+# What the game shows between screens (tools/qa.py, suite "flow"): name, scene, touches, vars. EVERY=N keeps a shot every N frames;
+# AUTO=1 plays the script on by itself (warp.lua) for the time given, with a shot of each page and question
+new_game	sav:work/saves/base.dsv	620 -;6 t128,54;200 -;6 t120,75;120 -;6 t120,75;200 -;6 t17,124;20 -;6 t228,56;200 -;6 t228,56;120 -;6 t60,120;1800 -	EVERY=60
+load_game	sav:work/saves/case_party.dsv	620 -;6 t128,54;200 -;6 t120,30;120 -;6 t120,30;400 -	EVERY=40
+delete_game	sav:work/saves/case_party.dsv	620 -;6 t128,120;200 -;6 t120,30;120 -;6 t240,104;200 -;6 t120,30;120 -	EVERY=40
+opening	opening	9000 -	AUTO=1 EVERY=60
+opening_text	h00nohj01:7899	400 -;6 t128,96;3500 -	EVERY=100
+win	fight_foot	6 t155,41;50 -;6 t60,75;40 -;6 t60,75;60 -;400 -;6 t128,176;100 -;6 t128,176;100 -;6 t128,176;100 -;6 t128,176;100 -;6 t128,176;100 -;6 t128,176;100 -;6 t128,176;200 -	WIN=1 EVERY=40
+lose	game_over	2500 -	AUTO=1 EVERY=60
+save	save_choose	6 t120,30;60 -;6 t229,103;300 -;6 t128,176;300 -	EVERY=40
+ending_finale	event_ending_finale	12000 -	AUTO=1 EVERY=60
+ending_tania	event_ending_tania	9000 -	AUTO=1 EVERY=60
+credits	credits_main	16500 -	EVERY=250
+storage	inn	2500 -	AUTO=1 EVERY=60
+inn_night	d15furi03:538	3000 -	AUTO=1 FULL=1 EVERY=60
+home_night	h00nohj01:1556	3000 -	AUTO=1 FULL=1 EVERY=60
+slots	slot_machine	120 -;6 t243,104;200 -;6 t60,60;60 -;6 t128,60;60 -;6 t200,60;60 -;6 t128,60;300 -;6 t128,60;60 -;6 t128,60;60 -;6 t128,60;60 -;6 t128,60;300 -	EVERY=30
+shooting	shooting_game	120 -;6 t128,150;120 -;6 t243,104;300 -;6 t128,100;60 -;6 t60,100;60 -;6 t200,100;60 -;6 t128,60;60 -;6 t90,80;1500 -	EVERY=60
+buy	shop_buy_count	1500 -	AUTO=1 EVERY=60
+sell	shop_sell_count	1500 -	AUTO=1 EVERY=60
+haggle	haggle	2500 -	AUTO=1 EVERY=60
+restaurant	restaurant_count	2000 -	AUTO=1 EVERY=60
+bar	bar_drinks	2500 -	AUTO=1 EVERY=60
+name_vehicle	name_vehicle	6 t17,124;20 -;6 t228,56;200 -	EVERY=60

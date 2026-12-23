@@ -21,6 +21,9 @@ RESIDENT_MAX = 0x20000
 PARAMS = 0xB4C                  # module params: autoload list start, end, data start, ..
 ARENA_LO = 0x72D0               # literal with the heap's start (OS_GetInitArenaLo, main)
 SPACE, SPACE_PX = "\xa0", 3     # byte 0xA0
+BLANK = "\x7f"                  # one px and no place to break: columns, and the gap between an amount and its unit
+BLANK4 = "\uff9d"               # four px (0xDD, half-width kana that nothing uses)
+FIGURE = "\u2007"               # as wide as a digit: the game's own space, 0x20
 EXTRA = {"“": "｡", "”": "｢", "’": "｣", "—": "､", "…": "･", "é": "ｦ"}      # -> half-width kana cells 0xA1.. (never used)
 DIGIT_PX = 6
 
@@ -89,6 +92,7 @@ def font(data):
             rows = _bits(art[c])
             px = len(art[c][0]) + 1
         elif c == " " or c.isdigit():
+            rows = [r << 1 & 0xFF for r in rows]        # the free column goes to the right, or the next letter touches
             px = DIGIT_PX
         else:
             ink = 0
@@ -100,6 +104,8 @@ def font(data):
             px = right - left + 2
         _put(out, at, rows, px)
     _put(out, cell(0xA0), [0] * 12, SPACE_PX)
+    _put(out, cell(_code(BLANK)), [0] * 12, 1)
+    _put(out, cell(_code(BLANK4)), [0] * 12, 4)
     for to, rows in [(to, art[c]) for c, to in EXTRA.items()] + [(to, NARROW_ART[c]) for c, to in NARROW.items()]:
         _put(out, cell(_code(to)), _bits(rows), len(rows[0]) + 1)
     return bytes(out)
@@ -122,7 +128,7 @@ def widths():
         data = font(Image(ROM.read_bytes()).get(FONT))
         px = lambda code: data[8 + (code - 0x20) * 24 + 1]  # noqa: E731
         WIDTHS.update({chr(c): px(c) for c in range(0x20, 0x7F)})
-        WIDTHS.update({SPACE: SPACE_PX, " ": SPACE_PX, **{c: px(_code(to)) for c, to in EXTRA.items()}})
+        WIDTHS.update({SPACE: SPACE_PX, " ": SPACE_PX, BLANK: 1, BLANK4: 4, FIGURE: DIGIT_PX, **{c: px(_code(to)) for c, to in EXTRA.items()}})
         WIDTHS.update({to: WIDTHS[c] for c, to in EXTRA.items()})
         WIDTHS.update({to: px(_code(to)) for to in NARROW.values()})
     return WIDTHS
@@ -150,7 +156,9 @@ def lines(s, px):
 
 def text(en):
     """English in the characters whose cp932 bytes the engine draws. The space in a number format ("% 8d") stays plain."""
-    en = re.sub(r"(% (?=\d+[du]))| ", lambda m: m[1] or SPACE, en)
+    en = re.sub(r"(\d|\$[nN]|%[\d.]*[df]) (?=(?:G|t|tons)\b)", rf"\1{BLANK * SPACE_PX}", en)    # an amount and its unit: one word
+    en = re.sub(r"\bDr\. (?=L\b)", "Dr." + BLANK * SPACE_PX, en)                                  # .. and so is a name this short
+    en = re.sub(r"(% (?=\d+[du]))| ", lambda m: m[1] or SPACE, en).replace(FIGURE, " ")
     for c, to in EXTRA.items():
         en = en.replace(c, to)
     return en
@@ -231,7 +239,8 @@ def _grow_frames(code):
 # a value of four digits. {start: (end, {x: (new x, places)})}: old value, arrow (narrow), new value
 COLUMNS = {
     0x02087664: (0x02088EB4, {0xD1: (0xDC, 7), 0xE1: (0xE4, 7), 0xF9: (0xFD, 15)}),     # vehicle
-    0x0208A2F0: (0x0208B6E0, {0xD9: (0xDC, 5), 0xE5: (0xE4, 5)})}                       # person
+    # person; the labels 2 px to the left too: the colon of "Weapon 1:" stood on the cursor's bar
+    0x0208A2F0: (0x0208B6E0, {0x0F: (0x0D, 6), 0xD9: (0xDC, 5), 0xE5: (0xE4, 5)})}
 
 
 def column_sites(code):

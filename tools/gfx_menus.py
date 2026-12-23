@@ -141,16 +141,22 @@ def ailments():
         g.save(name, px)
 
 
+SOLD = ("### ### #.. ##.",
+        "#.. #.# #.. #.#",
+        "### #.# #.. #.#",
+        "..# #.# #.. #.#",
+        "### ### ### ##.")
+
+
 def vending():
     base = "system__vendor__obj__jihanki_obj01"
     for cell, x, y in ((4, 2, 0), (41, 21, 6)):
         px = g.orig(f"{base}@{cell:02d}")
-        tag = px[y:y + 7, x:x + 18].copy()
-        px[y:y + 7, x:x + 3] = tag[:, :3]
-        px[y:y + 7, x + 3:x + 19] = 0x24
-        px[(y, y + 6), x + 3:x + 19] = 0x23
-        px[y:y + 7, x + 19:x + 22] = tag[:, -3:]
-        g.write(px, "SOLD", x + 2, x + 22, y + 5, 0x2F, "Tiny5.ttf", 8)
+        px[y:y + 7, x + 3:x + 15] = 0x24
+        px[(y, y + 6), x + 3:x + 15] = 0x23
+        # 15 px like the Japanese label: one pixel more and it stands on the lamp's rim
+        ink = np.array([[c == "#" for c in row] for row in SOLD])
+        px[y + 1:y + 6, x + 1:x + 16][ink] = 0x2F
         g.save(f"{base}@{cell:02d}", px)
     for cell in (29, 30, 31, 32, 34):
         px = g.orig(f"{base}@{cell}")

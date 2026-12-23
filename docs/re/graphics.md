@@ -36,7 +36,7 @@ English, digits or pictures; 22 groups hold no tiles of their own (a palette, ce
 | `/combat/sys/cmd/btl_obj01` | battle commands | はい いいえ こうげき のる おりる とくぎ どうぐ ぼうぎょ ほうだん にげる ぶきを変える, ミス tag | loaded (NCBR) |
 | `/combat/sys/btl_obj01` | older copy of the battle commands | はい いいえ こうげき のる おりる とくぎ どうぐ ぼうぎょ ほうだん にげる | not loaded: leave |
 | `/system/status/sts_obj02` | status, character ailments | どく ひえ もえ さん らん ねる まひ しに | loaded |
-| `/system/status/sts_obj03` | status, vehicle ailments | 自走不能 けむ さん もえ ひえ | loaded |
+| `/system/status/sts_obj03` | status, vehicle ailments; the game blinks an icon of this file and never draws the words | 自走不能 けむ さん もえ ひえ | loaded |
 | `/system/cmd/cmd_obj01` | every list menu: status, equipment, bag, vehicle, shops | せいとん いれかえ (cells 38, 39), つよさ そうび とくぎ どうぐ ほうだん ぶき とくしゅ (52 to 58) | loaded |
 | `/system/cmd/file_obj01` | file select | クリア badge on a finished file (cells 13, 20; story flag 0) | loaded |
 | `/system/cmd/tnk_shp` | tank shop | 所持金 | loaded |

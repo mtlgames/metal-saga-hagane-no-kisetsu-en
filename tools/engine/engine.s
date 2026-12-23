@@ -7,6 +7,46 @@ GAME        = 0x020D4830        ; -> save data, +0x30 the hero's name
 ITEMINFO    = 0x0218804C        ; -> item window: +0x34 item help, +0x38 skill help
 FONTS       = 0x020ED4CC        ; -> block, +4 the font
 
+; ---- the SDK's copy to video memory by DMA (channel, from, to, bytes): 4 KB (2 lines) at a time, none at line 0 ----
+; The ARM7 reads the touch screen by a timer at line 0. DeSmuME stops both CPUs during a DMA: one that began at line 253 and ran past
+; line 13 made the timer miss, and it never starts again. The Japanese computers' screens copy 48 KB from line 4 on, after the
+; prompt is drawn; English is drawn sooner, so the copy lay on line 0 and no key worked. (The SDK's check for channel 0 made room.)
+.org 0x02007E58 0x02007ED0 vram_copy
+    push {r4, r5, r6, r7, r8, lr}
+    mov r8, r0
+    mov r7, r1
+    mov r6, r2
+    mov r5, r3
+    add r4, r8, r8, lsl #1
+    mov r0, #0x04000000
+    add r4, r0, r4, lsl #2
+copy_piece:
+    ldr r0, [r4, #0xB8]         ; the channel is busy
+    tst r0, #0x80000000
+    bne copy_piece
+    movs r3, r5
+    popeq {r4, r5, r6, r7, r8, pc}
+copy_wait:                      ; lines 259 to 262, 0 and 1: a few lines later
+    mov r0, #0x04000000
+    ldrh r1, [r0, #6]
+    sub r1, r1, #2
+    cmp r1, #0x100
+    bhi copy_wait
+    cmp r3, #0x1000
+    movhi r3, #0x1000
+    sub r5, r5, r3
+    mov r0, r8
+    mov r1, r7
+    mov r2, r6
+    add r7, r7, r3
+    add r6, r6, r3
+    lsr r3, r3, #1
+    orr r3, r3, #0x80000000
+    bl dma_start
+    b copy_piece
+
+dma_start = 0x01FF8244
+
 ; ---- glyph blit 0x02030498(font, dst, text, rows, [stride]): find the glyph and its width ----
 .org 0x020304A4 0x02030558 blit_head
     mov sb, r1
@@ -94,10 +134,20 @@ width_single:
     b draw_char_go
 draw_space:                     ; a space that doesn't fit is dropped: it would start the next line
     ldrsh r7, [r6, #4]
-    ldrsh r3, [r6, #8]
-    sub r3, r7, r3
+    ldrsh r2, [r6, #8]
+    cmp r2, #0
+    cmpeq r3, #0xA0             ; so is a lone English one that starts a line: a joined piece brings it. Two or more are an indent
+    bne space_fits
+    ldrb r3, [r5, #1]
+    cmp r3, #0xA0
+    cmpne r3, #0x20
+    bne space_drop
+space_fits:
+    sub r3, r7, r2
     cmp r3, r1
+    mov r2, r5
     bge draw_char_go
+space_drop:
     add r0, r5, #1
     add sp, sp, #4
     pop {r4, r5, r6, r7, lr}
@@ -190,6 +240,8 @@ LIMIT   = 0x2C
     bl append_text
 .org 0x0207CE04 0x0207CE08 choice_call
     bl choice_text
+.org 0x0207D014 0x0207D018 choice_measured
+    bl choice_width
 
 ; ---- dialogue typewriter 0x0207D218: break lines between words, two letters a frame ----
 .org 0x0207D2D8 0x0207D2DC type_wrap
@@ -301,8 +353,16 @@ help_show = 0x020B5794
 .org 0x020B57C8 0x020B57CC help_rows     ; the box starts at row 148: with 192 rows a fourth line overwrote the memory after it
     mov r4, #44
 
+; ---- a bar's drinks 0x0207CB70: the prices stand in a column. sb the list so far, sl the name just added to it ----
+.org 0x0207CBD0 0x0207CBFC drink_pad
+    mov r0, sb
+    mov r1, sl
+    bl pad_name
+    b 0x0207CBFC
+
 ; ---- new code ----
-ARROW = 10                      ; the red arrow stands on the last 10 px of the dialogue's third line
+DRINK_PX = 130                  ; the widest drink's name (tests/test_engine.py)
+ARROW = 14                   ; the red arrow stands on the last 10 px of the dialogue's third line
 ; ---- name keyboard 0x02057A94: kb_* below ----
 keyboard   = 0x02057A94
 KB_BUTTONS = 0x020D919C         ; 4 bytes a button: drawn?, cell, x, y. From +0x20: voicing marks, small letters
@@ -413,12 +473,23 @@ word_add:
     mov r6, #0
 word_wide:
     cmp r6, #0
+    beq word_one
+    ldrb r2, [r5]
+    cmp r2, #0x81               ; a two-byte symbol (a note) stays with the word before it
     bne word_end
     mov r0, r4
     mov r1, r5
     bl char_width
+    add r6, r6, r0
+    add r5, r5, #2
+    cmp r6, #224
+    blo word_next
+    sub r5, r5, #2
+word_one:
+    mov r0, r4
+    mov r1, r5
+    bl char_width
     mov r6, r0
-    b word_out
 word_end:
     cmp r6, #0
     addne r6, r6, #ARROW        ; stay clear of the page arrow
@@ -487,6 +558,19 @@ choice_text:
     add r3, r1, #BUFSIZE - 0x80
     str r3, [r0, #LIMIT]
     b expand_string
+
+; the choice box is a left end, 32 px pieces and a right end: at 18 to 20 px over a multiple of 32 (no Japanese text is) a
+; line of the map shows between the last two, or the last piece sticks out. sb window, +0x49C its width; r0 memory to free
+choice_width:
+    ldr r1, [sb, #0x49C]
+    and r2, r1, #31
+    sub r3, r2, #18
+    cmp r3, #2
+    rsbls r2, r2, #21
+    addls r1, r1, r2
+    str r1, [sb, #0x49C]
+    b mem_free
+mem_free = 0x02031994
 
 type_letters:                   ; (window)
     push {r4, r5, r6, lr}
@@ -719,6 +803,31 @@ kb_width_next:
 kb_width_end:
     mov r0, r5
     pop {r4, r5, r6, lr}
+    bx lr
+
+pad_name:                       ; (text, its last name): blanks after it, up to DRINK_PX from where the name starts
+    push {r4, lr}
+    mov r4, r0
+    mov r0, r1
+    bl kb_width
+    rsb r2, r0, #DRINK_PX
+pad_end:
+    ldrb r3, [r4]
+    cmp r3, #0
+    addne r4, r4, #1
+    bne pad_end
+pad_next:
+    cmp r2, #3
+    movge r1, #0xA0             ; 3 px
+    movlt r1, #0x7F             ; 1 px
+    subge r2, r2, #3
+    sublt r2, r2, #1
+    cmp r2, #0
+    strbge r1, [r4], #1
+    bgt pad_next
+    mov r1, #0
+    strb r1, [r4]
+    pop {r4, lr}
     bx lr
 
 kb_last:                        ; (name) -> where the last character starts, r1 its bytes (0: no name)

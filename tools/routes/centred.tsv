@@ -1,0 +1,12 @@
+# Texts the game centres (tools/qa.py ink): name, shot under work/qa/run/en, inside of the box x,y,w,h, the letters' colour R,G,B.
+# Each stands in the middle of its box in the Japanese game too
+name_prompt	scenes/name_vehicle	40,203,176,13	0,0,0
+file_row	pictures/file_clear	54,285,148,15	255,255,255
+oden_part	boxes/oden	10,224,104,15	0,255,0
+oden_part_2	boxes/oden	138,224,104,15	0,255,0
+tab	boxes/tab	80,193,82,13	0,0,0
+slot_enemy	boxes/slot	30,162,194,13	255,255,255
+button	boxes/item_use	98,309,58,11	0,0,0
+list_row	boxes/equip_list	32,218,102,13	0,0,0
+computer	scenes/computer_02	40,121,176,13	0,0,0
+computer_red	scenes/computer_01	40,121,176,13	255,255,255

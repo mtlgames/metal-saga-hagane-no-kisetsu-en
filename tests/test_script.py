@@ -72,12 +72,15 @@ def test_edits_come_back(orig):
         stored = e["en"] if name == "banner.json" else textlayout.layout(groups[e["id"]], e["en"], name == "arm9.json")
         want[e["id"]] = stored if name == "banner.json" else engine.text(stored).replace(engine.SPACE, "\uf8f0")
     assert script.insert(img, docs) == len(docs) == len(want)
+    indents = [e["id"] for doc in docs.values() for e in doc["entries"] if e["jp"] == "\u3000"]
+    assert len(indents) == 11                               # the Japanese indent as a string of its own: a space in English
+    want.update(dict.fromkeys(indents, "\uf8f0"))
     again = Image(img.save())
     assert again.get(engine.FONT) == engine.font(Image(orig).get(engine.FONT))
     read = script.extract(again)
     for name, doc in docs.items():
         if name == "arm9.json":
-            (sid, to), = img.moved.items()
+            (sid, to), = [(k, v) for k, v in img.moved.items() if int(k[5:], 16) not in script.JUKEBOX]
             got = {sid: tf.cstr(again.arm9, block_start(again.arm9) + to - engine.RESIDENT).decode("cp932")}
             assert got == {sid: want[sid]}
             before = Image(orig).arm9

@@ -3439,7 +3439,7 @@
   {
    "id": "arm9:0DD8A8",
    "jp": "は　毒ガスを噴射！",
-   "en": " sprays poison gas!"
+   "en": " sprays Poison Gas!"
   },
   {
    "id": "arm9:0DD8BC",
@@ -4124,7 +4124,7 @@
   {
    "id": "arm9:0DE490",
    "jp": "は　毒ガス弾を発射！",
-   "en": " fires a poison gas shell!"
+   "en": " fires a Poison Gas shell!"
   },
   {
    "id": "arm9:0DE4A8",
@@ -4159,7 +4159,7 @@
   {
    "id": "arm9:0DE538",
    "jp": "は　毒ガス弾を発射！",
-   "en": " fires a poison gas shell!"
+   "en": " fires a Poison Gas shell!"
   },
   {
    "id": "arm9:0DE550",
@@ -4169,7 +4169,7 @@
   {
    "id": "arm9:0DE568",
    "jp": "は　毒ガスを出した！",
-   "en": " emits poison gas!"
+   "en": " emits Poison Gas!"
   },
   {
    "id": "arm9:0DE580",
@@ -4439,7 +4439,7 @@
   {
    "id": "arm9:0DEA78",
    "jp": "は　毒ガスを出した！",
-   "en": " emits poison gas!"
+   "en": " emits Poison Gas!"
   },
   {
    "id": "arm9:0DEA90",
@@ -4634,7 +4634,7 @@
   {
    "id": "arm9:0DEE20",
    "jp": "は　毒ガスを吐いた！",
-   "en": " breathes poison gas!"
+   "en": " breathes Poison Gas!"
   },
   {
    "id": "arm9:0DEE38",
@@ -4659,7 +4659,7 @@
   {
    "id": "arm9:0DEE98",
    "jp": "は　毒ガス弾を発射！",
-   "en": " fires a poison gas shell!"
+   "en": " fires a Poison Gas shell!"
   },
   {
    "id": "arm9:0DEEB0",
@@ -4789,7 +4789,7 @@
   {
    "id": "arm9:0DF108",
    "jp": "は　毒ガスを噴出した！",
-   "en": " spews poison gas!"
+   "en": " spews Poison Gas!"
   },
   {
    "id": "arm9:0DF120",
@@ -4889,7 +4889,7 @@
   {
    "id": "arm9:0DF2E8",
    "jp": "は　毒ガスを噴出した！",
-   "en": " spews poison gas!"
+   "en": " spews Poison Gas!"
   },
   {
    "id": "arm9:0DF300",
@@ -4909,7 +4909,7 @@
   {
    "id": "arm9:0DF348",
    "jp": "は　毒ガスを噴出した！",
-   "en": " spews poison gas!"
+   "en": " spews Poison Gas!"
   },
   {
    "id": "arm9:0DF360",
@@ -4969,7 +4969,7 @@
   {
    "id": "arm9:0DF468",
    "jp": "は　毒ガスを噴出した！",
-   "en": " spews poison gas!"
+   "en": " spews Poison Gas!"
   },
   {
    "id": "arm9:0DF480",
@@ -5394,7 +5394,7 @@
   {
    "id": "arm9:0DFD5C",
    "jp": "は　毒ガス弾を発射した！",
-   "en": " fires a poison gas shell!"
+   "en": " fires a Poison Gas shell!"
   },
   {
    "id": "arm9:0DFD78",
@@ -6874,7 +6874,7 @@
   {
    "id": "arm9:0E8B58",
    "jp": "[target]の　毒ガスが消えた！",
-   "en": "The poison gas around [target] clears!"
+   "en": "The Poison Gas around [target] clears!"
   },
   {
    "id": "arm9:0E8B70",
@@ -6919,7 +6919,7 @@
   {
    "id": "arm9:0E8C34",
    "jp": "[target]は　毒ガスにまかれた！",
-   "en": "[target] is engulfed in poison gas!"
+   "en": "[target] is engulfed in Poison Gas!"
   },
   {
    "id": "arm9:0E8C50",
@@ -7044,22 +7044,22 @@
   {
    "id": "arm9:0E9314",
    "jp": "ぶき１：",
-   "en": "Weapon 1 "
+   "en": "Weapon 1:"
   },
   {
    "id": "arm9:0E9324",
    "jp": "ぶき２：",
-   "en": "Weapon 2 "
+   "en": "Weapon 2:"
   },
   {
    "id": "arm9:0E9334",
    "jp": "ぶき３：",
-   "en": "Weapon 3 "
+   "en": "Weapon 3:"
   },
   {
    "id": "arm9:0E9344",
    "jp": "ぶき４：",
-   "en": "Weapon 4 "
+   "en": "Weapon 4:"
   },
   {
    "id": "arm9:0E9354",

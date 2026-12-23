@@ -3,8 +3,9 @@
 -- SCENE is a name in tools/debug/scene_list.lua, or a scene file ("t00suto09"), optionally with a start word in its
 -- main script ("t00suto09:914", the word numbers tools/pys.py prints).
 -- Other --var: GOD=1 (HP refilled every frame), WIN=1 / LOSE=1 (the enemies / the party fight at 1 HP), NOENC=1 (no random
--- encounters in rooms), COND=1 (the first three people: acid, paralysed, dead), RICH=1 (gold), FULL=1 (party, vehicles, items), RIDE=N (drive vehicle N), PRESS="route" (after
--- the scene's own), WAIT=N (frames in the room before the script starts, default 60), LOGFILES=1 (files opened).
+-- encounters in rooms), COND=1 (the first three people: acid, paralysed, dead), AILMENTS={a,b,c} (the
+-- labels on the upper screen, 1-8: poison, cold, fire, acid, confused, asleep, numb, dead), FLAGS={n,..} (story flags), PARTY={n,..} (companions, 1 Jesse to 6 Surge), LOOK=N (every enemy looks like monster N),RICH=1 (gold), FULL=1 (party, vehicles, items), RIDE=N (drive vehicle N), PRESS="route" (after
+-- the scene's own), AUTO=1 (touch on through the script, see autoplay), WIDE=1 (the widest names, level 99, the most gold), WAIT=N (frames in the room before the script starts, default 60), LOGFILES=1 (files opened).
 -- scene_states.py passes SCENE_FLAG/SCENE_VAL. The flag is the proof byte at BOX+0x20: 1 while every check below holds.
 -- No ROM change: tools/debug/stub.lua is written to RAM before the title runs.
 
@@ -15,6 +16,7 @@ local G = 0x02165070                     -- the save data: +0xC gold, +0x10 area
 local PEOPLE, PERSON = G + 0x30, 0x6C    -- +0x29 condition, +0x2B level, +0x2C exp, +0x30 HP, +0x32 max HP, +0x34 strength
 -- Battle units: [UNITS] -> 18 x 0xA8, +0xC max HP, +0x10 HP. 0-2 the party on foot, 5-16 the enemies.
 local UNITS, UNIT = 0x0216CF70, 0xA8
+local MON_FILES = 0x020E27B8             -- combat/mon/mNNN by monster number (mon_name:N)
 local NO_ENCOUNTER = { 0x02042750, 0xEA00000E }  -- the room's encounter roll: ble -> b (the world map has its own)
 local VEHICLES, VEHICLE = G + 0x324, 0x15C -- +0x14 area, +0x16 room where it stands (area 9: not found yet)
 local SET_FLAG, SET_SCRATCH, ADD_ITEM = 0x0209ED98, 0x0209ECFC, 0x0209DEB8
@@ -71,11 +73,31 @@ if scene then
   for i, b in ipairs({ 0x48, 0x75, 0x6E, 0x74, 0x65, 0x72, 0 }) do   -- the name the player would have typed (Hunter)
     call(S.poke8, PEOPLE + i - 1, b)
   end
-  local party = scene.party or (scene.full or FULL) and { 1, 2 } or {}
+  local party = PARTY or scene.party or (scene.full or FULL) and { 1, 2 } or {}
   for i, who in ipairs(party) do           -- 1 Jessie, 2 Pochi, 3 Leoni, 4 Meg, 5 Marion, 6 Surge
     call(S.poke32, G + 0x1C + 4 * i, PEOPLE + PERSON * who)
   end
+  if WIDE then                             -- stress: the widest names (62 and 84 px), level 99, 4 digits of HP, the most gold
+    local function text(at, s)
+      for i = 1, #s, 4 do
+        local a, b, c, d = s:byte(i, i + 3)
+        call(S.poke32, at + i - 1, a + (b or 0) * 0x100 + (c or 0) * 0x10000 + (d or 0) * 0x1000000)
+      end
+    end
+    for i = 0, 6 do
+      local p = PEOPLE + PERSON * i
+      text(p, "WMWMWMWi"); call(S.poke8, p + 8, 0)
+      call(S.poke8, p + 0x2B, 99); call(S.poke16, p + 0x30, 9999); call(S.poke16, p + 0x32, 9999)
+    end
+    for i = 0, 10 do text(VEHICLES + VEHICLE * i + 4, "WMWMWMWMWMi") end
+    call(S.poke32, G + 0xC, 9999999)
+  end
   if NOENC then w32(NO_ENCOUNTER[1], NO_ENCOUNTER[2]) end
+  if LOOK then                             -- two file names (body, other pose) a monster
+    for i = 1, 271 do
+      for k = 0, 4, 4 do w32(MON_FILES + 8 * i + k, r32(MON_FILES + 8 * LOOK + k)) end
+    end
+  end
   if scene.full or FULL then
     for i = 0, 9 do                        -- every vehicle parked in this room
       call(S.poke16, VEHICLES + VEHICLE * i + 0x14, area or 4)
@@ -147,6 +169,38 @@ local function route(text)                -- "30 -;6 t128,54;60 -"
 end
 local function press_keys() route(scene.keys); route(PRESS) end
 
+if AILMENTS then
+  memory.registerexec(0x020A1948, function()    -- (person, label): loads the letters and shows them
+    local v = AILMENTS[memory.getregister("arm9.r0") + 1]
+    if v then memory.setregister("arm9.r1", v) end
+  end)end
+
+-- AUTO=1: once the touches above are through, play the script on: touch at each full page, answer each choice (the last answer but one:
+-- Yes; ANSWERS={0,1,..} counts from the last one up, in order), enter 1 where a number is asked. A shot of each stop, a<frame>.png.
+local WINDOW = 0x0216CE58                 -- the message window (viewer.lua)
+local auto_at, answers, tries = 0, 0, 0
+local function autoplay(n)
+  if n < auto_at or not L.route_done() then return end
+  local ctx, win = r32(S.box + 8), r32(WINDOW)
+  local frame0 = ctx ~= 0 and r32(ctx + 0x28) or 0
+  local waits = frame0 ~= 0 and r32(frame0 + 4) == 3 and r32(frame0 + 8) or -1
+  local touch
+  if waits ~= 2 then tries = 0 end
+  if win ~= 0 and r8(win + 2) == 3 then touch = { "t128,176" }
+  elseif waits == 2 then
+    if tries == 0 then answers = answers + 1 end
+    tries = tries + 1
+    local k = (ANSWERS or {})[answers] or 1
+    -- the box stands on the message window at the right, or hangs in the upper left corner: there k counts from the top
+    touch = { tries % 2 == 1 and "t240," .. 124 - 16 * k or "t20," .. 24 + 16 * k }
+  elseif waits == 10 then touch = { "t140,56", "t150,112" }
+  end
+  if not touch then return end
+  L.shot(string.format("a%06d.png", n))
+  for _, t in ipairs(touch) do L.press(t, 6); L.press("-", 14) end
+  auto_at = n + 20 * #touch + 6
+end
+
 L.on_frame(function(n)
   if not scene then
     if SCENE_FLAG then
@@ -179,6 +233,10 @@ L.on_frame(function(n)
       memory.writeword(part + 4, points % 0x10000)
       memory.writebyte(part + 10, 0)                 -- and no shells left
     end
+    for _, f in ipairs(FLAGS or {}) do
+      local at = G + 0x33D4 + math.floor(f / 8)
+      memory.writebyte(at, bit.bor(r8(at), bit.lshift(1, f % 8)))
+    end
     local words = script_words(r32(S.box + 8))
     for i, w in ipairs(words) do w32(S.code + 4 * (i - 1), w) end
     w32(S.box + 12, S.code)
@@ -204,6 +262,7 @@ L.on_frame(function(n)
     end
     local win, lose = WIN or scene.win, LOSE or scene.lose
     if GOD or win or lose then hold_battle_hp(win, lose) end
+    if AUTO and (scene.started or not (scene.at or scene.code)) then autoplay(n) end
   end
   local ok = proof(n)
   memory.writebyte(S.box + 32, ok and 1 or 0)

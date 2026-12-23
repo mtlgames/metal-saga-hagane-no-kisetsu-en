@@ -27,7 +27,7 @@ status_right	px	60	docs/boxes/status.png	middle and right columns	1
 equip_slot	px	58	docs/boxes/equip.png	vehicle: x 8 up to the colon at 68; person: the item's name starts where the label ends, so spaces pad each to about 50 px	1
 equip_popup	px	72	docs/boxes/equip_where.png	at most 31 bytes	1
 compare	px	34	docs/boxes/equip_list.png	before "old -> new"; always in the narrow letters. The last column of a label is empty; an old value of three digits starts 33 px in, one of four 27 px	1
-armour	px	108	docs/boxes/armour.png	label, old and new value in one string	1
+armour	px	126	docs/boxes/armour.png	label, old and new value in one string; 126 is the Japanese line's own width	1
 list_row	px	90	docs/boxes/equip_list.png	first row, centred	1
 panel_label	px	66	docs/boxes/tank_part.png	before the value	1
 panel_value	px	58	docs/boxes/tank_part.png	right-aligned	1
@@ -43,7 +43,7 @@ record_status	px	50	docs/boxes/wanted.png	after the reward	1
 help_menu	px	108	docs/boxes/help.png	popup	1
 tab	px	78	docs/boxes/tab.png	centred	1
 rental_status	px	78	docs/boxes/rental.png	after the vehicle's name	1
-hole	px	84	docs/boxes/design.png	two slots a line	1
+hole	px	72	docs/boxes/design.png	two slots a line, "Slot 4 : " (37 px) before each; layout pads to this	1
 design_line	px	236	docs/boxes/rental.png	each string is one line	1
 oden_part	px	108	docs/boxes/oden.png	centred in a cell	1
 oden_button	px	72	docs/boxes/oden.png	centred	1
