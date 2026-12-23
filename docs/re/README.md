@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, text files, pointer formats, control codes, box limits, free space | formats verified; most code meanings, buffer limits and spare RAM are guesses |
+| [font.md](font.md) | font file, drawing functions | file and the two main hooks verified; the rest read from code |
+| [graphics.md](graphics.md) | picture formats; every picture with Japanese lettering (the redraw list) | verified; limits listed at its end |

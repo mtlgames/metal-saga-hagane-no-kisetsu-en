@@ -1,4 +1,4 @@
-# Glossary - <Game title>
+# Glossary - Metal Saga: Season of Steel (メタルサーガ 鋼の季節)
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
