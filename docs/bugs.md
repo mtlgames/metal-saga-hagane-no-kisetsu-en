@@ -32,6 +32,8 @@ Fixed (`work/fix_pt1.tsv`, `work/fix_pt2.tsv`):
 - [x] newgame step 0312, world00 - one sentence cut by Jesse's name - fixed: two sentences
 - [x] ch13b/trunk2 step 0003, t00suto09:80 - "Changed your mind?" after something was bought - ruled: the same line answers a declined purchase, as in Japanese (おやめになるんですね); the bought item is not touched
 - [x] ch12b/noah1 step 0022 - "Please name your vehicle." after the last battle - no bug: the game asks the first time the hero gets into a car (0x02078BB8 sets bit 0 of its record), and the jump's hero never had one
+- [x] ch13b/foot2 step 0001 - a Healing Capsule count of 5, then 1, then 5 - no bug: the tester's start had put a loose capsule beside the stack of five; the build changes no item code (`tools/romcheck.py`)
+- [x] story review, second pass - six small points (a missing full stop after a handed-over item, "you lot" from an American guard, two echoes made exact) - fixed
 - [x] ch5b - chapters 5 and 6, second round: no issues
 - [x] ch7b/marW step 0003, ch8b/medicine4 step 0002 - "the Marilyn's Wreckage", "dear" - fixed, see above
 

@@ -123,6 +123,9 @@ These are the original game's limits. The English build's are in [engine.md](eng
 - **Dialogue buffer**: the expanded message goes to a fixed 0x400-byte buffer (window+0x28). The longest Japanese string is
   already 848 bytes, so long English messages need splitting or a bigger buffer. **guess** (from code, no overflow
   tried).
+- **Messages join**: a message goes on where the last one stopped, on the same line, until the box closes (statement 1), the event ends (statement 6)
+  or a text starts with `$d`. Japanese needs nothing between two sentences, English does: the first messages of such pairs stand in
+  `script/seams.txt` and must end with a line break (lint). `python -X utf8 tools/joins.py --write` makes the list from the scripts' paths.
 - **Choice and centred boxes** (0x0207CDB4): 0x400-byte heap buffer, 256 px wide, about 6-7 lines (guess).
 - **Battle log** (0x0209F52C): a hard cut every 40 bytes, 0x30 line slots of 0x50 bytes; one message expands into a 0x100-byte
   stack buffer (guess: overflow untested).
