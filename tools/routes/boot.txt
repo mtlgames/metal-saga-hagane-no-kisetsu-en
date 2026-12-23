@@ -1,0 +1,4 @@
+# Cold boot to the save-file screen: logos, title (up by frame 600, touch only), "start adventure" button.
+620 -
+6 t128,54
+200 -
