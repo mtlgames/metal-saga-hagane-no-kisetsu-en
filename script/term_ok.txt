@@ -16,3 +16,4 @@ t08sant03:13	プレゼントボックス	the item handed over is the Legendary P
 d00made00:9	教授	stretched: Professooor
 t01deki00:20	ハイテク海女	drawled: diiiver
 t01deki00:25	ハイテク海女	drawled: diiiver
+item/63:0	コックのレシピ	the original names the wrong recipe: this is the Grated Yam Recipe's own script

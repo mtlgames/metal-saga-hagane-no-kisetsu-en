@@ -179,7 +179,7 @@
   {
    "id": "d12ohro00:36",
    "jp": "ペッパーマン「ん？\n　どうした？\n　何かね、この設計図は？＄ｋ\nペッパーマン「おおっ！\n　こっ、これは・・・・！＄ｋ\nペッパーマン「わしにはまるで\n　わからんぞ！$k\nペッパーマン「チミ！\n　これはいったい何なんだねっ！",
-   "en": "Pepperman: Hm? What is it? What might this blueprint be?\nPepperman: Ohh! Th-this is...!\nPepperman: I can't make head or tail of it!$k\nPepperman: My boy! What in the world is this thing!?"
+   "en": "Pepperman: Hm? What is it? What might this blueprint be?$k\nPepperman: Ohh! Th-this is...!$k\nPepperman: I can't make head or tail of it!$k\nPepperman: My boy! What in the world is this thing!?"
   },
   {
    "id": "d12ohro00:37",
@@ -209,7 +209,7 @@
   {
    "id": "d12ohro00:42",
    "jp": "サージ「このパスワード・・・・\n　じっちゃんだろ！\n　これ仕掛けたのは！$k\nサージ「へへへ！\n　見てたかい！\n　一発で解けたよ！$k",
-   "en": "Surge: Whoa, this password... It was Gramps! He's the one who set this up!$k\nSurge: Heh heh heh! Were ya watching!? Cracked it in one shot!$k"
+   "en": "Surge: Whoa, this password... It was you, Gramps! You're the one who set this up!$k\nSurge: Heh heh heh! Were ya watching!? Cracked it in one shot!$k"
   }
  ]
 }

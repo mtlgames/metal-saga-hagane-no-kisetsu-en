@@ -89,7 +89,7 @@
   {
    "id": "d07umin02:18",
    "jp": "\nレオーニ「ん？！　待てよ！\n　やつらの事だ。　海鳴コンブは\n　トロの市場に売るにちがいねー。$k\nレオーニ「それを　買い戻すしかねーな。\n　しかし、とんでもない\n　値段だったよな。$k\nレオーニ「そうだ！　賞金だ！\n　ここに棲む大イカでも倒して\n　賞金をいただき、その金で！$k\nレオーニ「そうと決まりゃ善は急げだ！\n　早速、大イカ退治だ！\n　いくぜ、お前さん！$k",
-   "en": "\nLeoni: Hm!? Wait a second! Knowing those guys, they're sure to sell that Seasong kelp at the market in Toro.$k\nLeoni: Guess we'll just have to buy it back. But the price on that stuff was insane.$k\nLeoni: I've got it! A bounty! We take down something like that giant squid that lives here, collect the bounty, and use the money!$k\nLeoni: Well, no time like the present! We've got a giant squid to fry! Let's go, pal!$k"
+   "en": "\nLeoni: Hm!? Wait a second! Knowing those guys, they're sure to sell that Seasong kelp at the market in Toro.$k\nLeoni: Guess we'll just have to buy it back. But the price on that stuff was insane.$k\nLeoni: I've got it! A bounty! What if we take down that giant squid that lives here, collect the bounty, and use the money!?$k\nLeoni: Well, no time like the present! We've got a giant squid to fry! Let's go, pal!$k"
   },
   {
    "id": "d07umin02:19",
@@ -114,7 +114,7 @@
   {
    "id": "d07umin02:23",
    "jp": "アル「最近、海鳴コンブが\n　高値で売れるんでな。\n　俺たちも採りにきたんだ。$k\nアル「それにしても　レオーニの野郎。\n　それならそうと最初から\n　言えばいいんだ。$k$d",
-   "en": "Er: Seasong kelp's been selling for a pretty penny lately, see. So we came to grab some too.$k\nEr: Still, that damn Leoni. If that's what he wanted it for, he should've said so in the first place.$k$d"
+   "en": "Er: Seasong kelp's been sellin' for a pretty penny lately, see. So we came to grab us some too.$k\nEr: Still, that damn Leoni. If there was money in it, he shoulda said so in the first place.$k$d"
   },
   {
    "id": "d07umin02:24",
@@ -129,7 +129,7 @@
   {
    "id": "d07umin02:26",
    "jp": "「なに？！\n　ブラスバンシーを\n　倒しただと！$k\n「まさか。\n　ガキがイカを　倒すとはな。\n　信じらんねーぜ。",
-   "en": "What!? You beat the Brass Banshee!?$k\nNo way. A brat like you, beating that squid? I don't buy it."
+   "en": "What!? You beat the Brass Banshee!?$k\nNo way. A kid like you, beating that squid? I don't buy it."
   },
   {
    "id": "d07umin02:27",
@@ -144,7 +144,7 @@
   {
    "id": "d07umin02:29",
    "jp": "$d「はっ！やっぱりな。\n　お前みたいなガキに\n　あの大イカが倒せるかよ。$k",
-   "en": "$dHah! Knew it. Like a brat like you could ever beat that giant squid.$k"
+   "en": "$dHah! Knew it. No way a kid like you could ever beat that giant squid.$k"
   },
   {
    "id": "d07umin02:30",

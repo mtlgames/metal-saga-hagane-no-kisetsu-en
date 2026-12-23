@@ -94,7 +94,7 @@
   {
    "id": "techguid:18",
    "jp": "愛用の巨大スパナで攻撃する。\nマシン、タンク系のモンスターには\n効果覿面。",
-   "en": "Attacks with a trusty giant spanner. Works wonders on Machine and Tank monsters."
+   "en": "Attacks with a trusty giant wrench. Works wonders on Machine and Tank monsters."
   },
   {
    "id": "techguid:19",
@@ -219,7 +219,7 @@
   {
    "id": "techguid:43",
    "jp": "モンスターにじゃれつく。\nそのモンスターは一時的に\n行動不能になるようだ。",
-   "en": "Playfully jumps all over a monster. It seems to leave that monster unable to act for a while."
+   "en": "Pounces playfully on a monster. It seems to leave that monster unable to act for a while."
   },
   {
    "id": "techguid:44",

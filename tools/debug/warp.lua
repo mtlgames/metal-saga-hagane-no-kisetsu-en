@@ -68,7 +68,7 @@ if scene then
     call(S.poke8, G + 0x13, scene.door or 1)
   end
   if RICH or scene.full or FULL then call(S.poke32, G + 0xC, 500000) end
-  for i, b in ipairs({ 0x83, 0x6E, 0x83, 0x93, 0x83, 0x5E, 0 }) do   -- the name the player would have typed (ハンタ)
+  for i, b in ipairs({ 0x48, 0x75, 0x6E, 0x74, 0x65, 0x72, 0 }) do   -- the name the player would have typed (Hunter)
     call(S.poke8, PEOPLE + i - 1, b)
   end
   local party = scene.party or (scene.full or FULL) and { 1, 2 } or {}
@@ -174,12 +174,23 @@ L.on_frame(function(n)
     if not (scene.at or scene.code) then press_keys() end
   end
   if entered and (scene.at or scene.code) and not scene.started and n >= entered + (WAIT or 60) then
+    for i, points in ipairs(scene.damage or {}) do   -- parts of the vehicle one sits in: below 0 broken (-30, -60, -90: worse)
+      local part = r32(G + 0x28) + 0x30 + 12 * (i - 1)
+      memory.writeword(part + 4, points % 0x10000)
+      memory.writebyte(part + 10, 0)                 -- and no shells left
+    end
     local words = script_words(r32(S.box + 8))
     for i, w in ipairs(words) do w32(S.code + 4 * (i - 1), w) end
     w32(S.box + 12, S.code)
     scene.started = n
     L.log("SCRIPT " .. SCENE .. " frame " .. n .. " words " .. #words)
     press_keys()
+  end
+  if scene.screen and scene.started and n == scene.started + 10 then
+    memory.registerexec(0x020422F8, function()    -- where the room reads the request the script step has just left
+      if not scene.asked then w32(r32(S.box + 8) + 0x74, scene.screen) end
+      scene.asked = true
+    end)
   end
   if entered then
     if GOD then

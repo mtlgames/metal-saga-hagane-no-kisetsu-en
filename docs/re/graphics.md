@@ -29,7 +29,7 @@ English, digits or pictures; 22 groups hold no tiles of their own (a palette, ce
 |---|---|---|---|
 | `/system/title/title_d_obj` | title, lower screen | 冒険をはじめる, ファイルを消す (normal, pressed) | loaded |
 | `/system/title/title_u` | title, upper screen | メタルサーガ badges, 鋼の季節 plate | loaded |
-| `/system/name/nme_obj01` | name entry | かな カナ 英数 漢字 小 ゛ ゜ tabs, はい いいえ (normal, pressed) | loaded |
+| `/system/name/nme_obj01` | name entry | かな カナ 英数 漢字 小 ゛ ゜ tabs (English: Hira Kata ABC, and abc instead of 漢字: D18), はい いいえ (normal, pressed); cells 3 and 4, a letter's slot, are redrawn 8 px wide | loaded |
 | `/map/dungeon/sys_obj01` | field menu | はい いいえ どうぐ そうび とくぎ つよさ せんれき のりおり ヘルプ (normal, greyed), 所持金 x3 | loaded |
 | `/map/world/sys_obj01` | world map menu | same set as `/map/dungeon/sys_obj01` | loaded |
 | `/minigame/mg_bang/sys_obj01` | shooting minigame menu | same set as `/map/dungeon/sys_obj01` | loaded |

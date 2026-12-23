@@ -13,7 +13,7 @@ MENUS = ("map__dungeon__sys_obj01", "map__world__sys_obj01", "minigame__mg_bang_
 FIELD = {12: "Yes", 14: "No", 16: "Items", 18: "Equip", 20: "Skills", 22: "Status", 24: "Record", 26: "Ride", 28: "Help"}
 BATTLE = {7: "Yes", 8: "No", 9: "Attack", 10: "Get In", 11: "Get Out", 12: "Skills", 13: "Items", 14: "Defend", 15: "Shells", 16: "Run"}
 COMMANDS = {38: "Sort", 39: "Swap", 52: "Status", 53: "Equip", 54: "Skills", 55: "Items", 56: "Shells", 57: "Weapons", 58: "Special"}
-TABS = {6: "Hira", 8: "Kata", 10: "ABC", 12: "Kanji"}  # the pages hold those letters; phase 7 opens the ABC page first
+TABS = {6: "ABC", 8: "abc", 10: "Hira", 12: "Kata"}  # the pages of the name keyboard, in the order of kb_pages (engine.s)
 AILMENTS = ("Poison", "Cold", "Burn", "Acid", "Daze", "Sleep", "Numb", "Dead")
 TANK = ("Can't Move", "Smoke", "Acid", "Burn", "Cold")
 
@@ -118,7 +118,13 @@ def name_entry():
         px[4:11, 2:13] = bank | 3
         g.write(px, "sm", 2, 13, 10, bank | 7, "Tiny5.ttf", 8)
         g.save(f"{base}@{c:02d}", px)
-    for cell, text in ((32, "Yes"), (33, "Yes"), (34, "No"), (35, "No")):
+    for c in (3, 4):  # a slot of the name and the one to fill next: a line under one narrow letter, 8 px apart (was a 15 px box)
+        px = g.orig(f"{base}@{c:02d}")
+        ink = px.max()
+        px[:] = 0
+        px[13:15, 4:11] = ink
+        g.save(f"{base}@{c:02d}", px)
+    for cell, text in ((32, "Yes"),(33, "Yes"), (34, "No"), (35, "No")):
         pill(f"{base}@{cell}", text)
 
 

@@ -38,4 +38,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - `pipeline.md` §Width gate: strings drawn one after another on one line need one shared limit. AMSJ's "16 hours 39 minutes" passed string by string and ran off the screen.
 - `translation.md`: messages joined from pieces share Japanese pieces between good and bad sentences ("X は" + "Y を使った", "X に" + "Y を使った"). The copy rule that keeps equal Japanese equal breaks half of them: read each script's pieces joined.
 - `translation.md` §Story pass: record verdicts only with `qa_gate.py verdict REPORT`, after a run on the final text. A loop that writes "fixed" for every chapter passes the gate with open findings.
+- `pipeline.md` §Engine: check the name keyboard in the engine phase. AMSJ's stored two-byte letters, five to a name, and needed a case key after every letter; the English default names couldn't be edited. Single bytes, an abc page and a width limit took one patch.
+- `pipeline.md` §Checks: `romdiff.py` can't compare a rebuilt disc or cart image whose files moved. Compare file by file; for a text file, put the Japanese back and expect the original bytes.
+- `emulator-qa.md` §Debug tool: a scene that starts mid-script can print garbage from an unset variable. Check the original before hunting a text bug, and set the variable in the scene.
+- `translation.md` §Story pass: monster names need the pictures. A gun caterpillar was "Potato Vulcan" (イモ = イモムシ) and a dandelion bomb "Bombpoppo" until a reviewer opened the sprites. Give the names batch a contact sheet of the monsters.
+- `translation.md` §Story pass: every fresh review of an unchanged chapter brings new Minor points. Fix the text in one or two rounds, then change it only for Critical and Important ones, or it never settles.
 - `jp_left.py --halfwidth`: a font that puts extra Latin letters on half-width kana codes makes every such label count as Japanese.

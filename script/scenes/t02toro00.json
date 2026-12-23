@@ -539,7 +539,7 @@
   {
    "id": "t02toro00:108",
    "jp": "$hは　$iを\nイクラお嬢様へ　手渡した。$k\nイクラは手紙を\n読みながら、涙した…。$k$d",
-   "en": "$h handed Miss Ikura the $i.$k\nAs Ikura read the letter, she wept...$k$d"
+   "en": "$h handed over the $i.$k\nAs Ikura read it, she wept...$k$d"
   },
   {
    "id": "t02toro00:109",
@@ -709,7 +709,7 @@
   {
    "id": "t02toro00:142",
    "jp": "$d「ありがてえ！\n　用心棒代、ふんぱつして\n　１５０Ｇにさせていただきます！$k\n「用意は\n　よろしゅうござんすか？",
-   "en": "$dMuch obliged! We'll splurge on your bodyguard pay and make it 150 G!$k\nWould ya be good and ready, champ?"
+   "en": "$dMuch obliged! We'll splurge on your bodyguard pay and make it 150 G!$k\nAre we good and ready, champ?"
   },
   {
    "id": "t02toro00:143",

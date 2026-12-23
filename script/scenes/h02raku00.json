@@ -79,7 +79,7 @@
   {
    "id": "h02raku00:16",
    "jp": "$d「おお！\n　これがその・・・・？\n　どれどれ・・・・$k\n「うわはぅう～！\n　こりゃええ！\n　ヒッジョーに　スズシ～ッ！$k\n「では、わしからも、\n　とっておきの宝物を\n　あんさんにあげよう！$k\n「ほれ！\n　受けとってくだされ！$k$d",
-   "en": "$dOh! So this is the...? Let me see, let me see...$k\nWa-hooooo! Now that is the stuff! It is EXTREEEMELY cool!$k\nWell then, allow me to give you my most prized treasure!$k\nHere! Please, take it!$k$d"
+   "en": "$dOh! So this is the...? Let me see, let me see...$k\nWa-hooooo! Now that's the stuff! It's EXTREEEMELY cool!$k\nWell then, I've got something for you, too. My most prized treasure!$k\nHere! Go on, take it!$k$d"
   },
   {
    "id": "h02raku00:17",
@@ -89,7 +89,7 @@
   {
    "id": "h02raku00:18",
    "jp": "「いや～、極楽、極楽！\n　やっぱ人間、\n　長生きした者の勝ちですじゃ！$k",
-   "en": "Ahhh, heaven, heaven! When all is said and done, those who live longest win!$k"
+   "en": "Ahhh, heaven, heaven! When it comes right down to it, it's the folks who live longest that win, I tell ya!$k"
   },
   {
    "id": "h02raku00:19",
@@ -169,7 +169,7 @@
   {
    "id": "h02raku00:34",
    "jp": "コーリー「きょうは\n　いいお天気だから・・・・、\n　お魚を釣って食べよっかな～。$k",
-   "en": "Cowrie: The weather's so nice today... Maybe I'll catch some fish and eat them!$k"
+   "en": "Cowrie: The weather's so nice today... Maybe I'll go fishing for my dinner!$k"
   },
   {
    "id": "h02raku00:35",

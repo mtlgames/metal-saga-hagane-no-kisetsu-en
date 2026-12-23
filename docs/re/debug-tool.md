@@ -26,9 +26,9 @@ each does). There is no fast mode: the emulator already runs headless at several
   on top of a paused room.
 - `viewer.py` + `viewer.lua`, `save.py` + `save_layout.json`, `proofs.py`, `regen.py`.
 
-## What the 547 scenes cover
+## What the 573 scenes cover
 
-Title, file select, name entry (4 keyboards), opening, save list, world map with its 11 talks, both endings and credits; the field
+Title, file select, name entry (4 keyboards), naming a vehicle, the 23 pictures with text (`picture_103` is `bst_103`), opening, save list, world map with its 11 talks, both endings and credits; the field
 menu's 7 entries on foot and driving; every vending machine, computer, poster and jukebox the scripts use; shop, bar, inn,
 garage, tank design, storage, rental and restaurant screens; both minigames; the 85 scripted battles; battle commands on foot and driving,
 escape, win, level up, defeat, revival; each of the 290 rooms.
@@ -37,6 +37,8 @@ escape, win, level up, defeat, revival; each of the 290 rooms.
 
 - A room is entered with a new game's story flags, so later events need their flags (`flags = {..}` in a scene) or a start
   word (`at`). The strings themselves all show in the viewer.
+- A start word after the choice of an item leaves `$i` unset (item 0): the game then prints whatever lies before its name table, in the
+  original too. Set the item first (statement 0x11, see `storage_count`).
 - The viewer can't show the 166 battle messages built from control bytes; the battle log draws those. `$` codes for names and
   numbers show whatever the game holds at that moment.
 - Random encounter groups (as opposed to scripted battles) have no scenes. NOENC works in rooms, not on the world map.

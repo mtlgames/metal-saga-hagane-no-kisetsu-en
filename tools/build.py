@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 
 import check_rom
+import gfx
 import marker
 import script
 from ndsimage import Image
@@ -24,7 +25,8 @@ OUT = ROOT / "build" / "metalsaga_en.nds"
 def apply(img, docs):
     """Every change to the game goes here, on the Image. Returns a report line."""
     done = script.insert(img, docs)
-    return f"{done} of {sum(len(d['entries']) for d in docs.values())} strings in English; {img.report}"
+    pictures = gfx.apply(img)
+    return f"{done} of {sum(len(d['entries']) for d in docs.values())} strings in English; {pictures} pictures; {img.report}"
 
 
 def main():

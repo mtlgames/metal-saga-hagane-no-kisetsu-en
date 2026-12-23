@@ -1,34 +1,40 @@
 # Polish
 
-Minor points left from the reviews. Tick each one in phase 7, fixed or ruled.
+Minor points left from the reviews. Tick each one, fixed or ruled.
+
+## Phase 6 reviews
 
 - [x] Short stat and part labels (Life, Armor, Aim, Dodge, Type, Manly, Battered, Gun, Quad Autocannon Mod, Superflow Nata, Secret Chimaki, Ultrapure Rocks): full names since the narrow letters (D17).
 - [x] arm9:0E8050 - "[item] or [item] is required!" fits its two lines.
 - [x] arm9:109EA0 - まひ stays "Numb" on the status screen (`docs/style-reference.md`): its badge is 24 px wide and the two must match. The battle log, the gas and the cure say paralysis.
-- [x] Keyboard tabs Hira / Kata / sm - stay short (D17).
-- [ ] d12ohro00:36 - the Japanese has two mistyped page stops (full-width `＄ｋ`), so the joke prints on one page. Real `$k` codes there would restore the pause.
-- [ ] arm9:0ED240, 0ED264, 105270 - "Durability/Ammo" and "Badly Damaged" in narrow letters: fit by the numbers, not yet seen in the repair list.
-- [ ] t01deki04:37 - "she" and "her" have no antecedent right after the player's "Too dangerous", so it can sound as if Tsunade means someone else; use her name for "I", as in her other lines - suggested EN: `Tsunade: But if Tsunade goes out to work, that monster might get her and kill her anywaaay.`
-- [ ] t01deki04:29 - "...But" opens a new sentence without the space used in the rest of the chapter ("... And then!", "... Or so Madam said.") - suggested EN: `Tsunade: Oh. Hello theeere! Tsunade's finally all better!$k\nTsunade: ... But since then, that monster's taken a few more victims...`
-- [ ] `t02toro09:26` - Fang's ガキ is "brat" here but "kid" in his voice row and in chapter 8 (`d09seki28:3`, "Dumb kid"); "brat" is also the word used for Surge (`t02toro03:2`), so his first meeting with the hero sounds meaner than he does later - suggested EN: `What!? You beat the Brass Banshee!?$k\nNo way. A kid like you, beating that squid? I don't buy it.`
-- [ ] `t02toro09:29` - same word, same speaker; also "Like a brat like you" stumbles - suggested EN: `$dHah! Knew it. No way a kid like you could ever beat that giant squid.$k`
-- [ ] `t02toro00:108` - `$i` is "Letter to Ikura", so the line reads "handed Miss Ikura the Letter to Ikura", then "Ikura" and "letter" again just before she weeps; the clutter weakens the beat - suggested EN: `$h handed over the $i.$k\nAs Ikura read it, she wept...$k$d`
-- [ ] `t02toro06:1` - "huh?" closes two sentences in a row, and the question should set up "What, you don't wanna drive it?" in `t02toro06:8` - suggested EN: `Well? Nice ride, huh? You wanna drive it, don't you?`
-- [ ] t03fura00:78 - Leoni's fixed refusal has two wordings: here "already spoken for", in t01deki01:125 "I already got me a part--" (the same line, cut off) - suggested EN: `Leoni: Sorry, pal, I already got me a partner.$k`
-- [ ] t03fura00:79 - same line as t03fura00:78, keep the two identical - suggested EN: `Leoni: Sorry, pal, I already got me a partner.$k\nLeoni: Oh, $p! I've been waitin' for ya! Ya need my help?`
-- [ ] t03fura01:31 - the perfume seller's "ye" voice goes neutral in her goodbye - suggested EN: `Do come an' buy from me again, won't ye? Hee hee hee.$k`
-- [ ] t03fura06:52 - the trade clue is blurred: her "sack" is the Small Leather Pouch the player gets, and the "handbag" she wants is the Tote Bag, which Toru just calls "this bag of mine" - suggested EN: `So, like, Aika said she wanted a baaag, right?$k\nAnd what does her last customer give her? This plain old pouch! Isn't that, like, the wooorst?$k`
-- [ ] t03fura06:53 - goes with t03fura06:52 - suggested EN: `\nOh, that! That's the bag Aika wanted! C'mon, gimme, pwease?`
-- [ ] t03fura06:127 - goes with t03fura06:52 - suggested EN: `$dSo, like, Aika said she wanted a baaag, right?$k\nAnd what does her last customer give her? This plain old pouch! Isn't that, like, the wooorst?$k\nSo, wanna order something?`
-- [ ] t03fura06:128 - goes with t03fura06:53 - suggested EN: `$dOh, that! That's the bag Aika wanted! C'mon, gimme, pwease?`
-- [ ] d02redb00:34 - by its place (brothers found in 25-33, cook found in 35-38) this is most likely Fang's search for the missing cook (h08kohj10:18), but "no sign of anybody" reads as if the area were just empty, so the link to "So this is where you were!" is loose - suggested EN: `Fang: Searched all around here, but no sign of him. Where the heck...!?$k`
-- [ ] d15furi03:203 - the last option of the inn-room list is "Never mind"; the glossary rules "Cancel" for inn rooms, and Storm Stone and Toro have it (the lists in t01deki05, t04sabu03 and t06kuat01 have the same slip) - suggested EN: Phoenix Room\nCrane Room\nSparrow Room\nSpare\nCancel
-- [ ] d15furi05:3 - "I oughta thank ya, eh?" reads as a question he puts to the boy, not as wanting to repay him, and the second box drops the "achin'" / "o' this" voice of 05:1-2 - suggested EN: Whew, you saved my hide there, sonny. I oughta do somethin' to thank ya.$k\nI know, I'll give ya the things in this storeroom. Take whatever ya like.$k
-- [ ] item/63:0 - reading the Grated Yam Recipe (the script that teaches Magnetororo) shows the name of a different item, the Cook's Recipe. The Japanese has the same copy-paste slip (コックのレシピには), carried over from item/62. I inferred the item from the script's content and the 61/62/63 order and did not trace it in the engine. - suggested EN: `In the Grated Yam Recipe,`
-- [ ] itemguid:225 - the item is named "Pochi Canister", but its help calls it "A tank", which reads as a vehicle in this game. - suggested EN: `A canister full of HP restorative. Restores your companions' HP. Even a dog can operate it.`
-- [ ] h02raku00:34 - Cowrie says she may "catch some fish" here, but in h02raku00:100 Sunset is only about to "teach me how to catch fish". The Japanese uses two words, 釣って (fishing with a line) here and とりかた (how to catch them) there; the same English verb makes the second line sound as if she forgot the first - suggested EN: `Cowrie: The weather's so nice today... Maybe I'll go fishing for my dinner!$k`
-- [ ] d12ohro00:36 - already in `docs/polish.md`, but without a ready line: with both mistyped page stops dropped, "Th-this is...!" and "I can't make head or tail of it!" share a page, so the build-up has no pause before its punchline - suggested EN: `Pepperman: Hm? What is it? What might this blueprint be?$k\nPepperman: Ohh! Th-this is...!$k\nPepperman: I can't make head or tail of it!$k\nPepperman: My boy! What in the world is this thing!?`
-- [ ] `arm9:0DD77C` - 全門発射 is "Fire All Guns" as a skill and "fires all guns!" in the party's battle line (0E79A8), but "fires every gun!" when a monster does it - suggested EN: ` fires all guns!` (keep the leading space)
-- [ ] `arm9:0E7C68` - "From X, no app could be extracted!" is stiff and puts the result last; the entry has only one filled-in name, so the order can be turned round - suggested EN: `No app could be extracted[nl]from [monster]!`
-- [ ] `arm9:0E9550` - the refusal for the わたす command ("Give") says "given away", which sounds like a gift to a stranger; the overload prompt for the same command (0E9660) says "Hand it over" - suggested EN: `This item can't be handed over.`
-- [ ] `skill/24_2_2:0` - the cooking grade 高級 is "Fine", but "Fine" is the fixed word for 絶妙 in dish names (Fine Lizaliso, Fine Magical Soup), and the item help translates 高級 as "high-class"; I could not tell from the text where this grade is shown - suggested EN: `High-Class`
+- [x] Keyboard labels - replaced by D18: the tabs are ABC / abc / Hira / Kata; "sm" (small kana) stays short (D17).
+- [x] d12ohro00:36 - the Japanese has two mistyped page stops (full-width `＄ｋ`); the English has real ones, so the joke gets its pause. Lint reads `＄ｋ` as `$k`.
+- [x] arm9:0ED240, 0ED264, 105270 - "Durability/Ammo" and "Badly Damaged" fit: seen in the scenes `ammo_worn` and `repair_broken`.
+- [x] t01deki04:29, :37 - Tsunade's spacing and her own name for "I".
+- [x] t02toro09:26, :29 - Fang says "kid", as elsewhere.
+- [x] t02toro00:108 - the letter to Ikura without the repeated words.
+- [x] t02toro06:1 - one "huh?".
+- [x] t03fura00:78, :79 - Leoni's refusal has one wording.
+- [x] t03fura01:31 - the perfume seller keeps her "ye".
+- [x] t03fura06:52, :53, :127, :128 - the trade says "bag" and "pouch", as the items do.
+- [x] d02redb00:34 - Fang looks for "him", the cook.
+- [x] d15furi03:203, t01deki05:63, t03fura01:203, t04sabu03:133, t06kuat01:78 - inn-room lists end in "Cancel".
+- [x] d15furi05:3 - "I oughta do somethin' to thank ya."
+- [x] item/63:0 - names the Grated Yam Recipe, which this script teaches (a copy-paste slip in the Japanese; reason in `script/term_ok.txt`).
+- [x] itemguid:225 - "A canister", as the item is called.
+- [x] h02raku00:34 - Cowrie goes "fishing for my dinner".
+- [x] arm9:0DD77C - "fires all guns!" everywhere.
+- [x] arm9:0E7C68 - "No app could be extracted from [monster]!"
+- [x] arm9:0E9550 - "This item can't be handed over."
+- [x] skill/24_2_2:0 - the grade 高級 is "High-Class".
+
+## Phase 7 reviews
+
+The changed chapters were reviewed again, in four rounds. About 85 lines were changed for them, among them the monster names that
+contradicted their pictures (Grub Vulcan, Bombdelion) and "wrench" for "spanner".
+
+- [x] Ruled: kept as they are. Each new review of the same text finds other wording it would change, so the text now changes only for
+  a Critical or Important finding, or for something the tour shows. The last round's Minor points, all of them wording: t00suto09:39, :47;
+  h00nohj01:18; t01deki02:51, :95; h13teik00:43, :61; t03fura03:8; t06kuat04:6, :21; d10ibun02:4 ("Do Nothing" with a capital, the
+  same in six scenes); d00made00:9, :39; h03baro00:2; d11mute04:2; d11mute05:3; d17last02:15, :21; world00:26, :27; skill/32_0_0:2;
+  itemguid:258, :459, :1334.

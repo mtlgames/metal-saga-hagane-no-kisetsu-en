@@ -47,7 +47,9 @@ Code is 32-bit words on a stack machine; `tools/pys.py SCENE` prints it.
 - 5 pushes a number, 2 jumps, 3 jumps if zero, 1 calls, 0x1C ends, 0x29 sets a variable, 0xA warps (area, room, door), 0xD
   gold, 0xE item, 0x18 story flag, 0x17 reads a value.
 - 8 waits: 0 message, 2 choice, 5 frames, 9 list, 0xA number entry.
-- 0x16 runs a statement: 0 message, 1 close the box, 2 portrait, 4 and 0x18 choice, 7 battle (group), 0xF vending machine,
+- Screen request 15 names a vehicle (read at 0x020422F8). The next script step clears it, so `warp.lua` writes it right there.
+- A vehicle's parts: record + 0x30 + 12 x part: +2 id, +4 points (0 and below: damaged to scrap), +10 shells.
+- 0x16 runs a statement: 0 message, 1 close the box, 2 portrait or picture (`bst_NNd`; slot, NN, d, x), 0x11 sets the item of `$i`, 4 and 0x18 choice, 7 battle (group), 0xF vending machine,
   0x19 shop list, 0x1B-0x1D equip who / where / how many, 0x1F pick an item, 0x20 how many to sell, 0x21 vehicle parts,
   0x24-0x25 bar, 0x26 save slot, 0x28 repair, 0x29 ammo, 0x32 computer, 0x33 shooting game, 0x34 slot machine, 0x38 tank
   rental, 0x3F/0x41/0x43 chassis / weapon / engine work, 0x44 tank design, 0x46 poster, 0x47 jukebox, 0x48 storage, 0x4D oden gun.

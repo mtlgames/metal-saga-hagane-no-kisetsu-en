@@ -69,7 +69,7 @@
   {
    "id": "t03fura06:14",
    "jp": "「ガッポーネ様、お客人です。\n　あのファングの紹介です。$k$d",
-   "en": "Gappone-sama, you have a visitor. Fang sent him.$k$d"
+   "en": "Gappone-sama, you have a visitor. Sent by the one and only Fang.$k$d"
   },
   {
    "id": "t03fura06:15",
@@ -89,7 +89,7 @@
   {
    "id": "t03fura06:18",
    "jp": "ガッポーネ「いいよ、許可してやるよ。\n　あのファングの紹介だしなぁ。\n　しかーーし！$k\nガッポーネ「条件がある。\n　俺の頼みを　ひとつだけ\n　聞いてくれたらだ。$k\nガッポーネ「どうだ、\n　やってくれるか？",
-   "en": "Gappone: Sure, I'll give you permission. Fang did send you, after all. Buuut!$k\nGappone: There's one condition. You gotta do me one little favor.$k\nGappone: How about it? Will you do it?"
+   "en": "Gappone: Sure, I'll give you permission. The one and only Fang did send you, after all. Buuut!$k\nGappone: There's one condition. You gotta do me one little favor.$k\nGappone: How about it? Will you do it?"
   },
   {
    "id": "t03fura06:19",
@@ -259,12 +259,12 @@
   {
    "id": "t03fura06:52",
    "jp": "「アイカね。\n　バッグが欲しいって\n　言ったのに～$k\n「この間のお客さんがくれたのが\n　このただの袋なのよ～\n　さいあくじゃない？$k",
-   "en": "So, like, Aika said she wanted a handbaaag, right?$k\nAnd what does her last customer give her? This plain old sack! Isn't that, like, the wooorst?$k"
+   "en": "So, like, Aika said she wanted a baaag, right?$k\nAnd what does her last customer give her? This plain old pouch! Isn't that, like, the wooorst?$k"
   },
   {
    "id": "t03fura06:53",
    "jp": "\n「あ、それ。\n　アイカが欲しかったバッグ。\n　ねぇ、ほちい。",
-   "en": "\nOh, that! That's the handbag Aika wanted! C'mon, gimme, pwease?"
+   "en": "\nOh, that! That's the bag Aika wanted! C'mon, gimme, pwease?"
   },
   {
    "id": "t03fura06:54",
@@ -469,7 +469,7 @@
   {
    "id": "t03fura06:94",
    "jp": "マリオン「言われなくても\n　そうさしてもらうさ。$k\nマリオン「あんたも　もうガッポーネには\n　関わらないほうがいいわよ。\n　じゃーね。$k",
-   "en": "Marion: I was going to anyway.$k\nMarion: You'd better stay away from Gappone from now on too. See you.$k"
+   "en": "Marion: I was going to anyway.$k\nMarion: And you, you're better off staying away from Gappone from now on. See you.$k"
   },
   {
    "id": "t03fura06:95",
@@ -629,12 +629,12 @@
   {
    "id": "t03fura06:127",
    "jp": "$d「アイカね。\n　バッグが欲しいって\n　言ったのに～$k\n「この間のお客さんがくれたのが\n　このただの袋なのよ～\n　さいあくじゃない？$k\n「ね、なにか　たのむ？",
-   "en": "$dSo, like, Aika said she wanted a handbaaag, right?$k\nAnd what does her last customer give her? This plain old sack! Isn't that, like, the wooorst?$k\nSo, wanna order something?"
+   "en": "$dSo, like, Aika said she wanted a baaag, right?$k\nAnd what does her last customer give her? This plain old pouch! Isn't that, like, the wooorst?$k\nSo, wanna order something?"
   },
   {
    "id": "t03fura06:128",
    "jp": "$d「あ、それ。\n　アイカが欲しかったバッグ。\n　ねぇ、ほちい。",
-   "en": "$dOh, that! That's the handbag Aika wanted! C'mon, gimme, pwease?"
+   "en": "$dOh, that! That's the bag Aika wanted! C'mon, gimme, pwease?"
   },
   {
    "id": "t03fura06:129",

@@ -81,4 +81,20 @@ the repair list) and `vending` (the prize line).
   tank parts 118, monsters 104, people 62 px and 10 bytes, vehicles 84 px and 15 bytes, songs 35 bytes.
 - 56 strings stay as they are: the computer's keys and passwords (the game compares them with what the player types), the name
   keyboard and the title's copyright line. Those with Japanese letters are listed with a reason in `script/keep_jp.txt`; lint fails on
-  any other. **Open:** the name keyboard opens on kana; an English default page is phase 7 work.
+  any other.
+
+## Name keyboard (0x02057A94(name, slots, vehicle?, prompt, ..), callers 0x02058CE8 vehicle, 0x02058DA4 hero)
+
+- Pages come from the table at 0x020D9144: ABC, abc (both in the new RAM block), hiragana, katakana. The tab pictures are
+  `nme_obj01` cells 6 to 13, in the same order. The kanji page is still in the ROM, but no tab opens it.
+- The original stored two bytes a letter. `kb_type` turns letters, digits and most symbols into single bytes, `_` and the empty
+  keys into the English space. A slot is one byte, 8 px wide; kana and ☆ take two.
+- A key that doesn't fit replaces the end of the name. The limits are the slots (10 or 15 bytes) and the width (62 or 84 px), the same
+  numbers `textfit.py` counts for a name.
+- `$` and `%` have no key: in a message they would start a code.
+- `python -X utf8 tools/keyboard.py` types names in the emulator and checks what the game shows.
+
+## What the build may change
+
+`tools/romcheck.py` (part of `check.py`) builds the ROM and compares it with the dump: file by file, and the ARM9 word by word
+against the engine's own list of patches. A new patch outside `engine.s` needs a rule there.

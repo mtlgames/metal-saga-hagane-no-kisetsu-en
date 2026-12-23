@@ -2,7 +2,7 @@
 
   sections = assemble(source, symbols)   -> [Section(org, room, code)], {label: address}
 Source: `.org START END NAME` opens a section that may fill START..END (END 0 = no limit), `name = value`, `label:` on its own
-line, `.word expr`, `.byte a, b, ..`, `.space N`, `.align`, `; comment`. `ldr rX, =expr` gets a literal pool at the section's
+line, `.word expr`, `.byte a, b, ..`, `.sjis TEXT` (with a NUL), `.space N`, `.align`, `; comment`. `ldr rX, =expr` gets a literal pool at the section's
 end or at `.pool`. A label or name can stand in a branch, `=expr`, `.word` or `#name`. Every section sees every label.
 """
 import re
@@ -84,6 +84,8 @@ def assemble(source, symbols=None):
                 at += 4
             elif kind == ".byte":
                 at += len(text.split(","))
+            elif kind == ".sjis":
+                at += len(text.encode("cp932")) + 1
             elif kind == ".space":
                 at += value(text, names)
             elif kind == ".align":
@@ -102,6 +104,8 @@ def assemble(source, symbols=None):
                 raw = struct.pack("<I", value(text, names) & 0xFFFFFFFF)
             elif kind == ".byte":
                 raw = bytes(value(b, names) & 0xFF for b in text.split(","))
+            elif kind == ".sjis":
+                raw = text.encode("cp932") + b"\0"
             elif kind in (".space", ".align"):
                 continue
             else:

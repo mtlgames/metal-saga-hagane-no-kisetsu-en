@@ -204,7 +204,7 @@
   {
    "id": "t04sabu03:41",
    "jp": "イングリッド「それは　わたしも\n　知らないよ。$k\nイングリッド「でもな！\n　\"人探しなら、ザザに聞け！\"$k\nイングリッド「溺死街のザザのばあさんなら\n　居場所を知ってるはずさ。$k\nイングリッド「わたしとジェシィは\n　いったん　戻るよ。$k\nイングリッド「ついでに\n　クリフの墓参りでも　してくるわ。$k\nイングリッド「伝説のハッカー探しは\n　まかせたよ。$k",
-   "en": "Ingrid: That, I don't know either.$k\nIngrid: Ah, but! \"Looking for someone? Ask Zaza!\"$k\nIngrid: Old Zaza in Drowntown is sure to know where he is.$k\nIngrid: Jesse and I are heading back for now.$k\nIngrid: While we're there, we'll pay our respects at Cliff's grave.$k\nIngrid: Finding that legendary hacker is your job.$k"
+   "en": "Ingrid: That, I don't know either.$k\nIngrid: Ah, but! \"Looking for someone? Ask Zaza!\"$k\nIngrid: Old Zaza in Drowntown is sure to know where he is.$k\nIngrid: Jesse and I are heading back for now.$k\nIngrid: While I'm at it, I'll pay my respects at Cliff's grave.$k\nIngrid: Finding that legendary hacker is your job.$k"
   },
   {
    "id": "t04sabu03:42",
@@ -609,7 +609,7 @@
   {
    "id": "t04sabu03:133",
    "jp": "優先席\n普通席\n運転席\n鋼の間\nやめる",
-   "en": "Priority Seat\nStandard Seat\nDriver's Seat\nSteel Room\nNever mind"
+   "en": "Priority Seat\nStandard Seat\nDriver's Seat\nSteel Room\nCancel"
   },
   {
    "id": "t04sabu03:134",

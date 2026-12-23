@@ -34,7 +34,7 @@
   {
    "id": "itemguid:6",
    "jp": "「ハンディキャノン（手で持てる大砲）」\nと呼ばれる、リボルバー型の大型拳銃。",
-   "en": "A big revolver known as a \"hand cannon\" (a cannon you can hold in your hand)."
+   "en": "A big revolver, the kind known as a \"hand cannon.\""
   },
   {
    "id": "itemguid:7",
@@ -54,7 +54,7 @@
   {
    "id": "itemguid:10",
    "jp": "大型のスパナを、ブーメランのように\n加工した武器。\nメカニックにしか使いこなせない。",
-   "en": "A weapon made by reworking a large spanner into a kind of boomerang. Only a Mechanic can master it."
+   "en": "A weapon made by reworking a large wrench into a kind of boomerang. Only a Mechanic can master it."
   },
   {
    "id": "itemguid:11",
@@ -244,7 +244,7 @@
   {
    "id": "itemguid:48",
    "jp": "リモコンスパナを改良強化した武器。\nメカニックにしか使いこなせない。",
-   "en": "An improved, more powerful Remote Spanner. Only a Mechanic can master it."
+   "en": "An improved, more powerful Remote Wrench. Only a Mechanic can master it."
   },
   {
    "id": "itemguid:49",
@@ -699,7 +699,7 @@
   {
    "id": "itemguid:139",
    "jp": "超タナカから入手した、超人用装備。\n普通の人間でも着用可能。",
-   "en": "Gear for supermen, taken from Super Tanaka. Can also be worn by ordinary people."
+   "en": "Gear for superhumans, taken from Super Tanaka. Can also be worn by ordinary people."
   },
   {
    "id": "itemguid:140",
@@ -1129,7 +1129,7 @@
   {
    "id": "itemguid:225",
    "jp": "ＨＰ回復薬が入ったボンベ。\n仲間のＨＰを回復できる。\n犬でも操作可能。",
-   "en": "A tank full of HP restorative. Restores your companions' HP. Even a dog can operate it."
+   "en": "A canister full of HP restorative. Restores your companions' HP. Even a dog can operate it."
   },
   {
    "id": "itemguid:226",
@@ -2299,7 +2299,7 @@
   {
    "id": "itemguid:459",
    "jp": "うまく作れたぬめサボわさび。\n戦闘中に食べると、\n音波にわりと強くなる。",
-   "en": "Slimy Cactus Wasabi that turned out well. In battle, makes you quite resistant to sonic attacks."
+   "en": "Slimy Cactus Wasabi that turned out well. In battle, makes you fairly resistant to sonic attacks."
   },
   {
    "id": "itemguid:460",
@@ -3214,12 +3214,12 @@
   {
    "id": "itemguid:1116",
    "jp": "超電磁重力砲と呼ばれる\n専用固定武器を装備している。\nさらに大砲３門、機銃１門を装備可能。",
-   "en": "Armed with a built-in weapon called the Super EM Grav Cannon. Also holds 3 cannons and 1 machine gun."
+   "en": "Armed with a built-in weapon called the Super EM Gravity Cannon. Also holds 3 cannons and 1 machine gun."
   },
   {
    "id": "itemguid:1117",
    "jp": "超電磁重力砲と呼ばれる\n専用固定武器を装備している。\nさらに大砲３門、Ｓ－Ｅ１門を装備可能。",
-   "en": "Armed with a built-in weapon called the Super EM Grav Cannon. Also holds 3 cannons and 1 S-E."
+   "en": "Armed with a built-in weapon called the Super EM Gravity Cannon. Also holds 3 cannons and 1 S-E."
   },
   {
    "id": "itemguid:1118",
@@ -4054,7 +4054,7 @@
   {
    "id": "itemguid:1284",
    "jp": "超高速回転の、電動ガトリングガン。\n一度に、広範囲の敵を攻撃できる。",
-   "en": "An electric Gatling Gun that spins at ultra-high speed. Can hit enemies over a wide range all at once."
+   "en": "An electric Gatling Gun that spins at ultra-high speed. Can hit enemies over a wide area all at once."
   },
   {
    "id": "itemguid:1285",
@@ -4064,7 +4064,7 @@
   {
    "id": "itemguid:1286",
    "jp": "超高速回転の、電動ガトリングガン。\n一度に、広範囲の敵を攻撃できる。",
-   "en": "An electric Gatling Gun that spins at ultra-high speed. Can hit enemies over a wide range all at once."
+   "en": "An electric Gatling Gun that spins at ultra-high speed. Can hit enemies over a wide area all at once."
   },
   {
    "id": "itemguid:1287",
@@ -4104,7 +4104,7 @@
   {
    "id": "itemguid:1294",
    "jp": "機銃タイプのクルマ用兵器。\nスキャン・レーザー光線によって、\n広範囲の敵を攻撃する。",
-   "en": "A machine gun-type vehicle weapon. Attacks enemies over a wide range with scanning laser beams."
+   "en": "A machine gun-type vehicle weapon. Attacks enemies over a wide area with scanning laser beams."
   },
   {
    "id": "itemguid:1295",
@@ -4229,7 +4229,7 @@
   {
    "id": "itemguid:1319",
    "jp": "子爆弾が飛び散って、一度に\n広範囲にダメージを与える、\nクラスター型のＳ－Ｅ。",
-   "en": "A cluster-type S-E. Its bomblets scatter and do damage over a wide range all at once."
+   "en": "A cluster-type S-E. Its bomblets scatter and do damage over a wide area all at once."
   },
   {
    "id": "itemguid:1320",
@@ -4564,7 +4564,7 @@
   {
    "id": "itemguid:1386",
    "jp": "シャシー固定の機関砲。\n４門の機関砲が、広範囲の敵に\n銃撃を浴びせかける。",
-   "en": "An autocannon fixed to the chassis. Its four guns shower enemies over a wide range with bullets."
+   "en": "An autocannon fixed to the chassis. Its four guns shower enemies over a wide area with bullets."
   },
   {
    "id": "itemguid:1387",
@@ -4874,17 +4874,17 @@
   {
    "id": "itemguid:1448",
    "jp": "１発で、広範囲のモンスターを\n同時に攻撃できる特殊砲弾。\nただし、威力は通常弾の約半分。",
-   "en": "A special shell that hits monsters over a wide range with a single shot. However, it's only about half as powerful as a normal shell."
+   "en": "A special shell that hits monsters over a wide area with a single shot. However, it's only about half as powerful as a normal shell."
   },
   {
    "id": "itemguid:1449",
    "jp": "一定範囲のモンスターを\n燃えさかる炎で包みこむ。\nその炎はしばらく燃えつづける。",
-   "en": "Wraps monsters within a certain range in blazing flames. The flames keep burning for a while."
+   "en": "Wraps monsters within a certain area in blazing flames. The flames keep burning for a while."
   },
   {
    "id": "itemguid:1450",
    "jp": "一定範囲のモンスターを\n冷凍ガスで包みこみ、しばらくの間\nダメージを与えつづける。",
-   "en": "Wraps monsters within a certain range in freezing gas and keeps dealing damage for a while."
+   "en": "Wraps monsters within a certain area in freezing gas and keeps dealing damage for a while."
   },
   {
    "id": "itemguid:1451",

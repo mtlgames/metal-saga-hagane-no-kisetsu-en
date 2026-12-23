@@ -49,32 +49,32 @@
   {
    "id": "attackarea:10",
    "jp": "貫通小",
-   "en": "Pierce S"
+   "en": "Small Pierce"
   },
   {
    "id": "attackarea:11",
    "jp": "貫通大",
-   "en": "Pierce L"
+   "en": "Large Pierce"
   },
   {
    "id": "attackarea:12",
    "jp": "扇型小",
-   "en": "Fan S"
+   "en": "Small Fan"
   },
   {
    "id": "attackarea:13",
    "jp": "扇型大",
-   "en": "Fan L"
+   "en": "Large Fan"
   },
   {
    "id": "attackarea:14",
    "jp": "範囲小",
-   "en": "Blast S"
+   "en": "Small Blast"
   },
   {
    "id": "attackarea:15",
    "jp": "範囲大",
-   "en": "Blast L"
+   "en": "Large Blast"
   },
   {
    "id": "attackarea:16",

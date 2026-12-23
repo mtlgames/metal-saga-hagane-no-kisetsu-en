@@ -168,7 +168,7 @@ def tokens(text):
 
 def format_problems(entry, en):
     """Stops, page clears, breaks and speaker labels against the Japanese."""
-    jp, out = entry["jp"], []
+    jp, out = entry["jp"].replace("＄ｋ", "$k"), []  # mistyped in the original (d12ohro00:36)
     stops = [re.findall(r"\$[kd]", t) for t in (jp, en)]
     if stops[0] != stops[1]:
         out.append(f"$k/$d differ: JP {''.join(stops[0])} EN {''.join(stops[1])}")
@@ -205,9 +205,9 @@ def names():
     return _state["names"]
 
 
-def table_terms():
-    """[(JP forms, EN forms, avoid)] of the translated name tables."""
-    return [([e["jp"]], [e["en"]], []) for path, _, entries in docs() if path.stem in TABLES
+def table_terms(new=None):
+    """[(JP forms, EN forms, avoid)] of the translated name tables; `new` {id: English} are names about to be changed."""
+    return [([e["jp"]], [(new or {}).get(e["id"], e["en"])], []) for path, _, entries in docs() if path.stem in TABLES
             for e in entries if e["en"] and len(e["jp"]) > 2]
 
 
@@ -271,7 +271,7 @@ def terms_in(jp, terms):
     return {t for a, b, t in spans if not any(c <= a and b <= d and d - c > b - a for c, d, _ in spans)}
 
 
-def glossary():
+def glossary(new=None):
     """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables. The
     "## Phrasing (from play)" table (| Avoid | Prefer | why | from |, humanqa.py rule) gives ([], [prefer], avoid):
     no JP form, so its Avoid applies to every line."""
@@ -293,7 +293,7 @@ def glossary():
             avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
             rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
     ruled = {j for jps, _, _ in rows for j in jps}
-    return rows + [r for r in table_terms() if r[0][0] not in ruled]
+    return rows + [r for r in table_terms(new) if r[0][0] not in ruled]
 
 
 def problems(entry, en, terms):
@@ -654,7 +654,7 @@ def main(argv):
                 print(f"{len(old)} rows skipped, English changed since {since} was reviewed (review them again; "
                       "--since none writes them anyway):")
                 print("\n".join(f"  {i}" for i, _ in old))
-        entries, terms_ = index(), glossary()
+        entries, terms_ = index(), glossary(dict(rows))
         bad = [f"{i}: {p}: {en!r}" for i, en in rows
                for p in (problems(entries[i], en, terms_) if i in entries else ["unknown id"])]
         print(f"{names[0]}: " + ("OK" if not bad else f"{len(bad)} problems"))

@@ -84,12 +84,12 @@
   {
    "id": "mon_name:16",
    "jp": "ボムポポ",
-   "en": "Bombpoppo"
+   "en": "Bombdelion"
   },
   {
    "id": "mon_name:17",
    "jp": "イモバルカン",
-   "en": "Potato Vulcan"
+   "en": "Grub Vulcan"
   },
   {
    "id": "mon_name:18",
@@ -239,7 +239,7 @@
   {
    "id": "mon_name:47",
    "jp": "アクシューゴン",
-   "en": "Axegon"
+   "en": "Stenchagon"
   },
   {
    "id": "mon_name:48",
@@ -259,7 +259,7 @@
   {
    "id": "mon_name:51",
    "jp": "ポポポイズン",
-   "en": "Popopoison"
+   "en": "Poisondelion"
   },
   {
    "id": "mon_name:52",
@@ -274,7 +274,7 @@
   {
    "id": "mon_name:54",
    "jp": "ダイコング",
-   "en": "Radishgong"
+   "en": "Daikong"
   },
   {
    "id": "mon_name:55",
@@ -329,7 +329,7 @@
   {
    "id": "mon_name:65",
    "jp": "皇帝ボムポポ",
-   "en": "Emperor Bombpoppo"
+   "en": "Emperor Bombdelion"
   },
   {
    "id": "mon_name:66",
@@ -354,7 +354,7 @@
   {
    "id": "mon_name:70",
    "jp": "毒イモキャノン",
-   "en": "Poison Spud Cannon"
+   "en": "Poison Grub Cannon"
   },
   {
    "id": "mon_name:71",
@@ -464,7 +464,7 @@
   {
    "id": "mon_name:92",
    "jp": "アリマキーバ",
-   "en": "Antlemobile"
+   "en": "Aphid Ranch"
   },
   {
    "id": "mon_name:93",
@@ -594,7 +594,7 @@
   {
    "id": "mon_name:120",
    "jp": "バレンスエラ",
-   "en": "Valencera"
+   "en": "Valenzuela"
   },
   {
    "id": "mon_name:121",
@@ -864,7 +864,7 @@
   {
    "id": "mon_name:174",
    "jp": "アンチロバー",
-   "en": "Antlobber"
+   "en": "Anti-Robber"
   },
   {
    "id": "mon_name:175",

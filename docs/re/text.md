@@ -69,7 +69,7 @@ hold absolute file offsets; code is 32-bit words; strings follow the string tabl
   16-byte slots at 0x020E9314 (ぶき１ to ぶき４, あたま：, からだ：, う で ：, あ し ：), read as base + 16 x n; only some have a pointer.
 - 0x020D4834 holds the save file's signature `SDSm` with no NUL, right before the string ポチ. Never write over it.
 - Some numbers look like pointers into the middle of a string (0x020E0000, 0x020E0214, 0x02102001): don't relocate them.
-- Name-entry keyboard: key codes at 0x020D90E4 (data), four pages of characters at 0x020D91FC, 0x020D9264, 0x020D92CC,
+- Name-entry keyboard of the original (the English one: `engine.md`): key codes at 0x020D90E4 (data), four pages of characters at 0x020D91FC, 0x020D9264, 0x020D92CC,
   0x020D9334 (reached through 0x020D9144), 5 name slots on screen.
 - ASCII the player may see is not in `script/`, being English already: `HP`, `EXP`, ` [ON]`, ` [OFF]`, `COIN:%d`, `REPLAY`,
   `GET %d`, `NO GET`, `LV.%2d`, `Lv %d`, `Get It !`, `No Track`, `(EMPTY)`, `The Season of Steel`.

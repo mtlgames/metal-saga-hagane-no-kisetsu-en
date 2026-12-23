@@ -77,8 +77,9 @@ def run_all(jobs, a):
 
 
 def text_of(hexed):
-    text = bytes.fromhex(hexed).replace(b"\xa0", b" ").decode("cp932", "backslashreplace")
-    return engine.plain(text).replace("\n", "|").replace("\t", " ")
+    text = bytes.fromhex(hexed).decode("cp932", "backslashreplace")
+    # U+F8F0 is byte 0xA0, the English space. Not replaced before decoding: あ is 82 A0.
+    return engine.plain(text).replace("\uf8f0", " ").replace("\n", "|").replace("\t", " ")
 
 
 def typed_of(text):

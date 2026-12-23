@@ -9,7 +9,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Setup:    `python -X utf8 tools/setup_check.py`  (build, doctor, smoke)
 - Debug tool: `python -X utf8 tools/debug/regen.py` proves all scenes, saves and the string viewer (4 min; states in `work/states/`). One scene, any string, save editing: `docs/re/debug-tool.md`. New scenes go in `tools/debug/scenes.py`.
 - Boxes:    `python -X utf8 tools/boxcheck.py` (marker build, every text box); `python -X utf8 tools/textfit.py [ID..]` (does the English fit); `python -X utf8 tools/tour.py REGEX` (scenes and what they drew). Details: `docs/re/engine.md`.
-- Text:     `python -X utf8 tools/batches.py fix FILE.tsv` (checked edits: `id<TAB>English`); `python -X utf8 tools/translated.py` (phase-6 check: lint, pictures, story pass). Pictures: `tools/gfx.py`, brief in `docs/graphics-brief.md`.
+- Text:     `python -X utf8 tools/batches.py fix FILE.tsv` (checked edits: `id<TAB>English`); `python -X utf8 tools/translated.py` (phase-6 check: lint, pictures, story pass); `python -X utf8 tools/inserted.py` (phase-7 check: both checks, the ROM diff, the name keyboard, `docs/polish.md`). Pictures: `tools/gfx.py`, brief in `docs/graphics-brief.md`.
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (from phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, `pip install ndspy pytest numpy pillow keystone-engine capstone`, then `fetch_emu.py desmume --version qa-5` and `fetch_emu.py xdelta3 --version v3.1.0` (skill `scripts/`).

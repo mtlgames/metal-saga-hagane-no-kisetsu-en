@@ -303,6 +303,56 @@ help_show = 0x020B5794
 
 ; ---- new code ----
 ARROW = 10                      ; the red arrow stands on the last 10 px of the dialogue's third line
+; ---- name keyboard 0x02057A94: kb_* below ----
+keyboard   = 0x02057A94
+KB_BUTTONS = 0x020D919C         ; 4 bytes a button: drawn?, cell, x, y. From +0x20: voicing marks, small letters
+KB_AREAS   = 0x020D9154         ; 8 bytes a button: can be touched?, area
+
+.org 0x020D9144 0x020D9154 kb_pages
+    .word kb_upper
+    .word kb_lower
+    .word 0x020D91FC            ; hiragana
+    .word 0x020D92CC            ; katakana
+
+.org 0x02058D38 0x02058D3C kb_vehicle_slots
+    mov r1, #15
+.org 0x02058D40 0x02058D44 kb_vehicle
+    bl kb_open
+.org 0x02058DE4 0x02058DE8 kb_person_slots
+    mov r1, #10
+.org 0x02058DEC 0x02058DF0 kb_person
+    bl kb_open
+
+.org 0x02057DBC 0x02057DC0 kb_length        ; length in bytes, not in characters of two
+    mov r0, r0
+.org 0x02057DC8 0x02057DCC kb_slots_left    ; slots are 8 px apart, not 16
+    lsl r0, r0, #3
+.org 0x02057DE0 0x02057DE4 kb_name_left
+    lsl r0, fp, #3
+.org 0x02058124 0x02058128 kb_slot_next
+    add r0, r0, #0x8000
+
+.org 0x0205844C 0x02058450 kb_key_voiced
+    bl kb_voiced
+.org 0x0205846C 0x02058470 kb_key_half_voiced
+    bl kb_half_voiced
+.org 0x02058488 0x0205848C kb_key_small
+    bl kb_small
+.org 0x02058494 0x020584B4 kb_key_back
+    strb r7, [sl, #0x38]
+    strb r8, [sl, #0x3C]
+    ldr r0, [sp]
+    bl kb_back
+    str r0, [sp, #0x14]
+    b 0x020584F4
+.org 0x020584EC 0x020584F0 kb_key
+    bl kb_type
+.org 0x0205851C 0x0205852C kb_page_buttons  ; ABC and abc have no marks and no small letters, the kana pages all
+    b 0x02058554
+    b 0x02058554
+    b 0x0205852C
+    b 0x0205852C
+
 .org RESIDENT 0 resident
 ; char_width plus the letter spacing a screen asks for (font +6 against +1; only the keyword screen 0x02057A94 does)
 char_advance:
@@ -312,6 +362,8 @@ char_advance:
     bl char_width
     ldrsh r2, [r4, #6]
     ldrb r3, [r4, #1]
+    cmp r2, #0x10               ; the name being typed: one slot of 8 px for each byte
+    beq advance_slot
     subs r2, r2, r3
     beq advance_end
     ldrb r1, [r5]
@@ -321,6 +373,11 @@ char_advance:
 advance_end:
     pop {r4, r5, lr}
     bx lr
+advance_slot:
+    cmp r0, #12                 ; only two-byte characters are this wide
+    movlo r0, #8
+    movhs r0, #16
+    b advance_end
 
 ; width of the word at text, 0 for a space: what must fit on the line. Japanese breaks after any character.
 word_width:
@@ -563,4 +620,194 @@ help_end:
 .pool
 help_buffer:
     .space 0x200
+
+; ---- name keyboard 0x02057A94(name, slots, ..). Pages ABC, abc, Hira, Kata; a slot is one byte, kana take two ----
+kb_open:                        ; starts on ABC, which has no voicing marks and no small letters, whatever page was open last
+    push {r0, r1}
+    ldr r0, =KB_BUTTONS
+    mov r1, #0
+    strb r1, [r0, #0x20]
+    strb r1, [r0, #0x24]
+    strb r1, [r0, #0x28]
+    strb r1, [r0, #0x2C]
+    strb r1, [r0, #0x30]
+    strb r1, [r0, #0x34]
+    ldr r0, =KB_AREAS
+    str r1, [r0, #0x28]
+    str r1, [r0, #0x30]
+    str r1, [r0, #0x38]
+    pop {r0, r1}
+    b keyboard
+
+; a key: (name, slots, length, key's two bytes) -> new length. What has no room replaces the end of the name
+kb_type:
+    push {r4, r5, r6, r7, r8, lr}
+    mov r4, r0
+    mov r5, r1
+    mov r6, r2
+    ldrb r7, [r3]
+    ldrb r0, [r3, #1]
+    orr r7, r0, r7, lsl #8
+    ldr r0, =kb_single
+kb_map:                         ; first code, last code, single byte of the first
+    ldrh r1, [r0], #2
+    cmp r1, #0
+    moveq r8, #2
+    beq kb_fit
+    ldrh r2, [r0], #2
+    ldrh r3, [r0], #2
+    cmp r7, r1
+    cmphs r2, r7
+    blo kb_map
+    sub r7, r7, r1
+    add r7, r7, r3
+    mov r8, #1
+kb_fit:
+    add r0, r6, r8
+    cmp r0, r5
+    bhi kb_drop
+    add r1, r4, r6
+    cmp r8, #2
+    lsreq r0, r7, #8
+    strbeq r0, [r1], #1
+    strb r7, [r1], #1
+    mov r0, #0
+    strb r0, [r1]
+    mov r0, r4
+    bl kb_width
+    cmp r5, #10
+    movls r1, #62               ; what textfit.py counts for a person's name and a vehicle's
+    movhi r1, #84
+    cmp r0, r1
+    addls r0, r6, r8
+    bls kb_type_end
+    mov r0, #0
+    strb r0, [r4, r6]
+kb_drop:
+    mov r0, r4
+    bl kb_back
+    mov r6, r0
+    b kb_fit
+kb_type_end:
+    pop {r4, r5, r6, r7, r8, lr}
+    bx lr
+
+kb_width:                       ; px of the name as the game draws it
+    push {r4, r5, r6, lr}
+    mov r4, r0
+    mov r5, #0
+    ldr r6, =FONTS
+    ldr r6, [r6]
+    ldr r6, [r6, #4]
+kb_width_next:
+    ldrb r0, [r4]
+    cmp r0, #0
+    beq kb_width_end
+    mov r0, r6
+    mov r1, r4
+    bl char_width
+    add r5, r5, r0
+    ldrb r0, [r4], #1
+    cmp r0, #0x81
+    blo kb_width_next
+    cmp r0, #0xA0
+    addlo r4, r4, #1
+    blo kb_width_next
+    cmp r0, #0xE0
+    addhs r4, r4, #1
+    b kb_width_next
+kb_width_end:
+    mov r0, r5
+    pop {r4, r5, r6, lr}
+    bx lr
+
+kb_last:                        ; (name) -> where the last character starts, r1 its bytes (0: no name)
+    mov r2, r0
+    mov r0, #0
+    mov r1, #0
+kb_last_next:
+    add ip, r0, r1
+    ldrb r3, [r2, ip]
+    cmp r3, #0
+    bxeq lr
+    mov r0, ip
+    mov r1, #1
+    cmp r3, #0x81
+    blo kb_last_next
+    cmp r3, #0xA0
+    movlo r1, #2
+    blo kb_last_next
+    cmp r3, #0xE0
+    movhs r1, #2
+    b kb_last_next
+
+kb_back:                        ; (name) -> length without the last character
+    push {r4, lr}
+    mov r4, r0
+    bl kb_last
+    mov r1, #0
+    strb r1, [r4, r0]
+    pop {r4, lr}
+    bx lr
+
+; the marks and the small letters work on the last kana: the game's own functions, given that one alone
+kb_voiced:
+    ldr r3, =0x02057748
+    b kb_mark
+kb_half_voiced:
+    ldr r3, =0x020575A4
+    b kb_mark
+kb_small:
+    ldr r3, =0x020572B4
+kb_mark:
+    push {r4, r5, r6, lr}
+    mov r4, r0
+    mov r5, r3
+    bl kb_last
+    add r6, r0, r1
+    cmp r1, #2
+    bne kb_mark_end
+    add r0, r4, r0
+    mov r1, #1
+    mov r2, #1
+    mov lr, pc
+    bx r5
+kb_mark_end:
+    mov r0, r6
+    pop {r4, r5, r6, lr}
+    bx lr
+.pool
+kb_upper:
+    .sjis ０１２３４５６７８９ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ．，！？’－＆＠＊☆＃＋＝＿
+    .align
+kb_lower:
+    .sjis ０１２３４５６７８９ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ．，！？’－＆＠＊☆＃＋＝＿
+    .align
+kb_single:                      ; keys that type a single byte
+    .word 0x8258824F            ; 0-9
+    .word 0x82600030            ; A-Z
+    .word 0x00418279
+    .word 0x829A8281            ; a-z
+    .word 0x81440061            ; .
+    .word 0x002E8144
+    .word 0x81438143            ; ,
+    .word 0x8149002C            ; !
+    .word 0x00218149
+    .word 0x81488148            ; ?
+    .word 0x8166003F            ; '
+    .word 0x00278166
+    .word 0x817C817C            ; -
+    .word 0x8195002D            ; &
+    .word 0x00268195
+    .word 0x81978197            ; @
+    .word 0x81960040            ; *
+    .word 0x002A8196
+    .word 0x81948194            ; #
+    .word 0x817B0023            ; +
+    .word 0x002B817B
+    .word 0x81818181            ; =
+    .word 0x8151003D            ; the _ key is the space
+    .word 0x00A08151
+    .word 0x81408140            ; so are the empty keys of the kana pages
+    .word 0x000000A0
 resident_end:

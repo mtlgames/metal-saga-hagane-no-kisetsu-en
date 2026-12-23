@@ -5,8 +5,9 @@ scene_states.py checks); tests/test_debug.py checks both are current.
   python -X utf8 tools/debug/scenes.py --check    exit 1 when either is stale
 
 A scene: room = scene file to stand in; at = word of its main script to start from (tools/pys.py numbers); code = script
-words to run instead; vars = script variables set first; mode = main-loop mode when there is no room; full = three-person
-party, vehicles, items and gold; ride = vehicle number to sit in; keys = touches, "FRAMES SPEC;..".
+words to run instead; screen = screen request to leave in the script machine (15: name the vehicle one sits in); vars = script
+variables set first; mode = main-loop mode when there is no room; full = three-person party, vehicles, items and gold;
+ride = vehicle number to sit in; damage = points of that vehicle's parts, below 0 broken; keys = touches, "FRAMES SPEC;..".
 Proof (each checked every frame by warp.lua, all must hold at the last frame): the main-loop mode, the room, and one of
   file   a file matching this Lua pattern was opened after the script or warp started
   wait   the main script is waiting on this kind of input (WAITS below)
@@ -52,7 +53,7 @@ def flow():
     add("file_select", mode=1, frames=900)
     add("opening", room="t00suto00", frames=2400)
     add("name_entry", mode=6, file="name/nme_bg", frames=900)
-    for k, x in (("katakana", 60), ("alphabet", 91), ("kanji", 122)):
+    for k, x in (("lower", 60), ("hiragana", 91), ("katakana", 122)):
         add("name_entry_" + k, mode=6, file="name/nme_bg", keys=f"60 -;6 t{x},79;60 -", frames=900)
     add("save_list", mode=8, frames=900)
     add("world_map", mode=4, room="d00made00", proof_mode=4, file="world/fld", frames=900)
@@ -98,6 +99,10 @@ def screens():
     # the same, but each comes when the one before is typed, the last while the window waits for a touch
     add("message_late", room=HALL, wait="message",
         code=[5, 1, 0x16, 0, 5, 150, 8, 5, 5, 2, 0x16, 0, 5, 60, 8, 5, 5, 3, 0x16, 0, 8, 0, END])
+    # pictures with text: opening credits and text, "next day", the ending's password, "To be continued" (h00nohj01, t03fura04)
+    for n in (*range(100, 110), *range(260, 269), *range(270, 274)):
+        add(f"picture_{n}", room=HALL, code=stmt(2, 1, n // 10, n % 10, 128), file=f"bst_{n}")
+    add("name_vehicle",room="t06kuat03", full=True, ride=1, code=[END], screen=15, file="name/nme_")
     for n in (*range(1, 15), 18, 19, 20, 21, 22, 23, 27, 28, 29, 33, 34, 35, 36, 37, 42, 43, 44):
         add(f"vending_{n:02}", room=HALL, full=True, code=stmt(0x0F, n), file="vendor/bg")
     for n in (1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 16, 17):
@@ -113,7 +118,7 @@ def screens():
 def shops():
     add("shop_list", room="d02redb00", at=2190, vars={0x10: 51}, full=True, wait="list")
     add("shop_bye", room="d02redb00", at=2211, full=True, wait="message")
-    add("shop_equip_who", room="d15furi01", at=211, vars={1: 1}, full=True, wait="choice")
+    add("shop_equip_who", room="d15furi01", at=206,vars={1: 1}, full=True, wait="choice")
     add("shop_equip_where", room="d15furi01", at=299, vars={1: 1, 2: 1}, full=True, wait="choice")
     add("shop_buy_count", room="d15furi01", at=393, vars={1: 1}, full=True, wait="number")
     add("shop_sell_count", room="d15furi01", at=623, vars={1: 1}, full=True, wait="number")
@@ -125,7 +130,9 @@ def shops():
     add("haggle", room="h03baro00", at=646, full=True, keys="60 -;" + TAP + "60 -", wait="number")
     add("restaurant_count", room="h11taki01", at=905, full=True, keys="60 -;" + TAP + "60 -", wait="number")
     add("repair_list", room="d15furi02", at=3275, full=True, ride=1, wait="list")
-    add("ammo_list", room="d15furi02", at=1680, full=True, ride=1, wait="list")
+    add("repair_broken", room="d15furi02", at=3275, full=True, ride=1, damage=[1, -20, -45, -75, -100], wait="list")
+    add("ammo_worn", room="d15furi02", at=1680, full=True, ride=1, damage=[1] * 5, wait="list")   # "Durability/Ammo"
+    add("ammo_list",room="d15furi02", at=1680, full=True, ride=1, wait="list")
     add("ammo_count", room="d15furi02", at=2616, full=True, ride=1, wait="number")
     add("tank_design",room="t06kuat03", at=1981, full=True, ride=1, keys="60 -;" + TAP + "120 -")
     add("boat_hint", room="d01chij00", at=743, full=True, wait="message")
@@ -136,7 +143,8 @@ def shops():
     add("chassis_work", room="t03fura08", at=6612, vars={0x10: 1}, full=True, ride=1)
     add("weapon_work", room="t06kuat02", at=1845, full=True, ride=1, keys="60 -;" + TAP + "60 -;" + TAP + "60 -")
     add("engine_work", room="t02toro06", at=3572, full=True, ride=1, keys="60 -;" + TAP + "60 -;" + TAP + "60 -")
-    add("storage_count", room="t00suto09", at=3409, vars={0x10: 1}, full=True, wait="number")
+    # statement 0x11 names the item for $i: with none chosen the game reads memory before its name table
+    add("storage_count", room="t00suto09", code=[5, 1, 0x16, 0x11], at=3409, vars={0x10: 1}, full=True, wait="number")
     add("storage_take", room="t00suto09", at=3885, full=True, wait="list")
     add("storage_tank", room="t00suto09", at=3684, full=True, ride=1, keys="60 -;" + TAP + "60 -")
     add("oden_gun_parts", room="t06kuat03", at=1584, full=True, ride=1, flags=list(range(0x11E, 0x12E)),   # with every part

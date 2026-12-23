@@ -3364,7 +3364,7 @@
   {
    "id": "arm9:0DD77C",
    "jp": "は　全門発射した！",
-   "en": " fires every gun!"
+   "en": " fires all guns!"
   },
   {
    "id": "arm9:0DD790",
@@ -6194,7 +6194,7 @@
   {
    "id": "arm9:0E7AB0",
    "jp": "[target]は　スパナ大好きを放った！",
-   "en": "[target] uses I Love Spanners!"
+   "en": "[target] uses I Love Wrenches!"
   },
   {
    "id": "arm9:0E7AD0",
@@ -6279,7 +6279,7 @@
   {
    "id": "arm9:0E7C68",
    "jp": "[monster]からは[nl]アプリを吸い出せなかった！",
-   "en": "From [monster],[nl]no app could be extracted!"
+   "en": "No app could be extracted[nl]from [monster]!"
   },
   {
    "id": "arm9:0E7C90",
@@ -6449,7 +6449,7 @@
   {
    "id": "arm9:0E7FB0",
    "jp": "スパナ大好き",
-   "en": "I Love Spanners"
+   "en": "I Love Wrenches"
   },
   {
    "id": "arm9:0E7FC0",
@@ -7164,7 +7164,7 @@
   {
    "id": "arm9:0E9550",
    "jp": "このアイテムをわたすことはできません。",
-   "en": "This item can't be given away."
+   "en": "This item can't be handed over."
   },
   {
    "id": "arm9:0E9578",
@@ -7179,7 +7179,7 @@
   {
    "id": "arm9:0E95B8",
    "jp": "このアイテムをわたすことはできません。",
-   "en": "This item can't be given away."
+   "en": "This item can't be handed over."
   },
   {
    "id": "arm9:0E95E0",
@@ -8194,7 +8194,7 @@
   {
    "id": "arm9:0EA4C4",
    "jp": "超人キラー",
-   "en": "Superman Killer"
+   "en": "Superhuman Killer"
   },
   {
    "id": "arm9:0EA4D0",
@@ -8214,7 +8214,7 @@
   {
    "id": "arm9:0EA4F4",
    "jp": "ボムポポ酒",
-   "en": "Bombpoppo Liquor"
+   "en": "Bombdelion Liquor"
   },
   {
    "id": "arm9:0EA500",
@@ -8354,7 +8354,7 @@
   {
    "id": "arm9:0EA66C",
    "jp": "スパナ大好き",
-   "en": "I Love Spanners"
+   "en": "I Love Wrenches"
   },
   {
    "id": "arm9:0EA67C",
@@ -10239,12 +10239,12 @@
   {
    "id": "arm9:106CF4",
    "jp": "重量：%.2f/%.2ft",
-   "en": "Weight: %.2f/%.2ft"
+   "en": "Weight: %.2f/%.2f t"
   },
   {
    "id": "arm9:106D08",
    "jp": "残り：%.2ft",
-   "en": "Remaining: %.2ft"
+   "en": "Remaining: %.2f t"
   },
   {
    "id": "arm9:107090",
