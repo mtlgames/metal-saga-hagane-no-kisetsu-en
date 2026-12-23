@@ -1,6 +1,7 @@
 """build.py: rom/<dump> -> build/metalsaga_en.nds. Refuses any dump not listed in rom.sha1.
 
   python -X utf8 tools/build.py [--out PATH]
+  python -X utf8 tools/build.py --identity     unpack and repack with no edits; exit 1 unless the bytes match
 """
 import argparse
 import hashlib
@@ -22,9 +23,18 @@ def apply(img):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--identity", action="store_true", help="prove the rebuilder: no edits, nothing written")
     args = ap.parse_args()
     check_rom.check()
-    img = Image(ROM.read_bytes())
+    orig = ROM.read_bytes()
+    img = Image(orig)
+    if args.identity:
+        data = img.save()
+        if data != orig:
+            at = next((i for i, (a, b) in enumerate(zip(data, orig)) if a != b), min(len(data), len(orig)))
+            raise SystemExit(f"NOT identical: first difference at {at:#x}")
+        print(f"identical: {len(data):#x} bytes, {len(img.files)} files, sha1 {hashlib.sha1(data).hexdigest()}")
+        return
     report = apply(img)
     data = img.save()
     args.out.parent.mkdir(parents=True, exist_ok=True)
