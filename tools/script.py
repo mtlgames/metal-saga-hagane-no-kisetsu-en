@@ -16,6 +16,7 @@ from pathlib import Path
 from ndspy import _common
 
 import check_rom
+import engine
 import textfiles as tf
 from ndsimage import Image
 
@@ -26,12 +27,26 @@ CODES = {1: "monster", 2: "member", 3: "target", 4: "weapon", 5: "05", 6: "06", 
 BYTES = {name: code for code, name in CODES.items()}
 TOKEN = re.compile(r"\[([^\]]*)\]")
 TITLES, TITLE_SIZE = range(0x240, 0x840, 0x100), 0x100
+# ARM9 strings that the game copies into a field of fixed size: {address: most bytes}
+SAVED = {
+    # a new game copies people's names, then vehicles', into the save data
+    **dict.fromkeys((0xD4880, 0xD4838, 0xD488C, 0xD4840, 0xD4898, 0xD4848), 10),
+    **dict.fromkeys((0xD48A4, 0xD4850, 0xD4874, 0xD48DC, 0xD4860, 0xD48EC, 0xD4868, 0xD48CC, 0xD4858, 0xD48B0,
+                     0xD48BC, 0xD9130, 0xEA75C, 0xEA77C, 0xEA7BC, 0xEA7CC, 0xEA61C, 0xEA7AC, 0xEA78C, 0xEA7DC), 15),
+    **dict.fromkeys((0x108364, 0x108374, 0x108380, 0x108388, 0x108390), 15),             # guests in battle (0x020BB32C)
+    **dict.fromkeys((0x1026D0, 0x1026F0, 0x102704, 0x102718, 0x102728), 31),    # computer prompts (work area +0x44)
+    **dict.fromkeys((0xE9B20, 0xE9B28, 0xE9B30), 31),                           # weapon slots (0x0216F854, 0x24 each)
+    # song titles (jukebox list, 0x24-byte slots)
+    **dict.fromkeys((0xEA230, 0xEA38C, 0xEA398, 0xEA434, 0xEA500, 0xEA56C, 0xEA5CC, 0xEA69C, 0xEA8FC, 0xEADF8, 0xEAE10,
+                     0xEAE28, 0xEAE40), 35),
+    0xED190: 127, 0xED274: 11, 0xED32C: 15, 0x100810: 31, 0x100808: 4, 0x109C0C: 31}
 
 
 # ---- one string ----
 
 def encode(text):
-    return text.encode("cp932")
+    """cp932, with the engine's narrow space as byte 0xA0 (which Python's cp932 doesn't know)."""
+    return b"\xa0".join(part.encode("cp932") for part in text.split(engine.SPACE))
 
 
 def decode_battle(raw):
@@ -207,6 +222,27 @@ def write_arm9(data, new):
     return bytes(out)
 
 
+def english_arm9(img, en):
+    """The ARM9 with the English engine, and the strings of en {address: text} in the new RAM block, any length but
+    SAVED's. Sets img.moved: {string id: RAM address}."""
+    data, strings = bytearray(img.arm9), {}
+    for p in tf.arm9(img.arm9):
+        text = en.get(f"{p.at:06X}")
+        if p.kind not in ("text", "battle") or not text:
+            continue
+        raw = encode_battle(engine.text(text)) if TOKEN.search(text) else encode(engine.text(text))
+        room = SAVED.get(p.at, p.end - p.at - 1 if p.at in tf.FIXED else len(raw))
+        if len(raw) > room:
+            raise ValueError(f"arm9:{p.at:06X} is {len(raw)} bytes, room for {room}")
+        if p.at in tf.FIXED:
+            data[p.at:p.end] = raw.ljust(p.end - p.at, b"\0")
+        else:       # a battle message ends in two NULs, and encode_battle writes the first; any plain string may be read as one
+            strings[p.at] = raw, 1 if TOKEN.search(text) else 2
+    img.arm9, moved, report = engine.patch(bytes(data), strings, getattr(img, "reserve", 0))
+    img.moved = {f"arm9:{at:06X}": to for at, to in moved.items()}
+    return report
+
+
 # ---- the whole game ----
 
 def sources(img):
@@ -253,21 +289,40 @@ def load():
 
 
 def insert(img, docs, english=True):
-    """Write script/ into the image; an entry with no English keeps its Japanese. Returns the number translated."""
+    """Write script/ into the image; an entry with no English keeps its Japanese. Returns the number translated.
+    english: with the English engine, its font and its containers; without it the bytes are the dump's."""
     done = 0
+    img.report = ""
+    if english:
+        import textgroups
+        import textlayout
+        groups = textgroups.groups(docs)
     for name, prefix, path, read, write in sources(img):
         old = get(img, path)
         want = read(old)
         entries = docs[name]["entries"] if name in docs else []
-        new = {e["id"][len(prefix) + 1:]: english and e["en"] or e["jp"] for e in entries}
+        en = {e["id"][len(prefix) + 1:]: e["en"] for e in entries if english and e["en"]}
+        if path != "banner":
+            en = {k: textlayout.layout(groups[f"{prefix}:{k}"], v, path == "arm9") for k, v in en.items()}
+        if path not in ("arm9", "banner"):
+            en = {k: engine.text(v) for k, v in en.items()}
+        new = {e["id"][len(prefix) + 1:]: en.get(e["id"][len(prefix) + 1:], e["jp"]) for e in entries}
         if new.keys() != want.keys() or len(entries) != len(want):
             raise ValueError(f"script/{name} doesn't list the strings of {path}")
-        done += sum(bool(e["en"]) for e in entries)
+        done += len(en)
         try:
-            put(img, path, write(old, new))
+            if english and path == "arm9":
+                img.report = english_arm9(img, en)
+            elif english and path in tf.RECORDS:
+                raw = by_index(new)
+                put(img, path, engine.help_table([raw.get(i, b"") for i in range(len(old) // tf.RECORDS[path])]))
+            else:
+                put(img, path, write(old, new))
         except ValueError as e:
             raise ValueError(f"script/{name}: {e}") from None
-    return done if english else 0
+    if english:
+        put(img, engine.FONT, engine.font(get(img, engine.FONT)))
+    return done
 
 
 def dump(img):

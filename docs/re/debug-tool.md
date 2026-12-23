@@ -8,6 +8,7 @@ off for a release. How the game works underneath: [scene-script.md](scene-script
 | prove everything (about 4 minutes) | `python -X utf8 tools/debug/regen.py` |
 | see one scene | `emu.py ROM --out work/qa/x --script tools/debug/warp.lua --var "SCENE='shop_list'" --frames 1200 --sheet` |
 | see any room, or start its script at a word | `SCENE='t00suto09'`, `SCENE='t00suto09:3409'` (words from `tools/pys.py`) |
+| see many scenes, and what each drew where | `python -X utf8 tools/tour.py "shop_.*" --sheet ".*"`, or `--routes FILE` for touches after a scene |
 | look at all proof shots | `python -X utf8 tools/debug/proofs.py [REGEX]` -> `work/qa/proofs/` |
 | see any string in the dialogue box | `python -X utf8 tools/debug/viewer.py --match t00suto05` (or ids; `--sample N`) |
 | read or edit a save | `python -X utf8 tools/debug/save.py show FILE`, `.. set IN OUT gold=5 hero.name=ABC item.5=9 flag.10=1` |
@@ -25,7 +26,7 @@ each does). There is no fast mode: the emulator already runs headless at several
   on top of a paused room.
 - `viewer.py` + `viewer.lua`, `save.py` + `save_layout.json`, `proofs.py`, `regen.py`.
 
-## What the 538 scenes cover
+## What the 547 scenes cover
 
 Title, file select, name entry (4 keyboards), opening, save list, world map with its 11 talks, both endings and credits; the field
 menu's 7 entries on foot and driving; every vending machine, computer, poster and jukebox the scripts use; shop, bar, inn,

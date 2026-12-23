@@ -1,0 +1,77 @@
+# The English text engine
+
+`tools/engine/`: `engine.s` (ARM patches, assembled by `tools/asm.py`), `latin.txt` (glyphs), `__init__.py` (font, string
+relocation, stack frames). `tools/script.py insert` applies all of it to every build that isn't `--identity`.
+Everything here is **verified** in the emulator unless marked guess: marker build, `tools/boxcheck.py`, `tests/test_engine.py`.
+
+## Font
+
+Decision: proportional, in the game's own 12 x 12 font file (`/system/1212.bin`). Letters are 3 to 7 px and average about 5,
+digits 6. Japanese keeps its 12 px cells, so an untranslated string still reads.
+
+- Glyph of a single byte = byte - 0x20; its advance sits in the second byte of the glyph's first row (unused filler before).
+- 0x20 stays 6 px, because the game pads numbers with it. English text uses byte **0xA0**, 3 px; `engine.text()` swaps it in.
+  Python's cp932 shows 0xA0 as U+F8F0.
+- `“ ” ’ — … é` sit on half-width kana cells the game never uses (0xA1..0xA6).
+
+## Text that wraps
+
+| Where | Breaks lines | The build adds (`tools/textlayout.py`) |
+|---|---|---|
+| dialogue window (0x0207D218) | the engine, between words, at 232 px (222 beside the page arrow) | nothing |
+| battle log (0x0209F52C) | the engine, between words, 244 px, 78 bytes a line | nothing |
+| menus' message box (0x02091280) | nobody: runs on at the edge, mid-word | line breaks at 222 px |
+| a line of an item or skill script (0x020CA000) | nobody | nothing: one line each, `textfit.py` refuses longer ones (222 px, 127 bytes filled in) |
+| arcade machines (0x020A3920, 0x020A8440, 0x020A8908, 0x020A9E18, 0x020AA0D0) | nobody | line breaks at 240 px |
+| item and skill help (0x020B55E0) | nobody | line breaks at 240 px, 3 lines |
+| choices (0x0207CDB4) | the box grows with its text | nothing |
+
+**The window stops by itself.** The original scrolled a fourth line in without a pause. Now `page_check` counts how far the
+text may scroll before a line leaves that the player hasn't been asked to read; then it puts a `$k` (byte 2) before the next
+character. `$k`, `$d` and a touch start the count again. This also covers messages the game joins in one window
+(0x0207AE3C appends without clearing). So English needs no `$k` for length, only where the drama wants one.
+
+**Buffer:** 0x1000 bytes (was 0x400) at the end of the window's struct. `append_text` drops what is typed already before it
+adds more, and the expander stops at the window's end instead of after 0x400 bytes read. Tried: 3,700 bytes in one message,
+every letter typed, never more than 3 lines a page; 5,300 bytes joined are cut, nothing breaks. `boxcheck.py` runs two scenes
+that join messages (`message_joined`, `message_late`, text in `tools/routes/stops.json`) and compares every letter typed.
+The dialogue types two letters a frame.
+
+**Battle messages** end in two NULs: `encode_battle` writes one after each text run, a message without codes needs both
+from `english_arm9`. Their codes take values from a list in order, so English must keep the Japanese order (`textfit.py`).
+
+## Where strings live
+
+- ARM9 strings with English move to a new autoload block at 0x02188320, below the heap, at most 0x20000 bytes. Every word in
+  the ARM9 that points at the old string is changed. The game ran with the whole 0x20000 taken (`build.py --reserve 0x20000`:
+  world map, computer, tank shop, battle items); the marker build uses 0x12220.
+- 19 loops copied a string by a fixed length; they copy to the NUL now (`_copy_loops`).
+- 20 functions build a line in a small stack buffer: their frames are 0x40 bytes bigger (`FRAMES`).
+- Help files: a table of offsets, then the strings, any length (was 128-byte records).
+- **Still fixed:** `script.SAVED` lists the strings copied into save data or work areas, with their most bytes. The build and
+  `tools/textfit.py` refuse longer ones. Four equipment labels (`textfiles.FIXED`) are 16-byte slots.
+- The item help's canvas is declared 44 rows high (was 192, past the end of its memory: a fourth line garbled the portraits).
+
+## Boxes
+
+`tools/textgroups.py` gives every string its box: scene strings by the statement that shows them, tables by file, ARM9
+strings by the function or table that points at them. `docs/boxes.tsv` has each box's room in px and lines, with a shot of the
+marker build in `docs/boxes/`. Room was measured from the Japanese layout (x of the text, x of what comes after it).
+
+- `python -X utf8 tools/boxcheck.py`: builds the marker ROM, visits the screens in `tools/routes/boxes.tsv` and checks that
+  each group's strings show up on the screen its shot is of. `--shots` renews the pictures.
+- `python -X utf8 tools/textfit.py [ID..]`: does each English string fit: px, lines, bytes, `%` formats. Variables count at
+  their widest (name 62 px, vehicle 84, item 118, number 48).
+- `python -X utf8 tools/build.py --marker`: every string shows its tag and a ruler of 6 px digits. `tools/marker.py TAG` names it.
+- `python -X utf8 tools/tour.py REGEX`: visits scenes and lists what they drew, with positions. `--sheet` makes contact sheets.
+- `tools/bisect_text.py`: finds the string that breaks a scene.
+
+Two boxes are measured with another group's string in them, because their own couldn't be brought up: `price` (damage words in
+the repair list) and `vending` (the prize line).
+
+## For the translation
+
+- Tight boxes: `compare` 34 px, `arcade_choice` 42, `status_label` and `tank_stat` 46, `equip_slot` 47. Item names 106 px,
+  tank parts 118, monsters 104, people 62 px and 10 bytes, vehicles 84 px and 15 bytes, songs 35 bytes.
+- 56 strings stay as they are: the computer's keys and passwords (the game compares them with what the player types), the name
+  keyboard and the title's copyright line. **Open:** the name keyboard opens on kana; an English default page is phase 7 work.

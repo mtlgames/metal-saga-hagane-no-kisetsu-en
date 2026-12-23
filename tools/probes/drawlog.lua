@@ -1,7 +1,7 @@
 -- Log each distinct string the game's text routines get, with its RAM address and the calling address:
 --   emu.py ROM --out DIR --debugger --route R --script tools/probes/drawlog.lua
--- TEXT <address> f<frame> draw|expand <caller> <x>,<y> <hex bytes>     (docs/re/text.md: draw_string, expand_string)
--- draw   0x02030BFC draw_string(font, canvas, text, align): canvas s16 x at +8, y at +10
+-- TEXT <address> f<frame> draw<align>|expand <caller> <x>,<y> <hex bytes>     (docs/re/text.md: draw_string, expand_string)
+-- draw   0x02030BFC draw_string(font, canvas, text, align): canvas s16 x at +8, y at +10; align 0 left, 1 centre, 2 right of x
 -- expand 0x0207AE90 expand_string(window, out, text): script and message text before its $ codes are filled in
 local seen = {}
 local function bytes(at)
@@ -22,6 +22,18 @@ local function log(kind, at, x, y)
 end
 L.on_exec(0x02030BFC, function()
   local canvas = memory.getregister("arm9.r1")
-  log("draw", memory.getregister("arm9.r2"), memory.readwordsigned(canvas + 8), memory.readwordsigned(canvas + 10))
+  log("draw" .. memory.getregister("arm9.r3"), memory.getregister("arm9.r2"),memory.readwordsigned(canvas + 8), memory.readwordsigned(canvas + 10))
+end)
+-- typed  0x02030850 draw_char(font, canvas, text) called by a typewriter: TYPE f<frame> <caller> <x>,<y> <first two bytes>
+L.on_exec(0x02030850, function()
+  local from = memory.getregister("arm9.r14")
+  if from >= 0x02030498 and from < 0x02030D3C then return end      -- draw_string's own
+  local at, canvas = memory.getregister("arm9.r2"), memory.getregister("arm9.r1")
+  local pair = string.format("%02X%02X", memory.readbyte(at), memory.readbyte(at + 1))
+  local x, y = memory.readwordsigned(canvas + 8), memory.readwordsigned(canvas + 10)
+  local key = at .. pair .. from .. "," .. x .. "," .. y
+  if seen[key] then return end
+  seen[key] = true
+  L.log(string.format("TYPE f%d %07X %d,%d %s", L.frame, from, x, y, pair))
 end)
 L.on_exec(0x0207AE90, function() log("expand", memory.getregister("arm9.r2"), 0, 0) end)

@@ -12,7 +12,7 @@
 - 0xFE is `$`; 0xFD n = a 24 px icon from RAM 0x0211425C (guess).
 
 The font already has a clean half-width Latin set, so English shows without any patch (seen in the marker test). A
-proportional font is a choice for phase 5, not a need.
+proportional font was a choice, not a need; the build uses one ([engine.md](engine.md)).
 
 ## Font struct in RAM (0x18 bytes)
 
@@ -36,5 +36,4 @@ u8 bpp, width, height, transparent colour; s16 glyph bytes, advance, line advanc
 | 0x0207CDB4 | choice and centred message |
 | 0x0209EEB4 / 0x0209F52C | battle message expand / line output; 0x0207E5CC shows the log |
 
-Centring measures characters x advance / 2 itself in `draw_string`. A proportional font needs patches at 0x02030850, 0x020307CC,
-0x02030BFC and 0x02030498, plus the typewriter's wrap (guess).
+Centring measures characters x advance / 2 itself in `draw_string`. The proportional font patches all of these: [engine.md](engine.md).

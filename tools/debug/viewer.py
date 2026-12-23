@@ -18,6 +18,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import engine  # noqa: E402
+import script  # noqa: E402
 from ndsimage import Image  # noqa: E402
 from skill import SKILL  # noqa: E402
 from textfiles import JP, ROM, containers  # noqa: E402
@@ -86,6 +88,7 @@ def sheet(out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="*")
+    ap.add_argument("--text", action="append", default=[], help="show this English (`|` = a line break); a build only")
     ap.add_argument("--match")
     ap.add_argument("--sample", type=int)
     ap.add_argument("--rom", default=str(ROM))
@@ -98,6 +101,9 @@ def main():
     a = ap.parse_args()
     a.env = dict(os.environ, EMU_SLOTS=str(max(16, a.jobs)))
     table = strings(a.rom)
+    for i, t in enumerate(a.text):
+        table[f"text{i}"] = 0x7F000000 + 0x1000 * i, script.encode(engine.text(t.replace("|", "\n")))
+        a.ids.append(f"text{i}")
     missing = [i for i in a.ids if i not in table]
     if missing or not (a.ids or a.match):
         sys.exit(f"unknown ids: {missing}" if missing else "give ids or --match")
@@ -106,7 +112,7 @@ def main():
     skipped = len(picked) - len(rows)
     if a.sample and a.sample < len(rows):
         rows = [rows[k * len(rows) // a.sample] for k in range(a.sample)]
-    out = Path(a.out)
+    out = Path(a.out).resolve()
     for old in out.glob("b*/*"):
         if old.is_file():
             old.unlink()

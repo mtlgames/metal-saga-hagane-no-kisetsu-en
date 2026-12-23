@@ -1,0 +1,60 @@
+# One row per text box. tools/textgroups.py says which strings each holds; tools/textfit.py checks widths, tools/boxcheck.py the shots.
+# group, wrap (px: the font is proportional), widest line in px, shot, note, most lines,
+# seen by: the group whose string the shot shows in this box, when none of the group's own could be brought up
+message	px	222	docs/boxes/shop.png	dialogue and message windows; the engine wraps between words and waits for a touch before unread lines scroll away; the menus' message box (0x02091280) has no wrap, so the build stores line breaks for ARM9 strings	3
+script_line	px	222	docs/boxes/skill_used.png	one line of an item or skill script (0x020CA000), no wrap; at most 127 bytes when filled in	1
+choice	px	220	docs/boxes/choice.png	the box grows with its text from the right edge; one choice per line	6
+drink	px	150	docs/boxes/drinks.png	a choice line that ends in a price	1
+battle_log	px	244	docs/boxes/log.png	the engine splits longer lines between words	2
+battle_prompt	px	212	docs/boxes/prompt.png	bar from x 12 to the X button	1
+battle_ammo	px	90	docs/boxes/ammo.png	after the weapon's name (x 122), up to the change-weapon button	1
+person	px	62	docs/boxes/status.png	name plates; at most 10 bytes	1
+vehicle	px	84	docs/boxes/ammo.png	plate on the top screen; at most 15 bytes	1
+monster	px	104	docs/boxes/wanted.png	bounty list, before the reward	1
+h_item	px	106	docs/boxes/item.png	bag list, before the count	1
+t_item	px	118	docs/boxes/ammo.png	weapon bar in battle (x 2 to 120); lists have 130	1
+place	px	120	docs/boxes/world.png	centred on the map; save file 140	1
+help	px	240	docs/boxes/item.png	x 8, 14 px a line	3
+skill	px	112	docs/boxes/skill.png	panel on the top screen	1
+skill_menu	px	112	docs/boxes/installer.png	popup; the title line above it has 160	1
+area	px	70	docs/boxes/equip.png	right-aligned after its label	1
+chassis_skill	px	150	docs/boxes/rental.png	right-aligned	1
+song	px	150	docs/boxes/jukebox.png	at most 35 bytes	1
+title	px	116	docs/boxes/title.png	list of titles; the status page has 155	1
+class	px	84	docs/boxes/status.png	before the level	1
+status_label	px	46	docs/boxes/status.png	before a 2-digit value	1
+status_right	px	60	docs/boxes/status.png	middle and right columns	1
+equip_slot	px	47	docs/boxes/equip.png	before the item's name	1
+equip_popup	px	72	docs/boxes/equip_where.png	at most 31 bytes	1
+compare	px	34	docs/boxes/equip_list.png	before "old -> new"	1
+armour	px	108	docs/boxes/armour.png	label, old and new value in one string	1
+list_row	px	90	docs/boxes/equip_list.png	first row, centred	1
+panel_label	px	66	docs/boxes/tank_part.png	before the value	1
+panel_value	px	58	docs/boxes/tank_part.png	right-aligned	1
+panel_kind	px	112	docs/boxes/tank_part.png	a line of its own	1
+tank_stat	px	46	docs/boxes/rental.png	before a 4-digit value	1
+tank_weight	px	124	docs/boxes/rental.png	label and both values, right-aligned	1
+button	px	62	docs/boxes/item_use.png	centred	1
+price	px	56	docs/boxes/shop.png	right column of a list: condition of a part, count; the shot shows a price there	1	symbol
+money	px	60	docs/boxes/vending.png	slot under a vending machine's item	1
+symbol	px	60	docs/boxes/item.png	no words: colons, arrows, number formats	1
+record_head	px	78	docs/boxes/wanted.png	header cells	1
+record_status	px	50	docs/boxes/wanted.png	after the reward	1
+help_menu	px	108	docs/boxes/help.png	popup	1
+tab	px	78	docs/boxes/tab.png	centred	1
+rental_status	px	78	docs/boxes/rental.png	after the vehicle's name	1
+hole	px	84	docs/boxes/design.png	two slots a line	1
+design_line	px	236	docs/boxes/rental.png	each string is one line	1
+oden_part	px	108	docs/boxes/oden.png	centred in a cell	1
+oden_button	px	72	docs/boxes/oden.png	centred	1
+arcade	px	240	docs/boxes/slot.png	no wrap of its own: stored breaks	2
+arcade_choice	px	42	docs/boxes/slot.png	from x 210 to the edge	1
+slot_enemy	px	190	docs/boxes/slot.png	name and bounty, centred	1
+vending	px	236	docs/boxes/vending.png	light strip; the shot shows the item's name there, the prize line (0x0204BC68) uses the same strip	1	h_item
+computer	px	186	docs/boxes/computer.png	centred; at most 31 bytes	1
+name_prompt	px	178	docs/boxes/name.png	centred	1
+satellite_menu	px	130	docs/boxes/satellite.png	popup	1
+satellite_note	px	220	docs/boxes/satellite_list.png	list row	1
+file_row	px	230	docs/boxes/file_empty.png	centred	1
+file_info	px	70	docs/boxes/file_data.png	play time and its units	1
+delete	px	176	docs/boxes/file_delete.png	each string is one line	1

@@ -1,5 +1,6 @@
 """Phase 4: script/ rebuilds the ROM, covers its text, and edits come back out of the containers they go into."""
 import json
+import struct
 import sys
 from pathlib import Path
 
@@ -8,8 +9,11 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import engine  # noqa: E402
 import script  # noqa: E402
 import textfiles as tf  # noqa: E402
+import textgroups  # noqa: E402
+import textlayout  # noqa: E402
 from ndsimage import Image  # noqa: E402
 
 needs_rom = pytest.mark.skipif(not tf.ROM.is_file(), reason="needs the dump in rom/")
@@ -56,19 +60,46 @@ def test_check(capsys):
 
 @needs_rom
 def test_edits_come_back(orig):
-    """One longer string in every container; everything else reads as before."""
+    """One longer string in every container; everything else reads as before. The ARM9's strings move to the new RAM block and
+    help gets a table of offsets: those two are read the way the game does."""
     img, docs = Image(orig), script.load()
-    want = {}
+    groups, want = textgroups.groups(docs), {}
     for name, doc in docs.items():
         e = doc["entries"][len(doc["entries"]) // 2]
-        grow = name != "arm9.json"
-        e["en"] = e["jp"] + " and more" * 3 if grow else e["jp"][:1]
-        want[e["id"]] = e["en"]
+        e["en"] = e["jp"] + " and more" * 3
+        stored = e["en"] if name == "banner.json" else textlayout.layout(groups[e["id"]], e["en"], name == "arm9.json")
+        want[e["id"]] = stored if name == "banner.json" else engine.text(stored).replace(engine.SPACE, "\uf8f0")
     assert script.insert(img, docs) == len(docs) == len(want)
-    again = script.extract(Image(img.save()))
+    again = Image(img.save())
+    assert again.get(engine.FONT) == engine.font(Image(orig).get(engine.FONT))
+    read = script.extract(again)
     for name, doc in docs.items():
-        got = {e["id"]: e["jp"] for e in again[name]["entries"]}
+        if name == "arm9.json":
+            (sid, to), = img.moved.items()
+            got = {sid: tf.cstr(again.arm9, block_start(again.arm9) + to - engine.RESIDENT).decode("cp932")}
+            assert got == {sid: want[sid]}
+            before = Image(orig).arm9
+            where = [o for o in range(0, len(before) & ~3, 4)
+                     if struct.unpack_from("<I", before, o)[0] == engine.BASE + int(sid[5:], 16)]
+            assert where and all(struct.unpack_from("<I", again.arm9, o)[0] == to for o in where)
+            continue
+        path = doc["path"]
+        if path in tf.RECORDS:
+            data = again.get(path)
+            count = len(Image(orig).get(path)) // tf.RECORDS[path]
+            raw = [tf.cstr(data, at) for at in struct.unpack_from(f"<{count}I", data)]
+            got = {f"{doc['entries'][0]['id'].split(':')[0]}:{i}": r.decode("cp932") for i, r in enumerate(raw) if r}
+        else:
+            got = {e["id"]: e["jp"] for e in read[name]["entries"]}
         assert got == {e["id"]: want.get(e["id"], e["jp"]) for e in doc["entries"]}, name
+
+
+def block_start(arm9):
+    """Where the new RAM block sits in the ARM9 file: it's the last autoload block, right before the table."""
+    first, last = struct.unpack_from("<2I", arm9, engine.PARAMS)
+    ram, size, _ = struct.unpack_from("<3I", arm9, last - 12 - engine.BASE)
+    assert ram == engine.RESIDENT
+    return first - size - engine.BASE
 
 
 @needs_rom

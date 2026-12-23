@@ -8,6 +8,7 @@ __pycache__/
 tools/*/
 !tools/routes/
 !tools/debug/
+!tools/engine/
 !tools/lua/
 !tools/probes/
 !tools/hooks/

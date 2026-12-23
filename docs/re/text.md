@@ -13,8 +13,8 @@ dump keeps the English and any other field. Ids are in the script's docstring. H
 | scenes, name tables | grows freely (tables: 64 KB in all) |
 | place names | move to the end of `fld.bin`, zone data stays put |
 | item and skill scripts | grows freely; a line can't be empty or start with `$` or `\` |
-| item and skill help | refused over 127 bytes (phase 5) |
-| ARM9 | refused over the string's own space (phase 5: relocate, with two NULs, since a plain string may be read as a battle message) |
+| item and skill help | grows freely (a table of offsets replaces the records) |
+| ARM9 | moves to a new RAM block; only the strings in `script.SAVED` and `textfiles.FIXED` have a most (engine.md) |
 
 Battle messages show their codes as `[target]`, `[nl]`, `[shots:FF]`; the names are in `CODES`.
 
@@ -92,8 +92,8 @@ the rest **guess** from the code that handles them.
 
 One string has `$dSS`: `$d`, then literal text.
 
-**Draw codes** (0x020309AC, at draw time): `$$` a dollar sign, `$c<x>` colour, `$r` end or return, `$n`/`$N` number. So a
-literal `$` in English text must be `$$`.
+**Draw codes** (0x020309AC, at draw time): `$$` a dollar sign, `$c<x>` colour, `$r` end or return, `$n`/`$N` number. The
+window's expander knows no `$$` and drops both, so English text can't show a dollar sign (`tools/textfit.py` refuses it).
 
 **Battle messages** (ARM9, expanded by 0x0209EEB4; decoded from its code): a stream of tokens. A token is a code below
 or a text run ending in NUL; a NUL where a token should start ends the message. Never read these as one C string.
@@ -115,6 +115,8 @@ Arguments are taken from one list in the order the codes appear, so **English ca
 patch.
 
 ## Boxes and limits
+
+These are the original game's limits. The English build's are in [engine.md](engine.md) and `docs/boxes.tsv`.
 
 - **Dialogue window**: 240 px a line = 40 half-width characters (verified: 40 fit exactly), 3 lines a page as written in Japanese. The typewriter
   0x0207D218 wraps by character, not by word, so the build must place line breaks.

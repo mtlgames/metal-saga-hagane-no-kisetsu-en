@@ -42,6 +42,14 @@ scenes.menu_tank_status = { room = "t00suto09", full = true, paused = true, keys
 scenes.menu_tank_record = { room = "t00suto09", full = true, paused = true, keys = "150 -;6 t16,8;60 -;30 -;6 t32,133;60 -", ride = 1 }
 scenes.menu_tank_ride = { room = "t00suto09", full = true, paused = true, keys = "150 -;6 t16,8;60 -;30 -;6 t32,157;60 -", ride = 1 }
 scenes.menu_tank_help = { room = "t00suto09", full = true, paused = true, keys = "150 -;6 t16,8;60 -;30 -;6 t32,181;60 -", ride = 1 }
+scenes.menu_skills_meg = { room = "t00suto09", party = { 4 }, paused = true, keys = "150 -;6 t16,8;60 -;30 -;6 t32,85;60 -;6 t186,8;90 -" }
+scenes.menu_skills_surge = { room = "t00suto09", party = { 6 }, paused = true, keys = "150 -;6 t16,8;60 -;30 -;6 t32,85;60 -;6 t186,8;90 -" }
+scenes.menu_armour = { room = "t00suto09", items = { 82, 115 }, paused = true, keys = "150 -;6 t16,8;60 -;30 -;6 t32,36;60 -;6 t58,8;60 -;6 t90,43;60 -;6 t90,43;60 -;6 t128,115;90 -" }
+scenes.menu_record_wanted = { room = "t00suto09", full = true, paused = true, flags = { 420, 421, 422, 427, 580, 587 }, keys = "150 -;6 t16,8;60 -;30 -;6 t32,133;60 -" }
+scenes.satellite_room = { room = "d02redb06", items = { 204 }, keys = "150 -;6 t16,8;60 -;30 -;6 t32,36;60 -;6 t90,59;60 -;6 t90,59;60 -;6 t128,115;200 -", paused = true }
+scenes.satellite_world = { mode = 4, room = "d00made00", items = { 204 }, proof_mode = 4, file = "bsctrler/", keys = "90 -;6 t16,8;60 -;30 -;6 t32,36;60 -;6 t90,59;60 -;6 t90,59;60 -;6 t128,115;200 -" }
+scenes.message_joined = { room = "t00suto09", code = { 5, 1, 22, 0, 5, 2, 22, 0, 5, 3, 22, 0, 8, 0, 28 }, wait = 0 }
+scenes.message_late = { room = "t00suto09", wait = 0, code = { 5, 1, 22, 0, 5, 150, 8, 5, 5, 2, 22, 0, 5, 60, 8, 5, 5, 3, 22, 0, 8, 0, 28 } }
 scenes.vending_01 = { room = "t00suto09", full = true, code = { 5, 1, 22, 15, 28 }, file = "vendor/bg" }
 scenes.vending_02 = { room = "t00suto09", full = true, code = { 5, 2, 22, 15, 28 }, file = "vendor/bg" }
 scenes.vending_03 = { room = "t00suto09", full = true, code = { 5, 3, 22, 15, 28 }, file = "vendor/bg" }
@@ -145,6 +153,7 @@ scenes.engine_work = { room = "t02toro06", at = 3572, full = true, ride = 1, key
 scenes.storage_count = { room = "t00suto09", at = 3409, vars = { [16] = 1 }, full = true, wait = 10 }
 scenes.storage_take = { room = "t00suto09", at = 3885, full = true, wait = 9 }
 scenes.storage_tank = { room = "t00suto09", at = 3684, full = true, ride = 1, keys = "60 -;6 t128,176;60 -" }
+scenes.oden_gun_parts = { room = "t06kuat03", at = 1584, full = true, ride = 1, flags = { 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301 }, keys = "200 -;6 t128,176;120 -;6 t128,176;120 -" }
 scenes.oden_gun = { room = "t06kuat03", at = 1584, full = true, ride = 1, keys = "200 -;6 t128,176;120 -;6 t128,176;120 -" }
 scenes.battle_001 = { room = "t00suto09", full = true, code = { 5, 1, 22, 7, 28 }, file = "combat/" }
 scenes.battle_002 = { room = "t00suto09", full = true, code = { 5, 2, 22, 7, 28 }, file = "combat/" }

@@ -1,0 +1,37 @@
+# How to reach the screens of docs/boxes.tsv (tools/tour.py --routes, tools/boxcheck.py): name, scene, touches
+shop	shop_list	60 -
+choice	world_event_jessie	300 -;6 t128,176;200 -;6 t128,176;200 -
+drinks	bar_drinks	200 -
+log	fight_foot_ride	300 -
+prompt	fight_foot_attack	60 -
+ammo	fight_tank	60 -
+wanted	menu_record_wanted	60 -
+item	menu_items	6 t90,43;90 -
+item_use	menu_items	6 t90,43;60 -;6 t90,43;90 -
+equip	menu_equip	6 t120,43;90 -
+equip_list	menu_equip	6 t120,107;60 -;6 t120,107;90 -
+equip_where	menu_items	6 t58,8;60 -;6 t90,43;60 -;6 t90,43;60 -;6 t128,115;90 -
+armour	menu_armour	60 -
+skill	menu_skills	6 t186,8;90 -;6 t100,59;60 -
+skill_used	menu_skills_meg	6 t100,59;60 -;6 t100,59;120 -
+installer	menu_skills_surge	6 t100,59;60 -;6 t100,59;120 -
+status	menu_status	60 -
+title	menu_status	6 t50,43;90 -
+tank_part	menu_tank_items	6 t248,8;40 -;6 t248,8;40 -;6 t248,8;40 -;6 t248,8;40 -;6 t85,8;90 -;6 t30,24;60 -;6 t100,91;90 -
+tab	menu_tank_items	6 t248,8;40 -;6 t248,8;40 -;6 t248,8;40 -;6 t248,8;40 -;6 t150,8;90 -
+help	menu_help	60 -
+rental	rental_tanks	6 t80,24;90 -;6 t80,24;150 -
+design	tank_design	6 t100,24;90 -
+parts	shop_tank_sell	120 -
+jukebox	jukebox_01	60 -
+oden	oden_gun_parts	60 -
+slot	slot_machine	120 -
+computer	computer_01	60 -
+vending	vending_01	60 -;6 t30,30;200 -
+name	file_select	6 t100,30;90 -
+satellite	satellite_room	100 -
+satellite_list	satellite_room	100 -;6 t128,100;120 -
+world	world_map	60 -
+file_empty	file_select	60 -
+file_data	sav:work/saves/case_party.dsv	620 -;6 t128,120;200 -
+file_delete	sav:work/saves/case_party.dsv	620 -;6 t128,120;200 -;6 t120,30;120 -

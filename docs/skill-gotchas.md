@@ -19,3 +19,10 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md`: a warp's proof flag can pass on the wrong picture (AMSJ: two Megs in an edited save): look at a sheet of all proof shots once, and feed the check one broken save to see it fail.
 - `emulator-qa.md`: compare the scene list with the game's own scene files in a test: that found the world map's story talk and the elevator, which no menu tour would have.
 - `emulator-qa.md`: god mode that refills HP every frame doesn't survive one hit above max HP; hold HP far above it.
+- `emulator-qa.md`: `--debugger` breaks RAM warps on the DeSmuME fork (AMSJ: 0 scenes reached, also on the original ROM), while exec hooks for draw logs work without it. Never combine the two.
+- `platform-nds.md`: before letting ARM9 strings grow, look for fixed copies: `char s[] = ".."` loops, small stack buffers filled by sprintf, and work-area slots. All three crashed or hung only on some screens; a marker build at twice the Japanese width finds them.
+- `platform-nds.md`: a canvas declared higher than its memory only shows as damage elsewhere (AMSJ: a fourth help line garbled the portraits).
+- `pipeline.md` §Marker: a box counts as seen only if the draw log shows one of its group's own strings on that screen. By eye, 8 of 56 groups looked covered and weren't.
+- `setup.md`: the template's `.gitignore` has `tools/*/`; a new package folder under `tools/` stays out of the commit without a warning. Check `git status --ignored tools/` before the first commit of a new folder.
+- `emulator-qa.md`: a tour that taps faster than the text types ends early and looks like a crash or lost text; wait for the page before the next touch.
+- `platform-nds.md`: a message window can append text without clearing (AMSJ 0x0207AE3C), so page stops placed per string at build time miss joined messages. Let the typewriter count unread lines and stop itself; test text that arrives while the window waits.

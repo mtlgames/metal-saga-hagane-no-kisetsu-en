@@ -46,6 +46,8 @@ def table(data):
 
 
 def records(data, size):
+    if data[:2] == b"\xc0\x16" or data[:4] == b"\xb8\0\0\0":    # a build's: offsets, then strings (engine.help_table)
+        return [(at, cstr(data, at)) for at in struct.unpack_from(f"<{struct.unpack_from('<I', data)[0] // 4}I", data)]
     return [(at, data[at:at + size].split(b"\0")[0]) for at in range(0, len(data), size)]
 
 

@@ -78,7 +78,26 @@ def menus():
             add(f"{tag}_{name}", room=HALL, full=True, paused=True, keys=MENU + f"30 -;6 t32,{y};60 -", **base)
 
 
+    for tag, who in (("meg", 4), ("surge", 6)):
+        add("menu_skills_" + tag, room=HALL, party=[who], paused=True, keys=MENU + "30 -;6 t32,85;60 -;6 t186,8;90 -")
+    # comparing armour before putting it on: the bag's equipment tab, tap, tap again, "equip"
+    add("menu_armour", room=HALL, items=[82, 115], paused=True,
+        keys=MENU + "30 -;6 t32,36;60 -;6 t58,8;60 -;6 t90,43;60 -;6 t90,43;60 -;6 t128,115;90 -")
+    # bounties: flag 0x1A4 + n = poster seen (still at large), 0x244 + n = defeated
+    add("menu_record_wanted", room=HALL, full=True, paused=True, flags=[0x1A4, 0x1A5, 0x1A6, 0x1AB, 0x244, 0x24B],
+        keys=MENU + "30 -;6 t32,133;60 -")
+    # items that open a screen of their own (the bag's second row: the first is a capsule): tap, tap again, "use"
+    use = MENU + "30 -;6 t32,36;60 -;6 t90,59;60 -;6 t90,59;60 -;6 t128,115;200 -"
+    add("satellite_room", room="d02redb06", items=[0xCC], keys=use, paused=True)
+    add("satellite_world", mode=4, room="d00made00", items=[0xCC], proof_mode=4, file="bsctrler/", keys=use.replace("150 -", "90 -", 1), frames=1300)
+
+
 def screens():
+    # three messages without a wait between them join in the window (strings 1-3 of the room): the engine must stop by itself
+    add("message_joined", room=HALL, code=[5, 1, 0x16, 0, 5, 2, 0x16, 0, 5, 3, 0x16, 0, 8, 0, END], wait="message")
+    # the same, but each comes when the one before is typed, the last while the window waits for a touch
+    add("message_late", room=HALL, wait="message",
+        code=[5, 1, 0x16, 0, 5, 150, 8, 5, 5, 2, 0x16, 0, 5, 60, 8, 5, 5, 3, 0x16, 0, 8, 0, END])
     for n in (*range(1, 15), 18, 19, 20, 21, 22, 23, 27, 28, 29, 33, 34, 35, 36, 37, 42, 43, 44):
         add(f"vending_{n:02}", room=HALL, full=True, code=stmt(0x0F, n), file="vendor/bg")
     for n in (1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 16, 17):
@@ -120,6 +139,8 @@ def shops():
     add("storage_count", room="t00suto09", at=3409, vars={0x10: 1}, full=True, wait="number")
     add("storage_take", room="t00suto09", at=3885, full=True, wait="list")
     add("storage_tank", room="t00suto09", at=3684, full=True, ride=1, keys="60 -;" + TAP + "60 -")
+    add("oden_gun_parts", room="t06kuat03", at=1584, full=True, ride=1, flags=list(range(0x11E, 0x12E)),   # with every part
+        keys="200 -;" + TAP + "120 -;" + TAP + "120 -")
     add("oden_gun", room="t06kuat03", at=1584, full=True, ride=1, keys="200 -;" + TAP + "120 -;" + TAP + "120 -")
 
 
