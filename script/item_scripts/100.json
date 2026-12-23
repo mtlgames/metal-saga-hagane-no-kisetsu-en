@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/100.bin",
+ "entries": [
+  {
+   "id": "item/100:1",
+   "jp": "#TRG_NAMEは#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/100:4",
+   "jp": "ＨＰが #TEMP 回復した。",
+   "en": ""
+  }
+ ]
+}

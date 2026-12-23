@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/33.bin",
+ "entries": [
+  {
+   "id": "item/33:1",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/33:2",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/33:4",
+   "jp": "せっけんの香りがした。",
+   "en": ""
+  }
+ ]
+}

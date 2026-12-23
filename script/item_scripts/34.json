@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/34.bin",
+ "entries": [
+  {
+   "id": "item/34:1",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/34:2",
+   "jp": "#SEL_ITEMを貼った。",
+   "en": ""
+  },
+  {
+   "id": "item/34:5",
+   "jp": "腕にひぼたんの花が咲く。",
+   "en": ""
+  },
+  {
+   "id": "item/34:7",
+   "jp": "男らしさが #TEMP アップした。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "path": "/map/dungeon/d11mute19.pys",
+ "entries": [
+  {
+   "id": "d11mute19:1",
+   "jp": "はい\nいいえ",
+   "en": ""
+  },
+  {
+   "id": "d11mute19:2",
+   "jp": "リフトに乗りますか？",
+   "en": ""
+  }
+ ]
+}

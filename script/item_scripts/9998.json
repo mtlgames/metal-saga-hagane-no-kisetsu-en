@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/9998.bin",
+ "entries": [
+  {
+   "id": "item/9998:0",
+   "jp": "#TRG_NAMEは死んでいるので、",
+   "en": ""
+  },
+  {
+   "id": "item/9998:1",
+   "jp": "アイテムを使えません。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "path": "/map/dungeon/d10ibun01.pys",
+ "entries": [
+  {
+   "id": "d10ibun01:1",
+   "jp": "はい\nいいえ",
+   "en": ""
+  },
+  {
+   "id": "d10ibun01:2",
+   "jp": "……。$k\n$d返事がない。\nただの死体のようだ。$k",
+   "en": ""
+  }
+ ]
+}

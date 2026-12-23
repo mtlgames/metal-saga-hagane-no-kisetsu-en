@@ -2,6 +2,22 @@
 
 Readers for every container: `tools/textfiles.py` (`tests/test_recon.py` runs them over the whole ROM).
 
+## script/
+
+`tools/script.py dump` writes every string of these containers to `script/*.json` (`scenes/`, `item_scripts/`,
+`skill_scripts/`, `arm9.json` and one file per table); `build.py` writes them back, English where there is any. A later
+dump keeps the English and any other field. Ids are in the script's docstring. How each container takes longer text:
+
+| Container | Longer English |
+|---|---|
+| scenes, name tables | grows freely (tables: 64 KB in all) |
+| place names | move to the end of `fld.bin`, zone data stays put |
+| item and skill scripts | grows freely; a line can't be empty or start with `$` or `\` |
+| item and skill help | refused over 127 bytes (phase 5) |
+| ARM9 | refused over the string's own space (phase 5: relocate, with two NULs, since a plain string may be read as a battle message) |
+
+Battle messages show their codes as `[target]`, `[nl]`, `[shots:FF]`; the names are in `CODES`.
+
 ## Encoding
 
 **verified** (marker test, below; strings on screen match `drawlog.lua`): plain Shift-JIS (cp932), NUL-terminated, no
@@ -14,7 +30,7 @@ compression anywhere. ASCII 0x20-0x7E is drawn half-width (6 px); every other ch
 | Container | Files | Strings | With Japanese | Bytes of those | Pointer format |
 |---|---|---|---|---|---|
 | `/map/dungeon/*.pys` scene scripts | 291 | 12658 | 7183 | 498612 | absolute u32 file offsets |
-| ARM9 0xD4000-0x10AA00 | 1 | 1505 | 1505 | 28475 | absolute u32 RAM addresses |
+| ARM9 0xD4000-0x10AA00 | 1 | 2127 | 2127 | 33568 | absolute u32 RAM addresses |
 | `/itemdata/itemguid.bin` item help | 1 | 1456 | 982 | 65890 | none: fixed 128-byte records |
 | `/itemdata/skill/techguid.bin` skill help | 1 | 46 | 46 | 3478 | none: fixed 128-byte records |
 | `/itemdata/human/H_ITEM_NAME.BIN` | 1 | 550 | 550 | 7308 | u16 offsets from the file start |
@@ -48,9 +64,15 @@ hold absolute file offsets; code is 32-bit words; strings follow the string tabl
 ### ARM9 strings
 
 - **verified**: `最初からはじめる` drawn from another address after only its pointer (0x02102080) changed.
-- Every Japanese run hangs off a pointer except three labels in a fixed 16-byte table at 0x020E9364 (からだ：, う で ：,
-  あ し ：). The hit at 0x0210ACE6 is not text.
-- Name-entry keyboard: kana strings at 0x020D9111-0x020D92CC, 5 name slots on screen.
+- **verified** (`script.py --check`): the area is cut at every pointer target, and each piece is text, a battle message, ASCII
+  or data; no Japanese is left in the data. Three labels have no pointer: a fixed 16-byte table at 0x020E9354 (あたま：
+  has the pointer; からだ：, う で ：, あ し ： follow).
+- 0x020D4834 holds the save file's signature `SDSm` with no NUL, right before the string ポチ. Never write over it.
+- Some numbers look like pointers into the middle of a string (0x020E0000, 0x020E0214, 0x02102001): don't relocate them.
+- Name-entry keyboard: key codes at 0x020D90E4 (data), four pages of characters at 0x020D91FC, 0x020D9264, 0x020D92CC,
+  0x020D9334 (reached through 0x020D9144), 5 name slots on screen.
+- ASCII the player may see is not in `script/`, being English already: `HP`, `EXP`, ` [ON]`, ` [OFF]`, `COIN:%d`, `REPLAY`,
+  `GET %d`, `NO GET`, `LV.%2d`, `Lv %d`, `Get It !`, `No Track`, `(EMPTY)`, `The Season of Steel`.
 
 ## Control codes
 

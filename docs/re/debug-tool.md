@@ -36,7 +36,7 @@ escape, win, level up, defeat, revival; each of the 290 rooms.
 
 - A room is entered with a new game's story flags, so later events need their flags (`flags = {..}` in a scene) or a start
   word (`at`). The strings themselves all show in the viewer.
-- The viewer can't show the 161 battle messages built from control bytes; the battle log draws those. `$` codes for names and
+- The viewer can't show the 166 battle messages built from control bytes; the battle log draws those. `$` codes for names and
   numbers show whatever the game holds at that moment.
 - Random encounter groups (as opposed to scripted battles) have no scenes. NOENC works in rooms, not on the world map.
 - The proof byte says the right screen is open, not that it looks right: after a change, look at the sheets `proofs.py` makes.

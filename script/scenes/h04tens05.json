@@ -1,0 +1,15 @@
+{
+ "path": "/map/dungeon/h04tens05.pys",
+ "entries": [
+  {
+   "id": "h04tens05:1",
+   "jp": "はい\nいいえ",
+   "en": ""
+  },
+  {
+   "id": "h04tens05:2",
+   "jp": "$pは\n$i　を手に入れた。$k",
+   "en": ""
+  }
+ ]
+}

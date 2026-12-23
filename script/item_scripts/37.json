@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/37.bin",
+ "entries": [
+  {
+   "id": "item/37:1",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/37:2",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/37:5",
+   "jp": "髪がきれいになった。",
+   "en": ""
+  },
+  {
+   "id": "item/37:7",
+   "jp": "毛づやが #TEMP アップした。",
+   "en": ""
+  }
+ ]
+}

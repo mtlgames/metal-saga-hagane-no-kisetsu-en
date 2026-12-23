@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/25.bin",
+ "entries": [
+  {
+   "id": "item/25:3",
+   "jp": "#TRG_NAMEに",
+   "en": ""
+  },
+  {
+   "id": "item/25:4",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/25:7",
+   "jp": "耐久力が #TEMP 回復した。",
+   "en": ""
+  }
+ ]
+}

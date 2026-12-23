@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/18_2.bin",
+ "entries": [
+  {
+   "id": "item/18_2:0",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/18_2:1",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/18_2:2",
+   "jp": "しかし、何も起こらなかった。",
+   "en": ""
+  }
+ ]
+}

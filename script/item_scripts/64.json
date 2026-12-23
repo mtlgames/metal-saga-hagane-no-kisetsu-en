@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/64.bin",
+ "entries": [
+  {
+   "id": "item/64:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/64:1",
+   "jp": "#SEL_ITEMを持った。",
+   "en": ""
+  },
+  {
+   "id": "item/64:3",
+   "jp": "床掃除ができるようになった。",
+   "en": ""
+  }
+ ]
+}

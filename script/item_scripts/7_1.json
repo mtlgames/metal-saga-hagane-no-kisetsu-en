@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/7_1.bin",
+ "entries": [
+  {
+   "id": "item/7_1:1",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/7_1:2",
+   "jp": "#SEL_ITEMに",
+   "en": ""
+  },
+  {
+   "id": "item/7_1:3",
+   "jp": "#TRG_NAMEを設定した。",
+   "en": ""
+  }
+ ]
+}

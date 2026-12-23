@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/36.bin",
+ "entries": [
+  {
+   "id": "item/36:0",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/36:1",
+   "jp": "#SEL_ITEMをふった。",
+   "en": ""
+  },
+  {
+   "id": "item/36:4",
+   "jp": "「#TEMP」の目が出た。",
+   "en": ""
+  }
+ ]
+}

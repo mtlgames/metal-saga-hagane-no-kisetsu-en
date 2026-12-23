@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/48_0.bin",
+ "entries": [
+  {
+   "id": "item/48_0:0",
+   "jp": "どうやら、#SEL_ITEMは",
+   "en": ""
+  },
+  {
+   "id": "item/48_0:1",
+   "jp": "何かの材料のようだ。",
+   "en": ""
+  }
+ ]
+}

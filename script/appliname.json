@@ -1,0 +1,220 @@
+{
+ "path": "/itemdata/skill/APPLINAME.bin",
+ "entries": [
+  {
+   "id": "appliname:1",
+   "jp": "ロボミサイル",
+   "en": ""
+  },
+  {
+   "id": "appliname:2",
+   "jp": "マッドミサイル",
+   "en": ""
+  },
+  {
+   "id": "appliname:3",
+   "jp": "灯台ミサイル",
+   "en": ""
+  },
+  {
+   "id": "appliname:4",
+   "jp": "タートルミサイル",
+   "en": ""
+  },
+  {
+   "id": "appliname:5",
+   "jp": "ブリミサイル",
+   "en": ""
+  },
+  {
+   "id": "appliname:6",
+   "jp": "クレイジーミサイル",
+   "en": ""
+  },
+  {
+   "id": "appliname:7",
+   "jp": "マッドバルカン",
+   "en": ""
+  },
+  {
+   "id": "appliname:8",
+   "jp": "へヴィバルカン",
+   "en": ""
+  },
+  {
+   "id": "appliname:9",
+   "jp": "ハボックバルカン",
+   "en": ""
+  },
+  {
+   "id": "appliname:10",
+   "jp": "ホッパーキャノン",
+   "en": ""
+  },
+  {
+   "id": "appliname:11",
+   "jp": "ギガンテスキャノン",
+   "en": ""
+  },
+  {
+   "id": "appliname:12",
+   "jp": "ファイナルキャノン",
+   "en": ""
+  },
+  {
+   "id": "appliname:13",
+   "jp": "棺おけキャノン",
+   "en": ""
+  },
+  {
+   "id": "appliname:14",
+   "jp": "スネークファイア",
+   "en": ""
+  },
+  {
+   "id": "appliname:15",
+   "jp": "ポリタンファイア",
+   "en": ""
+  },
+  {
+   "id": "appliname:16",
+   "jp": "ひぼたんファイア",
+   "en": ""
+  },
+  {
+   "id": "appliname:17",
+   "jp": "冷凍ガス６６６",
+   "en": ""
+  },
+  {
+   "id": "appliname:18",
+   "jp": "アイスブレス",
+   "en": ""
+  },
+  {
+   "id": "appliname:19",
+   "jp": "アープフリーザ",
+   "en": ""
+  },
+  {
+   "id": "appliname:20",
+   "jp": "バッドソニック",
+   "en": ""
+  },
+  {
+   "id": "appliname:21",
+   "jp": "パラボラソニック",
+   "en": ""
+  },
+  {
+   "id": "appliname:22",
+   "jp": "スタナーソニック",
+   "en": ""
+  },
+  {
+   "id": "appliname:23",
+   "jp": "ＡＡＸビーム",
+   "en": ""
+  },
+  {
+   "id": "appliname:24",
+   "jp": "キラービーム",
+   "en": ""
+  },
+  {
+   "id": "appliname:25",
+   "jp": "７７７ビーム",
+   "en": ""
+  },
+  {
+   "id": "appliname:26",
+   "jp": "バルキリーショック",
+   "en": ""
+  },
+  {
+   "id": "appliname:27",
+   "jp": "ＤＲＡＸエレキ",
+   "en": ""
+  },
+  {
+   "id": "appliname:28",
+   "jp": "ファイナルショック",
+   "en": ""
+  },
+  {
+   "id": "appliname:29",
+   "jp": "ダストガス",
+   "en": ""
+  },
+  {
+   "id": "appliname:30",
+   "jp": "催眠音波",
+   "en": ""
+  },
+  {
+   "id": "appliname:31",
+   "jp": "催眠ガス",
+   "en": ""
+  },
+  {
+   "id": "appliname:32",
+   "jp": "混乱音波",
+   "en": ""
+  },
+  {
+   "id": "appliname:33",
+   "jp": "混乱ガス",
+   "en": ""
+  },
+  {
+   "id": "appliname:34",
+   "jp": "まひガス",
+   "en": ""
+  },
+  {
+   "id": "appliname:35",
+   "jp": "ニトロファイア",
+   "en": ""
+  },
+  {
+   "id": "appliname:36",
+   "jp": "ヘルファイア",
+   "en": ""
+  },
+  {
+   "id": "appliname:37",
+   "jp": "ヘルブリザード",
+   "en": ""
+  },
+  {
+   "id": "appliname:38",
+   "jp": "冷凍弾",
+   "en": ""
+  },
+  {
+   "id": "appliname:39",
+   "jp": "回復ニードル",
+   "en": ""
+  },
+  {
+   "id": "appliname:40",
+   "jp": "修理アーム",
+   "en": ""
+  },
+  {
+   "id": "appliname:41",
+   "jp": "万能アイ",
+   "en": ""
+  },
+  {
+   "id": "appliname:42",
+   "jp": "ショベルアタック",
+   "en": ""
+  },
+  {
+   "id": "appliname:43",
+   "jp": "投石アルゴリズム",
+   "en": ""
+  }
+ ]
+}

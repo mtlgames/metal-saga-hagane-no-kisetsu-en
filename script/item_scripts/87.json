@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/87.bin",
+ "entries": [
+  {
+   "id": "item/87:0",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/87:3",
+   "jp": "全員のＨＰが回復した。",
+   "en": ""
+  }
+ ]
+}

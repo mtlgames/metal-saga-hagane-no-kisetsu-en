@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/21_1.bin",
+ "entries": [
+  {
+   "id": "item/21_1:0",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/21_1:1",
+   "jp": "どこも壊れていないようだ。",
+   "en": ""
+  }
+ ]
+}

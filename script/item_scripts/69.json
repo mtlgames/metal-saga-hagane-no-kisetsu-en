@@ -1,0 +1,30 @@
+{
+ "path": "/itemdata/script/69.bin",
+ "entries": [
+  {
+   "id": "item/69:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/69:1",
+   "jp": "#SEL_ITEMを見た。",
+   "en": ""
+  },
+  {
+   "id": "item/69:4",
+   "jp": "#TEMPをガッポーネに",
+   "en": ""
+  },
+  {
+   "id": "item/69:5",
+   "jp": "紹介している内容が",
+   "en": ""
+  },
+  {
+   "id": "item/69:6",
+   "jp": "書かれている。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/57.bin",
+ "entries": [
+  {
+   "id": "item/57:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/57:1",
+   "jp": "#SEL_ITEMを見た。",
+   "en": ""
+  },
+  {
+   "id": "item/57:3",
+   "jp": "「ＰＲＯＭＩＳＥ７」と",
+   "en": ""
+  },
+  {
+   "id": "item/57:4",
+   "jp": "書かれている。",
+   "en": ""
+  }
+ ]
+}

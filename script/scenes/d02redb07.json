@@ -1,0 +1,15 @@
+{
+ "path": "/map/dungeon/d02redb07.pys",
+ "entries": [
+  {
+   "id": "d02redb07:1",
+   "jp": "はい\nいいえ",
+   "en": ""
+  },
+  {
+   "id": "d02redb07:2",
+   "jp": "クルマでなら押せそうだ。$k",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/50.bin",
+ "entries": [
+  {
+   "id": "item/50:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/50:1",
+   "jp": "#SEL_ITEMの中を見た。",
+   "en": ""
+  },
+  {
+   "id": "item/50:3",
+   "jp": "中には何も入っていなかった。",
+   "en": ""
+  }
+ ]
+}

@@ -7,6 +7,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - `platform-nds.md`: NSCR maps wider than 256 px are stored in 32x32-tile blocks, narrower at the right and bottom edges; read as plain rows, the map comes out scrambled.
 - `platform-nds.md`: OBJ mapping 0 in an NCGR/NCBR header means 2D (32 tiles a row), not 1D; sprites cut as 1D come out scrambled.
 - `platform-nds.md`: battle text can be a token stream with NULs inside (AMSJ 0x0209EEB4): a C-string extractor cuts it short and reports the tails as strings without pointers.
+- `pipeline.md` §Extract: a "kana share" filter on EXE strings dropped 622 of AMSJ's 2,127 (kanji-only labels, `の攻撃！`, messages starting with a code), and a test pinned the wrong count. Cut the string area at every pointer target instead and make every piece text, ASCII or data, then scan the data for leftovers.
+- `pipeline.md` §Extract: a save signature with no NUL (`SDSm`) can sit right before a name; read as one string, translating the name overwrites the signature.
+- `pipeline.md` §Extract: a roundtrip with no edits passes even if the writer copies its input. Also change one string per container and read it back.
 - `graphics.md`: an NCGR and NCBR of the same name are usually one picture, but one can be a stub (AMSJ `eff01`): render the bigger one.
 - `graphics.md`: a flattened map render hides lettering under opaque layers: draw layer 1 last, and have reviewers check covered layers too.
 - `graphics.md`: parallel survey reviewers overwrote each other's scripts in the shared scratch folder: name a subfolder per agent in the dispatch.

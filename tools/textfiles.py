@@ -2,12 +2,12 @@
 
   python -X utf8 tools/textfiles.py            count strings and bytes per container
   python -X utf8 tools/textfiles.py PATH|arm9  print that container's strings as `offset  text`
-Every reader yields (offset, raw bytes without the terminator).
+Every reader yields (offset, raw bytes without the terminator). tools/script.py writes the containers back.
 """
 import re
 import struct
 import sys
-from bisect import bisect_right
+from collections import namedtuple
 from pathlib import Path
 
 from ndsimage import Image
@@ -22,6 +22,9 @@ RECORDS = {"/itemdata/itemguid.bin": 128, "/itemdata/skill/techguid.bin": 128}
 PLACES = "/map/world/fld.bin"
 SCRIPT_DIRS = ("/itemdata/script/", "/itemdata/skill/script/")
 JP = re.compile(rb"(?:[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+")
+FIXED = {0xE9354 + 16 * i: 16 for i in range(4)}    # ARM9 labels read as base + 16 * n: no pointer past the first
+MAGIC = {0xD4834: 4}        # "SDSm", the save file's signature: four bytes with no NUL, right before a name
+Piece = namedtuple("Piece", "at end kind raw")      # kind: text, battle, ascii, data; end: where the next may start
 
 
 def cstr(data, at):
@@ -29,7 +32,8 @@ def cstr(data, at):
 
 
 def scene(data):
-    """A .pys: seven u32 (0, nfunc, func table, 0, a code offset or 0, nstr, string table), then absolute u32 offsets."""
+    """A .pys: seven u32 (0, nfunc, func table, 0, a code offset or 0, nstr, string table), then absolute u32 offsets.
+    Offset 0 is a string that doesn't exist."""
     zero, nfunc, funcs, a, code, count, table = struct.unpack_from("<7I", data)
     if (zero, funcs, a) != (0, 0x1C, 0) or table != funcs + 4 * nfunc or max(table + 4 * count, code) > len(data):
         raise ValueError("not a .pys header")
@@ -54,38 +58,95 @@ def places(data):
             (struct.unpack_from("<I", data, first + 16 * i + 4)[0] for i in range(count))]
 
 
-def battle(data, at):
-    """End of a battle message (0x0209EEB4): codes 01-0C and FF, NUL-ended text runs, then a NUL."""
+def item_script(data):
+    at, out = 0, []
+    for line in data.split(b"\n"):
+        out.append((at, line.rstrip(b"\r\0")))
+        at += len(line) + 1
+    return out
+
+
+def battle(data, at=0):
+    """(tokens, end) of a battle message (0x0209EEB4): codes 01-0C and FF, NUL-ended text runs, then a NUL.
+    A token is (True, code bytes) or (False, text without its NUL)."""
+    out = []
     while data[at]:
         c = data[at]
-        if c <= 0x0C or c == 0xFF:
-            at += 2 if c in (8, 9, 0x0B, 0x0C, 0xFF) else 1
+        code = c <= 0x0C or c == 0xFF
+        if code:
+            raw = data[at:at + (2 if c in (8, 9, 0x0B, 0x0C, 0xFF) else 1)]
         else:
-            at = data.index(b"\0", at) + 1
-    return at + 1
+            raw = cstr(data, at)
+        out.append((code, raw))
+        at += len(raw) + (not code)
+    return out, at + 1
+
+
+def readable(raw):
+    """raw as text, or None when it holds control bytes or characters Shift-JIS fonts don't have."""
+    try:
+        text = raw.decode("cp932")
+    except UnicodeDecodeError:
+        return None
+    if any(c < " " and c != "\n" or "\x7f" <= c < "\xa0" or "\ue000" <= c < "\uf900" for c in text):
+        return None
+    return text
+
+
+def wide(text):
+    """Holds a two-byte character. Lone half-width kana are bytes of numbers here, never text."""
+    return any(len(c.encode("cp932")) == 2 for c in text)
 
 
 def arm9(data):
-    """Pointed-at strings holding Japanese, and Japanese runs that no pointer reaches."""
+    """Every byte from ARM9_STRINGS on, cut at each pointer target, as Pieces. A target inside a string that reads
+    well is a number that only looks like a pointer."""
     words = struct.unpack(f"<{len(data) // 4}I", data[:len(data) & ~3])
-    starts = sorted({w - ARM9 for w in words if ARM9_STRINGS <= w - ARM9 < len(data)})
-    got, loose = {}, []
-    for m in JP.finditer(data, ARM9_STRINGS):
-        try:
-            text = m.group().decode("cp932")
-        except UnicodeDecodeError:
-            continue
-        if sum("\u3041" <= c <= "\u30fc" for c in text) * 3 < len(text):
-            continue            # tables that only look like Shift-JIS
-        k = bisect_right(starts, m.start()) - 1
-        at = starts[k]
-        plain = at + len(cstr(data, at))
-        end = plain if m.start() < plain else battle(data, at) - 1
-        if m.start() < end:
-            got[at] = data[at:end]
-        else:
-            loose.append((m.start(), m.group()))
-    return sorted(got.items()), loose
+    starts = sorted({w - ARM9 for w in words if ARM9_STRINGS <= w - ARM9 < len(data)} | set(FIXED))
+    out, at = [], ARM9_STRINGS
+    starts = [s for s in starts if s > at] + [len(data)]
+    while at < len(data):
+        if at in MAGIC:
+            out.append(Piece(at, at + MAGIC[at], "data", data[at:at + MAGIC[at]]))
+            at += MAGIC[at]
+        kind, end = _string(data, at)
+        nxt = next(s for s in starts if s >= max(end, at + 1))
+        slot = FIXED.get(at, 4)
+        if kind and nxt - end < slot and not data[end:nxt].strip(b"\0"):
+            last = end - 1
+        else:                       # a longer zero run or other bytes after the string: end it at its alignment
+            stop = (end + 3) & ~3 if kind else 0
+            if kind and not data[end:stop].strip(b"\0") and stop < nxt and at % 4 == 0:
+                last, nxt = end - 1, stop
+            else:
+                kind, nxt = "data", next(s for s in starts if s > at)
+                last = nxt
+        out.append(Piece(at, nxt, kind, data[at:last]))
+        at = nxt
+    return out
+
+
+def _string(data, at):
+    """(kind or None, end past the NUL) of what starts at `at`."""
+    if not data[at]:
+        return None, at
+    try:
+        end = data.index(b"\0", at) + 1
+        text = readable(data[at:end - 1])
+        if text is not None and (end == len(data) or not data[end:(end + 3) & ~3].strip(b"\0")):
+            return "text" if wide(text) else "ascii", end
+        tokens, end = battle(data, at)
+    except (ValueError, IndexError):
+        return None, at
+    runs = [readable(raw) for code, raw in tokens if not code]
+    adjacent = any(not a[0] and not b[0] for a, b in zip(tokens, tokens[1:]))   # numbers, not a message
+    if runs and None not in runs and any(map(wide, runs)) and not adjacent:
+        return "battle", end
+    return None, at
+
+
+def arm9_text(data):
+    return [(p.at, p.raw) for p in arm9(data) if p.kind in ("text", "battle")]
 
 
 def containers(img):
@@ -101,12 +162,8 @@ def containers(img):
         elif path == PLACES:
             yield path, places(data)
         elif path.startswith(SCRIPT_DIRS) and path.endswith(".bin"):
-            at, out = 0, []
-            for line in data.split(b"\n"):
-                out.append((at, line.rstrip(b"\r\0")))
-                at += len(line) + 1
-            yield path, out
-    yield "arm9", arm9(img.arm9)[0]
+            yield path, item_script(data)
+    yield "arm9", arm9_text(img.arm9)
 
 
 def main():
@@ -126,10 +183,6 @@ def main():
     print("container\tfiles\tstrings\twith Japanese\tbytes of those")
     for kind, n in total.items():
         print(kind, *n, sep="\t")
-    loose = arm9(img.arm9)[1]
-    print("arm9 runs with no pointer:", len(loose))
-    for at, raw in loose:
-        print(f"  {at:#x} {raw.decode('cp932')}")
 
 
 if __name__ == "__main__":

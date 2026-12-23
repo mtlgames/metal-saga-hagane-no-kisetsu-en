@@ -1,0 +1,30 @@
+{
+ "path": "/itemdata/tank/CHASSISSKILLS.bin",
+ "entries": [
+  {
+   "id": "chassisskills:1",
+   "jp": "身かわし走行",
+   "en": ""
+  },
+  {
+   "id": "chassisskills:2",
+   "jp": "耐熱仕様",
+   "en": ""
+  },
+  {
+   "id": "chassisskills:3",
+   "jp": "対空能力",
+   "en": ""
+  },
+  {
+   "id": "chassisskills:4",
+   "jp": "会心の一発",
+   "en": ""
+  },
+  {
+   "id": "chassisskills:5",
+   "jp": "電磁バリア",
+   "en": ""
+  }
+ ]
+}

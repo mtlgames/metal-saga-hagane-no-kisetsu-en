@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/4_2.bin",
+ "entries": [
+  {
+   "id": "item/4_2:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/4_2:1",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/4_2:4",
+   "jp": "#SEL_ITEMが",
+   "en": ""
+  },
+  {
+   "id": "item/4_2:5",
+   "jp": "反応した。",
+   "en": ""
+  }
+ ]
+}

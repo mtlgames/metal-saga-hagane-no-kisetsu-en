@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/51.bin",
+ "entries": [
+  {
+   "id": "item/51:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/51:1",
+   "jp": "#SEL_ITEMを",
+   "en": ""
+  },
+  {
+   "id": "item/51:2",
+   "jp": "腕にぬってみた。",
+   "en": ""
+  },
+  {
+   "id": "item/51:4",
+   "jp": "なんだか、べたべたする。",
+   "en": ""
+  }
+ ]
+}

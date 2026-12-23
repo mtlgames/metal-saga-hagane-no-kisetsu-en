@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/7_0.bin",
+ "entries": [
+  {
+   "id": "item/7_0:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/7_0:1",
+   "jp": "#SEL_ITEMを「ＯＦＦ」にした。",
+   "en": ""
+  }
+ ]
+}

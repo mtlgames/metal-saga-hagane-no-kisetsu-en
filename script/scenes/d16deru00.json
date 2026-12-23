@@ -1,0 +1,15 @@
+{
+ "path": "/map/dungeon/d16deru00.pys",
+ "entries": [
+  {
+   "id": "d16deru00:1",
+   "jp": "はい\nいいえ",
+   "en": ""
+  },
+  {
+   "id": "d16deru00:2",
+   "jp": "リフトに乗りますか？",
+   "en": ""
+  }
+ ]
+}

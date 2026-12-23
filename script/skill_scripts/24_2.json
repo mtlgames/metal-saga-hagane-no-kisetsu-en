@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/skill/script/24_2.bin",
+ "entries": [
+  {
+   "id": "skill/24_2:0",
+   "jp": "レオーニは　#TEMPを",
+   "en": ""
+  },
+  {
+   "id": "skill/24_2:1",
+   "jp": "つくりはじめた…。",
+   "en": ""
+  },
+  {
+   "id": "skill/24_2:3",
+   "jp": "#SEL_ITEMが",
+   "en": ""
+  },
+  {
+   "id": "skill/24_2:4",
+   "jp": "完成した！",
+   "en": ""
+  }
+ ]
+}

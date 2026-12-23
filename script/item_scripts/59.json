@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/59.bin",
+ "entries": [
+  {
+   "id": "item/59:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/59:1",
+   "jp": "#SEL_ITEMを見た。",
+   "en": ""
+  },
+  {
+   "id": "item/59:3",
+   "jp": "「ＰＡＶＩＬＩＯＮ」と",
+   "en": ""
+  },
+  {
+   "id": "item/59:4",
+   "jp": "書かれている。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/13.bin",
+ "entries": [
+  {
+   "id": "item/13:1",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/13:2",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/13:5",
+   "jp": "ＨＰが全回復した。",
+   "en": ""
+  }
+ ]
+}

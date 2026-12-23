@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/skill/script/0_1.bin",
+ "entries": [
+  {
+   "id": "skill/0_1:1",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "skill/0_1:2",
+   "jp": "辺りの匂いを嗅ぎわけた。",
+   "en": ""
+  }
+ ]
+}

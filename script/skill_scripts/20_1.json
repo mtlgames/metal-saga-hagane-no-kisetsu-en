@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/skill/script/20_1.bin",
+ "entries": [
+  {
+   "id": "skill/20_1:1",
+   "jp": "修理成功！",
+   "en": ""
+  },
+  {
+   "id": "skill/20_1:4",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "skill/20_1:5",
+   "jp": "ダメージが#TRG_NUM回復した。",
+   "en": ""
+  },
+  {
+   "id": "skill/20_1:6",
+   "jp": "状態が#TEMPになった。",
+   "en": ""
+  }
+ ]
+}

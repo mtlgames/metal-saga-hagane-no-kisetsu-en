@@ -1,0 +1,25 @@
+{
+ "path": "/itemdata/script/17_0.bin",
+ "entries": [
+  {
+   "id": "item/17_0:0",
+   "jp": "#TRG_NAMEに",
+   "en": ""
+  },
+  {
+   "id": "item/17_0:1",
+   "jp": "#SEL_ITEMを",
+   "en": ""
+  },
+  {
+   "id": "item/17_0:2",
+   "jp": "食べさせた。",
+   "en": ""
+  },
+  {
+   "id": "item/17_0:4",
+   "jp": "毛づやが #TEMP アップした。",
+   "en": ""
+  }
+ ]
+}

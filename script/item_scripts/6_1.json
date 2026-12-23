@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/6_1.bin",
+ "entries": [
+  {
+   "id": "item/6_1:0",
+   "jp": "#SEL_ITEMの",
+   "en": ""
+  },
+  {
+   "id": "item/6_1:1",
+   "jp": "スイッチを「ＯＮ」にした。",
+   "en": ""
+  }
+ ]
+}

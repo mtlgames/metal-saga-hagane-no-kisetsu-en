@@ -8,6 +8,7 @@ import hashlib
 from pathlib import Path
 
 import check_rom
+import script
 from ndsimage import Image
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,7 +18,9 @@ OUT = ROOT / "build" / "metalsaga_en.nds"
 
 def apply(img):
     """Every change to the game goes here, on the Image. Returns a report line."""
-    return "no edits yet"
+    docs = script.load()
+    done = script.insert(img, docs)
+    return f"{done} of {sum(len(d['entries']) for d in docs.values())} strings in English"
 
 
 def main():

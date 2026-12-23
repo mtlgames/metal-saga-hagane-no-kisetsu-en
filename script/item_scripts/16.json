@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/16.bin",
+ "entries": [
+  {
+   "id": "item/16:1",
+   "jp": "#TRG_NAMEに",
+   "en": ""
+  },
+  {
+   "id": "item/16:2",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/16:5",
+   "jp": "#TRG_NAMEが生き返った。",
+   "en": ""
+  }
+ ]
+}

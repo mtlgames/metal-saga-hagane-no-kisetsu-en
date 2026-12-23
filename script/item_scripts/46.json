@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/46.bin",
+ "entries": [
+  {
+   "id": "item/46:1",
+   "jp": "#TRG_NAMEに",
+   "en": ""
+  },
+  {
+   "id": "item/46:2",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  }
+ ]
+}

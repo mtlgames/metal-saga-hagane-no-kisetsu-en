@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/skill/script/20.bin",
+ "entries": [
+  {
+   "id": "skill/20:4",
+   "jp": "#MAIN_CHARは#TRG_NAMEに",
+   "en": ""
+  },
+  {
+   "id": "skill/20:5",
+   "jp": "最も危険な修理をした。",
+   "en": ""
+  }
+ ]
+}

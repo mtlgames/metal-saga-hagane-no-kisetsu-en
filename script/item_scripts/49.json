@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/49.bin",
+ "entries": [
+  {
+   "id": "item/49:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/49:1",
+   "jp": "#SEL_ITEMを見てみた。",
+   "en": ""
+  },
+  {
+   "id": "item/49:3",
+   "jp": "しかし、さっぱり理解できなかった。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "path": "/itemdata/script/30.bin",
+ "entries": [
+  {
+   "id": "item/30:0",
+   "jp": "#MAIN_CHARは",
+   "en": ""
+  },
+  {
+   "id": "item/30:1",
+   "jp": "照明弾を使った！",
+   "en": ""
+  }
+ ]
+}

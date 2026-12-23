@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/21_0.bin",
+ "entries": [
+  {
+   "id": "item/21_0:0",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/21_0:1",
+   "jp": "#SEL_ITEMで直せない程",
+   "en": ""
+  },
+  {
+   "id": "item/21_0:2",
+   "jp": "壊れている。",
+   "en": ""
+  }
+ ]
+}

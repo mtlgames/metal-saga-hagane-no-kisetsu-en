@@ -1,5 +1,6 @@
 """Phase 1: the notes in docs/re/ hold for the ROM."""
 import re
+import struct
 import sys
 from collections import Counter
 from pathlib import Path
@@ -59,13 +60,16 @@ def test_every_string_decodes(text):
 
 
 def test_arm9_strings_have_pointers(img):
-    loose = textfiles.arm9(img.arm9)[1]
-    assert {at for at, _ in loose} == {0xE9364, 0xE9374, 0xE9377, 0xE9384, 0xE9387, 0x10ACE6}
+    """All but the three labels of the fixed table."""
+    pointed = {w - textfiles.ARM9 for w, in struct.iter_unpack("<I", img.arm9[:len(img.arm9) & ~3])}
+    assert {at for at, _ in textfiles.arm9_text(img.arm9)} - pointed == {0xE9364, 0xE9374, 0xE9384}
 
 
 def test_battle_message_end():
     data = "は".encode("cp932") + b"\0\x01\x08\xff\x0a" + "た！".encode("cp932") + b"\0\0next\0"
-    assert data[textfiles.battle(data, 0):] == b"next\0"
+    tokens, end = textfiles.battle(data)
+    assert data[end:] == b"next\0"
+    assert [raw for code, raw in tokens if code] == [b"\x01", b"\x08\xff", b"\x0a"]
 
 
 def test_survey_rows_exist(img):

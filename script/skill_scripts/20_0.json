@@ -1,0 +1,30 @@
+{
+ "path": "/itemdata/skill/script/20_0.bin",
+ "entries": [
+  {
+   "id": "skill/20_0:1",
+   "jp": "なんと！",
+   "en": ""
+  },
+  {
+   "id": "skill/20_0:3",
+   "jp": "修理を失敗してしまった。",
+   "en": ""
+  },
+  {
+   "id": "skill/20_0:5",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "skill/20_0:6",
+   "jp": "#TRG_NUMダメージを受けた！",
+   "en": ""
+  },
+  {
+   "id": "skill/20_0:7",
+   "jp": "状態が#TEMPになった。",
+   "en": ""
+  }
+ ]
+}

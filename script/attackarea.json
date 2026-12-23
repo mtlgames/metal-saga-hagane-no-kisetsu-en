@@ -1,0 +1,110 @@
+{
+ "path": "/itemdata/area/ATTACKAREA.bin",
+ "entries": [
+  {
+   "id": "attackarea:1",
+   "jp": "敵・味方全員",
+   "en": ""
+  },
+  {
+   "id": "attackarea:2",
+   "jp": "敵１体",
+   "en": ""
+  },
+  {
+   "id": "attackarea:3",
+   "jp": "敵２体",
+   "en": ""
+  },
+  {
+   "id": "attackarea:4",
+   "jp": "敵４体",
+   "en": ""
+  },
+  {
+   "id": "attackarea:5",
+   "jp": "敵全体",
+   "en": ""
+  },
+  {
+   "id": "attackarea:6",
+   "jp": "味方１体（自）",
+   "en": ""
+  },
+  {
+   "id": "attackarea:7",
+   "jp": "味方１体（他）",
+   "en": ""
+  },
+  {
+   "id": "attackarea:8",
+   "jp": "味方全員",
+   "en": ""
+  },
+  {
+   "id": "attackarea:9",
+   "jp": "ブーメラン",
+   "en": ""
+  },
+  {
+   "id": "attackarea:10",
+   "jp": "貫通小",
+   "en": ""
+  },
+  {
+   "id": "attackarea:11",
+   "jp": "貫通大",
+   "en": ""
+  },
+  {
+   "id": "attackarea:12",
+   "jp": "扇型小",
+   "en": ""
+  },
+  {
+   "id": "attackarea:13",
+   "jp": "扇型大",
+   "en": ""
+  },
+  {
+   "id": "attackarea:14",
+   "jp": "範囲小",
+   "en": ""
+  },
+  {
+   "id": "attackarea:15",
+   "jp": "範囲大",
+   "en": ""
+  },
+  {
+   "id": "attackarea:16",
+   "jp": "連射２",
+   "en": ""
+  },
+  {
+   "id": "attackarea:17",
+   "jp": "連射３",
+   "en": ""
+  },
+  {
+   "id": "attackarea:18",
+   "jp": "連射４",
+   "en": ""
+  },
+  {
+   "id": "attackarea:19",
+   "jp": "敵全体を２回",
+   "en": ""
+  },
+  {
+   "id": "attackarea:20",
+   "jp": "迎撃",
+   "en": ""
+  },
+  {
+   "id": "attackarea:21",
+   "jp": "イブ-1000",
+   "en": ""
+  }
+ ]
+}

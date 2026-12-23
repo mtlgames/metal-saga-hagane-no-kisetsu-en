@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/105.bin",
+ "entries": [
+  {
+   "id": "item/105:1",
+   "jp": "#TRG_NAMEは",
+   "en": ""
+  },
+  {
+   "id": "item/105:2",
+   "jp": "#SEL_ITEMを使った。",
+   "en": ""
+  },
+  {
+   "id": "item/105:5",
+   "jp": "まひ状態から回復した。",
+   "en": ""
+  }
+ ]
+}

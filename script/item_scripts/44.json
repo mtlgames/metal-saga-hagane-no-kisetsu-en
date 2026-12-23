@@ -1,0 +1,20 @@
+{
+ "path": "/itemdata/script/44.bin",
+ "entries": [
+  {
+   "id": "item/44:1",
+   "jp": "#TRG_NAMEに",
+   "en": ""
+  },
+  {
+   "id": "item/44:2",
+   "jp": "#SEL_ITEMを",
+   "en": ""
+  },
+  {
+   "id": "item/44:3",
+   "jp": "吹きかけた。",
+   "en": ""
+  }
+ ]
+}
