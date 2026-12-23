@@ -29,6 +29,7 @@ import json
 import re
 import sys
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -173,7 +174,10 @@ def format_problems(entry, en):
     if stops[0] != stops[1]:
         out.append(f"$k/$d differ: JP {''.join(stops[0])} EN {''.join(stops[1])}")
     for side, has in (("start", str.startswith), ("end", str.endswith)):
-        if has(jp, NEWLINE) != has(en, NEWLINE):
+        if side == "end" and entry["id"] in seams():
+            if not has(en, NEWLINE):
+                out.append("another message follows in the same box (tools/joins.py): end it with \\n")
+        elif has(jp, NEWLINE) != has(en, NEWLINE):
             out.append(f"line break at the {side}: JP {has(jp, NEWLINE)} EN {has(en, NEWLINE)}")
     if re.search(r"\$k(?=[^\s\\$.!?,])", en):
         out.append("text runs on right after $k: put \\n (or a space) there")
@@ -190,6 +194,13 @@ def format_problems(entry, en):
     if re.search(r"\$[phP]さん", jp) and not re.search(r"\$[phP]-san", en):
         out.append("honorific: write $h-san / $p-san / $P-san")
     return out
+
+
+@lru_cache(None)
+def seams():
+    path = SCRIPT / "seams.txt"
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    return {ln for ln in lines if ln and not ln.startswith("#")}
 
 
 def names():

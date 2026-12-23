@@ -229,12 +229,12 @@
   {
    "id": "t03fura08:244",
    "jp": "「おや？\n　$tには\n　もう積みこめませんよ！$k\n「荷物を　へらして\n　また　きてください。$k",
-   "en": "Oh? $t can't hold any more cargo!$k\nPlease lighten the load and come back.$k"
+   "en": "Oh? $t can't hold any more cargo!$k\nPlease lighten the load and come back.$k\n"
   },
   {
    "id": "t03fura08:245",
    "jp": "「おや？$tに\n　この$iを　積みこむと\n　重量オーバーですよ。$k\n「もっと　エンジンの\n　馬力をアップしてから\n　来てくださいね。$k",
-   "en": "Oh? If you load the $i onto $t, it'll be overloaded.$k\nPlease boost your Engine's horsepower first, then come back.$k"
+   "en": "Oh? If you load the $i onto $t, it'll be overloaded.$k\nPlease boost your Engine's horsepower first, then come back.$k\n"
   },
   {
    "id": "t03fura08:246",
@@ -404,12 +404,12 @@
   {
    "id": "t03fura08:514",
    "jp": "「あちゃー！\n　$tには　これ以上\n　ものを積めねえらしい。$k\n「荷物を減らして\n　また来るといい。$k",
-   "en": "Yikes! Looks like $t can't carry any more.$k\nLighten your load and come on back.$k"
+   "en": "Yikes! Looks like $t can't carry any more.$k\nLighten your load and come on back.$k\n"
   },
   {
    "id": "t03fura08:515",
    "jp": "「おっとっと。$k\n「$tに\n　$iを積むと\n　重量オーバーになっちまう。$k\n「エンジンの馬力を上げるか、\n　荷物を軽くするかして\n　また来るといい。$k",
-   "en": "Whoa there.$k\nLoad the $i, and $t will be overloaded.$k\nGet more horsepower outta your Engine or lighten your load, then come on back.$k"
+   "en": "Whoa there.$k\nLoad the $i, and $t will be overloaded.$k\nGet more horsepower outta your Engine or lighten your load, then come on back.$k\n"
   },
   {
    "id": "t03fura08:516",
@@ -514,12 +514,12 @@
   {
    "id": "t03fura08:539",
    "jp": "「ん？\n　$tには　これ以上\n　ものを積めねーぜ！$k\n「荷物を減らして\n　出なおしてこいや！$k",
-   "en": "Hm? $t can't carry any more!$k\nLighten your load and try again!$k"
+   "en": "Hm? $t can't carry any more!$k\nLighten your load and try again!$k\n"
   },
   {
    "id": "t03fura08:540",
    "jp": "「ん？$k\n「$tに\n　$iを積むと\n　重量オーバーだな。$k\n「もっと馬力の出る\n　エンジン積んでから\n　出なおしてこいや！$k",
-   "en": "Hm?$k\nLoad the $i, and $t will be overloaded.$k\nStick in an Engine with more horsepower and try again!$k"
+   "en": "Hm?$k\nLoad the $i, and $t will be overloaded.$k\nStick in an Engine with more horsepower and try again!$k\n"
   },
   {
    "id": "t03fura08:541",
@@ -624,12 +624,12 @@
   {
    "id": "t03fura08:564",
    "jp": "「あは、ダメだこりゃ！\n　$tには　これ以上\n　荷物を積めないよ。$k\n「荷物を減らして\n　また来てよ。$k",
-   "en": "Aha, nope, no good! $t can't carry any more stuff.$k\nLighten your load and come back, okay?$k"
+   "en": "Aha, nope, no good! $t can't carry any more stuff.$k\nLighten your load and come back, okay?$k\n"
   },
   {
    "id": "t03fura08:565",
    "jp": "「ありゃりゃ。\n　ダメだ～。$k\n「$tに\n　$iを積むと\n　重量オーバーだね～。$k\n「もうちょっとマシな\n　エンジン積んで来てよ。$k",
-   "en": "Uh-oh. No gooood.$k\nLoad the $i, and $t will be overloaaaded.$k\nCome back with a halfway decent Engine, okay?$k"
+   "en": "Uh-oh. No gooood.$k\nLoad the $i, and $t will be overloaaaded.$k\nCome back with a halfway decent Engine, okay?$k\n"
   },
   {
    "id": "t03fura08:566",
@@ -689,7 +689,7 @@
   {
    "id": "t03fura08:577",
    "jp": "　$nＧってとこだね～。\n　売る？",
-   "en": " I'd say, ummm, about $n G. Wanna sell?"
+   "en": " I'd say, ummm, about $n G. Wanna sell?\n"
   },
   {
    "id": "t03fura08:578",
@@ -739,12 +739,12 @@
   {
    "id": "t03fura08:589",
    "jp": "「ややっ！？\n　$tには　これ以上\n　荷物を積みこめないようですね。$k\n「荷物をお減らしになってから\n　またおこしくださいませ。$k",
-   "en": "Good heavens!? It seems $t cannot carry any more cargo.$k\nPlease lighten your load, sir, and do come again.$k"
+   "en": "Good heavens!? It seems $t cannot carry any more cargo.$k\nPlease lighten your load, sir, and do come again.$k\n"
   },
   {
    "id": "t03fura08:590",
    "jp": "「$tに\n　$iを積むと\n　重量オーバーでございます。$k\n「エンジンを買いかえるか\n　荷物を軽くなさってから、\n　またおこしくださいませ。$k",
-   "en": "I regret to say that $t would be overloaded with the $i aboard.$k\nPlease do come again once you have purchased a different Engine or lightened your load.$k"
+   "en": "I regret to say that $t would be overloaded with the $i aboard.$k\nPlease do come again once you have purchased a different Engine or lightened your load.$k\n"
   },
   {
    "id": "t03fura08:591",
@@ -849,12 +849,12 @@
   {
    "id": "t03fura08:614",
    "jp": "「あかん！\n　$tには　これ以上\n　ものを積めまへんがな！$k\n「荷物を減らして\n　また来ておくんなはれ！$k",
-   "en": "No can do! Ya can't load one more thing onto $t!$k\nLose some o' that junk and come on back, will ya!$k"
+   "en": "No can do! Ya can't load one more thing onto $t!$k\nLose some o' that junk and come on back, will ya!$k\n"
   },
   {
    "id": "t03fura08:615",
    "jp": "「あかん！$k\n「$tに\n　$i積むと\n　重量オーバーになりまんがな！$k\n「エンジンの馬力を上げるか、\n　荷物を軽くするかして\n　また来ておくんなはれ！$k",
-   "en": "No can do!$k\nPut the $i on $t and you're overloaded, pal!$k\nGet more horsepower outta your Engine or lighten up that load, then come on back, will ya!$k"
+   "en": "No can do!$k\nPut the $i on $t and you're overloaded, pal!$k\nGet more horsepower outta your Engine or lighten up that load, then come on back, will ya!$k\n"
   },
   {
    "id": "t03fura08:616",
@@ -944,7 +944,7 @@
   {
    "id": "t03fura08:641",
    "jp": "「おれは　砲弾屋だ！\n　どれか　買ってけや！",
-   "en": "I'm the ammo man! C'mon, buy somethin' before ya go!"
+   "en": "I'm the ammo man! C'mon, buy somethin' before ya go!\n"
   },
   {
    "id": "t03fura08:642",
@@ -989,7 +989,7 @@
   {
    "id": "t03fura08:650",
    "jp": "$d「ん？　クルマは　どこだ？\n　自分の　クルマが　あるなら\n　乗ってきてくれねーとなぁ。$k\n「そうしねぇと　売るもんも\n　売れねぇぜ！\n　じゃあな、　待ってるぜ！$k",
-   "en": "$dHm? Where's yer ride? If ya got wheels of yer own, ya gotta drive 'em in here.$k\nOtherwise I can't sell ya a damn thing! See ya. I'll be waitin'!$k"
+   "en": "$dHm? Where's yer ride? If ya got wheels of yer own, ya gotta drive 'em in here.$k\nOtherwise I can't sell ya a damn thing! See ya. I'll be waitin'!$k\n"
   },
   {
    "id": "t03fura08:651",
@@ -999,7 +999,7 @@
   {
    "id": "t03fura08:652",
    "jp": "　$n発\n　$tに\n　積み込んだぜ！$k\n「ほかにも　何か　買ってくれ！",
-   "en": " x$n, all loaded onto $t!$k\nBuy somethin' else while yer at it!"
+   "en": " x$n, all loaded onto $t!$k\nBuy somethin' else while yer at it!\n"
   },
   {
    "id": "t03fura08:653",
@@ -1014,12 +1014,12 @@
   {
    "id": "t03fura08:655",
    "jp": "$d「ん？！　おい！\n　$tには　そんなに\n　たくさん　砲弾をつめないぜ！$k\n「砲弾を減らしてくるか\n　シャシーの弾倉を　もっと多く\n　改造してくるんだな。$k",
-   "en": "$dHm!? Hey! Ya can't cram that many shells into $t!$k\nEither get rid of some shells, or get yer Chassis modified so the magazine holds more.$k"
+   "en": "$dHm!? Hey! Ya can't cram that many shells into $t!$k\nEither get rid of some shells, or get yer Chassis modified so the magazine holds more.$k\n"
   },
   {
    "id": "t03fura08:656",
    "jp": "$d「ん？！　おい！\n　特殊砲弾は　６種類までしか\n　つめないぜ！$k\n「砲弾の種類をを減らして\n　またくるんだな。$k",
-   "en": "$dHm!? Hey! Ya can't load more than six kinds of special shells!$k\nCut down on the kinds and come back.$k"
+   "en": "$dHm!? Hey! Ya can't load more than six kinds of special shells!$k\nCut down on the kinds and come back.$k\n"
   },
   {
    "id": "t03fura08:657",

@@ -34,7 +34,7 @@
   {
    "id": "d08roke00:7",
    "jp": "\nメグ「ねぇねぇ、そこのハンターさん。$k",
-   "en": "\nMeg: Hey, hey, you there, Mr. Hunter!$k"
+   "en": "\nMeg: Hey, hey, you there, Mr. Hunter!$k\n"
   },
   {
    "id": "d08roke00:8",
@@ -49,7 +49,7 @@
   {
    "id": "d08roke00:10",
    "jp": "メグ「え？！\n　なになに？\n　メグ、きこえなーい！$k",
-   "en": "Meg: Huh!? What's that? Meg can't heeear you!$k"
+   "en": "Meg: Huh!? What's that? Meg can't heeear you!$k\n"
   },
   {
    "id": "d08roke00:11",
@@ -59,12 +59,12 @@
   {
    "id": "d08roke00:12",
    "jp": "$pは　パネルを\n調べた。",
-   "en": "$p took a look at the panel."
+   "en": "$p took a look at the panel.\n"
   },
   {
    "id": "d08roke00:14",
    "jp": "$dメグ「これから　よろしくね。\n　チビッコハンターさん。\n　えへ。$k",
-   "en": "$dMeg: Nice to be on board, Mr. Itty-Bitty Hunter. Teehee!$k"
+   "en": "$dMeg: Nice to be on board, Mr. Itty-Bitty Hunter. Teehee!$k\n"
   },
   {
    "id": "d08roke00:15",
@@ -189,7 +189,7 @@
   {
    "id": "d08roke00:39",
    "jp": "現在、そのコマンドは\n受け付けられません！",
-   "en": "That command cannot be accepted at this time!"
+   "en": "That command cannot be accepted at this time!\n"
   },
   {
    "id": "d08roke00:40",

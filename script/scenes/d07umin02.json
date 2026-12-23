@@ -149,12 +149,12 @@
   {
    "id": "d07umin02:30",
    "jp": "ブラスバンシーを\nおびきよせるには\nえさが　必要なようだ。$k\nえさを　投げ込みますか？",
-   "en": "It looks like you'll need bait to lure out the Brass Banshee.$k\nThrow in some bait?"
+   "en": "It looks like you'll need bait to lure out the Brass Banshee.$k\nThrow in some bait?\n"
   },
   {
    "id": "d07umin02:31",
    "jp": "$dブラスバンシーの\nえさといえば？",
-   "en": "$dAnd what makes good Brass Banshee bait?"
+   "en": "$dAnd what makes good Brass Banshee bait?\n"
   },
   {
    "id": "d07umin02:32",
@@ -179,7 +179,7 @@
   {
    "id": "d07umin02:36",
    "jp": "$d臭い物と言えば？",
-   "en": "$dAnd what's something smelly?"
+   "en": "$dAnd what's something smelly?\n"
   },
   {
    "id": "d07umin02:37",
@@ -199,12 +199,12 @@
   {
    "id": "d07umin02:40",
    "jp": "$dぬめぬめしたものと\n言えば？",
-   "en": "$dAnd what's something slimy?"
+   "en": "$dAnd what's something slimy?\n"
   },
   {
    "id": "d07umin02:41",
    "jp": "なまりたけ\nぬめぬめ細胞\nポチの毛",
-   "en": "Leadshroom\nSlimy Cells\nPochi's fur"
+   "en": "Leadshroom\nSlimy Cells\nPochi's Fur"
   },
   {
    "id": "d07umin02:42",

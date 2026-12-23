@@ -39,7 +39,7 @@
   {
    "id": "t06kuat02:10",
    "jp": "$d「ん！\n　これは　$iですね。\n　これを　どう改造しましょう？",
-   "en": "$dHm! That would be the $i. And how shall we modify it?"
+   "en": "$dHm! That would be the $i. And how shall we modify it?\n"
   },
   {
    "id": "t06kuat02:11",
@@ -59,7 +59,7 @@
   {
    "id": "t06kuat02:14",
    "jp": "$k$d「ん？！　どうやら\n　$iは　これ以上の\n　改造は不可能ですね。$k\n「どうしても　これ以上の\n　改造をしたいのであれば\n　一度　軽くするしかないね。",
-   "en": "$k$dHm!? It appears the $i can't be modified any further.$k\nIf you absolutely insist on more, your only option is to make it lighter first."
+   "en": "$k$dHm!? It appears the $i can't be modified any further.$k\nIf you absolutely insist on more, your only option is to make it lighter first.\n"
   },
   {
    "id": "t06kuat02:15",
@@ -104,12 +104,12 @@
   {
    "id": "t06kuat02:23",
    "jp": "$d「ん！\n　キャンセル？！$k\n「他になんか　あるかい？",
-   "en": "$dHm! Canceling!?$k\nWill there be anything else?"
+   "en": "$dHm! Canceling!?$k\nWill there be anything else?\n"
   },
   {
    "id": "t06kuat02:24",
    "jp": "「ん？！　\n　$iの　そこは\n　限界まで　改造してるね。$k\n「さすがの僕も　これ以上の\n　改造は無理だね。$k\n「他の部分なら　なんとか\n　なるかもしれませんね・・・。",
-   "en": "Hm!? That part of the $i has already been modified to the limit.$k\nEven a man of my talents can't take it any further.$k\nSome other part, though... I might be able to do something there."
+   "en": "Hm!? That part of the $i has already been modified to the limit.$k\nEven a man of my talents can't take it any further.$k\nSome other part, though... I might be able to do something there.\n"
   },
   {
    "id": "t06kuat02:25",
@@ -189,7 +189,7 @@
   {
    "id": "t06kuat02:40",
    "jp": "$d「まかせて！$k\n「次は　どう改造しましょう？",
-   "en": "$dLeave it to me!$k\nHow shall we modify it this time?"
+   "en": "$dLeave it to me!$k\nHow shall we modify it this time?\n"
   },
   {
    "id": "t06kuat02:41",
@@ -209,12 +209,12 @@
   {
    "id": "t06kuat02:44",
    "jp": "$k$d「ん？！\n　$iは\n　酷い性能だね。$k\n「もう少し　クロックアップ\n　させたほうが　いいよ。",
-   "en": "$k$dHm!? The $i has atrocious specs.$k\nYou really ought to overclock it a little."
+   "en": "$k$dHm!? The $i has atrocious specs.$k\nYou really ought to overclock it a little.\n"
   },
   {
    "id": "t06kuat02:45",
    "jp": "「ん？！\n　$iの　そこは\n　酷い性能だね。$k\n「もう少し　クロックアップ\n　させたほうが　いいよ。",
-   "en": "Hm!? That part of the $i has atrocious specs.$k\nYou really ought to overclock it a little."
+   "en": "Hm!? That part of the $i has atrocious specs.$k\nYou really ought to overclock it a little.\n"
   },
   {
    "id": "t06kuat02:50",

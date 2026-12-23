@@ -53,6 +53,15 @@ def test_no_message_prints_an_item_that_was_never_loaded():
     assert unloaded_names() == []
 
 
+def test_no_message_runs_into_the_one_before_it():
+    import joins
+    assert joins.tight("Repair it?", "But there was") and joins.tight("Bye!$k", "Anything else?")
+    assert not joins.tight("Repair it?\n", "But there was") and not joins.tight("Bye!$k", "$dAnything else?")
+    listed = {ln for ln in joins.LIST.read_text("utf-8").splitlines() if ln[0] != "#"}
+    assert set(joins.seams()) == listed                 # else: tools/joins.py --write
+    assert joins.main() == 0
+
+
 def test_a_start_has_no_flag_its_own_chapter_sets():
     import chapters
     import story

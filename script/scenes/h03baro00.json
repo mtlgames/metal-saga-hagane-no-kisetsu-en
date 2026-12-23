@@ -74,7 +74,7 @@
   {
    "id": "h03baro00:15",
    "jp": "「老人・・・・\n　て・・・・？",
-   "en": "Old man...? What... old man?"
+   "en": "Old man...? What... old man?\n"
   },
   {
    "id": "h03baro00:16",
@@ -109,7 +109,7 @@
   {
    "id": "h03baro00:22",
    "jp": "$d「おおかた、\n　この子たちに　カネでも\n　せびられたんじゃろ？$k\n「許してやってくれんかね。\n　この子たちも、\n　生きていくのに必死なんじゃよ。",
-   "en": "$dI reckon these kids here were pesterin' you for money, eh?$k\nCouldn't you forgive 'em? They're doin' all they can just to stay alive."
+   "en": "$dI reckon these kids here were pesterin' you for money, eh?$k\nCouldn't you forgive 'em? They're doin' all they can just to stay alive.\n"
   },
   {
    "id": "h03baro00:23",
@@ -164,7 +164,7 @@
   {
    "id": "h03baro00:33",
    "jp": "マシュー「よう！\n　ここは　おいらたち\n　バロック団の　なわばりなんだ。$k\nマシュー「通りたいなら、通行料５０Ｇ\n　払って・・・・$k\nマシュー「なーんだ、あんたかァ！\n　シリングじいさんなら\n　元気にしてるよ！$k",
-   "en": "Matthew: Yo! This here's Baroque Gang turf!$k\nMatthew: If ya wanna pass, it's a 50 G toll, so pay...$k\nMatthew: Aw, it's just you! Old man Shilling's doin' fine!$k"
+   "en": "Matthew: Yo! This here's Baroque Gang turf!$k\nMatthew: If ya wanna pass, then pay up! The toll's 50 G...$k\nMatthew: Aw, it's just you! Old man Shilling's doin' fine!$k"
   },
   {
    "id": "h03baro00:34",
@@ -309,7 +309,7 @@
   {
    "id": "h03baro00:66",
    "jp": "$d「すごく　もったいないけど・・・・\n　このお金、返すよ！$k",
-   "en": "$dIt's a cryin' shame, but... I'm givin' this money back!$k"
+   "en": "$dIt's a cryin' shame, but... I'm givin' this money back!$k\n"
   },
   {
    "id": "h03baro00:67",

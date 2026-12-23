@@ -69,12 +69,12 @@
   {
    "id": "t01deki02:15",
    "jp": "ザザ「で、そこの若いの！\n　マダム・ザザに\n　いったい何の用なんだい？",
-   "en": "Zaza: Now then, youngster! What might you be wanting with Madam Zaza?"
+   "en": "Zaza: Now then, youngster! What might you be wanting with Madam Zaza?\n"
   },
   {
    "id": "t01deki02:16",
    "jp": "ザザ「ふふん。\n　笑わせるんじゃないよ。$k\nザザ「それともザザのババァの\n　顔を見たら、怖くて\n　ものが言えなくなったのかい？$k\nザザ「あたしゃ　忙しいんだ。\n　テキパキ行こうじゃないのさ。\n　いったい何の用なんだい？",
-   "en": "Zaza: Hmph. Don't make me laugh.$k\nZaza: Or did one look at old bat Zaza's face scare the words right out of you?$k\nZaza: I'm a busy woman, dearie, so let's be brisk about it. What is it you want?"
+   "en": "Zaza: Hmph. Don't make me laugh.$k\nZaza: Or did one look at old bat Zaza's face scare the words right out of you?$k\nZaza: I'm a busy woman, dearie, so let's be brisk about it. What is it you want?\n"
   },
   {
    "id": "t01deki02:17",
@@ -454,7 +454,7 @@
   {
    "id": "t01deki02:95",
    "jp": "イリヤキン「キミのおかげで\n　ひさしぶりに、うまい料理を\n　たらふく食えた！$k\nイリヤキン「そうそう、こないだ\n　昔の戦利品の中から、\n　こんなものを見つけてな。$k\nイリヤキン「どうせ\n　たいした役には　たたんだろうが、\n　キミにプレゼントしよう！$k\nイリヤキン「ぜひ受けとって\n　くれたまえ。$k\n$d$pは、\n$iを手に入れた！$k",
-   "en": "Ilyakin: Thanks to you, my good lad, I've stuffed myself with fine cooking for the first time in ages!$k\nIlyakin: Oh, yes. The other day I came across this among my old spoils of war.$k\nIlyakin: I don't suppose it will be of much use, but I should like to make you a present of it!$k\nIlyakin: Do be so kind as to accept it.$k\n$d$p got the $i!$k"
+   "en": "Ilyakin: Ha! Thanks to you, youngster, I've stuffed my belly with good grub for the first time in ages!$k\nIlyakin: Oh, that's right. The other day I dug this out of my old spoils of war.$k\nIlyakin: I doubt it'll do you much good, but it's yours. A present from me!$k\nIlyakin: Go on, take it. I insist!$k\n$d$p got the $i!$k"
   },
   {
    "id": "t01deki02:96",

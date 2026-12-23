@@ -189,7 +189,7 @@
   {
    "id": "t04sabu03:38",
    "jp": "$dイングリッド「ノアシードの事だったね。\n　正直、わたしもよく\n　知らないんだよ。$k\nイングリッド「しかし、手がかりがない\n　わけじゃない。$k\nイングリッド「昔、ノアにアクセスしたと\n　言われる伝説のハッカー。\n　そいつなら　何か知ってるはずだ。",
-   "en": "$dIngrid: The Noah Seed, was it? To be honest, I don't know much about it myself.$k\nIngrid: But it's not as if we have nothing to go on.$k\nIngrid: They say a legendary hacker once accessed Noah. Now, there's someone who ought to know something."
+   "en": "$dIngrid: The Noah Seed, was it? To be honest, I don't know much about it myself.$k\nIngrid: But it's not as if we have nothing to go on.$k\nIngrid: They say a legendary hacker once accessed Noah. Now, there's someone who ought to know something.\n"
   },
   {
    "id": "t04sabu03:39",
@@ -199,7 +199,7 @@
   {
    "id": "t04sabu03:40",
    "jp": "イングリッド「あらゆるコンピュータの\n　侵入に成功し、あのノアへの侵入にも\n　成功したという至高のハッカーさ。",
-   "en": "Ingrid: The greatest hacker of them all. Broke into every computer there was, and even into Noah itself, they say."
+   "en": "Ingrid: The greatest hacker of them all. Broke into every computer there was, and even into Noah itself, they say.\n"
   },
   {
    "id": "t04sabu03:41",
@@ -259,7 +259,7 @@
   {
    "id": "t04sabu03:52",
    "jp": "「え？！　お父さんから！$k\n$d$pは\n$iを\n渡した。$k\n$d中身は　キレイな\nドレスだったようだ。$k\n$d「お父さん…。\n　私が欲しがってた服\n　覚えてたんだ…。$k\n「ね！お父さんは\n　今どこにいるの？",
-   "en": "What!? From my father!?$k\n$d$p handed over the $i.$k\n$dInside, it seems, was a beautiful dress.$k\n$dDad... You remembered the one I wanted...$k\nTell me! Where's my dad now?"
+   "en": "What!? From my father!?$k\n$d$p handed over the $i.$k\n$dInside, it seems, was a beautiful dress.$k\n$dDad... You remembered the one I wanted...$k\nTell me! Where's my dad now?\n"
   },
   {
    "id": "t04sabu03:53",
@@ -269,7 +269,7 @@
   {
    "id": "t04sabu03:54",
    "jp": "「父に会いたいの！\n　教えて！",
-   "en": "I want to see my father! Please tell me!"
+   "en": "I want to see my father! Please tell me!\n"
   },
   {
    "id": "t04sabu03:55",

@@ -21,6 +21,9 @@ Fixed (`work/fix_pt1.tsv`, `work/fix_pt2.tsv`):
 - [x] ch13/tank step 0068, arm9:0E77F8 - "Hunter / _uses Dried Jellyfish!" with a stray blank - fixed, with the 15 other lines the battle window starts on a line of their own
 - [x] ch3b/queen step 0004, arm9:0E8C88 - a plant leaves "wreckage" - fixed: "The remains of ..."
 - [x] ch13/gar step 0032, t00suto09:357 - "Changed your mind?" after a finished deposit - fixed: "Very well. Can I help you with anything else?"
+- [x] t04sabu01:31 (seen while checking a fix) - "Repair it?But there was nobody..." - fixed: 86 messages that another one can follow in the same box now end with a line break (`tools/joins.py`, `script/seams.txt`; the lint and `tests/test_story.py` keep it so)
+- [x] ch7b/ellie3 step 0001, t06kuat04:17 - "Leave It / Keep It" can be read the wrong way round - fixed: "Hand It Over / Keep It"
+- [x] ch7b/marW step 0003, ch8b/medicine4 step 0002 - "the Marilyn's Wreckage", "dear" - fixed, see above
 
 No bugs:
 

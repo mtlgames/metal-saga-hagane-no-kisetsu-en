@@ -154,7 +154,7 @@
   {
    "id": "t04sabu01:31",
    "jp": "どうやら、壊れているようだ。\n修理しますか？",
-   "en": "It seems to be broken. Repair it?"
+   "en": "It seems to be broken. Repair it?\n"
   },
   {
    "id": "t04sabu01:32",
@@ -604,12 +604,12 @@
   {
    "id": "t04sabu01:129",
    "jp": "「おや？\n　$tには\n　もう積み込めませんよ！$k\n「荷物を　へらしたら\n　また　きてください。$k",
-   "en": "Oh? $t can't hold any more cargo!$k\nPlease lighten the load and come back.$k"
+   "en": "Oh? $t can't hold any more cargo!$k\nPlease lighten the load and come back.$k\n"
   },
   {
    "id": "t04sabu01:130",
    "jp": "「おや？$tに\n　この$iを　積み込むと\n　重量オーバーですよ。$k\n「もっと　エンジンの\n　馬力をアップしてから\n　来て下さいね。$k",
-   "en": "Oh? If you load the $i onto $t, it'll be overloaded.$k\nPlease boost your Engine's horsepower first, then come back.$k"
+   "en": "Oh? If you load the $i onto $t, it'll be overloaded.$k\nPlease boost your Engine's horsepower first, then come back.$k\n"
   },
   {
    "id": "t04sabu01:131",

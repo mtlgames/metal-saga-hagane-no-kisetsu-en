@@ -19,7 +19,7 @@
   {
    "id": "t03fura04:4",
    "jp": "「ようこそ\n　インテリアショップへ。$k\n「わずかな　ご予算で\n　あなたの　お住まいを\n　美しく　飾れますデス。$k\n「なにか　お買い上げに\n　なられますか？",
-   "en": "Welcome to the Interior Shop.$k\nOn even a modest budget, you may furnish your home most beautifully, yes indeed.$k\nWould you care to purchase something, sir?"
+   "en": "Welcome to the Interior Shop.$k\nOn even a modest budget, you may furnish your home most beautifully, yes indeed.$k\nWould you care to purchase something, sir?\n"
   },
   {
    "id": "t03fura04:5",
@@ -74,7 +74,7 @@
   {
    "id": "t03fura04:15",
    "jp": "$d「しょうち　いたしました。$k\n「では　責任を　もって\n　$S様に\n　お届けいたします。$k\n「ほかに　なにか\n　おかいあげに　なられますか？",
-   "en": "$dCertainly, sir.$k\nWe shall take full responsibility for delivering it to $S-sama.$k\nWould you care to purchase anything else?"
+   "en": "$dCertainly, sir.$k\nWe shall take full responsibility for delivering it to $S-sama.$k\nWould you care to purchase anything else?\n"
   },
   {
    "id": "t03fura04:16",
@@ -264,7 +264,7 @@
   {
    "id": "t03fura04:53",
    "jp": "$dタニア「え・・・・？$k\n$dタニア「そう・・・・。\n　そうよね。$k\nタニア「あたしったら・・・・、\n　あなたに夢中ね。$k\nタニア「あなたといると、\n　ガッポーネが父親だってこと\n　つい忘れちゃうの。フフフ。$k",
-   "en": "$dTania: Huh...?$k\n$dTania: Oh... Yeah. You're right.$k\nTania: Listen to me... I'm just crazy about you.$k\nTania: When I'm with you, I end up forgetting that Gappone's my father. Heehee.$k"
+   "en": "$dTania: Huh...?$k\n$dTania: Oh... Yeah. You're right.$k\nTania: Listen to me... I'm just crazy about you.$k\nTania: When I'm with you, I end up forgetting that Gappone's my father. Heehee.$k\n"
   },
   {
    "id": "t03fura04:54",

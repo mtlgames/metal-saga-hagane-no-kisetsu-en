@@ -9,7 +9,7 @@
   {
    "id": "d17last00:2",
    "jp": "デアボラ「しゅるしゅるシャァ～ッ！\n　クラン・デアボリカ\n　見参っ！$k\nデアボラ「オーバーロードを\n　撃ち落したからって\n　いい気になるんじゃないよっ！$k\nデアボラ「お前たちは\n　ここで死ぬんだからねえ！",
-   "en": "Diabola: Ssslither, ssslither, ssshaaa! Clan Diabolica is here!$k\nDiabola: Don't you go getting cocky just because you shot down the Overlord!$k\nDiabola: Because this is where you die!"
+   "en": "Diabola: Ssslither, ssslither, ssshaaa! Clan Diabolica is here!$k\nDiabola: Don't you go getting cocky just because you shot down the Overlord!$k\nDiabola: Because this is where you die!\n"
   },
   {
    "id": "d17last00:3",
@@ -19,7 +19,7 @@
   {
    "id": "d17last00:4",
    "jp": "デアボラ「デアボラ一家て言うな～！\n　クラン・デアボリカじゃ！\n　あんぽんたん！",
-   "en": "Diabola: Don't call us the Diabola Gang! It's Clan Diabolica! You nincompoops!"
+   "en": "Diabola: Don't call us the Diabola Gang! It's Clan Diabolica! You nincompoops!\n"
   },
   {
    "id": "d17last00:5",
@@ -64,7 +64,7 @@
   {
    "id": "d17last00:13",
    "jp": "$dメグ「ちょっと、見せて・・・・\n　どれどれ・・・・$k\nメグ「たぶん　これをこうして\n　アレをあーすると",
-   "en": "$dMeg: Lemme see... Hmm, what have we here...$k\nMeg: I think if I do this like this, and that like that..."
+   "en": "$dMeg: Lemme see... Hmm, what have we here...$k\nMeg: I think if I do this like this, and that like that...\n"
   },
   {
    "id": "d17last00:14",
