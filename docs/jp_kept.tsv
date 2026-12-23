@@ -1,0 +1,15 @@
+# Japanese that stays in the ROM on purpose (tools/jpleft.py): place<TAB>text<TAB>reason
+arm9:0D91FC	あかさたなはまやらわいきしちにひみ　りをうくすつぬふむゆるんえけせてねへめ　れ　おこそとのほもよろー	kana page of the name keyboard, still offered beside the English pages (D18)
+arm9:0D92CC	アカサタナハマヤラワイキシチニヒミ　リヲウクスツヌフムユルンエケセテネヘメ　レ　オコソトノホモヨロー	kana page of the name keyboard, still offered beside the English pages (D18)
+arm9:0ED130	ＴＥＱＵＩＬＡ	song title, Latin letters in the original
+arm9:0ED140	ＰＲＯＭＩＳＥ７	song title, Latin letters in the original
+arm9:0ED154	ＰＲＯＭＩＳＥ７	song title, Latin letters in the original
+arm9:0ED168	ＰＡＶＩＬＩＯＮ	song title, Latin letters in the original
+arm9:0ED17C	ＰＡＶＩＬＩＯＮ	song title, Latin letters in the original
+arm9:0ED1C0	ＰＡＲＲＯＴ	song title, Latin letters in the original
+arm9:0ED1D0	ＨＵＭＭＩＮＧＢＩＲＤ	song title, Latin letters in the original
+arm9:0ED1E8	ＲＥＬＩＥＦ	song title, Latin letters in the original
+arm9:0ED1F8	ＨＥＬＬＯ　ＳＥＲＧＥ	song title, Latin letters in the original
+arm9:0ED210	ＨＥＬＬＯ　ＳＥＲＧＥ	song title, Latin letters in the original
+arm9:0ED228	３７８９４７	song title, Latin letters in the original
+arm9:1056AC	－－－－	dashes for an empty entry

@@ -1,0 +1,42 @@
+"""tools/debug/story.py and chapters.py: the flags a playtest starts with. Needs the ROM."""
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[1:1] = [str(ROOT / "tools"), str(ROOT / "tools/debug")]
+from textfiles import ROM  # noqa: E402
+
+pytestmark = pytest.mark.skipif(not ROM.exists(), reason="no ROM")
+
+
+def test_branches():
+    import story
+    val, no, jz, jmp = (0x17, (1,)), (0x1B, (0,)), 3, 2
+    # if flag 7: [6..9] else [10..12]; if not flag 8: [20..]
+    ops = [(0, *val, [7]), (2, jz, (6,), []), (4, 0x18, (0,), [1]), (6, jmp, (4,), []), (9, 0x18, (0,), [2]), (12, *val, [8]), (14, *no, []),
+           (16, jz, (4,), []), (18, 0x18, (0,), [3]), (21, 0x1C, (), [])]
+    parts = story.branches(ops)
+    assert story.wants(parts, 4) == {7: True}
+    assert story.wants(parts, 9) == {7: False}
+    assert story.wants(parts, 18) == {8: False}
+    assert story.wants(parts, 21) == {}
+
+
+def test_raid_on_the_farm_comes_in_order():
+    import story
+    order = [flag for flag, _ in story.need([128])]
+    assert order[-5:] == [120, 125, 126, 127, 128]
+
+
+def test_a_start_has_no_flag_its_own_chapter_sets():
+    import chapters
+    import story
+    for name, (chapter, room, party, extra) in chapters.STARTS.items():
+        flags = chapters.before(chapter, extra)
+        assert set(chapters.OPENED) <= set(flags), name
+        if chapter > 1:
+            own = {r[3] for r in story.places()[0] if r[0].startswith(chapters.scripts(chapter)) and r[4]}
+            assert not (own - set(chapters.OPENED)) & set(flags), name
+        assert len([p for p in party if p != chapters.POCHI]) < 2, name
