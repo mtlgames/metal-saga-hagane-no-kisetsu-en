@@ -23,3 +23,4 @@ restaurant	restaurant_count	2000 -	AUTO=1 EVERY=60
 bar	bar_drinks	2500 -	AUTO=1 EVERY=60
 name_vehicle	name_vehicle	6 t17,124;20 -;6 t228,56;200 -	EVERY=60
 key_slot	d13heru05:521	60 -;6 t128,84;110 -;6 t228,105;110 -;6 t128,84;110 -;6 t100,48;110 -;6 t100,48;110 -;6 t128,84;110 -;6 t128,84;110 -;6 t128,84;110 -;6 t128,84;300 -	FULL=1 EVERY=60
+aurora_door	d12ohro00:2081	300 -;6 t128,176;200 -;6 t128,176;300 -;6 t30,10;900 -;6 t204,130;110 -;10 t121,86;120 -;6 t191,12;900 -;6 t128,176;300 -;6 t128,176;200 -	PARTY={6} EVERY=60

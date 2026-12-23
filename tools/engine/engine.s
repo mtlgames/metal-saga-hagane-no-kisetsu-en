@@ -230,6 +230,12 @@ LIMIT   = 0x2C
 .org 0x0207DCA8 0x0207DCB0 win_answer
     str r2, [r4, #0x478]
     strh r2, [r3, #0x40]
+; the password hacking shows at Aurora Valley's door (computers 7 and 14) greets the hacker boy by name: HELLO SERGE in the original's
+; Latin letters, Surge in our text. Nobody can type it: the keyboard has no blank. "ＳＥ" -> "ＳＵ", twice
+.org 0x020ED204 0x020ED208 hello_surge
+    .word 0x74827282
+.org 0x020ED21C 0x020ED220 hello_surge_2
+    .word 0x74827282
 .org 0x0207DD94 0x0207DD98 win_size
     .word WINBUF + BUFSIZE
 .org 0x0207CDE8 0x0207CDEC choice_buffer

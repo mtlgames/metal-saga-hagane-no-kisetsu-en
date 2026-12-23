@@ -26,6 +26,10 @@ Fixed (`work/fix_pt1.tsv`, `work/fix_pt2.tsv`):
 - [x] ch7b/scr3 step 0004, t06kuat04:35 - "Clang!Now I only need ..." - fixed with the seams above
 - [x] ch7b/scr3 step 0004, scr50 step 0001, t06kuat04:37 - he counts down from 500.00 tons and then says "50 tons" (the original's slip: its script wants 500.00) - fixed: "500 tons"
 - [x] **ch10b/key2 step 0001, d13heru05 - the game hung at Hellhole's key slot, in our build only** - fixed: a wait of the original reads memory it never set; the window's constructor now sets it (`docs/re/engine.md`, "A wait on unset memory"; test in `tests/test_engine.py`, route `key_slot`). The same presses reach the fight now, as in the original
+- [x] ch10c - Hellhole behind the key slot, the six other item lists, the Rocket Graveyard: no freeze
+- [x] ch10c/close step 0001, d13heru05 - "Hunter inserted the Bare Hands." after closing the list by its X - ruled (D22): the original takes that as item 0 too (すで), and the fight follows either way
+- [x] ch10c/passr - the tester could not open Aurora Valley's door on either ROM - no bug: move the pointer onto "Open Door", click the **mouse's left button**, then OK. Route `aurora_door` plays it
+- [x] seen at that door - hacking shows "HELLO SERGE", but the boy is Surge, so his line about Gramps loses its point - fixed: "HELLO SURGE" (D23)
 - [x] ch12b/meg step 0001, d17last00:13 - Meg's typed dots stood on a line of their own - fixed: they carry on from her sentence
 - [x] newgame step 0183, h00nohj04:1 - Kiki says "this" without her lisp - fixed: "thith"
 - [x] newgame step 0245, 15 copies - "Is this save file all right?" sounds as if the file were damaged - fixed: "Save to this file?"
