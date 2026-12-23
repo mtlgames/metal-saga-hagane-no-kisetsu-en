@@ -4,12 +4,12 @@
   {
    "id": "item/41:1",
    "jp": "#TRG_NAMEに",
-   "en": "For #TRG_NAME,"
+   "en": "#TRG_NAME"
   },
   {
    "id": "item/41:2",
    "jp": "#SEL_ITEMを",
-   "en": "took out the #SEL_ITEM"
+   "en": "had the #SEL_ITEM"
   },
   {
    "id": "item/41:3",

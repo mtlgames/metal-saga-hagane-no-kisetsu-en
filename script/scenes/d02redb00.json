@@ -54,7 +54,7 @@
   {
    "id": "d02redb00:11",
    "jp": "「ひぃぃぃぃ！　た、助けてくれ。\n　助けてくれたら、料理でも\n　何でもするからよー。",
-   "en": "Eeeeek! H-help me! If you help me, I'll cook for ya, I'll do anything, just heeelp!"
+   "en": "Eeeeek! H-help me! If you help me, I'll cook for you, I'll do anything, just heeelp!"
   },
   {
    "id": "d02redb00:12",
@@ -174,7 +174,7 @@
   {
    "id": "d02redb00:35",
    "jp": "「いやー、助かった。\n　見てくれ　このイモの数。$k\n「いっぱい　取りすぎて\n　動くに動けなくなっちまった。\n　少し持ってくれ。",
-   "en": "Whew, you're a lifesaver. Would ya look at all these potatoes!$k\nI went and dug up so many I couldn't move a step. Take some off my hands, will ya?"
+   "en": "Whew, you're a lifesaver. Just look at all these potatoes!$k\nI dug up so many I couldn't move a step. Take some off my hands, will you?"
   },
   {
    "id": "d02redb00:36",

@@ -3,7 +3,7 @@
 -- SCENE is a name in tools/debug/scene_list.lua, or a scene file ("t00suto09"), optionally with a start word in its
 -- main script ("t00suto09:914", the word numbers tools/pys.py prints).
 -- Other --var: GOD=1 (HP refilled every frame), WIN=1 / LOSE=1 (the enemies / the party fight at 1 HP), NOENC=1 (no random
--- encounters in rooms), RICH=1 (gold), FULL=1 (party, vehicles, items), RIDE=N (drive vehicle N), PRESS="route" (after
+-- encounters in rooms), COND=1 (the first three people: acid, paralysed, dead), RICH=1 (gold), FULL=1 (party, vehicles, items), RIDE=N (drive vehicle N), PRESS="route" (after
 -- the scene's own), WAIT=N (frames in the room before the script starts, default 60), LOGFILES=1 (files opened).
 -- scene_states.py passes SCENE_FLAG/SCENE_VAL. The flag is the proof byte at BOX+0x20: 1 while every check below holds.
 -- No ROM change: tools/debug/stub.lua is written to RAM before the title runs.
@@ -187,6 +187,9 @@ L.on_frame(function(n)
         local p = PEOPLE + PERSON * i
         memory.writeword(p + 0x30, r16(p + 0x32))
       end
+    end
+    if COND then
+      for i = 0, 2 do memory.writebyte(PEOPLE + PERSON * i + 0x29, i + 1) end    -- 4 and up: a black screen, in the original too
     end
     local win, lose = WIN or scene.win, LOSE or scene.lose
     if GOD or win or lose then hold_battle_hp(win, lose) end

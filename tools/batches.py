@@ -115,7 +115,8 @@ def wants_english(entry):
 
 
 def needs_english(entry):
-    return wants_english(entry) and not entry["en"]
+    """No box (textgroups left it out) is no excuse for Japanese letters: those need a line in script/keep_jp.txt."""
+    return not entry["en"] and (wants_english(entry) or not boxes_of(entry) and bool(JAPANESE.search(entry["jp"])))
 
 
 def group_of(entry):

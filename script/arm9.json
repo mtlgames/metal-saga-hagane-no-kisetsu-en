@@ -3279,7 +3279,7 @@
   {
    "id": "arm9:0DD538",
    "jp": "は　徹甲弾を発射！",
-   "en": " fires an AP Shell!"
+   "en": " fires an Armor-Piercing Shell!"
   },
   {
    "id": "arm9:0DD588",
@@ -3474,7 +3474,7 @@
   {
    "id": "arm9:0DD934",
    "jp": "は　徹甲弾を発射！",
-   "en": " fires an AP Shell!"
+   "en": " fires an Armor-Piercing Shell!"
   },
   {
    "id": "arm9:0DD948",
@@ -6484,7 +6484,7 @@
   {
    "id": "arm9:0E8050",
    "jp": "[item]か[item]が[nl]必要です！",
-   "en": "[item]/[item]:[nl]one of them is needed!"
+   "en": "[item][nl]or [item] is required!"
   },
   {
    "id": "arm9:0E8068",
@@ -6654,7 +6654,7 @@
   {
    "id": "arm9:0E83D4",
    "jp": "固定レーザー砲",
-   "en": "Fixed Laser Cannon"
+   "en": "Mounted Laser Cannon"
   },
   {
    "id": "arm9:0E83F0",
@@ -7044,42 +7044,42 @@
   {
    "id": "arm9:0E9314",
    "jp": "ぶき１：",
-   "en": "Weapon 1"
+   "en": "Weapon 1 "
   },
   {
    "id": "arm9:0E9324",
    "jp": "ぶき２：",
-   "en": "Weapon 2"
+   "en": "Weapon 2 "
   },
   {
    "id": "arm9:0E9334",
    "jp": "ぶき３：",
-   "en": "Weapon 3"
+   "en": "Weapon 3 "
   },
   {
    "id": "arm9:0E9344",
    "jp": "ぶき４：",
-   "en": "Weapon 4"
+   "en": "Weapon 4 "
   },
   {
    "id": "arm9:0E9354",
    "jp": "あたま：",
-   "en": "Head:"
+   "en": "Head:        "
   },
   {
    "id": "arm9:0E9364",
    "jp": "からだ：",
-   "en": "Body:"
+   "en": "Body:        "
   },
   {
    "id": "arm9:0E9374",
    "jp": "う で ：",
-   "en": "Arms:"
+   "en": "Arms:        "
   },
   {
    "id": "arm9:0E9384",
    "jp": "あ し ：",
-   "en": "Feet:"
+   "en": "Feet:        "
   },
   {
    "id": "arm9:0E93B0",
@@ -7254,22 +7254,22 @@
   {
    "id": "arm9:0E96E8",
    "jp": "耐:",
-   "en": "Life"
+   "en": "Durability"
   },
   {
    "id": "arm9:0E96F0",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E96F8",
    "jp": "守:",
-   "en": "Armor"
+   "en": "Defense"
   },
   {
    "id": "arm9:0E9700",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9708",
@@ -7279,52 +7279,52 @@
   {
    "id": "arm9:0E9714",
    "jp": "耐:",
-   "en": "Life"
+   "en": "Durability"
   },
   {
    "id": "arm9:0E971C",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9724",
    "jp": "守:",
-   "en": "Armor"
+   "en": "Defense"
   },
   {
    "id": "arm9:0E972C",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9734",
    "jp": "命:",
-   "en": "Aim"
+   "en": "Accuracy"
   },
   {
    "id": "arm9:0E973C",
    "jp": "回:",
-   "en": "Dodge"
+   "en": "Evasion"
   },
   {
    "id": "arm9:0E9744",
    "jp": "耐:",
-   "en": "Life"
+   "en": "Durability"
   },
   {
    "id": "arm9:0E974C",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9754",
    "jp": "守:",
-   "en": "Armor"
+   "en": "Defense"
   },
   {
    "id": "arm9:0E975C",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9764",
@@ -7334,7 +7334,7 @@
   {
    "id": "arm9:0E976C",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9774",
@@ -7344,7 +7344,7 @@
   {
    "id": "arm9:0E97A0",
    "jp": "属:",
-   "en": "Type"
+   "en": "Element"
   },
   {
    "id": "arm9:0E97AC",
@@ -7394,7 +7394,7 @@
   {
    "id": "arm9:0E98B0",
    "jp": "守：",
-   "en": "Armor"
+   "en": "Defense"
   },
   {
    "id": "arm9:0E98BC",
@@ -7409,7 +7409,7 @@
   {
    "id": "arm9:0E98D0",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E98D8",
@@ -7419,17 +7419,17 @@
   {
    "id": "arm9:0E9900",
    "jp": "属：",
-   "en": "Type"
+   "en": "Element"
   },
   {
    "id": "arm9:0E9908",
    "jp": "守：",
-   "en": "Armor"
+   "en": "Defense"
   },
   {
    "id": "arm9:0E9914",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E991C",
@@ -7439,7 +7439,7 @@
   {
    "id": "arm9:0E9928",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9930",
@@ -7449,17 +7449,17 @@
   {
    "id": "arm9:0E993C",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9944",
    "jp": "男：",
-   "en": "Manly"
+   "en": "Manliness"
   },
   {
    "id": "arm9:0E9950",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:0E9968",
@@ -7759,7 +7759,7 @@
   {
    "id": "arm9:0EA0DC",
    "jp": "榴弾",
-   "en": "HE Shell"
+   "en": "High-Explosive Shell"
   },
   {
    "id": "arm9:0EA0E4",
@@ -7774,7 +7774,7 @@
   {
    "id": "arm9:0EA0FC",
    "jp": "徹甲弾",
-   "en": "AP Shell"
+   "en": "Armor-Piercing Shell"
   },
   {
    "id": "arm9:0EA104",
@@ -8339,7 +8339,7 @@
   {
    "id": "arm9:0EA63C",
    "jp": "超純水ロック",
-   "en": "Ultrapure Rocks"
+   "en": "Ultrapure on the Rocks"
   },
   {
    "id": "arm9:0EA64C",
@@ -8979,7 +8979,7 @@
   {
    "id": "arm9:0ED240",
    "jp": "耐/弾",
-   "en": "Life/Ammo"
+   "en": "Durability/Ammo"
   },
   {
    "id": "arm9:0ED248",
@@ -9004,7 +9004,7 @@
   {
    "id": "arm9:0ED264",
    "jp": "中破",
-   "en": "Battered"
+   "en": "Badly Damaged"
   },
   {
    "id": "arm9:0ED26C",
@@ -9054,7 +9054,7 @@
   {
    "id": "arm9:0ED2CC",
    "jp": "機銃タイプ　　",
-   "en": "Machine Gun "
+   "en": "Machine Gun Type "
   },
   {
    "id": "arm9:0ED2DC",
@@ -9094,7 +9094,7 @@
   {
    "id": "arm9:0ED394",
    "jp": "%s固定レーザー砲",
-   "en": "%sFixed Laser Cannon"
+   "en": "%sMounted Laser Cannon"
   },
   {
    "id": "arm9:0ED3C0",
@@ -9194,7 +9194,7 @@
   {
    "id": "arm9:101F44",
    "jp": "%s-賞金 %d Ｇ",
-   "en": "%s: Pays %d G"
+   "en": "%s: Bounty %d G"
   },
   {
    "id": "arm9:101F5C",
@@ -9659,7 +9659,7 @@
   {
    "id": "arm9:105238",
    "jp": "機銃",
-   "en": "Gun"
+   "en": "Machine Gun"
   },
   {
    "id": "arm9:105240",
@@ -9694,7 +9694,7 @@
   {
    "id": "arm9:105270",
    "jp": "中破",
-   "en": "Battered"
+   "en": "Badly Damaged"
   },
   {
    "id": "arm9:105278",
@@ -9764,7 +9764,7 @@
   {
    "id": "arm9:105548",
    "jp": "フタ",
-   "en": "Cover"
+   "en": "Hatch"
   },
   {
    "id": "arm9:105550",
@@ -9934,7 +9934,7 @@
   {
    "id": "arm9:105738",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:105740",
@@ -9944,7 +9944,7 @@
   {
    "id": "arm9:105748",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:105750",
@@ -9954,7 +9954,7 @@
   {
    "id": "arm9:105758",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:105760",
@@ -9964,7 +9964,7 @@
   {
    "id": "arm9:105768",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:105770",
@@ -10079,7 +10079,7 @@
   {
    "id": "arm9:105834",
    "jp": "→",
-   "en": ""
+   "en": "→"
   },
   {
    "id": "arm9:10583C",
@@ -10629,7 +10629,7 @@
   {
    "id": "arm9:10A8C0",
    "jp": "撃破レベル",
-   "en": "Level at Win"
+   "en": "Level When Beaten"
   },
   {
    "id": "arm9:10A8D4",

@@ -22,7 +22,8 @@ RECORDS = {"/itemdata/itemguid.bin": 128, "/itemdata/skill/techguid.bin": 128}
 PLACES = "/map/world/fld.bin"
 SCRIPT_DIRS = ("/itemdata/script/", "/itemdata/skill/script/")
 JP = re.compile(rb"(?:[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+")
-FIXED = {0xE9354 + 16 * i: 16 for i in range(4)}    # ARM9 labels read as base + 16 * n: no pointer past the first
+# ARM9 labels the equipment screen reads as base + 16 * n (0x0208A590): Weapon 1 to 4, then Head to Feet
+FIXED = {0xE9314 + 16 * i: 16 for i in range(8)}
 MAGIC = {0xD4834: 4}        # "SDSm", the save file's signature: four bytes with no NUL, right before a name
 Piece = namedtuple("Piece", "at end kind raw")      # kind: text, battle, ascii, data; end: where the next may start
 

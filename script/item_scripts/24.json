@@ -4,12 +4,12 @@
   {
    "id": "item/24:3",
    "jp": "#TRG_NAMEに",
-   "en": "For #TRG_NAME,"
+   "en": "On #TRG_NAME,"
   },
   {
    "id": "item/24:4",
    "jp": "#SEL_ITEMを使った。",
-   "en": "used the #SEL_ITEM."
+   "en": "the #SEL_ITEM was used."
   },
   {
    "id": "item/24:7",

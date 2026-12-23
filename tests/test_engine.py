@@ -50,7 +50,8 @@ def test_patch_moves_strings_and_touches_nothing_else(orig):
     sections, _ = asm.assemble((ROOT / "tools/engine/engine.s").read_text("utf-8"), {"RESIDENT": engine.RESIDENT})
     allowed = [(s.org - engine.BASE, s.end - engine.BASE) for s in sections if s.end]
     allowed += [(a - engine.BASE, b - engine.BASE) for a, (b, _) in engine.FRAMES.items()]
-    allowed += [(here, here + 4), (engine.PARAMS, engine.PARAMS + 8), (engine.ARENA_LO, engine.ARENA_LO + 4)]
+    allowed += [(at - engine.BASE, at - engine.BASE + 4) for at in engine.column_sites(arm9)]
+    allowed += [(here, here + 4),(engine.PARAMS, engine.PARAMS + 8), (engine.ARENA_LO, engine.ARENA_LO + 4)]
     first = struct.unpack_from("<I", arm9, engine.PARAMS)[0] - engine.BASE
     changed = {i & ~3 for i in range(first) if arm9[i] != out[i]}
     assert not [hex(i) for i in changed if not any(a <= i < b for a, b in allowed)]
@@ -64,6 +65,36 @@ def test_frames_need_a_plain_stack_frame(orig):
             struct.pack_into("<I", code, at, 0xE24DDF7F)
     with pytest.raises(ValueError):
         engine._grow_frames(code)
+
+
+def test_equipment_labels_stay_16_bytes_apart(orig):
+    """The game loads the first label and adds 0x10 for each row (0x0208A590): Weapon 1 to 4, Head to Feet."""
+    img, docs = Image(orig), script.load()
+    script.insert(img, docs)
+    en = {e["id"]: e["en"] for e in docs["arm9.json"]["entries"]}
+    for i in range(8):
+        at = 0xE9314 + 16 * i
+        assert tf.cstr(img.arm9, at) == script.encode(engine.text(tl.layout(["equip_slot"], en[f"arm9:{at:06X}"]))) != b""
+        assert f"arm9:{at:06X}" not in img.moved
+
+
+def test_narrow_letters(orig):
+    assert engine.plain(engine.narrow("Badly Damaged/99 →")) == "Badly Damaged/99 →"
+    assert all(0xA7 <= c.encode("cp932")[0] <= 0xDF for c in engine.NARROW.values())
+    assert engine.width(engine.narrow("Durability")) < engine.width("Durability")
+    # the compare panel is narrow throughout; elsewhere only what doesn't fit, and never a code or a format
+    assert tl.layout(["compare"], "Speed") == engine.narrow("Speed")
+    assert tl.layout(["price"], "Good") == "Good" and tl.layout(["price"], "Badly Damaged") == engine.narrow("Badly Damaged")
+    assert tl.layout(["equip_slot"], "Weapon %s") == "Weapon %s"                    # one digit goes in, no item's name
+    assert tl.layout(["equip_slot"], "Old Weapon %s") == engine.narrow("Old Weapon ") + "%s"
+    assert tl.layout(["price"], "x" * 90) == "x" * 90       # no help there: textfit.py must refuse it
+    assert tl.layout(["choice"], "A choice far too wide for a box, as it is longer than any") .isascii()
+
+
+def test_compare_labels_clear_their_values(orig):
+    """Labels start at x 169; the old value ends at 220, 6 px a digit. Defense and Attack may have four digits."""
+    for word, digits in (("Durability", 3), ("Manliness", 2), ("Defense", 4), ("Attack", 4), ("Speed", 3)):
+        assert 169 + tl.width(tl.narrow(word)) - 1 <= 220 - 6 * digits
 
 
 def test_help_table():

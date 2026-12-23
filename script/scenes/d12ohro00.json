@@ -4,7 +4,7 @@
   {
    "id": "d12ohro00:1",
    "jp": "ペッパーマン「この渓谷では\n　いろいろなキノコが\n　採れるぞい。$k\nペッパーマン「渓谷の崖沿いを\n　よーく見ると生えておる。$k\nペッパーマン「ここのキノコを使った\n　オーロラ鍋は最高なのだ。$k",
-   "en": "Pepperman: All sorts of mushrooms can be picked in this valley, my boy!$k\nPepperman: Look carefully along the cliffs and you'll spot them.$k\nPepperman: And an Aurora Hot Pot made with the mushrooms from here is simply splendid!$k"
+   "en": "Pepperman: All sorts of mushrooms can be picked in this valley, my boy!$k\nPepperman: Look carefully along the cliffs and you'll spot them.$k\nPepperman: And Aurora Soup made with the mushrooms from here is simply splendid!$k"
   },
   {
    "id": "d12ohro00:2",
@@ -119,7 +119,7 @@
   {
    "id": "d12ohro00:24",
    "jp": "\n「あ！　あなたは\n　金のターバンをくれた人。$k\n「あのときは\n　ありがとうございます。$k\n「あのあと、冒険家に\n　オーロラ鍋っていう\n　キノコ鍋を教えてもらって。$k\n「ためしに、売ってみたら\n　商売繁盛なんです。\n　これも　あなたのおかげです。$k",
-   "en": "\nOh! You're the one who gave me the Golden Turban.$k\nThank you so much for that.$k\nAfterward, an adventurer taught me how to make a mushroom dish called Aurora Hot Pot.$k\nI tried selling it, and business is booming. It's all thanks to you.$k"
+   "en": "\nOh! You're the one who gave me the Golden Turban.$k\nThank you so much for that.$k\nAfterward, an adventurer taught me how to make a mushroom hot pot called Aurora Soup.$k\nI tried selling it, and business is booming. It's all thanks to you.$k"
   },
   {
    "id": "d12ohro00:25",
@@ -134,7 +134,7 @@
   {
    "id": "d12ohro00:27",
    "jp": "$dオーロラ鍋の\nレシピを覚えた。$k",
-   "en": "$dLearned the recipe for Aurora Hot Pot.$k"
+   "en": "$dLearned the recipe for Aurora Soup.$k"
   },
   {
    "id": "d12ohro00:28",

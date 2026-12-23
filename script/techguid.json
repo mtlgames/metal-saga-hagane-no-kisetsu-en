@@ -9,7 +9,7 @@
   {
    "id": "techguid:1",
    "jp": "クルマに装備している武器で高速に発射する\nことができる。運転レベルが上がると、\n発射する回数も増える。",
-   "en": "Fires a weapon equipped on a vehicle at high speed. The higher the driving level, the more shots it fires."
+   "en": "Rapid-fires a weapon equipped on a vehicle. The higher the driving level, the more shots it fires."
   },
   {
    "id": "techguid:2",
@@ -164,7 +164,7 @@
   {
    "id": "techguid:32",
    "jp": "吸出したアプリの登録や削除を行う。\n戦闘時は、登録したアプリで\n攻撃することができる。",
-   "en": "Installs and deletes extracted apps. In battle, you can attack with the installed apps."
+   "en": "Installs and uninstalls extracted apps. In battle, you can attack with the installed apps."
   },
   {
    "id": "techguid:33",

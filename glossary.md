@@ -204,7 +204,7 @@ These bind as well (the table is checked, the list is for reading):
 | ごうつくババァ | greedy old bat | | Zaza | |
 | バトルパソコン | Battle Computer | | skill | |
 
-- `がんばれ` as an answer to Tsunade: "Do your best!" (she repeats it). `やめる` in choices: "Never mind". `またね` in choices: "See you".
+- `がんばれ` as an answer to Tsunade: "Do your best!" (she repeats it). `やめる` in choices: "Never mind" when it answers a person, "Cancel" in a menu-like list (lift floors, inn rooms, vehicle menus). `またね` in choices: "See you".
 - The hero is "Hunter" with a capital wherever the Japanese has ハンター. `ハンターさん` is "Mr. Hunter"; job words never take -san. `用心棒` is "bodyguard".
 - `チビッコハンター`: "itty-bitty Hunter" (Fang says it, Meg repeats it).
 - `設計図`: "blueprint", never "plans". The unnamed cook is "chef" when Fang speaks to him, not "boss".

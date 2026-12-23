@@ -424,7 +424,7 @@
   {
    "id": "itemguid:84",
    "jp": "防御力は低いが、\n戦闘時に、口にあてることで\nガスを多少防ぐことができる。",
-   "en": "Its defense is low, but hold it over your mouth in battle and it keeps out some of the gas."
+   "en": "Its Defense is low, but hold it over your mouth in battle and it keeps out some of the gas."
   },
   {
    "id": "itemguid:85",
@@ -504,7 +504,7 @@
   {
    "id": "itemguid:100",
    "jp": "敵の音波攻撃から守ってくれる。\n超合金でできているため、\n防御力も低くはない。",
-   "en": "Protects you from enemy sonic attacks. It's made of superalloy, so its defense isn't low, either."
+   "en": "Protects you from enemy sonic attacks. It's made of superalloy, so its Defense isn't low, either."
   },
   {
    "id": "itemguid:101",
@@ -534,7 +534,7 @@
   {
    "id": "itemguid:106",
    "jp": "ケブラー繊維でつくられた、\n車両搭乗歩兵用のヘルメット。\n軽くて、しかも防御力が高い。",
-   "en": "A helmet for vehicle-borne infantry, made of Kevlar fiber. It's light, and its defense is high, too."
+   "en": "A helmet for vehicle-borne infantry, made of Kevlar fiber. It's light, and its Defense is high, too."
   },
   {
    "id": "itemguid:107",
@@ -554,7 +554,7 @@
   {
    "id": "itemguid:110",
    "jp": "スペクトラ繊維で補強され、\n歩兵用ヘルメットとしては\n最高の防御力をもつ。",
-   "en": "Reinforced with Spectra fiber, it has the highest defense of any infantry helmet."
+   "en": "Reinforced with Spectra fiber, it has the highest Defense of any infantry helmet."
   },
   {
    "id": "itemguid:111",
@@ -579,7 +579,7 @@
   {
    "id": "itemguid:115",
    "jp": "$pの姉、カレンが、\n夜なべして手作りで作ってくれた服。\n愛情はこもっているが、防御力は低い。",
-   "en": "Clothes that Karen, $p's sister, stayed up nights sewing by hand. Full of love, but low on defense."
+   "en": "Clothes that Karen, $p's sister, stayed up nights sewing by hand. Full of love, but low on Defense."
   },
   {
    "id": "itemguid:116",
@@ -599,12 +599,12 @@
   {
    "id": "itemguid:119",
    "jp": "頑丈な、厚手のデニムでできている。\nツナギになっているぶん、\n普通の服よりも防御力が高い。",
-   "en": "Made of tough, heavy denim. It's one piece, so it has higher defense than ordinary clothes."
+   "en": "Made of tough, heavy denim. It's one piece, so it has higher Defense than ordinary clothes."
   },
   {
    "id": "itemguid:120",
    "jp": "とてもシブくてイカす服。\n防御力もまあまあだ。",
-   "en": "Very cool, very stylish clothes. The defense isn't bad, either."
+   "en": "Very cool, very stylish clothes. The Defense isn't bad, either."
   },
   {
    "id": "itemguid:121",
@@ -614,7 +614,7 @@
   {
    "id": "itemguid:122",
    "jp": "凶悪化した犯罪と戦う\n警察官のために設計された、\n防御力の高い制服である。",
-   "en": "A uniform with high defense, designed for police officers fighting increasingly vicious crime."
+   "en": "A uniform with high Defense, designed for police officers fighting increasingly vicious crime."
   },
   {
    "id": "itemguid:123",
@@ -689,7 +689,7 @@
   {
    "id": "itemguid:137",
    "jp": "パラ・アラミド繊維で製造され、\n高い防御力と耐熱性を持つ。",
-   "en": "Made of para-aramid fiber. Offers high defense and good heat resistance."
+   "en": "Made of para-aramid fiber. Offers high Defense and good heat resistance."
   },
   {
    "id": "itemguid:138",
@@ -709,7 +709,7 @@
   {
    "id": "itemguid:141",
    "jp": "ケブラー繊維でつくられた、\n歩兵用のボディアーマー。\n軽くて、しかも防御力が高い。",
-   "en": "Infantry body armor made of Kevlar fiber. Light, and its defense is high to boot."
+   "en": "Infantry body armor made of Kevlar fiber. Light, and its Defense is high to boot."
   },
   {
    "id": "itemguid:142",
@@ -759,7 +759,7 @@
   {
    "id": "itemguid:151",
    "jp": "光屈折シールドにより、見た目とは\nうらはらの、高い防御力を持つ。\nビームを反射する効果がある。",
-   "en": "Its light-bending shield gives it a high defense you'd never guess from its looks. Reflects beams."
+   "en": "Its light-bending shield gives it a high Defense you'd never guess from its looks. Reflects beams."
   },
   {
    "id": "itemguid:152",
@@ -824,7 +824,7 @@
   {
    "id": "itemguid:164",
    "jp": "ケブラー繊維でつくられた、\n車両搭乗歩兵用の装備。\n軽くて、しかも防御力が高い。",
-   "en": "Kevlar-fiber gear for infantry who ride in vehicles. Light, and its defense is high to boot."
+   "en": "Kevlar-fiber gear for infantry who ride in vehicles. Light, and its Defense is high to boot."
   },
   {
    "id": "itemguid:165",
@@ -864,7 +864,7 @@
   {
    "id": "itemguid:172",
    "jp": "ごくふつうの運動靴。\n動きやすいが、防御力は低い。",
-   "en": "Perfectly ordinary gym shoes. Easy to move in, but low on defense."
+   "en": "Perfectly ordinary gym shoes. Easy to move in, but low on Defense."
   },
   {
    "id": "itemguid:173",
@@ -939,7 +939,7 @@
   {
    "id": "itemguid:187",
    "jp": "ケブラー繊維でつくられた、\n車両搭乗歩兵用の装備。\n軽くて、しかも防御力が高い。",
-   "en": "Kevlar-fiber gear for infantry who ride in vehicles. Light, and its defense is high to boot."
+   "en": "Kevlar-fiber gear for infantry who ride in vehicles. Light, and its Defense is high to boot."
   },
   {
    "id": "itemguid:188",
@@ -1004,7 +1004,7 @@
   {
    "id": "itemguid:200",
    "jp": "軍用犬のために設計されたもの。\nアラミド繊維が多用され、\n激しい戦闘に耐える防御力を持つ。",
-   "en": "Designed for military dogs. Its generous use of aramid fiber gives it the defense to withstand fierce combat."
+   "en": "Designed for military dogs. Its generous use of aramid fiber gives it the Defense to withstand fierce combat."
   },
   {
    "id": "itemguid:201",
@@ -1014,7 +1014,7 @@
   {
    "id": "itemguid:202",
    "jp": "軍用犬のために設計されたもの。\nアラミド繊維が多用され、\n激しい戦闘に耐える防御力を持つ。",
-   "en": "Designed for military dogs. Its generous use of aramid fiber gives it the defense to withstand fierce combat."
+   "en": "Designed for military dogs. Its generous use of aramid fiber gives it the Defense to withstand fierce combat."
   },
   {
    "id": "itemguid:203",
@@ -1869,7 +1869,7 @@
   {
    "id": "itemguid:373",
    "jp": "通称「海鳴コンブ」と呼ばれている。\n海鳴洞にすむ魔コンブからよく採れる。",
-   "en": "Commonly known as \"Seasong kelp.\" Often harvested from the Demon Kombu that live in Seasong Cave."
+   "en": "Commonly known as \"Seasong kelp.\" Often harvested from the Demon Kelp that live in Seasong Cave."
   },
   {
    "id": "itemguid:374",
@@ -3144,7 +3144,7 @@
   {
    "id": "itemguid:1102",
    "jp": "エイブラムスⅢに、\n専用固定武器として\nサンダースラッガーを装着。",
-   "en": "An Abrams III fitted with the Thunder Slugger as its built-in weapon."
+   "en": "An Abrams III fitted with the Sunburn XX as its built-in weapon."
   },
   {
    "id": "itemguid:1103",
@@ -4894,7 +4894,7 @@
   {
    "id": "itemguid:1452",
    "jp": "より強力な撤甲弾。\n高温のジェット噴流で、\n敵の装甲を溶解させる。",
-   "en": "A more powerful AP Shell. Melts the enemy's armor with a superheated jet."
+   "en": "A more powerful Armor-Piercing Shell. Melts the enemy's armor with a superheated jet."
   },
   {
    "id": "itemguid:1453",
@@ -4904,7 +4904,7 @@
   {
    "id": "itemguid:1454",
    "jp": "対地中用てっこう弾。\n地中にもぐった敵も\n攻撃することができる。",
-   "en": "An AP Shell for underground targets. Can even attack enemies that have burrowed into the ground."
+   "en": "An Armor-Piercing Shell for underground targets. Can even attack enemies that have burrowed into the ground."
   },
   {
    "id": "itemguid:1455",

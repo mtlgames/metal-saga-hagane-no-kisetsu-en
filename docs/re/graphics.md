@@ -19,6 +19,10 @@ Method: every 2D file and model texture rendered and looked at on contact sheets
 art and textures by six read-only reviewers, hidden map layers included). "State" is from the file names in ARM9. Normal and pressed copies
 are one row. All rows are to be redrawn in English unless the last column says otherwise.
 
+Second pass (2026-12-24, after the phase-6 review found `cmd_obj01` missing): every 2D group outside this list was drawn again, cell by
+cell, and looked at, except `/map/dungeon`, `/map/char` and `/map/tank` (the six reviewers' part). That found `file_obj01`. The rest is
+English, digits or pictures; 22 groups hold no tiles of their own (a palette, cell or screen file only).
+
 ### Menus and battle
 
 | Resource | Screen | Japanese | State |
@@ -33,6 +37,8 @@ are one row. All rows are to be redrawn in English unless the last column says o
 | `/combat/sys/btl_obj01` | older copy of the battle commands | はい いいえ こうげき のる おりる とくぎ どうぐ ぼうぎょ ほうだん にげる | not loaded: leave |
 | `/system/status/sts_obj02` | status, character ailments | どく ひえ もえ さん らん ねる まひ しに | loaded |
 | `/system/status/sts_obj03` | status, vehicle ailments | 自走不能 けむ さん もえ ひえ | loaded |
+| `/system/cmd/cmd_obj01` | every list menu: status, equipment, bag, vehicle, shops | せいとん いれかえ (cells 38, 39), つよさ そうび とくぎ どうぐ ほうだん ぶき とくしゅ (52 to 58) | loaded |
+| `/system/cmd/file_obj01` | file select | クリア badge on a finished file (cells 13, 20; story flag 0) | loaded |
 | `/system/cmd/tnk_shp` | tank shop | 所持金 | loaded |
 | `/system/vendor/obj/jihanki_obj01` | vending machine | 売切, 当たり, 所持金 | loaded |
 | `/jukebox/jukebox_bg02` | jukebox | もどる | loaded |

@@ -67,11 +67,11 @@ def story():
     # each entry: (top row, rows from line to line, font size, width, lines)
     pages = {
         107: [(1, 0, 11, 65, ["Early in the 21st century..."]),
-              (106, 18, 12, 80, ["To save the Earth from ruin,", "humanity completed",
-                                 "the giant electronic brain", "known as 'Noah'."])],
+              (106, 18, 12, 80, ["To save the Earth from", "environmental collapse,", "humanity completed the giant",
+                                 'electronic brain known as "Noah."'])],
         108: [(73, 19, 12, 80, ["But without warning, Noah", "rose up against humankind."])],
         # all five lines of the second block end inside this picture, so 270 (the rest of the scroll) is blank
-        109: [(1, 19, 12, 80, ["So began the legendary", "'Great Destruction'."]),
+        109: [(1, 19, 12, 80, ["So began the legendary", '"Great Destruction."']),
               (104, 16, 12, 80, ["In a mere ten years,", "human civilization collapsed,", "and the land became a hell",
                                  "stalked by grotesque monsters", "and unmanned killing machines..."])],
         270: [],

@@ -75,6 +75,7 @@ TEXTS = [
     (r"^.：$", {"equip_slot": "compare"}),
     (r"^ぶき[１２３]$", {"message": "equip_popup"}),
     (r"^セーブデータは", {"file_info": "file_row"}),
+    (r"^(時間|分)$", {"file_info": "file_time"}),
     (r"^(撃破！|逃走中)$", {"record_head": "record_status"}),
     (r"^弾数:", "battle_ammo"),
 ]

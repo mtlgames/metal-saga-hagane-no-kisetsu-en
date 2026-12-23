@@ -65,8 +65,8 @@ hold absolute file offsets; code is 32-bit words; strings follow the string tabl
 
 - **verified**: `最初からはじめる` drawn from another address after only its pointer (0x02102080) changed.
 - **verified** (`script.py --check`): the area is cut at every pointer target, and each piece is text, a battle message, ASCII
-  or data; no Japanese is left in the data. Three labels have no pointer: a fixed 16-byte table at 0x020E9354 (あたま：
-  has the pointer; からだ：, う で ：, あ し ： follow).
+  or data; no Japanese is left in the data. The equipment labels are one table of eight
+  16-byte slots at 0x020E9314 (ぶき１ to ぶき４, あたま：, からだ：, う で ：, あ し ：), read as base + 16 x n; only some have a pointer.
 - 0x020D4834 holds the save file's signature `SDSm` with no NUL, right before the string ポチ. Never write over it.
 - Some numbers look like pointers into the middle of a string (0x020E0000, 0x020E0214, 0x02102001): don't relocate them.
 - Name-entry keyboard: key codes at 0x020D90E4 (data), four pages of characters at 0x020D91FC, 0x020D9264, 0x020D92CC,

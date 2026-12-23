@@ -34,7 +34,7 @@
   {
    "id": "attackarea:7",
    "jp": "味方１体（他）",
-   "en": "One ally"
+   "en": "1 ally"
   },
   {
    "id": "attackarea:8",
@@ -94,7 +94,7 @@
   {
    "id": "attackarea:19",
    "jp": "敵全体を２回",
-   "en": "All foes x2"
+   "en": "All enemies x2"
   },
   {
    "id": "attackarea:20",
@@ -104,7 +104,7 @@
   {
    "id": "attackarea:21",
    "jp": "イブ-1000",
-   "en": "Eve-1000"
+   "en": "1000-Eve"
   }
  ]
 }

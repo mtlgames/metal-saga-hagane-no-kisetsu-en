@@ -13,7 +13,7 @@ off for a release. How the game works underneath: [scene-script.md](scene-script
 | see any string in the dialogue box | `python -X utf8 tools/debug/viewer.py --match t00suto05` (or ids; `--sample N`) |
 | read or edit a save | `python -X utf8 tools/debug/save.py show FILE`, `.. set IN OUT gold=5 hero.name=ABC item.5=9 flag.10=1` |
 
-`warp.lua` options (`--var`): GOD, WIN, LOSE, NOENC, RICH, FULL, RIDE=N, PRESS="route", WAIT=N, LOGFILES (its header says what
+`warp.lua` options (`--var`): GOD, WIN, LOSE, NOENC, RICH, FULL, COND (three ailments), RIDE=N, PRESS="route", WAIT=N, LOGFILES (its header says what
 each does). There is no fast mode: the emulator already runs headless at several times real speed.
 
 ## Files

@@ -89,7 +89,7 @@
   {
    "id": "d01chij00:18",
    "jp": "$hは、入り口から\n小屋の中をのぞきこんだ。$k\n中は荒れ果て、\n足の踏み場もない。$k",
-   "en": "$h peeked into the hut from the doorway.$k\nThe place is a wreck inside. There's nowhere to even set a foot down.$k"
+   "en": "$h peeked into the hut from the doorway.$k\nThe place was a wreck inside. There was nowhere to even set a foot down.$k"
   },
   {
    "id": "d01chij00:19",
@@ -119,7 +119,7 @@
   {
    "id": "d01chij00:24",
    "jp": "レオーニ「料理人の鼻が\n　むずがゆい・・・・。\n　このあたりか？$k\nレオーに「金属探知機は\n　ちゃんと　持ってるんだろ？$k$d",
-   "en": "Leoni: My cook's nose is itching like hell... Is it around here?$k\nLeoni: You did bring a Metal Detector, didn't you, pal?$k$d"
+   "en": "Leoni: My cook's nose is itchin' like hell... Is it around here?$k\nLeoni: You did bring a Metal Detector, didn't you, pal?$k$d"
   },
   {
    "id": "d01chij00:25",
@@ -144,7 +144,7 @@
   {
    "id": "d01chij00:29",
    "jp": "$dサージ「ＤＮＡロックだ・・・・！\n　じっちゃん・・・・\n　どこでこんなものを・・・・$k$d",
-   "en": "$dSurge: Whoa, it's a DNA lock...! Gramps... Where did you get a thing like this...?$k$d"
+   "en": "$dSurge: It's a DNA lock...! Gramps... Where did you get a thing like this...?$k$d"
   },
   {
    "id": "d01chij00:30",
@@ -244,7 +244,7 @@
   {
    "id": "d01chij00:49",
    "jp": "$hは、入り口から\n小屋の中をのぞきこんだ。$k\n中は荒れ果て、\n足の踏み場もない。$k",
-   "en": "$h peeked into the hut from the doorway.$k\nThe place is a wreck inside. There's nowhere to even set a foot down.$k"
+   "en": "$h peeked into the hut from the doorway.$k\nThe place was a wreck inside. There was nowhere to even set a foot down.$k"
   }
  ]
 }

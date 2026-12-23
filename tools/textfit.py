@@ -25,13 +25,8 @@ BATTLE = {"monster": 104, "member": 62, "target": 104, "weapon": 118, "item": 11
 
 
 # strings whose %s is no item name: what the game puts there
-FILLED = {"arm9:0E96D4": "1", "arm9:0ED394": ""}  # slot number; the text already in the line
-
-
-def boxes():
-    """{group: (px, lines)}"""
-    rows = [ln.split("\t") for ln in (ROOT / "docs/boxes.tsv").read_text("utf-8").splitlines() if ln and ln[0] != "#"]
-    return {r[0]: (int(r[2]), int(r[5])) for r in rows}
+FILLED = {"arm9:0ED394": ""}    # the text already in the line
+boxes = textlayout.boxes
 
 
 def size(text):
@@ -100,7 +95,7 @@ def problems(sid, groups, jp, en, box):
         out.append(f"codes {sorted(codes(en))}, the Japanese has {sorted(codes(jp))}")
     if unknown := set(re.findall(r"#[A-Z_]+", en)) - textlayout.HASH.keys():
         out.append(f"unknown codes {sorted(unknown)}")
-    laid = textlayout.layout(groups, en, arm9)
+    laid = textlayout.filled(groups, textlayout.layout(groups, en, arm9))
     if sid in FILLED:
         laid = laid.replace("%s", FILLED[sid])
     for group in groups:

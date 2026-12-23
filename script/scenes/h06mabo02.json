@@ -29,7 +29,7 @@
   {
    "id": "h06mabo02:12",
    "jp": "「どなた？$k\n「わたしは　エバ・グレイ。$k\n",
-   "en": "Who's there?$k\nI'm Eva Gray.$k\n"
+   "en": "And who might you be?$k\nI'm Eva Gray.$k\n"
   },
   {
    "id": "h06mabo02:13",
@@ -334,12 +334,12 @@
   {
    "id": "h06mabo02:73",
    "jp": "$dエバ「設計図に添付されていた\n　データによれば・・・・$k\nエバ「$i専用の接続端末は\n　オーバーロードの中に\n　あるはずよ。",
-   "en": "$dEva: According to the data attached to the blueprint...$k\nEva: The dedicated terminal for the $i should be inside the Overlord."
+   "en": "$dEva: According to the data attached to the blueprint...$k\nEva: The special terminal for the $i should be inside the Overlord."
   },
   {
    "id": "h06mabo02:74",
    "jp": "$dエバ「設計図に添付されていた\n　データによれば・・・・$k\nエバ「$i専用の接続端末は\n　オーバーロードの中に\n　あるはずよ。$k\n",
-   "en": "$dEva: According to the data attached to the blueprint...$k\nEva: The dedicated terminal for the $i should be inside the Overlord.$k\n"
+   "en": "$dEva: According to the data attached to the blueprint...$k\nEva: The special terminal for the $i should be inside the Overlord.$k\n"
   },
   {
    "id": "h06mabo02:75",
@@ -379,7 +379,7 @@
   {
    "id": "h06mabo02:82",
    "jp": "$dエバ「オーバーロードを\n　撃墜して、専用端末に\n　$iをセットする・・・・$k\n",
-   "en": "$dEva: Shoot down the Overlord, and set the $i in the dedicated terminal...$k\n"
+   "en": "$dEva: Shoot down the Overlord, and set the $i in the special terminal...$k\n"
   },
   {
    "id": "h06mabo02:83",

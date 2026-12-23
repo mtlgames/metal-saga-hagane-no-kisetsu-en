@@ -1,0 +1,4 @@
+# Strings that stay Japanese: id, then the reason. `batches.py lint` fails on any other string with no English.
+arm9:0D91FC the name keyboard's hiragana page: each character is a key the player can type
+arm9:0D9264 the name keyboard's kanji page: each character is a key the player can type
+arm9:0D92CC the name keyboard's katakana page: each character is a key the player can type

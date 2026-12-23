@@ -13,6 +13,9 @@ digits 6. Japanese keeps its 12 px cells, so an untranslated string still reads.
 - 0x20 stays 6 px, because the game pads numbers with it. English text uses byte **0xA0**, 3 px; `engine.text()` swaps it in.
   Python's cp932 shows 0xA0 as U+F8F0.
 - `“ ” ’ — … é` sit on half-width kana cells the game never uses (0xA1..0xA6).
+- **Narrow letters** (`tools/engine/narrow.txt`, about 4 px each): A-Z, a-z, `/` and `→` a second time, on the kana cells 0xA7..0xDC. The
+  script never contains them: `textlayout.layout()` puts them into a one-line box when the normal letters don't fit and these do, and
+  always on the compare panels. In logs `engine.plain()` turns them back. Half-width kana can't be drawn any more.
 
 ## Text that wraps
 
@@ -49,7 +52,10 @@ from `english_arm9`. Their codes take values from a list in order, so English mu
 - 20 functions build a line in a small stack buffer: their frames are 0x40 bytes bigger (`FRAMES`).
 - Help files: a table of offsets, then the strings, any length (was 128-byte records).
 - **Still fixed:** `script.SAVED` lists the strings copied into save data or work areas, with their most bytes. The build and
-  `tools/textfit.py` refuse longer ones. Four equipment labels (`textfiles.FIXED`) are 16-byte slots.
+  `tools/textfit.py` refuse longer ones. Eight equipment labels (`textfiles.FIXED`: Weapon 1 to 4, Head to Feet) are 16-byte slots
+  that the game reaches as base + 16 x n (0x0208A590), so they never move. The item's name starts where the label ends: the
+  labels are padded with spaces to one width.
+- The compare panels' label, old and new value columns stand further apart than in the original (`COLUMNS` in `__init__.py`).
 - The item help's canvas is declared 44 rows high (was 192, past the end of its memory: a fourth line garbled the portraits).
 
 ## Boxes
@@ -71,7 +77,8 @@ the repair list) and `vending` (the prize line).
 
 ## For the translation
 
-- Tight boxes: `compare` 34 px, `arcade_choice` 42, `status_label` and `tank_stat` 46, `equip_slot` 47. Item names 106 px,
+- Tight boxes: `file_time` 33 px, `compare` 34, `arcade_choice` 42, `status_label` and `tank_stat` 46, `equip_slot` 58. Item names 106 px,
   tank parts 118, monsters 104, people 62 px and 10 bytes, vehicles 84 px and 15 bytes, songs 35 bytes.
 - 56 strings stay as they are: the computer's keys and passwords (the game compares them with what the player types), the name
-  keyboard and the title's copyright line. **Open:** the name keyboard opens on kana; an English default page is phase 7 work.
+  keyboard and the title's copyright line. Those with Japanese letters are listed with a reason in `script/keep_jp.txt`; lint fails on
+  any other. **Open:** the name keyboard opens on kana; an English default page is phase 7 work.

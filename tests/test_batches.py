@@ -50,6 +50,17 @@ def test_choices_keep_their_lines(check):
     assert any("list has 1 lines" in p for p in check("h00nohj00:7", "Save, Talk"))
 
 
+def test_japanese_without_a_box_needs_a_reason(capsys, monkeypatch, tmp_path):
+    """The keyboard pages have no box in textgroups; lint must still ask about them."""
+    entries, terms = {i: e for i, e in batches.index().items() if not batches.boxes_of(e)}, batches.glossary()
+    assert batches.check_all(entries, terms, strict=True) == 0
+    monkeypatch.setattr(batches, "SCRIPT", tmp_path)
+    capsys.readouterr()
+    assert batches.check_all(entries, terms, strict=True) == 1
+    found = [line.split(": ")[0] for line in capsys.readouterr().out.splitlines() if ": no English" in line]
+    assert found == ["arm9:0D91FC", "arm9:0D9264", "arm9:0D92CC"]
+
+
 def test_survey_rows_need_a_picture():
     text = "| `/a/b_01` | x | もどる | loaded |\n| `/a/c` | x | copy | not loaded: leave |\n| `/a/d` | x | はい | loaded (NCBR) |\n"
     assert translated.survey(text) == ["a__b_01", "a__d"]

@@ -4,6 +4,7 @@
 """
 import numpy as np
 
+import engine
 import gfxdraw as g
 
 BUTTON = ("RobotoCondensed.ttf", 13)   # letters of the pill buttons
@@ -11,12 +12,59 @@ SMALL = ("Silkscreen-Regular.ttf", 8)  # capitals five pixels high
 MENUS = ("map__dungeon__sys_obj01", "map__world__sys_obj01", "minigame__mg_bang__sys_obj01")
 FIELD = {12: "Yes", 14: "No", 16: "Items", 18: "Equip", 20: "Skills", 22: "Status", 24: "Record", 26: "Ride", 28: "Help"}
 BATTLE = {7: "Yes", 8: "No", 9: "Attack", 10: "Get In", 11: "Get Out", 12: "Skills", 13: "Items", 14: "Defend", 15: "Shells", 16: "Run"}
+COMMANDS = {38: "Sort", 39: "Swap", 52: "Status", 53: "Equip", 54: "Skills", 55: "Items", 56: "Shells", 57: "Weapons", 58: "Special"}
 TABS = {6: "Hira", 8: "Kata", 10: "ABC", 12: "Kanji"}  # the pages hold those letters; phase 7 opens the ABC page first
 AILMENTS = ("Poison", "Cold", "Burn", "Acid", "Daze", "Sleep", "Numb", "Dead")
 TANK = ("Can't Move", "Smoke", "Acid", "Burn", "Cold")
 
 
+CLEAR = (".##.#...........", "#...#...........", "#...#..#..##..#.", "#...#.#.#...#.##", "#...#.###.###.#.", "#...#.#...#.#.#.",
+         ".##.#..##.###.#.")
 MISS = ("#...#.#.###.###", "##.##.#.#...#..", "#.#.#.#.###.###", "#...#.#...#...#", "#...#.#.###.###")
+
+
+def narrow(text):
+    """The text engine's narrow letters (tools/engine/narrow.txt), ten pixels high, as a mask of 12 rows."""
+    art = {**engine.NARROW_ART, "'": engine._art()["'"], " ": ["."] * 12}
+    rows = [".".join(art[c][y] for c in text) for y in range(12)]
+    return np.array([[c == "#" for c in r] for r in rows])
+
+
+def lift(px, x0, x1, y0, y1, ink):
+    """Take the letters off a plate whose rows are one colour each: ink becomes the row's most common other colour."""
+    for y in range(y0, y1):
+        row = px[y, x0:x1]
+        row[row == ink] = np.bincount(row[row != ink]).argmax()
+
+
+def commands():
+    """The main menu's sheet: orange tabs at the left edge, page buttons in three states' shapes."""
+    base = "system__cmd__cmd_obj01"
+    for cell, text in COMMANDS.items():
+        px = g.orig(f"{base}@{cell}")
+        if cell < 50:
+            lift(px, 0, 38, 4, 13, 1)
+            g.write(px, text, 0, 38, 11, 1, *BUTTON, axes=[700])
+        else:
+            lift(px, 13, 50, 11, 22, 1)
+            g.write(px, text, 10, 56, 19, 1, BUTTON[0], 11 if len(text) > 6 else 13, axes=[700])
+        g.save(f"{base}@{cell}", px)
+
+
+def clear_badge():
+    """クリア on a finished save file, 16 x 16: yellow letters going down a dark red band, bright at the top as in the original."""
+    letters, first = [[c == "#" for c in row] for row in CLEAR], 163
+    for cell in (13, 20):       # normal and greyed: the same six colours, 16 further on
+        px = g.orig(f"system__cmd__file_obj01@{cell}")
+        px[:] = 0
+        for x in range(16):
+            top = 1 + x // 3                        # one row down every three columns
+            px[top:top + 9, x] = first
+            for y in range(7):
+                if letters[y][x]:
+                    px[top + 1 + y, x] = first + (9 if x == 0 else (12, 12, 12, 11, 11, 10, 10)[y])  # C's edge has no red beside it
+        g.save(f"system__cmd__file_obj01@{cell}", px)
+        first += 16
 
 
 def pill(name, text):
@@ -45,9 +93,8 @@ def battle():
     for cell, text in BATTLE.items():
         pill(f"{base}@{cell:02d}", text)
     px = g.orig(f"{base}@57")
-    for y in range(9, 23):
-        px[y, 15:80] = px[y, 14] if y > 10 else px[y, 20]
-    g.write(px, "Swap Weapon", 14, 78, 20, 1, *BUTTON, axes=[700], xscale=0.9)
+    lift(px, 14, 80, 11, 21, 1)
+    g.write(px, "Swap Weapon", 16, 80, 19, 1, BUTTON[0], 11, axes=[700], align="left")
     g.save(f"{base}@57", px)
     px = g.orig(f"{base}@46")
     px[:] = 0
@@ -76,13 +123,15 @@ def name_entry():
 
 
 def ailments():
-    for name, words, pitch, first, edge in (("system__status__sts_obj02", AILMENTS, 24, 0, None),
-                                            ("system__status__sts_obj03", TANK, 40, 0, None)):
+    """People's labels lie on coloured bursts, some of them yellow: white letters with a black outline, as in the original.
+    Vehicles' are plain black."""
+    for name, words, pitch, ink, edge in (("system__status__sts_obj02", AILMENTS, 24, 15, 1),
+                                          ("system__status__sts_obj03", TANK, 40, 1, None)):
         px = g.orig(name)
-        ink = 15 if edge else int(px.max())
         px[:] = 0
         for i, word in enumerate(words):
-            g.write(px, word, first + i * pitch, first + (i + 1) * pitch - 1, 11, ink, "Tiny5.ttf", 8, align="left")
+            m = narrow(word)
+            g.label(px, m, g.centre(m, i * pitch, (i + 1) * pitch), 2, ink, edge)
         g.save(name, px)
 
 
@@ -114,6 +163,8 @@ def main():
         money(f"{base}@70", 19, 4)
     money("system__cmd__tnk_shp@00", 164, 4)
     money("system__vendor__obj__jihanki_obj01@42", 5, 12)
+    commands()
+    clear_badge()
     battle()
     name_entry()
     ailments()

@@ -2,6 +2,7 @@
 
   font(data)                    1212.bin with proportional Latin glyphs
   text(en)                      English as the engine wants it: narrow spaces, extra characters on free bytes
+  narrow(s), plain(s)           the narrow letters for tight one-line boxes (narrow.txt), and back
   width(s), lines(s, px)        pixels of a line; a paragraph wrapped by words
   patch(arm9, strings)          the ARM9 with engine.s, the strings moved to new RAM, and an autoload block that holds both
 """
@@ -39,8 +40,41 @@ def _art():
     return out
 
 
+def _narrow_art():
+    """{character: 12 rows} of narrow.txt."""
+    out = {}
+    lines = [ln for ln in (HERE / "narrow.txt").read_text("utf-8").split("\n") if ln and not ln.startswith("# ")]
+    for i in range(0, len(lines), 13):
+        chars, rows = lines[i].split(" ")[1:], [ln.split(" ") for ln in lines[i + 1:i + 13]]
+        if lines[i][0] != "=" or any(len(r) != len(chars) for r in rows):
+            raise ValueError(f"narrow.txt: the row {lines[i]}")
+        out.update({c: [r[k] for r in rows] for k, c in enumerate(chars)})
+    if any(len({len(r) for r in rows}) != 1 for rows in out.values()):
+        raise ValueError("narrow.txt: a glyph's lines differ in length")
+    return out
+
+
+NARROW_ART = _narrow_art()
+NARROW = {c: chr(0xFF67 + i) for i, c in enumerate(NARROW_ART)}         # half-width kana cells 0xA7.. (never used either)
+_WIDE = str.maketrans({to: c for c, to in NARROW.items()})
+
+
+def narrow(s):
+    """s in the narrow letters; digits, spaces and marks stay."""
+    return "".join(NARROW.get(c, c) for c in s)
+
+
+def plain(s):
+    """The other way: for tools that read what the game drew."""
+    return s.translate(_WIDE)
+
+
 def _code(c):
     return c.encode("cp932")[0]
+
+
+def _bits(rows):
+    return [int(r.replace("#", "1").replace(".", "0").ljust(8, "0"), 2) for r in rows]
 
 
 def font(data):
@@ -52,7 +86,7 @@ def font(data):
         at, c = cell(code), chr(code)
         rows = [out[at + 2 * y] for y in range(12)]
         if c in art:
-            rows = [int(r.replace("#", "1").replace(".", "0").ljust(8, "0"), 2) for r in art[c]]
+            rows = _bits(art[c])
             px = len(art[c][0]) + 1
         elif c == " " or c.isdigit():
             px = DIGIT_PX
@@ -66,9 +100,8 @@ def font(data):
             px = right - left + 2
         _put(out, at, rows, px)
     _put(out, cell(0xA0), [0] * 12, SPACE_PX)
-    for c, to in EXTRA.items():
-        _put(out, cell(_code(to)), [int(r.replace("#", "1").replace(".", "0").ljust(8, "0"), 2) for r in art[c]],
-             len(art[c][0]) + 1)
+    for to, rows in [(to, art[c]) for c, to in EXTRA.items()] + [(to, NARROW_ART[c]) for c, to in NARROW.items()]:
+        _put(out, cell(_code(to)), _bits(rows), len(rows[0]) + 1)
     return bytes(out)
 
 
@@ -91,6 +124,7 @@ def widths():
         WIDTHS.update({chr(c): px(c) for c in range(0x20, 0x7F)})
         WIDTHS.update({SPACE: SPACE_PX, " ": SPACE_PX, **{c: px(_code(to)) for c, to in EXTRA.items()}})
         WIDTHS.update({to: WIDTHS[c] for c, to in EXTRA.items()})
+        WIDTHS.update({to: px(_code(to)) for to in NARROW.values()})
     return WIDTHS
 
 
@@ -193,6 +227,31 @@ def _grow_frames(code):
             raise ValueError(f"no plain stack frame at {start:#x}")
 
 
+# "Attack 13 -> 18" beside the equipment lists: the x where each column ends, moved right so that the whole words fit before
+# a value of four digits. {start: (end, {x: (new x, places)})}: old value, arrow (narrow), new value
+COLUMNS = {
+    0x02087664: (0x02088EB4, {0xD1: (0xDC, 7), 0xE1: (0xE4, 7), 0xF9: (0xFD, 15)}),     # vehicle
+    0x0208A2F0: (0x0208B6E0, {0xD9: (0xDC, 5), 0xE5: (0xE4, 5)})}                       # person
+
+
+def column_sites(code):
+    """{address: new x} of the `mov rX, #x` that COLUMNS names."""
+    out = {}
+    for start, (end, moves) in COLUMNS.items():
+        for old, (new, places) in moves.items():
+            at = [a for a in range(start, end, 4)
+                  if struct.unpack_from("<I", code, a - BASE)[0] & 0xFFFF0FFF == 0xE3A00000 | old]
+            if len(at) != places:
+                raise ValueError(f"{len(at)} places set x to {old:#x} in {start:#x}, not {places}")
+            out.update(dict.fromkeys(at, new))
+    return out
+
+
+def _move_columns(code):
+    for at, x in column_sites(code).items():
+        struct.pack_into("<I", code, at - BASE, struct.unpack_from("<I", code, at - BASE)[0] & ~0xFFF | x)
+
+
 def patch(arm9, strings, reserve=0):
     """strings: {offset in the ARM9: (bytes, NULs after it)}, moved to the new block; every pointer to them follows.
     reserve: smallest size of the block, to test how much heap the game can spare.
@@ -201,6 +260,7 @@ def patch(arm9, strings, reserve=0):
     sections, names = asm.assemble((HERE / "engine.s").read_text("utf-8"), {"RESIDENT": RESIDENT})
     looped = _copy_loops(code, {BASE + at for at in strings})
     _grow_frames(code)
+    _move_columns(code)
     block = b""
     for s in sections:
         if s.name == "resident":

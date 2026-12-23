@@ -17,16 +17,16 @@ place	px	120	docs/boxes/world.png	centred on the map; save file 140	1
 help	px	240	docs/boxes/item.png	x 8, 14 px a line	3
 skill	px	112	docs/boxes/skill.png	panel on the top screen	1
 skill_menu	px	112	docs/boxes/installer.png	popup; the title line above it has 160	1
-area	px	70	docs/boxes/equip.png	right-aligned after its label	1
+area	px	62	docs/boxes/equip.png	right-aligned after its label (84 px with the label on the compare panel)	1
 chassis_skill	px	150	docs/boxes/rental.png	right-aligned	1
 song	px	150	docs/boxes/jukebox.png	at most 35 bytes	1
 title	px	116	docs/boxes/title.png	list of titles; the status page has 155	1
 class	px	84	docs/boxes/status.png	before the level	1
 status_label	px	46	docs/boxes/status.png	before a 2-digit value	1
 status_right	px	60	docs/boxes/status.png	middle and right columns	1
-equip_slot	px	47	docs/boxes/equip.png	before the item's name	1
+equip_slot	px	58	docs/boxes/equip.png	vehicle: x 8 up to the colon at 68; person: the item's name starts where the label ends, so spaces pad each to about 50 px	1
 equip_popup	px	72	docs/boxes/equip_where.png	at most 31 bytes	1
-compare	px	34	docs/boxes/equip_list.png	before "old -> new"	1
+compare	px	34	docs/boxes/equip_list.png	before "old -> new"; always in the narrow letters. The last column of a label is empty; an old value of three digits starts 33 px in, one of four 27 px	1
 armour	px	108	docs/boxes/armour.png	label, old and new value in one string	1
 list_row	px	90	docs/boxes/equip_list.png	first row, centred	1
 panel_label	px	66	docs/boxes/tank_part.png	before the value	1
@@ -56,5 +56,6 @@ name_prompt	px	178	docs/boxes/name.png	centred	1
 satellite_menu	px	130	docs/boxes/satellite.png	popup	1
 satellite_note	px	220	docs/boxes/satellite_list.png	list row	1
 file_row	px	230	docs/boxes/file_empty.png	centred	1
-file_info	px	70	docs/boxes/file_data.png	play time and its units	1
+file_info	px	70	docs/boxes/file_data.png	play time	1
+file_time	px	33	docs/boxes/file_data.png	hours and minutes: with their numbers on one line, x 112 to 254	1
 delete	px	176	docs/boxes/file_delete.png	each string is one line	1

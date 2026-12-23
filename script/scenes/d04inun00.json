@@ -154,7 +154,7 @@
   {
    "id": "d04inun00:31",
    "jp": "助ける\n引き返す",
-   "en": "Help it\nTurn back"
+   "en": "Help him\nTurn back"
   },
   {
    "id": "d04inun00:32",
@@ -169,7 +169,7 @@
   {
    "id": "d04inun00:34",
    "jp": "ジェシィ「どうやら、\n　手傷を負っているようだな。$k\nジェシィ「こんな犬っころは\n　かまってらんねぇ。\n　坊主、行くぞ！",
-   "en": "Jesse: Looks like it got itself hurt.$k\nJesse: We ain't got time to fuss over some mutt. Let's go, kid!"
+   "en": "Jesse: Looks like he got himself hurt.$k\nJesse: We ain't got time to fuss over some mutt. Let's go, kid!"
   },
   {
    "id": "d04inun00:35",
@@ -179,7 +179,7 @@
   {
    "id": "d04inun00:36",
    "jp": "$d$pは子犬の傷をみた…。\n前足にケガをしている。$k\n$pは傷の手当てをして\n包帯を巻いてあげた。$k\nそして、$iを\n飲ませてあげた。$k\n子犬はみるみる元気になった！$k",
-   "en": "$d$p took a look at the puppy's wounds... Its front paw was hurt.$k\n$p treated the wound and wrapped it in a bandage.$k\nThen $p got the puppy to swallow the $i.$k\nIn no time at all, the puppy was full of pep again!$k"
+   "en": "$d$p took a look at the puppy's wounds... His front paw was hurt.$k\n$p treated the wound and wrapped it in a bandage.$k\nThen $p got the puppy to swallow the $i.$k\nIn no time at all, the puppy was full of pep again!$k"
   },
   {
    "id": "d04inun00:37",

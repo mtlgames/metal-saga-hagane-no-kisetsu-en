@@ -1059,7 +1059,7 @@
   {
    "id": "t_item_name:211",
    "jp": "アクセルノイマン",
-   "en": "Axel Noman"
+   "en": "Axel Neumann"
   },
   {
    "id": "t_item_name:212",
@@ -1819,7 +1819,7 @@
   {
    "id": "t_item_name:363",
    "jp": "４連装機関砲改",
-   "en": "Quad Autocannon Mod"
+   "en": "Quad Autocannon Custom"
   },
   {
    "id": "t_item_name:364",
@@ -2079,7 +2079,7 @@
   {
    "id": "t_item_name:424",
    "jp": "りゅう弾",
-   "en": "HE Shell"
+   "en": "High-Explosive Shell"
   },
   {
    "id": "t_item_name:425",
@@ -2094,7 +2094,7 @@
   {
    "id": "t_item_name:427",
    "jp": "徹甲弾",
-   "en": "AP Shell"
+   "en": "Armor-Piercing Shell"
   },
   {
    "id": "t_item_name:428",

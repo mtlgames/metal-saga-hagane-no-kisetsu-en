@@ -1,13 +1,18 @@
 """textlayout.py: line breaks the build adds, and how wide a string gets on screen (docs/re/engine.md).
 
   layout(groups, en, arm9)    English as the build stores it: boxes without a wrap of their own get their line breaks. Dialogue
-                              stays as it is: the engine wraps it and waits for a touch before unread lines scroll away
+                              stays as it is: the engine wraps it and waits for a touch before unread lines scroll away. One-line
+                              boxes get the narrow letters when the words don't fit in the normal ones
   width(s)                    pixels of one line, variables at their widest
 Works on the text of script/*.json, before engine.text().
 """
 import re
+from functools import lru_cache
+from pathlib import Path
 
 import engine
+
+ROOT = Path(__file__).resolve().parents[1]
 
 WINDOW_PX, HELP_PX, ARCADE_PX = 222, 240, 240
 # widest value of each variable: a person's name, a vehicle's, an item's, 8 digits
@@ -53,6 +58,27 @@ def wrap(en, px):
     return "\n".join(out)
 
 
+@lru_cache(None)
+def boxes():
+    """{group: (px, lines)} of docs/boxes.tsv."""
+    rows = [ln.split("\t") for ln in (ROOT / "docs/boxes.tsv").read_text("utf-8").splitlines() if ln and ln[0] != "#"]
+    return {r[0]: (int(r[2]), int(r[5])) for r in rows}
+
+
+# boxes that never get the narrow letters: they wrap, grow, or are filled in by battle codes
+NORMAL = {"message", "script_line", "choice", "battle_log", "battle_ammo", "help", "arcade", "computer", "banner"}
+SLOT_NUMBER = "１"               # what the game puts into "Weapon %s": a full-width digit
+
+
+def filled(groups, s):
+    return s.replace("%s", SLOT_NUMBER) if "equip_slot" in groups else s
+
+
+def narrow(s):
+    """The narrow letters, but not in codes and formats."""
+    return "".join(engine.narrow(p) if len(p) == 1 else p for p in PIECE.findall(s))
+
+
 def layout(groups, en, arm9=False):
     if "message" in groups and arm9:
         return wrap(en, WINDOW_PX)
@@ -60,4 +86,10 @@ def layout(groups, en, arm9=False):
         return wrap(en, HELP_PX)
     if "arcade" in groups:
         return wrap(en, ARCADE_PX)
+    if "compare" in groups or en == "→":        # these panels are narrow throughout
+        return narrow(en)
+    tight = [boxes()[g][0] for g in groups if g not in NORMAL and g in boxes()]
+    if tight and "\n" not in en and min(tight) < width(filled(groups, en)):
+        small = narrow(en)
+        return small if width(filled(groups, small)) <= min(tight) else en
     return en

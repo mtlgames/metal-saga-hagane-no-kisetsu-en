@@ -90,7 +90,7 @@ def fill(docs):
             most = 0
             if name == "arm9.json":
                 at = int(sid[5:], 16)
-                most = script.SAVED.get(at, 15 if 0xE9354 <= at < 0xE9394 else 0)
+                most = script.SAVED.get(at, 15 if at in script.tf.FIXED else 0)
             grow = 1.5 if groups[sid] == ["script_line"] else 2.0           # the game's buffer for these is 128 bytes
             e["en"] = fill_text(jp, by_id[sid], most=most, grow=grow)
 

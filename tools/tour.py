@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import engine  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 DRAW = re.compile(r"^TEXT (\w+) f(\d+) (\w+) (\w+) (-?\d+),(-?\d+) (\w+)", re.M)
@@ -76,7 +77,8 @@ def run_all(jobs, a):
 
 
 def text_of(hexed):
-    return bytes.fromhex(hexed).replace(b"\xa0", b" ").decode("cp932", "backslashreplace").replace("\n", "|").replace("\t", " ")
+    text = bytes.fromhex(hexed).replace(b"\xa0", b" ").decode("cp932", "backslashreplace")
+    return engine.plain(text).replace("\n", "|").replace("\t", " ")
 
 
 def typed_of(text):
