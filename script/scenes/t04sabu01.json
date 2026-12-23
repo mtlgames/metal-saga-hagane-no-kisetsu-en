@@ -494,7 +494,7 @@
   {
    "id": "t04sabu01:106",
    "jp": "メグ「$pさん。\n　あたしは　溺死街のザザのばあさんの\n　所に行ってるわ。$k\nメグ「何かあったら、むかえに来てね。$k",
-   "en": "Meg: $p-san. Meg'll be over at old lady Zaza's place in Drowntown.$k\nMeg: If anything happens, come and get me, okay?$k"
+   "en": "Meg: $p-san. Meg'll be over at old lady Zaza's place in Drowntown.$k\nMeg: If anything comes up, come and get me, okay?$k"
   },
   {
    "id": "t04sabu01:107",
@@ -759,7 +759,7 @@
   {
    "id": "t04sabu01:162",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": "Both\nAmmo\nDurability\nNever Mind"
+   "en": "Both\nAmmo\nDurability\nNever mind"
   },
   {
    "id": "t04sabu01:163",
@@ -889,7 +889,7 @@
   {
    "id": "t04sabu01:188",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": "Fill Up\nRepair\nNever Mind"
+   "en": "Fill up\nRepair\nNever mind"
   },
   {
    "id": "t04sabu01:189",
@@ -1079,7 +1079,7 @@
   {
    "id": "t04sabu01:226",
    "jp": "「サブワイの町を襲った\n　ロボットアリどもは\n　こいつのために働いていたんですね。$k\n「これであのあたりも\n　静かになってくれると\n　いいんですが。$k",
-   "en": "So the robot ants that attacked Subwai were working for this thing.$k\nLet's hope things quiet down around there now.$k"
+   "en": "So those robot ants that attacked the town of Subwai were working for this thing.$k\nLet's hope things quiet down around there now.$k"
   },
   {
    "id": "t04sabu01:227",

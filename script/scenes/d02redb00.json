@@ -64,7 +64,7 @@
   {
    "id": "d02redb00:13",
    "jp": "「ふぅ～　助かった。\n　やっぱり　俺は　キッチンの前で\n　料理をしているのが一番だ。$k\n「これから　現場に戻って\n　一生懸命　料理を　つくるよ。$k",
-   "en": "Phewww, that was close. Yep, in front of a stove, cookin' away, that's where I belong.$k\nI'm headin' back to the site right now, and I'm gonna cook my heart out.$k"
+   "en": "Phewww, that was close. Yep, in front of a stove, cooking away, that's where I belong.$k\nI'm heading back to the site right now, and I'm gonna cook my heart out.$k"
   },
   {
    "id": "d02redb00:14",
@@ -169,7 +169,7 @@
   {
    "id": "d02redb00:34",
    "jp": "ファング「この辺りは　探したが\n　いないんだ。\n　いったいどこへ？！$k",
-   "en": "Fang: Searched all around here, but no luck. Where the heck did they go!?$k"
+   "en": "Fang: Searched all around here, but no sign of anybody. Where the heck...!?$k"
   },
   {
    "id": "d02redb00:35",
@@ -189,7 +189,7 @@
   {
    "id": "d02redb00:38",
    "jp": "$dファング「こんな所に　いたんですか！\n　心配しましたぜ、ダンナ！$k",
-   "en": "$dFang: So this is where you were! Had us worried, boss!$k"
+   "en": "$dFang: So this is where you were! Had us worried, chef!$k"
   },
   {
    "id": "d02redb00:39",
@@ -209,7 +209,7 @@
   {
    "id": "d02redb00:42",
    "jp": "「ここで　鉄くずばぁ\n　探してな。$k\n「クアトロホールにいる\n　Ｄｒ．レジェンドっていう博士に\n　渡すと　レールにしてくれると。$k\n「そのレールを　鉄道工事現場の\n　持っていくと\n　カネばぁ　なると。$k\n「オイどんは　そのカネで\n　クルマを買って\n　ハンターになると。$k",
-   "en": "I'm out here huntin' for scrap, I am.$k\nHeard ya can hand it over to some Dr. Legend fella in Quattro Hole, an' he'll turn it into rails for ya.$k\nHeard ya can haul them rails over to the Railway Works an' make a heap o' money.$k\nThen I'm gonna buy me a car an' be a Hunter, by gum.$k"
+   "en": "I'm out here huntin' for scrap, I am.$k\nHeard some Dr. Legend fella in Quattro Hole'll turn it into rails for ya if ya hand it over.$k\nHeard you can make a heap o' money if ya haul them rails over to the Railway Works.$k\nThen I'm gonna buy me a car an' be a Hunter, by gum.$k"
   },
   {
    "id": "d02redb00:43",

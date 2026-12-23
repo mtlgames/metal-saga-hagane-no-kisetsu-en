@@ -85,6 +85,12 @@ LONG = "The tank rolled over the ridge at dawn and nobody in the village dared t
        "died away. Then the children ran out to see the tracks it had left, and $p found the $i lying in the sand."
 
 
+def test_number_formats_keep_their_space():
+    """The vending machine's price is "% 8d G": the padding flag is a plain space, or printf prints "8d G"."""
+    assert engine.text("% 8d G") == f"% 8d{engine.SPACE}G"
+    assert engine.text("100% sure") == f"100%{engine.SPACE}sure"
+
+
 def test_dialogue_is_left_to_the_engine():
     assert tl.layout(["message"], LONG) == LONG         # it wraps and stops in game: tools/boxcheck.py runs that
     laid = tl.layout(["message"], LONG, arm9=True)      # the menus' message box doesn't

@@ -459,7 +459,7 @@
   {
    "id": "itemguid:91",
    "jp": "お風呂にあるイス。\nかぶってみると\nけっこう守備力があったりする。",
-   "en": "A stool from a bathroom. Try it on your head and it turns out to have pretty good defense."
+   "en": "A stool from a bathroom. Try it on your head and it turns out to have pretty good Defense."
   },
   {
    "id": "itemguid:92",
@@ -499,7 +499,7 @@
   {
    "id": "itemguid:99",
    "jp": "毒ガスなどから身を守るためのもの。\nフルフェイス構造なので、\n守備力もそこそこ。",
-   "en": "Protects you from poison gas and the like. It covers the whole face, so its defense is decent, too."
+   "en": "Protects you from poison gas and the like. It covers the whole face, so its Defense is decent, too."
   },
   {
    "id": "itemguid:100",
@@ -914,7 +914,7 @@
   {
    "id": "itemguid:182",
    "jp": "工事現場用に設計された靴。\n金属カバーで足先を防護する。\nかなり安全。",
-   "en": "Shoes designed for construction sites. Metal caps protect your toes. Pretty darn safe."
+   "en": "Shoes designed for construction sites. Metal caps protect your toes. Pretty safe."
   },
   {
    "id": "itemguid:183",
@@ -1224,7 +1224,7 @@
   {
    "id": "itemguid:244",
    "jp": "鉛筆ほどの大きさの、\n携帯ロケット弾。\nモンスターを攻撃するための道具。",
-   "en": "A portable Rocket Shell the size of a pencil. A tool for attacking monsters."
+   "en": "A portable rocket the size of a pencil. A tool for attacking monsters."
   },
   {
    "id": "itemguid:245",

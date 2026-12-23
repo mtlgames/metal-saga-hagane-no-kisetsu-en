@@ -194,3 +194,22 @@ Names of items, tank parts, monsters, places and apps are not repeated here: the
 | 鉄くず | scrap/scrap metal | | | |
 
 ## Decisions from earlier batches
+
+These bind as well (the table is checked, the list is for reading):
+
+| JP | EN | Reading | Notes | |
+|---|---|---|---|---|
+| ハイテク海女 | high-tech diver | | Tsunade's trade: she dives for old machines | |
+| 群知能 | swarm intelligence | | | |
+| ごうつくババァ | greedy old bat | | Zaza | |
+| バトルパソコン | Battle Computer | | skill | |
+
+- `がんばれ` as an answer to Tsunade: "Do your best!" (she repeats it). `やめる` in choices: "Never mind". `またね` in choices: "See you".
+- The hero is "Hunter" with a capital wherever the Japanese has ハンター. `ハンターさん` is "Mr. Hunter"; job words never take -san. `用心棒` is "bodyguard".
+- `チビッコハンター`: "itty-bitty Hunter" (Fang says it, Meg repeats it).
+- `設計図`: "blueprint", never "plans". The unnamed cook is "chef" when Fang speaks to him, not "boss".
+- Inn rooms: Pine, Bamboo, Plum, Crane, Sparrow, Phoenix, Iron and Steel Room. `洗車`: "car wash". `気功マッサージ`: "qigong massage".
+- Tsunade often says her own name for "I", as the Japanese does.
+- Jesse calls Swamba "it". The dog in Dog Territory is "he".
+- Battle lines never say "you".
+- Dish names: `厳選` "Choice", `絶妙` "Fine", `極上` "Finest". Parts with `改`: "Custom".

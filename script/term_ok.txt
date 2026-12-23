@@ -11,3 +11,8 @@ itemguid:1442	鉄のかたまり	copy of 1433
 d07umin03:2	回復カプセル	leftover developer note in brackets after $i; the code itself prints the item name
 d07umin03:2	てりゅうだん	leftover developer note in brackets after $i; the code itself prints the item name
 d07umin03:2	火炎ビン	leftover developer note in brackets after $i; the code itself prints the item name
+itemguid:244	ロケット弾	an ordinary rocket, not the special shell of that name
+t08sant03:13	プレゼントボックス	the item handed over is the Legendary Present (h_item_name:369)
+d00made00:9	教授	stretched: Professooor
+t01deki00:20	ハイテク海女	drawled: diiiver
+t01deki00:25	ハイテク海女	drawled: diiiver

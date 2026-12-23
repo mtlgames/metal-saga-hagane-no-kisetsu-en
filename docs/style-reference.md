@@ -33,7 +33,7 @@ Short lines win: the window shows three lines of about 45 letters.
 | Mirei / Sergei | Banter with one straight sentence at the end / gruff, pauses, shy: `We're, uh... together.` | |
 | Super Tanaka | "I, Super Tanaka": bombast, "you mediocrities", nonsense rhymes: 待ちくたびれ天ぷら -> `I'm bored to tears, and tears to beers!` | |
 | Beko | Farmer: "reckon", "ain't", "y'all" | |
-| The オイどん man | Kyushu dreamer. Always the pattern `Heard you can make a heap o' money ...` / `Then I'm gonna buy me a car an' be a hunter, by gum.` | |
+| The オイどん man | Kyushu dreamer. Always the pattern `Heard you can make a heap o' money ...` / `Then I'm gonna buy me a car an' be a Hunter, by gum.` | |
 | Yi / Er / San | Smug money talk / echoes with a joke / `Yeah, yeah!` | |
 | Captain Ion | Gruff, old-fashioned. 元気！やる気！根気じゃ！ -> `Vigor! Vim! And vinegar!` | |
 | Ikura / Keiji | Sheltered: full sentences, no contractions, "Oh, Father..." / polite, soft | |

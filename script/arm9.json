@@ -6194,7 +6194,7 @@
   {
    "id": "arm9:0E7AB0",
    "jp": "[target]は　スパナ大好きを放った！",
-   "en": "[target] uses I Love Wrenches!"
+   "en": "[target] uses I Love Spanners!"
   },
   {
    "id": "arm9:0E7AD0",
@@ -6284,7 +6284,7 @@
   {
    "id": "arm9:0E7C90",
    "jp": "[target]は　ブラインドタッチ放った！",
-   "en": "[target] does some Touch Typing!"
+   "en": "[target] does some Blind Typing!"
   },
   {
    "id": "arm9:0E7CB0",
@@ -6449,7 +6449,7 @@
   {
    "id": "arm9:0E7FB0",
    "jp": "スパナ大好き",
-   "en": "I Love Wrenches"
+   "en": "I Love Spanners"
   },
   {
    "id": "arm9:0E7FC0",
@@ -6544,7 +6544,7 @@
   {
    "id": "arm9:0E815C",
    "jp": "ブラインドタッチ",
-   "en": "Touch Typing"
+   "en": "Blind Typing"
   },
   {
    "id": "arm9:0E8170",
@@ -7469,7 +7469,7 @@
   {
    "id": "arm9:0E9978",
    "jp": "毛 づ や：",
-   "en": "Coat:"
+   "en": "Coat Shine:"
   },
   {
    "id": "arm9:0E9988",
@@ -8534,7 +8534,7 @@
   {
    "id": "arm9:0EA8AC",
    "jp": "走るナマリタケ",
-   "en": "Leadshroom on Wheels"
+   "en": "Rolling Leadshroom"
   },
   {
    "id": "arm9:0EA8BC",
@@ -8544,7 +8544,7 @@
   {
    "id": "arm9:0EA8CC",
    "jp": "走るとりのふん",
-   "en": "Bird Poop on Wheels"
+   "en": "Rolling Bird Droppings"
   },
   {
    "id": "arm9:0EA8DC",
@@ -8729,7 +8729,7 @@
   {
    "id": "arm9:0EAB38",
    "jp": "ブラインドタッチ",
-   "en": "Touch Typing"
+   "en": "Blind Typing"
   },
   {
    "id": "arm9:0EAB4C",
@@ -8974,7 +8974,7 @@
   {
    "id": "arm9:0ED238",
    "jp": "%d Ｇ ",
-   "en": "%d G "
+   "en": "%d G   "
   },
   {
    "id": "arm9:0ED240",
@@ -8984,7 +8984,7 @@
   {
    "id": "arm9:0ED248",
    "jp": "耐 　",
-   "en": "Life "
+   "en": "Durability "
   },
   {
    "id": "arm9:0ED250",
@@ -9024,7 +9024,7 @@
   {
    "id": "arm9:0ED288",
    "jp": "%d Ｇ ",
-   "en": "%d G "
+   "en": "%d G   "
   },
   {
    "id": "arm9:0ED290",
@@ -9084,7 +9084,7 @@
   {
    "id": "arm9:0ED324",
    "jp": "%d Ｇ ",
-   "en": "%d G "
+   "en": "%d G   "
   },
   {
    "id": "arm9:0ED32C",

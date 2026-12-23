@@ -9,7 +9,7 @@
   {
    "id": "d07umin02:2",
    "jp": "レオーニ「ちくしょう！\n　相棒が、俺のフライパンが\n　海の底に・・・。$k\nレオーニ「早く取りに行かねーと\n　サビちまうぜっ！$k\nレオーニ「くっ！　ダメだ！$k\nレオーニ「さっきのイカに殴られたせいで\n　足がしびれやがる。$k\nレオーニ「しばらく動けそうもねーな。\n　まいったぜ！$k",
-   "en": "Leoni: Damn it! My partner, my frying pan, it's down at the bottom of the sea...$k\nLeoni: If I don't get it back quick, it's gonna rust!$k\nLeoni: Ngh! It's no good!$k\nLeoni: That squid walloped me, and now my legs are all numb.$k\nLeoni: Doesn't look like I'll be moving for a while. What a mess!$k"
+   "en": "Leoni: Damn it! My partner, my frying pan, it's down at the bottom of the sea...$k\nLeoni: If I don't get it back quick, it's gonna rust!$k\nLeoni: Ngh! It's no good!$k\nLeoni: That squid walloped me, and now my legs are all numb.$k\nLeoni: Don't look like I'll be movin' for a while. What a damn mess!$k"
   },
   {
    "id": "d07umin02:3",
@@ -74,7 +74,7 @@
   {
    "id": "d07umin02:15",
    "jp": "$dレオーニ「料理？！\n　なんだそんな事でいいのか！\n　で、なにを作ってほしい。$k$d",
-   "en": "$dLeoni: Cook!? Hell, is that all you want? So, what am I making you?$k$d"
+   "en": "$dLeoni: Cook!? Hell, is that all you want? So, what am I makin' ya?$k$d"
   },
   {
    "id": "d07umin02:16",
@@ -84,7 +84,7 @@
   {
    "id": "d07umin02:17",
    "jp": "レオーニ「な、なんて奴だ。\n　お前さんって奴は！$k\nレオーニ「ますます気にいったぜ！\n　俺は　お前さんに\n　ついて行く事に決めた！$k\nレオーニ「しかし、困ったぜ！\n　海鳴みそスープは\n　海鳴コンブがねぇーとな。$k\nレオーニ「やっと手にいれた\n　海鳴コンブも　イー兄弟に\n　持っていかれちまった。$k",
-   "en": "Leoni: Wh-what a guy. You're really something, you know that!?$k\nLeoni: I like you more and more, pal! That settles it. I'm coming with you!$k\nLeoni: But damn, we've got a problem! There's no making Seasong Miso Soup without Seasong kelp.$k\nLeoni: And the Seasong kelp I finally got my hands on, those Yi brothers went and made off with it.$k"
+   "en": "Leoni: Wh-what a guy. You're really somethin', you know that!?$k\nLeoni: I like you more and more, pal! That settles it. I'm comin' with ya!$k\nLeoni: But damn, we've got a problem! There's no makin' Seasong Miso Soup without Seasong kelp.$k\nLeoni: And the Seasong kelp I finally got my hands on, those damn Yi brothers went and made off with it.$k"
   },
   {
    "id": "d07umin02:18",
@@ -139,7 +139,7 @@
   {
    "id": "d07umin02:28",
    "jp": "$d「ふっ。\n　ホントかどうかは　おまえの目を\n　みればわかるさ。$k\n「おっと、あいさつが\n　なかったな。$k\n「俺は　ファング。\n　エターナル・ファングだ。\n　人は　白い牙と呼ぶがな。$k\nファング「縁があったら、\n　また、会う事になるだろうぜ。\n　じゃーな！$k",
-   "en": "$dHeh. One look in your eyes, and I can tell if it's true or not.$k\nOh, right. Never introduced myself.$k\nName's Fang. Eternal Fang. Though folks call me the White Fang.$k\nFang: If it's in the cards, we'll be running into each other again. See ya!$k"
+   "en": "$dHeh. One look in your eyes, and I can tell if it's true or not.$k\nOh, right. Never introduced myself.$k\nName's Fang. Eternal Fang. Though folks call me White Fang.$k\nFang: If it's in the cards, we'll be running into each other again. See ya!$k"
   },
   {
    "id": "d07umin02:29",
@@ -249,7 +249,7 @@
   {
    "id": "d07umin02:50",
    "jp": "$dレオ－ニ「オレたちは\n　ウソなんてつかねぇ。\n　本当に　ブラスバンシーを　倒したんだ。$k\nレオ－ニ「信じない奴は　ここで　一生\n　イカの餌でも　探しているんだな。$k",
-   "en": "$dLeoni: We don't tell lies. We really did beat the Brass Banshee.$k\nLeoni: Anybody who doesn't believe it can stay here and look for squid bait for the rest of his life.$k"
+   "en": "$dLeoni: We ain't liars! We beat that damn Brass Banshee, and that's the truth!$k\nLeoni: Anybody who don't believe it can sit here huntin' for squid bait for the rest of his life!$k"
   },
   {
    "id": "d07umin02:51",

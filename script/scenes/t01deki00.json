@@ -9,7 +9,7 @@
   {
    "id": "t01deki00:2",
    "jp": "「なかなかいいクルマに\n　乗ってるみてえだな、\n　ハンターさんよ。$k\n「あんたが死んだら、\n　オレにゆずってくれよな。\n　ひひひ。$k\n「ところで、もしクルマのことで\n　何かトラブったときは、\n　オレさまが　たよりになるぜ。",
-   "en": "That's a pretty sweet ride ya got there, Mr. Hunter.$k\nLeave it to me when ya die, will ya? Hee hee hee.$k\nAnyhow, if ya ever run into any car trouble, yours truly's the man to see."
+   "en": "That's a pretty sweet ride ya got there, Mr. Hunter.$k\nWhen ya die, that baby's mine, okay? Hee hee hee.$k\nAnyhow, if ya ever run into any car trouble, yours truly's the man to see."
   },
   {
    "id": "t01deki00:3",
@@ -99,7 +99,7 @@
   {
    "id": "t01deki00:22",
    "jp": "ツナデ「このあたりは　昔の街が\n　そのまま海の中に\n　沈んでるでしょ？$k\nツナデ「大破壊の前に作られた\n　貴重な品物も　街といっしょに\n　沈んでるのです。$k\nツナデ「海に　もぐって\n　そういう昔の品物を　見つけるのが\n　ハイテク海女の仕事なので～す！$k\nツナデ「コンピュータとか\n　電化製品とか　みつけたら\n　超ハッピーですよ～♪$k",
-   "en": "Tsunade: You know how there's a whole old city sunk in the sea around here, just like it was?$k\nTsunade: And all the precious things they made before the Great Destruction sank right along with it.$k\nTsunade: Diving down and finding those old things is what a high-tech diver dooooes!$k\nTsunade: If I find a computer or some electric gadget, then I'm super-duper happyyy♪$k"
+   "en": "Tsunade: You know how there's a whole old city sunk in the sea around here, just like it was?$k\nTsunade: And all the precious things they made before the Great Destruction sank right along with it.$k\nTsunade: Diving down and finding those old things is what a high-tech diver dooooes!$k\nTsunade: If Tsunade finds a computer or some electric gadget, then she's super-duper happyyy♪$k"
   },
   {
    "id": "t01deki00:23",
@@ -109,7 +109,7 @@
   {
    "id": "t01deki00:25",
    "jp": "ツナデ「お元気ですか？\n　ハイテク海女の\n　ツナデで～す！$k\nツナデ「こないだ　もぐったとき、\n　ヘンなものを見ちゃいました！",
-   "en": "Tsunade: How are you todaaay? It's Tsunade, the high-tech diiiver!$k\nTsunade: The other day when I was diving, I saw something weird!"
+   "en": "Tsunade: How are you todaaay? It's Tsunade, the high-tech diiiver!$k\nTsunade: The other day when she was diving, Tsunade saw something weird!"
   },
   {
    "id": "t01deki00:26",
@@ -119,7 +119,7 @@
   {
    "id": "t01deki00:27",
    "jp": "ツナデ「なんかすっごく大きな\n　タコだかイカだか\n　クラゲだか・・・・$k\nツナデ「もンのすっごく\n　大きかった気がしました～！$k\nツナデ「でも　無理して深く\n　もぐってたときだったから、\n　ただの　見まちがいかも・・・・。$k",
-   "en": "Tsunade: It was this great big octopus, or squid, or jellyfish, or something...$k\nTsunade: I'm pretty sure it was reeeally, reeeally big!$k\nTsunade: But I was pushing myself to go extra deep, so maybe I was just seeing things...$k"
+   "en": "Tsunade: It was this great big octopus, or squid, or jellyfish, or something...$k\nTsunade: Tsunade's pretty sure it was reeeally, reeeally big!$k\nTsunade: But she was pushing herself to go extra deep, so maybe she was just seeing things...$k"
   },
   {
    "id": "t01deki00:29",
@@ -199,7 +199,7 @@
   {
    "id": "t01deki00:46",
    "jp": "ツナデ「ぷは～っ！\n　はっ、はっ・・・・。$k\nツナデ「ダメでした～。\n　クラゲもカタチも\n　なかったで～す。$k",
-   "en": "Tsunade: Bwaaah! Haah, haah...$k\nTsunade: No luuuck. I found neither hide nor tentacle of iiit.$k"
+   "en": "Tsunade: Bwaaah! Haah, haah...$k\nTsunade: No luuuck. Tsunade found neither hide nor tentacle of iiit.$k"
   },
   {
    "id": "t01deki00:47",
@@ -254,7 +254,7 @@
   {
    "id": "t01deki00:58",
    "jp": "触手は驚いたように\nツナデの足から離れて、\n水中へひっこんでいく。$k\n・・・・と！$k\n水面が突然、ふくれあがり、\n巨大なクラゲの怪物が\n水面に姿を現した！$k",
-   "en": "The tentacle lets go of Tsunade's foot as if startled and slips back into the water.$k\n... And then!$k\nThe water suddenly swells up, and a gigantic jellyfish monster breaks the surface!$k"
+   "en": "The tentacle let go of Tsunade's foot as if startled and slipped back into the water.$k\n... And then!$k\nThe water suddenly swelled up, and a gigantic jellyfish monster broke the surface!$k"
   },
   {
    "id": "t01deki00:59",
@@ -539,7 +539,7 @@
   {
    "id": "t01deki00:122",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": "Both\nAmmo\nDurability\nNever Mind"
+   "en": "Both\nAmmo\nDurability\nNever mind"
   },
   {
    "id": "t01deki00:123",
@@ -669,7 +669,7 @@
   {
    "id": "t01deki00:148",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": "Fill Up\nRepair\nNever Mind"
+   "en": "Fill up\nRepair\nNever mind"
   },
   {
    "id": "t01deki00:149",

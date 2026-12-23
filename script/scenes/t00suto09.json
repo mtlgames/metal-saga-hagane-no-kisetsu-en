@@ -194,7 +194,7 @@
   {
    "id": "t00suto09:39",
    "jp": "ジェシィ「さて、と。\n　賞金ももらったし、\n　分け前の分配をしなきゃぁな！$k\nジェシィ「おまえは、よくやったぞ！\n　おまえがおびきよせてくれたから\n　ヌマンバを倒せた！$k\nジェシィ「ちゅーことで、\n　おまえの取り分は１０％だ！\n　ほら、受けとれ！$k$d",
-   "en": "Jesse: All right, then. We got our bounty, so now we gotta divvy it up!$k\nJesse: You did real good! We beat Swamba 'cause you lured him out for me!$k\nJesse: So your cut's 10%! Here ya go, take it!$k$d"
+   "en": "Jesse: All right, then. We got our bounty, so now we gotta divvy it up!$k\nJesse: You did real good! We beat Swamba 'cause you lured it out for me!$k\nJesse: So your cut's 10%! Here ya go, take it!$k$d"
   },
   {
    "id": "t00suto09:40",
@@ -234,7 +234,7 @@
   {
    "id": "t00suto09:47",
    "jp": "ジェシィ「まあ、いいさ。\n　今度ヌマンバに出会ったら、\n　お前ひとりで倒してみろよ。$k\nジェシィ「文句があるなら\n　オレより強くなってから言え！\n　わかったな！$k",
-   "en": "Jesse: Well, fine. Next time you run into Swamba, you go right ahead and beat him by yourself.$k\nJesse: You got complaints, get stronger than me first, then talk! You hear me!$k"
+   "en": "Jesse: Well, fine. Next time you run into Swamba, you go right ahead and take it down by yourself.$k\nJesse: You got complaints, get stronger than me first, then talk! You hear me!$k"
   },
   {
    "id": "t00suto09:48",
@@ -454,7 +454,7 @@
   {
    "id": "t00suto09:212",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": "Both\nAmmo\nDurability\nNever Mind"
+   "en": "Both\nAmmo\nDurability\nNever mind"
   },
   {
    "id": "t00suto09:213",
@@ -584,7 +584,7 @@
   {
    "id": "t00suto09:238",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": "Fill Up\nRepair\nNever Mind"
+   "en": "Fill up\nRepair\nNever mind"
   },
   {
    "id": "t00suto09:250",

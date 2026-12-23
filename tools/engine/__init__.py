@@ -115,8 +115,8 @@ def lines(s, px):
 
 
 def text(en):
-    """English in the characters whose cp932 bytes the engine draws."""
-    en = en.replace(" ", SPACE)
+    """English in the characters whose cp932 bytes the engine draws. The space in a number format ("% 8d") stays plain."""
+    en = re.sub(r"(% (?=\d+[du]))| ", lambda m: m[1] or SPACE, en)
     for c, to in EXTRA.items():
         en = en.replace(c, to)
     return en

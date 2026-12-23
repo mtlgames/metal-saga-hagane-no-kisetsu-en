@@ -219,7 +219,7 @@
   {
    "id": "d15furi02:212",
    "jp": "両方\n弾薬\n耐久力\nやめる",
-   "en": "Both\nAmmo\nDurability\nNever Mind"
+   "en": "Both\nAmmo\nDurability\nNever mind"
   },
   {
    "id": "d15furi02:213",
@@ -349,7 +349,7 @@
   {
    "id": "d15furi02:238",
    "jp": "満タンにする\n修理する\nやめる",
-   "en": "Fill Up\nRepair\nNever Mind"
+   "en": "Fill up\nRepair\nNever mind"
   },
   {
    "id": "d15furi02:250",
@@ -694,12 +694,12 @@
   {
    "id": "d15furi02:344",
    "jp": "「この怪物を倒すのは\n　至難の技と\n　言われていたんですが・・・・$k\n「さすがは\n　$hさんですね！\n　たいしたもんだ！$k\n",
-   "en": "They used to say that beating this monster was next to impossible...$k\nBut that's our $h-san for you! What a hunter!$k\n"
+   "en": "They used to say that beating this monster was next to impossible...$k\nBut that's $h-san for you! Really impressive work!$k\n"
   },
   {
    "id": "d15furi02:345",
    "jp": "「またものスゴいのを\n　倒したもんですね！\n　$hさん！$k\n「もはや地上に敵なし！\n　ですか！？$k\n",
-   "en": "You've gone and brought down another whopper, $h-san!$k\nSo there's no one left on land who can match you, eh!?$k\n"
+   "en": "You've gone and beaten another monster of a monster, $h-san!$k\nSo there's no one left on land who can match you, eh!?$k\n"
   },
   {
    "id": "d15furi02:346",

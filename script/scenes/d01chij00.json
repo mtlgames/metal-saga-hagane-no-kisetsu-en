@@ -184,7 +184,7 @@
   {
    "id": "d01chij00:37",
    "jp": "\n老人「集められるかぎりの情報を\n　このディスクにおさめた。$k\n老人「その中には、シードを\n　破壊する武器の設計図もある。\n　理路上の武器にすぎないが・・・・$k$d",
-   "en": "\nOld Man: I have put all the information I could possibly gather on this disc.$k\nOld Man: It includes the plans for a weapon that can destroy the Seed. It is only a weapon in theory, but...$k$d"
+   "en": "\nOld Man: I have put all the information I could possibly gather on this disc.$k\nOld Man: It includes the blueprint for a weapon that can destroy the Seed. It is only a weapon in theory, but...$k$d"
   },
   {
    "id": "d01chij00:38",
@@ -194,7 +194,7 @@
   {
    "id": "d01chij00:39",
    "jp": "サージはデータを検索し、\nディスプレーに設計図を\n表示してみせた。$k$d",
-   "en": "Surge searched through the data and brought the plans up on the screen.$k$d"
+   "en": "Surge searched through the data and brought the blueprint up on the screen.$k$d"
   },
   {
    "id": "d01chij00:40",
@@ -209,7 +209,7 @@
   {
    "id": "d01chij00:42",
    "jp": "$dサージ「じゃぁ、そのひとに\n　会いに行って、この設計図を\n　見せてみようよ！$k",
-   "en": "$dSurge: Okay, then let's go see them and show them these plans!$k"
+   "en": "$dSurge: Okay, then let's go see them and show them this blueprint!$k"
   },
   {
    "id": "d01chij00:43",

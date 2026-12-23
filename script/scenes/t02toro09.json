@@ -24,7 +24,7 @@
   {
    "id": "t02toro09:5",
    "jp": "「この酒場はいつも\n　騒がしいわね。$k\n「コック、ぬめぬめ焼きを\n　ひとつ土産に包んでくれ。$k$dコック「また、ロイへの土産かい。\n　ロイの奴は　ぬめぬめ焼きには\n　目がないからな。$k",
-   "en": "This tavern sure is always noisy.$k\nHey, Cook, wrap me up a Slimy Grill to go.$k$dCook: Another one to take to Roy, huh? That Roy sure is a sucker for Slimy Grill.$k"
+   "en": "It's always so noisy in this tavern.$k\nHey, Cook, wrap me up a Slimy Grill to go.$k$dCook: Another one to take to Roy, huh? That Roy sure is a sucker for Slimy Grill.$k"
   },
   {
    "id": "t02toro09:6",
@@ -139,7 +139,7 @@
   {
    "id": "t02toro09:28",
    "jp": "$d「ふっ。\n　ホントかどうかは　おまえの目を\n　みればわかるさ。$k\n「おっと、あいさつが\n　なかったな。$k\n「俺は　ファング。\n　エターナル・ファングだ。\n　人は　白い牙と呼ぶがな。$k\nファング「縁があったら、\n　また、会う事になるだろうぜ。\n　じゃーな！$k",
-   "en": "$dHeh. One look in your eyes, and I can tell if it's true or not.$k\nOh, right. Never introduced myself.$k\nName's Fang. Eternal Fang. Though folks call me the White Fang.$k\nFang: If it's in the cards, we'll be running into each other again. See ya!$k"
+   "en": "$dHeh. One look in your eyes, and I can tell if it's true or not.$k\nOh, right. Never introduced myself.$k\nName's Fang. Eternal Fang. Though folks call me White Fang.$k\nFang: If it's in the cards, we'll be running into each other again. See ya!$k"
   },
   {
    "id": "t02toro09:29",
@@ -304,7 +304,7 @@
   {
    "id": "t02toro09:61",
    "jp": "$dレオ－ニ「オレたちは\n　ウソなんてつかねぇ。\n　本当に　ブラスバンシーを　倒したんだ。$k\nレオ－ニ「信じない奴は　ここで　一生\n　イカの餌でも　探しているんだな。$k",
-   "en": "$dLeoni: We don't tell lies. We really did beat the Brass Banshee.$k\nLeoni: Anybody who doesn't believe it can stay here and look for squid bait for the rest of his life.$k"
+   "en": "$dLeoni: We ain't liars! We beat that damn Brass Banshee, and that's the truth!$k\nLeoni: Anybody who don't believe it can sit here huntin' for squid bait for the rest of his life!$k"
   },
   {
    "id": "t02toro09:62",
