@@ -66,3 +66,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `translation.md`: a `$i` message can be reached before any item was loaded, and then prints garbage of any length. Test that the item is set on every path to a line with `$i`.
 - `emulator-qa.md` §Hooks: DeSmuME's `emu.registerafter` holds one callback; a probe that uses it kills `emu.py`'s own driver and the run never ends. Use `L.on_frame`.
 - `emulator-qa.md` §Tooling: never name a scratch script `dis.py`: `inspect` imports it and capstone fails.
+- `human-qa.md` §The Orca tab: `humanqa.py serve --orca` answers nothing for its first 30 s: `serve()` runs `orca tab create`, which waits for the page, before `serve_forever()`. The tab loads after that timeout.
+- `assets/clean.py`: it deleted `work/qa/human/` with the user's play save (`.dsv` isn't in SAVES, and saves inside folders go with the folder). This repo's copy keeps `qa/human`.

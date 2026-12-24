@@ -2,10 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: passed 2026-12-24, like phases 0 to 8. The run ends here; publishing is the user's step.
+- **Phase:** 9. Release: passed 2026-12-24, like phases 0 to 8. The user played the build the same day (no reports) and asked to publish 1.0 (D24).
 - **Done:** repo set up; byte-exact rebuild; recon in `docs/re/`; debug tool (573 scenes from a cold boot, string viewer, save editor); English text engine (`docs/re/engine.md`) with all 58 boxes measured (`docs/boxes.tsv`) and a second, narrow alphabet for tight labels (D17). The whole script is in English in `script/` (12,155 strings), reviewed batch by batch and then chapter by chapter. All 176 pictures with text are redrawn in `gfx/en/` and in the build. The name keyboard has English pages and takes names in the English letters (D18; `tools/keyboard.py` tests it). `docs/polish.md` is all ticked. `tools/romcheck.py` compares the build with the dump: only text, pictures, font and the engine's patches differ.
 - **QA in the emulator:** `python -X utf8 tools/qa.py check` (1 minute) proves it for the build at hand: 461 runs of scenes and routes from a cold boot, every string in the game's own dialogue window, answer box or battle log, a stress tour with the widest names and highest numbers, answer boxes measured, contact sheets passed by independent reviewers. `docs/pictures.tsv` names a shot for each surveyed picture.
-- **Release:** `python -X utf8 tools/release.py --version 1.0 --force` (about 5 minutes) runs every gate and makes `release/MetalSaga_SeasonOfSteel_EN_v1.0.zip` (patch and README; `release/` is gitignored). **Not published:** that is the user's step (skill `references/pipeline.md` §Publish).
+- **Release:** `python -X utf8 tools/release.py --version 1.0 --force` (about 5 minutes) runs every gate and makes `release/MetalSaga_SeasonOfSteel_EN_v1.0.zip` (patch and README; `release/` is gitignored). Published as GitHub release v1.0, repo public (D24).
 - **Playtest:** agents played all 13 chapters and the menus on release candidates, in two rounds; every report line is settled in `docs/bugs.md`. Two builds before the release must not be handed out:
   - commit 9413500: no computer took a touch in DeSmuME, so no password could be typed (`docs/re/engine.md`, "Touch");
   - everything before 7c24aea: the game hung at Hellhole's key slot (`docs/re/engine.md`, "A wait on unset memory").
@@ -14,7 +14,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not checked:** a real console (all measured in DeSmuME only); a playthrough from start to end in one go (chapter 1 was played on from a new game, the rest in sessions with the right story flags, so the ways between places are thinly tested); meanings of the rarer `$` codes (`$A`); random encounters on the world map as such. `itemguid:1102` names a part that doesn't exist (サンダースラッガー); the English says Sunburn XX, the only part that fits its description.
 - **Open bugs:** none known. Faults of the original that stay (D19, D22): t04sabu01:34 announces a reward that is never paid; a "Help" button opens the settings.
 - **Waiting on the user:** nothing that stops the work. For information:
-  - Publishing the release (GitHub release, repo visibility) is yours to do.
-  - 17 test ROMs of an earlier session lie in `work/` (`h*.nds`, `one*.nds`, `orig.nds`, 1.1 GB). Nothing uses them; delete them if you like. They were only compressed in place when the disk ran full.
+  - `build/`, the emulator and old runs in `work/` were deleted after the release (`tools/clean.py`). To work on: `fetch_emu.py` and `build.py` as for a fresh clone in `AGENTS.md`. The user's play session is in `work/qa/human/`.
   - The name keyboard has no kanji page any more (D18).
   - The staff roll's names are romanized by the usual reading, and these could be wrong: Yoshinori Koiwa 小岩美憲, Takashi Fujita 藤田敬, Hiroshi Hirano 平野央, Toshihisa Katsuki 甲木稔久, Fumi Takaoka 高岡冊, Sukeo Nakamura 中村介乙, Yatoku Shimojima 下島野得, Koji Higuchi 樋口浩路. Correct any you know.

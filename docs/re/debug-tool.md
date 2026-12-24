@@ -19,6 +19,18 @@ off for a release. How the game works underneath: [scene-script.md](scene-script
 names, highest numbers), FLAGS={n,..}, AILMENTS={a,b,c}, PARTY={n,..}, LOOK=N (every enemy looks like monster N; its header says what
 each does). There is no fast mode: the emulator already runs headless at several times real speed.
 
+## Human QA: the user plays
+
+`python -X utf8 tools/playtext.py` writes `build/strings.tsv`; then, as a background task (skill `references/human-qa.md`):
+
+```
+python -X utf8 "$(python tools/skill.py)/scripts/humanqa.py" serve --orca --rom build/metalsaga_en.nds --strings build/strings.tsv \
+    --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/probes/playtext.lua --play-arg=--text-convert=tools/playtext.py:convert
+```
+
+`tools/probes/playtext.lua` logs the text the game shows and `tools/playtext.py` names its ids. Lists built from names (who drinks at the
+bar) have none. The hook works under the JIT and the interpreter; `warp.lua` scenes fail with `--debugger`, so test hooks there without it.
+
 ## Playtests: chapters with their story flags
 
 `docs/playtester-brief.md` tells a playtester how; these are for whoever runs the round.
