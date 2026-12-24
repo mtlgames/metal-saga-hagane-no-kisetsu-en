@@ -30,6 +30,7 @@ Fixed (`work/fix_pt1.tsv`, `work/fix_pt2.tsv`):
 - [x] ch10c/close step 0001, d13heru05 - "Hunter inserted the Bare Hands." after closing the list by its X - ruled (D22): the original takes that as item 0 too (すで), and the fight follows either way
 - [x] ch10c/passr - the tester could not open Aurora Valley's door on either ROM - no bug: move the pointer onto "Open Door", click the **mouse's left button**, then OK. Route `aurora_door` plays it
 - [x] seen at that door - hacking shows "HELLO SERGE", but the boy is Surge, so his line about Gramps loses its point - fixed: "HELLO SURGE" (D23)
+- [x] route `aurora_door`, frame 2580 - black shapes on the map for one frame, 1/60 s, at the darkest point of the fade after the computer - ruled: the game turns the screen on before the new tiles are in. The Japanese ROM does it too, a little later in the frame, so only its last line shows there; see ch13/gar step 0030
 - [x] ch12b/meg step 0001, d17last00:13 - Meg's typed dots stood on a line of their own - fixed: they carry on from her sentence
 - [x] newgame step 0183, h00nohj04:1 - Kiki says "this" without her lisp - fixed: "thith"
 - [x] newgame step 0245, 15 copies - "Is this save file all right?" sounds as if the file were damaged - fixed: "Save to this file?"

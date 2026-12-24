@@ -47,6 +47,8 @@ Standing non-bugs, `ok`:
 - narrow letters: names and labels that don't fit in the normal letters use a condensed set;
 - signs and posters on the maps too small for anyone to read; "MENU", "INN", "WANTED", "THE END?" are the original's own;
 - `ポチ`, `ジェシィ` or `ＷＷＷＷＷ` on the portraits in `new_game`, `load_game`, `delete_game` and the `file_*` screens: that save file was made with the Japanese game;
+- one frame of leftovers when a screen switches: in `aurora_door` the empty black box over "Open Door" (the original's too, frame for frame) and black
+  shapes on the map in the first, darkest frame of a fade (the game turns the screen on a moment before the new tiles are in; seen in the original too);
 - the same in the original, each checked: a stray line right of the title's buttons; dark bits round the logo of `picture_272`; the black
   `picture_270`; black top screens in some battles; "Where will you equip it?" over `bar_who`; the empty question boxes of `chassis_work`
   and `home_night`; the cut "Tank List" tab; blank rows in `oden_gun`; the hero standing on the "Farm" label and "Storm Stone" cut by the
